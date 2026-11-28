@@ -1,6 +1,6 @@
 ---
 title: Oaths
-revid: 235606
+revid: 235875
 source: https://deepwoken.fandom.com/wiki/Oaths
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths, Character, Talents, Mechanics]
@@ -286,6 +286,9 @@ Proof of Time Magic's existence and it being an "Oath"
     -   For Soulbreaker, this is probably due to it being added after the Oath skip update, though this Oath can be fully progressed by spending less than 10 Knowledge anyways.
     -   For Bladeharper, its progression is _supposed_ to be skippable, though it currently isn't due to an oversight.
     -   And finally for Blightsurger, its prog not being skippable is entirely intentional, even going as far as [Brutus](Brutus.md) having unique dialogue if you attempt to skip the Oath's progression.
+-   [Contractor](Oath%253A_Contractor.md), [Chainwarden](Oath%253A_Chainwarden.md) and [Silentheart](Oath%253A_Silentheart.md) are the only oaths which are locked out of equipping certain weapons
+    -   Chainwardens cannot equip [Guiding star](Guiding_Star.md), With the message "The guiding light of Navae eludes you, your vow to bind others shackle you from wielding it." appearing when attempting to do so
+    -   Contractors cannot equip [Gran Sudaruska](Gran_Sudaruska.md), With the message "The weapon rejects your very soul, the antithesis to your ideals." appearing when attempting to do so
 
 ## References
 
