@@ -20,7 +20,7 @@ categories: [Head, Helmets, Equipment, Event Item, Hallowtide]
 | droppable | No |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '23 Hallowtide Medal [3 Knowledge], Lysander Spellhardt [50 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '23 Hallowtide Medal [3 Knowledge ], Lysander Spellhardt [50 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
 | description | Just make sure you still have a head after you take it off. |
 
 ## Description

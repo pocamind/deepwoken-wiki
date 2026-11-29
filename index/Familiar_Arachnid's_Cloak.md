@@ -23,7 +23,7 @@ notices:
 | resistances | +20% Physical Armor , +15% Elemental Armor , +10% Shadow Armor |
 | buffs | +40% Ether Regen |
 | talents | Arachnid Surge |
-| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [2 Crowns], Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [2 Crowns ], Goodie Bag, The Harvestman |
 | selling_price | 10 |
 | weight | 1 |
 

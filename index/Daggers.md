@@ -27,7 +27,7 @@ This effect is Dagger exclusive, and does not work with the [Switchblade](Talent
 _This section is transcluded from [Talents § Critical Specialist](Talents.md#critical-specialist). To change it, please edit the transcluded page._
 
 -   **Finishing Touch** \[Critical Specialist • Common Talent\] - Daggers Instantly execute enemies finished with the critical attack of your dagger.
-    -   Your critical must knock the opponent [Unconscious](Status_Effects.md#unconscious) for this Talent to proc.  
+    -   Your critical **must** knock the opponent [Unconscious](Status_Effects.md#unconscious) for this Talent to proc. If they are already Unconscious, nothing will happen.  
         
     -   Prerequisites: 50 Agility, 40 Light Weapon, [Dagger](Daggers.md) equipped  
         
@@ -43,7 +43,7 @@ _This section is transcluded from [Talents § Critical Specialist](Talents.md#cr
 
 -   **Decisive Blow** \[Critical Specialist • Common Talent\] - Hitting an enemy with your Critical Attack immediately after they dodge (or any time against mobs) now procs [Knife's Journey](Talents.md#knifes-journey). Your Knife's Journey procs do 2x Armor damage.
     -   While the effect is active, gain a red trail on your weapon. The red trail will show up on non-daggers, but will have no effect unless you have the [Switchblade](Talents.md#switchblade) Talent.
-    -   Compatible with [Switchblade](Talents.md#switchblade) despite technically not being a Dagger Talent.  
+    -   Compatible with [Switchblade](Talents.md#switchblade) despite not having the Daggers condition.  
         
     -   Prerequisites: [Knife's Journey](Talents.md#knifes-journey)  
         

@@ -335,9 +335,9 @@ _This section is transcluded from [Talents § Dread Imperium](Talents.md#dread-i
 -   **Officer's Slash** \[Dread Imperium • Faction Talent\] - You now gain an additional critical attack with Authority armory weaponry while your regular critical attack is on cooldown.
     -   20 second cooldown.
     -   This critical has the M1 tag.
-    -   Deals 35 flat damage with no scaling, though this can be buffed with damage modifiers.
-    -   This works with the following weapons: [Adretian Axe](Adretian_Axe.md), [Central Dirk](Central_Dirk.md), [Halberd](Halberd.md), [Inquisitor's Greatsword](<Inquisitor's_Greatsword.md>), [Inquisitor's Thorn](<Inquisitor's_Thorn.md>), [Markor's Inheritor](<Markor's_Inheritor.md>), [Officer Saber](Officer_Saber.md), [Rifle Spear](Rifle_Spear.md), [Sovereign's Punishment](<Sovereign's_Punishment.md>), and [Warden Ceremonial Sword](Warden_Ceremonial_Sword.md).
-    -   The Alloyed variants of all of the above weapons proc this effect as well.  
+    -   Deals 35 damage.
+    -   This works with the following weapons: [Adretian Axe](Adretian_Axe.md), [Central Dirk](Central_Dirk.md), [Falchion](Falchion.md), [Halberd](Halberd.md), [Inquisitor's Greatsword](<Inquisitor's_Greatsword.md>), [Inquisitor's Thorn](<Inquisitor's_Thorn.md>), [Markor's Inheritor](<Markor's_Inheritor.md>), [Officer Saber](Officer_Saber.md), [Rifle Spear](Rifle_Spear.md), [Rite of Authority](Rite_of_Authority.md), [Sovereign's Punishment](<Sovereign's_Punishment.md>), and [Warden Ceremonial Sword](Warden_Ceremonial_Sword.md).
+    -   The Alloyed variants of most of the above weapons proc this effect as well.  
         
     -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, [Command Division](Authority_Ensign.md#command-division)  
         
@@ -461,13 +461,13 @@ _This section is transcluded from [Talents § Inquisitive Lethality](Talents.md#
         
 
 -   **Fatal Stealth** \[Inquisitive Lethality • Faction Talent\] - You deal increased backstab damage to opponents based on how high your [stealth](Stealth.md) stat currently is.
-    -   Grants +0.2% damage per 1 [Stealth](Stealth.md) to attacks that hit your opponent's back as a damage modifier. This affects all damage sources that can receive damage modifiers.
+    -   Grants a +0.2% damage buff per 1 [Stealth](Stealth.md) to attacks that hit your opponent's back as a damage modifier. This affects all damage sources that can receive damage modifiers.
     -   Stealth that is not gained from [Equipment](Equipment.md) or [Outfit](Outfits.md) sources **do not** count towards this Talent. Stealth multipliers ([Felinor](Felinor.md), Crouching, [Lowstride](Talents.md#lowstride)) also do not apply.
         -   Strangely, the [Obvious](Boons_and_Flaws.md#obvious) Flaw is an exception to this, **reducing** your backhit damage by 4%.
         -   The following [Stealth](Stealth.md) sources **do not** apply to this Talent's damage buff: [Felinor](Felinor.md)'s innate Stealth **and** its Stealth gain multiplier, Agility investment, the [Sly](Boons_and_Flaws.md#unlockable-boons) Boon, Crouching, [Lowstride](Talents.md#lowstride), [Murmur: Tacet](Talents.md#murmur-tacet), and [Tacet Minimization](Talents.md#tacet-minimization).
     -   This does **not** buff [assassinations](Combat_Mechanics.md#assassination).
     -   See the [Stealth](Stealth.md) page for info on where stealth can be obtained.
-        -   The maximum Stealth you can gain from Equipment alone is 30% (+6% damage).
+        -   The maximum Stealth you can gain from [Equipment](Equipment.md) alone is 30% (+6% damage).
         -   Notably the [Inquisition Light](Inquisition_Light.md) Outfit grants 50% Stealth (+10% damage).  
             
     -   Prerequisites: [Inquisition Division](Authority_Ensign.md#inquisition-division), Promotion reward from the **Authority Ensign** Origin  

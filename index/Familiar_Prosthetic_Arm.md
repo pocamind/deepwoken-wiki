@@ -23,7 +23,7 @@ notices:
 | droppable | No |
 | enchantable | Only on obtainment[1] |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [15 Knowledge], Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [15 Knowledge ], Goodie Bag, The Harvestman |
 | description | ... |
 
 ## Description

@@ -1,6 +1,6 @@
 ---
 title: Mantle of Enmity
-revid: 230599
+revid: 235957
 source: https://deepwoken.fandom.com/wiki/Mantle_of_Enmity
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Torso, Relics, Equipment Relics, Equipment with Talents, Equipment with Exclusive Talents]

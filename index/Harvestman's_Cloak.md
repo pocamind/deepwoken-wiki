@@ -25,7 +25,7 @@ notices:
 | droppable | No |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the Harvestman Hallowtide Medal [5 Crowns], The Harvestman |
+| obtainment | Any Blacksmith if you have the Harvestman Hallowtide Medal [5 Crowns ], The Harvestman |
 | description | According to the various folk beliefs of Lumen, to ensure a successful harvest, a farmer must offer their prayer to an effigy of the Harvestman. Made from dried straws of Ichorgrass, it is said that on rare occasion, these effigies can come to life - a true blessing from the Harvestman himself. |
 
 Harvestman Set

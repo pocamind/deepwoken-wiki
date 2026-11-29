@@ -473,8 +473,7 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td><b><a href="Falchion.md">Alloyed Falchion</a></b><br>
   <div><br>
   <a href="#falchion">Falchion</a></div></td>
-  <td>75 MED<br>
-  OR <a href="Authority_Ensign.md">Authority Ensign</a></td>
+  <td>75 MED</td>
   <td>18</td>
   <td>MED: 7</td>
   <td>20%</td>

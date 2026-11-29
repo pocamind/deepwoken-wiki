@@ -55,7 +55,7 @@ List of tags:
     -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
     -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
 -   Specific Terms; given if applicable:
-    -   Categories: \[Anti-Sustain\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
+    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
     -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
     -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
     -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
@@ -164,7 +164,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 30 Medium Weapon, Using a [Spear](../Iron_Spear.md)  
         
-    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Damage Buff\] \[Spear\]
+    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Damage Buff\] \[Spear\] \[Weapon Attack\]
 
 -   **Defensive Sweep** \[Common Talent\] - Spears Posture breaking an opponent grants you +50% PEN for 3 seconds.
     -   The PEN buff only applies to M1s.
@@ -172,7 +172,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 50 Medium Weapon, Using a [Spear](../Iron_Spear.md)  
         
-    -   Tags: \[Medium Weapon\] \[Guardbreak\] \[PEN\] \[Spear\]
+    -   Tags: \[Medium Weapon\] \[Guardbreak\] \[PEN\] \[Spear\] \[Weapon Attack\]
 
 -   **Driving Impact** \[Common Talent\] - Spears The first hit of your Spear's Critical Attack will deal greatly increased posture damage. Subsequent hits will do reduced posture damage.
     -   This only works on the **default** spear critical.
@@ -180,13 +180,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 30 Medium Weapon, Using a [Spear](../Iron_Spear.md)  
         
-    -   Tags: \[Medium Weapon\] \[Critical Attack\] \[Posture Damage Buff\] \[Spear\]
+    -   Tags: \[Medium Weapon\] \[Critical Attack\] \[Posture Damage Buff\] \[Spear\] \[Weapon Attack\]
 
 -   **Lancer's Impale** \[Common Talent\] - Spears Hitting an enemy after a perfect dodge makes your next attack deal bleed damage. If that attack would already bleed, it adds +10% chip damage instead. (+4 Passive Agility)
     
     -   Prerequisites: 30 Medium Weapon, Using a [Spear](../Iron_Spear.md)  
         
-    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Bleed\] \[Chip Damage\] \[Dodge\] \[Spear\]
+    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Bleed\] \[Chip Damage\] \[Dodge\] \[Spear\] \[Weapon Attack\]
 
 -   **Hoplite** \[Common Talent\] - Posture damage is reduced by 15% when wielding a spear and standing still. (+2 Passive Agility)
     -   Reduces posture damage taken, not dealt.  
@@ -220,14 +220,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Eruption Path: Lava Serpent](../Talents.md#eruption-path-lava-serpent), 50 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Critical Attack\] \[Damage Buff\]
+    -   Tags: \[Flamecharm\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Flash Point** \[Common Talent\] - Block breaking an opponent causes your Eruptions to be Empowered for the next 10s. 45s CD. Block breaking an opponent with a Fire Mantra procs Burning.
     -   Empowered eruptions have +50% range and damage.  
         
     -   Prerequisites: [Eruption Path: Lava Serpent](../Talents.md#eruption-path-lava-serpent), 55 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Guardbreak\] \[Damage Buff\] \[Debuff\]
+    -   Tags: \[Flamecharm\] \[Burn\] \[Damage Buff\] \[Debuff\] \[Guardbreak\] \[Mantra\]
 
 -   **The Floor is Lava** \[Advanced Talent\] - Your Eruptions leave lethal pools of lava beneath them. Don't fall in.
     -   Has slight Flamecharm scaling for its damage.
@@ -294,7 +294,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Air Pressure](../Talents.md#air-pressure), 30 Agility, 55 Galebreathe  
         
-    -   Tags: \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Bleed\] \[Chip Damage\] \[Dodge\]
+    -   Tags: \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Bleed\] \[Chip Damage\] \[Dodge\] \[Weapon Attack\]
 
 -   **Pressure Break** \[Common Talent\] - Breaking an enemy's posture will cause them to take intense wind pressure, increasing the attack's damage by +15% and flinging the enemy backwards. (+2 Passive Agility)
     
@@ -321,18 +321,18 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Ironsinger Heavy Plate](../Ironsinger_Heavy_Plate.md)  
         
-    -   Tags: \[Willpower\] \[Charisma\] \[+Sanity\] \[Support\] \[Temporary Health\]
+    -   Tags: \[Willpower\] \[Charisma\] \[+Sanity\] \[Grip\] \[Support\] \[Temporary Health\]
 
 ### Lichtenberg
 
--   **Scorched Peak** \[Common Talent\] - Blockbreaking an enemy on fire or with a fire mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] causes them to be struck by lightning.
+-   **Scorched Peak** \[Common Talent\] - Blockbreaking an enemy on fire or with a fire mantra causes them to be struck by lightning.
     -   "On fire" means currently [burning](../Status_Effects.md#burn).
     -   Deals 10 Thundercall damage.
     -   Procs [Grounding Bolt](../Talents.md#grounding-bolt).  
         
     -   Prerequisites: 25 Flamecharm, 50 Thundercall  
         
-    -   Tags: \[Flamecharm\] \[Thundercall\] \[Ether Proselyte\] \[Guardbreak\] \[Multi-Attunement\]
+    -   Tags: \[Flamecharm\] \[Thundercall\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\]
 
 ### Limitbreaker
 
@@ -341,6 +341,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](../Power.md) 8  
         
+    -   Tags: \[Knock\] \[Status Resistance\]
 
 -   **Last Resort** \[Common Talent\] - Deal +5% more damage when your health is below 25%. (+10 Sanity)
     -   Red particles appear around your shoulders while the Talent is active.  
@@ -349,12 +350,12 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Willpower\] \[+Sanity\] \[Damage Buff\]
 
--   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] require no ether to cast for 11 seconds. (+10 Sanity)
+-   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras require no ether to cast for 11 seconds. (+10 Sanity)
     -   Lasts 30 seconds with a 90 second cooldown, despite what the description states.  
         
     -   Prerequisites: 35 Willpower  
         
-    -   Tags: \[Willpower\] \[+Sanity\]
+    -   Tags: \[Willpower\] \[+Sanity\] \[Mantra\]
 
 ### Linkstrider
 
@@ -388,7 +389,8 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   This ability only can be used to a humanoid npcs and players.
     -   Links also break if you go too far from the linked target. When breaking due to the range limitation, there is a 3 second grace period in which they will not break.
     -   Allies hitting you won't break your links.
-    -   Allows you to passively see the health bar of allies, even when not active.  
+    -   Allows you to passively see the health bar of allies, even when not active.
+    -   Allows you to use Linkstrider's Mantras.  
         
     -   Prerequisites: [Oath: Linkstrider](../Oath%253A_Linkstrider.md), Kill 2 players with [Oaths](../Oaths.md) or [Bosses](../Bosses.md) // speak to [The Entropy Catalyst](../The_Entropy_Catalyst.md) and spend 10 to instantly progress your Oath (requires you to have fully progressed Linkstrider previously)  
         
@@ -398,7 +400,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Mark of the Lone Warrior** \[Origin Talent\] - Progress much faster when progressing alone. Gain a damage boost when facing threats alone and also when outnumbered.
     -   Grants an experience multiplier if no other player has credit for the mob kill or event completion.
-    -   Deal 5% more damage to opponents you've combat tagged or opponents who have combat tagged you, but only if they have less or an equal amount of combat tags as you. Gain an additional 5% more damage buff per combat tag above 1.
+    -   Deal 5% more damage, per combat tag on you, to opponents you've combat tagged or opponents who have combat tagged you, but only if they have less or an equal amount of combat tags as you.
     -   The damage buff works even if any of your allies are in the server. This is not intended behavior (bug).
     -   You do not need a combat tag on yourself for the first 5% damage increase as it is active on the hit you combat tag your opponent, but for your damage buff to go above any further than 5% you need more than 1 combat tag on yourself.
     -   Works in PvE combat, with each mob counting as an individual combat tag.  
@@ -423,13 +425,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Maestro's Technique
 
--   **Silencer's Song** \[Common Talent\] - Silencer's Blade now procs on your mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Silencer's Song** \[Common Talent\] - [Silencer's Blade](../Talents.md#silencers-blade) now procs on your mantras.
     -   This procs on all Mantras, not just Galebreathe ones.
-    -   The speed bosst from [Silencer's Blade](../Talents.md#silencers-blade) can stack, allowing you to gain a very significant amount of speed if you land a multihit Mantra on a [Suffocated](../Status_Effects.md#suffocation) target.  
+    -   To recap, hitting a [Suffocated](../Status_Effects.md#suffocation) target with a light attack (or Mantra) will apply a new stack of Suffocation for 5 seconds, and grant a stacking speed boost for 3 seconds. On multihit Mantras, this allows for a very significant speed boost.  
         
     -   Prerequisites: [Silencer's Blade](../Talents.md#silencers-blade), 100 Galebreathe, 100 Weapon (100 Light // 100 Medium // 100 Heavy)  
         
-    -   Tags: \[Galebreathe\] \[Weapon\]
+    -   Tags: \[Galebreathe\] \[Weapon\] \[Mantra\]
 
 ### Marksman
 
@@ -438,17 +440,17 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 80 Medium Weapon, Rifle equipped  
         
-    -   Tags: \[Medium Weapon\] \[Critical Attack\] \[Debuff\] \[Rifle\] \[Slow\]
+    -   Tags: \[Medium Weapon\] \[Critical Attack\] \[Debuff\] \[Rifle\] \[Slow\] \[Weapon Attack\]
 
--   **Stock Bash** \[Common Talent\] - Your running attacks now apply a brief amount of daze and **[Stagger](../Status_Effects.md#stagger)** PvE enemies.
+-   **Stock Bash** \[Common Talent\] - Rifles Your running attacks now apply a brief amount of daze and **[Stagger](../Status_Effects.md#stagger)** PvE enemies.
     -   Applies daze for one second.
     -   The Stagger status effect makes your opponent take 33% more posture damage.  
         
     -   Prerequisites: 25 Strength, 55 Medium Weapon, Rifle equipped  
         
-    -   Tags: \[Strength\] \[Medium Weapon\] \[Debuff\] \[Rifle\] \[Running Attack\]
+    -   Tags: \[Strength\] \[Medium Weapon\] \[Debuff\] \[Rifle\] \[Running Attack\] \[Weapon Attack\]
 
--   **Tactical Reload** \[Rare Talent\] - Rifles Activate to make your rifle shoot bullets for 15 seconds.
+-   **Tactical Reload** \[Rare Talent\] - Rifles Activate to make your rifle shoot bullets for 15 seconds. \[90s CD\]
     -   90 second cooldown.
     -   Upon activating the Talent tool, your rifle will gain the ability to fire [Bullets](../Bullets.md) for 15 seconds, with a downtime of 75 seconds.
     -   You do not need to have physical bullets in your inventory for this to work.
@@ -457,7 +459,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 95 Medium Weapon, Rifle equipped  
         
-    -   Tags: \[Medium Weapon\] \[Rifle\] \[Tool\]
+    -   Tags: \[Medium Weapon\] \[Rifle\] \[Tool\] \[Weapon Attack\]
 
 ### Meditative Trance
 
@@ -465,7 +467,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: 35 Fortitude  
         
-    -   Tags: \[Fortitude\]
+    -   Tags: \[Fortitude\] \[Knock\]
 
 ### Mental Fortress
 
@@ -506,7 +508,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Dark Owl Cloak](../Dark_Owl_Cloak.md)  
         
-    -   Tags: \[Willpower\] \[+Sanity\]
+    -   Tags: \[Willpower\] \[+Sanity\] \[Status Resistance\]
 
 ### Metallurgist
 
@@ -515,21 +517,21 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Iron Skin](../Ironsing.md#iron-skin) (Mantra), 25 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Armor Durability\]
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Mantra\]
 
 -   **Metal Absorption** \[Common Talent\] - Your 'Iron Hug' also absorbs armor from the enemy.
-    -   Iron Hug will drain 10% of your opponent's current armor durability and siphon it back to yourself.  
+    -   Iron Hug will drain 10% of your opponent's _current_ armor durability and siphon it back to yourself.  
         
     -   Prerequisites: [Iron Hug](../Ironsing.md#iron-hug) (Mantra), 30 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Armor Durability\]
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Mantra\]
 
--   **Metal Eater** \[Common Talent\] - When you have no ether, consume Armor durability to cast your Ironsing mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Metal Eater** \[Common Talent\] - When you have no ether, consume Armor durability to cast your Ironsing mantras.
     -   Consumes 30% of your maximum armor on proc regardless of the Ether cost of the Mantra.  
         
     -   Prerequisites: 50 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Armor Durability\]
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Mantra\]
 
 -   **Metal Thief** \[Common Talent\] - Pulling an opponent absorbs a portion of their current Armor durability.
     -   Steals 2% of your opponent's current armor durability per rod.  
@@ -599,7 +601,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 85 Willpower  
         
-    -   Tags: \[Willpower\] \[+Sanity\] \[Critical Attack\] \[Sanity\]
+    -   Tags: \[Willpower\] \[+Sanity\] \[Sanity\] \[Weapon Attack\]
 
 ### Miscellaneous
 
@@ -609,26 +611,27 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 30 Strength, 35 Fortitude  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[Damage Resistance\]
+    -   Tags: \[Strength\] \[Fortitude\] \[Damage Resistance\] \[Knock\]
 
 -   **Careful Handling** \[Quest Talent\] - Reduce your chances of dropping ingredients on death.
     
     -   Prerequisites: Complete [Suri](../Suri.md)'s quest  
         
+    -   Tags: \[Grip\]
 
--   **Dragon's Song** \[Common Talent\] - Using a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] after an uppercut grants ether.
+-   **Dragon's Song** \[Common Talent\] - Using a mantra after an uppercut grants ether.
     -   Grants +20 Ether on proc.
     -   2 second cooldown.  
         
     -   Prerequisites: None  
         
-    -   Tags: \[Uppercut\]
+    -   Tags: \[Mantra\] \[Uppercut\]
 
 -   **Full Reset** \[Common Talent\] - Knocking an enemy resets your [resonance](../Resonance.md) cooldowns. This effect has a 60 second cooldown.
     
     -   Prerequisites: [Power](../Power.md) 16, have a [Resonance](../Resonance.md)  
         
-    -   Tags: \[[Resonance](../Resonance.md)\]
+    -   Tags: \[Knock\] \[[Resonance](../Resonance.md)\]
 
 -   **Gourmand** \[Common Talent\] - Your hunger and thirst gain from eating is increased. (+5 Carry Load, +1 Posture)
     -   Increases hunger and thirst gain by 20%.
@@ -656,7 +659,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](../Power.md) 3  
         
-    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Support\]
+    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Knock\] \[Support\]
 
 -   **Pleeksty's Will** \[Quest Talent\] - You gain significantly more ether from consuming elemental ingredients.
     -   Consuming [Gale Stones](../Gale_Stone.md), [Heartstars](../Heartstar.md), [Dying Embers](../Dying_Embers.md), [Spark Glands](../Spark_Gland.md), and [Frigid Prisms](../Frigid_Prism.md) gives significantly more Ether.
@@ -672,7 +675,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Legion Pauldrons](../Legion_Pauldrons.md) and [Woodland Pauldrons](../Woodland_Pauldrons.md)  
         
-    -   Tags: \[+Passive Agility\] \[Sustain\]
+    -   Tags: \[+Passive Agility\] \[Knock\] \[Sustain\]
 
 -   **Ready or Not** \[Common Talent\] - The first attack to hit you while out of combat has its damage cut in half.
     
@@ -688,14 +691,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](../Power.md) 3  
         
-    -   Tags: \[Sustain\]
+    -   Tags: \[Knock\] \[Sustain\]
 
 -   **Treefelling Blow** \[Quest Talent\] - You can collect lumber from the trees you fell with your fists. It's only natural.
     -   Allows you to gain [Wood](../Wood.md) when you destroy trees with [Strong Left](../Attunement-less.md#strong-left).  
         
     -   Prerequisites: Use [Strong Left](../Attunement-less.md#strong-left) on a tree and then speak to [Korin](../Korin.md) or [Drefa](../Drefa.md) to obtain the Treefelling Blow quest. Once you have the quest, destroy 5 more trees with Strong Left and return to the respective quest giver.  
         
-    -   Tags: \[Strength\]
+    -   Tags: \[Strength\] \[Mantra\]
 
 ### [Murmur](../Murmur.md)
 
@@ -711,7 +714,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Mutual Exclusives: [Murmur: Rhythm](../Talents.md#murmur-rhythm), [Murmur: Tacet](../Talents.md#murmur-tacet) (Unless the player is a [Soulbreaker](../Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\]
+    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.
@@ -809,7 +812,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Mutual Exclusives: [Orbital Ice](../Talents.md#orbital-ice)
         -   The mutual exclusive can be bypassed by gaining Orbital Ice from the [Icebringer's Vestments](<../Icebringer's_Vestments.md>) Outfit.  
             
-    -   Tags: \[Fortitude\] \[Light Weapon\] \[Damage Resistance\] \[Fist\] \[M1 Tag\]
+    -   Tags: \[Fortitude\] \[Light Weapon\] \[Damage Resistance\] \[Fist\] \[M1 Tag\] \[Weapon Attack\]
 
 -   **Way of Navae** \[Quest Talent\] - Gain the ability to use fist combat against weapons. Including the ability to block weapons with your hands using Ether.
     -   Allows you to use the [Way of Navae](../Way_of_Navae.md) [fist style](../Fists.md).
@@ -817,7 +820,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: Bring a [Navaen Hostage](../Navaen_Hostage.md) to [Beiruul](../Beiruul.md), [Cheral](../Cheral.md), or the [Eastern Nomad Leader](../Eastern_Nomad_Leader.md)  
         
-    -   Tags: \[[Fist Style](../Fists.md#styles)\] \[Fist\]
+    -   Tags: \[Fist\] \[[Fist Style](../Fists.md#styles)\]
 
 ### Needle
 
@@ -833,7 +836,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 30 Light Weapon, [Rapier](../Rapiers.md) equipped  
         
-    -   Tags: \[Light Weapon\] \[Critical Attack\] \[Posture Damage Buff\] \[Range\] \[Rapier\] \[Running Attack\]
+    -   Tags: \[Light Weapon\] \[Critical Attack\] \[Posture Damage Buff\] \[Range\] \[Rapier\] \[Running Attack\] \[Weapon Attack\]
 
 -   **Frenzied Dance** \[Common Talent\] - Rapier The more posture you currently have, the more chip and posture damage you deal.
     -   If your current posture is 70% or higher, your posture damage is increased by 33%, and chip damage by 20%.
@@ -841,14 +844,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 50 Light Weapon, [Rapier](../Rapiers.md) equipped  
         
-    -   Tags: \[Light Weapon\] \[Chip Damage\] \[Posture Damage Buff\]
+    -   Tags: \[Light Weapon\] \[Chip Damage\] \[Posture Damage Buff\] \[Weapon Attack\]
 
 -   **Pressure Skewer** \[Common Talent\] - Rapier Flourishing an enemy causes your M1's to deal additional chip damage, blood loss and makes your hits deal 3 extra true damage until you take damage.
     -   While active, the following buffs are applied to Rapier light attacks and criticals with the M1 tag: increases blood loss by 50%, grants +25% chip damage, and +3 true damage.  
         
     -   Prerequisites: 40 Light Weapon, [Rapier](../Rapiers.md) equipped  
         
-    -   Tags: \[Light Weapon\] \[Chip Damage\] \[Flourish\] \[M1 Tag\] \[Rapier\] \[True Damage\]
+    -   Tags: \[Light Weapon\] \[Chip Damage\] \[Flourish\] \[M1 Tag\] \[Rapier\] \[True Damage\] \[Weapon Attack\]
 
 ### Nimble Blade
 

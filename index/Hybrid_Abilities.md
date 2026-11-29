@@ -524,7 +524,9 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 ### Alloyblood
 
 -   **Composite Path: Alloyblood** \[Alloyblood • Common Talent\] - Fuse the Ironsing rods from Ironsing mantras and Blood Poison from Bloodrend mantras into a composite plasma that flows in your opponents blood. Your Bloodrend mantras are now silver.
-    -   Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.  
+    -   Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.
+    -   The built up Composite Alloy amount is displayed in a grey number over your opponent's head.
+    -   Not to be confused with [Iron Veins](Talents.md#iron-veins), a Talent that used to be called "Alloyblood".  
         
     -   Prerequisites: 50 Bloodrend, 50 Ironsing  
         
@@ -533,14 +535,16 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Attunement Path\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Hypoferritinemia** \[Alloyblood • Common Talent\] - Using [Rising Plasma](Hybrid_Abilities.md#rising-plasma) now summons your [Metal Greatsword](Metal_Greatsword.md) instead. Your Metal Greatsword now has an innate 75% chip, gaining even more chip based on how much composite plasma is inside your opponent.
-    -   The Rising Plasma Mantra now summons the Metal Greatsword instead of the [Alloyblood Axe](Alloyblood_Axe.md).  
+    -   The Rising Plasma Mantra now summons the Metal Greatsword instead of the [Alloyblood Axe](Alloyblood_Axe.md).
+    -   Keep in mind that Torture Mastery has a limit on the healing it can provide. Chip Damage however, has no cap, and having more than 100% chip makes your attacks deal more\* damage when blocked than landed.  
         
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), [Needleblade](Talents.md#needleblade), [Torture Mastery](Talents.md#torture-mastery), 30 Bloodrend, 30 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Chip Damage\] \[Multi-Attunement\]
 
 -   **Plasma Refresh** \[Alloyblood • Common Talent\] - When casting an alloyblood hybrid mantra, refresh your critical attack cooldown. Your critical hits with alloyblood weaponry now add composite plasma to your opponent.
-    -   Keep in mind that all of the Alloyblood weapons ([Alloyblood Axe](Alloyblood_Axe.md), [Alloyblood Daggers](Alloyblood_Daggers.md), and [Alloyblood Spear](Alloyblood_Spear.md) have the default critical attacks of their weapon types.  
+    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldownm. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](Alloyblood_Axe.md), [Alloyblood Daggers](Alloyblood_Daggers.md), and [Alloyblood Spear](Alloyblood_Spear.md)), excluding the [Metal Greatsword](Metal_Greatsword.md), have the default critical attacks of their weapon types.
+    -   This Talent procs on Mantra feint, and feinting an Alloyblood Mantra prevents your weapon from being swapped. This allows you to reset the cooldown of your equipped weapon's Critical Attack at any time, as long as your opponent has enough Composite Alloy for you to cast an Alloyblood Mantra.  
         
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 40 Bloodrend, 40 Ironsing, 60 Weapon  
         
@@ -586,7 +590,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md)  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Dodge\] \[Mobility\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Dodge\] \[Mantra\] \[Mobility\]
 
 -   **Arc Module: Eject** \[Arcwarder • Oath Talent\] - In Arc Suit When blockbroken, eject from your suit.
     -   If your posture would reach 100% while in the [Arc Suit](Oath%253A_Arcwarder.md#arc-suit), you instantly eject from it instead of being guard broken, launching yourself backwards and preventing stun.
@@ -594,7 +598,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) 1 time // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Guardbreak\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Guardbreak\] \[Mantra\]
 
 -   **Arc Module: Enhance** \[Arcwarder • Oath Talent\] - In Arc Suit Your Arcwarder Mantras deal increased damage.
     -   Increases [Arc Wave](Oath%253A_Arcwarder.md#arc-wave)'s base damage by 25%.
@@ -603,13 +607,13 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) X times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Damage Buff\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Arc Module: Guard** \[Arcwarder • Oath Talent\] - In Arc Suit You can block attacks from any direction and cannot be backstabbed.
     
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) 2 times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Backhit\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
 
 -   **Arc Module: Leap** \[Arcwarder • Oath Talent\] - In Arc Suit Holding Spacebar after double jumping propels you up for a short duration.
     -   Allows you to double jump while in [Arc Suit](Oath%253A_Arcwarder.md#arc-suit).
@@ -617,7 +621,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) X times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Mobility\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Mantra\] \[Mobility\]
 
 -   **Arc Module: Null** \[Arcwarder • Oath Talent\] - In Arc Suit Outgoing and incoming enchant effects are nullified. Can be toggled with N.
     -   Toggling Null on/off has a 5 second cooldown.
@@ -627,7 +631,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) X times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Mantra\]
 
 ### Bloodsong
 
@@ -637,7 +641,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Multi-Attunement\] \[Sustain\]
 
--   **Brain Death** \[Bloodsong • Common Talent\] - Enemies that are already [suffocated](Status_Effects.md#suffocation) will have their suffocation duration extended when hit by a bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Brain Death** \[Bloodsong • Common Talent\] - Enemies that are already [suffocated](Status_Effects.md#suffocation) will have their suffocation duration extended when hit by a bloodrend mantra.
     -   Applies a new stack of suffocation for 2.5s on proc.  
         
     -   Prerequisites: 40 Bloodrend, 40 Galebreathe  
@@ -653,7 +657,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Tags: \[Bloodrend\] \[Frostdraw\] \[Debuff\] \[Multi-Attunement\]
 
--   **Electrolyte** \[Bloodsong • Common Talent\] - Hitting Bloodrend mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while having [temporary health](Status_Effects.md#temporary-health) applies [Shocked](Status_Effects.md#shock) while removing a portion of temporary health.
+-   **Electrolyte** \[Bloodsong • Common Talent\] - Hitting Bloodrend mantras while having [temporary health](Status_Effects.md#temporary-health) applies [Shocked](Status_Effects.md#shock) while removing a portion of temporary health.
     -   Applies a [Surge Rod](Status_Effects.md#surge-rod) instead if you have Surge Path: Unstable Capacitor.
     -   Takes 4 temporary health per proc.  
         
@@ -661,13 +665,13 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Tags: \[Bloodrend\] \[Thundercall\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Temporary Health\]
 
--   **Malevolent Sapper** \[Bloodsong • Common Talent\] - The more blood poisoning your opponent has, the more [ether](Ether.md) your shadow mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] steal from your opponent.
+-   **Malevolent Sapper** \[Bloodsong • Common Talent\] - The more blood poisoning your opponent has, the more [ether](Ether.md) your shadow mantras steal from your opponent.
     
     -   Prerequisites: 40 Bloodrend, 40 Shadowcast  
         
     -   Tags: \[Bloodrend\] \[Shadowcast\] \[Mantra\] \[Multi-Attunement\]
 
--   **Scorchblood** \[Bloodsong • Common Talent\] - Guardbreaking your opponent using a bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] causes a blood explosion, setting your opponent on fire and poisoning their blood.
+-   **Scorchblood** \[Bloodsong • Common Talent\] - Guardbreaking your opponent using a bloodrend mantra causes a blood explosion, setting your opponent on fire and poisoning their blood.
     -   Deals 16.5 damage in an AoE on proc.
     -   Applies burn before [Scorched Peak](Talents.md#scorched-peak) does a check to see if your opponent is burning, meaning Scorched Peak will be instantly procced if you guardbreak with a Bloodrend Mantra.  
         
@@ -688,12 +692,12 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 ### Cosmic Wind
 
--   **Pressure Detonation** \[Cosmic Wind • Common Talent\] - Block breaking an opponent with a Shadow mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] generates a small vacuum that [suffocates](Status_Effects.md#suffocation) those hit and steals their [Tempo](Combat_Mechanics.md#tempo).
+-   **Pressure Detonation** \[Cosmic Wind • Common Talent\] - Block breaking an opponent with a Shadow mantra generates a small vacuum that [suffocates](Status_Effects.md#suffocation) those hit and steals their [Tempo](Combat_Mechanics.md#tempo).
     -   If the user has the [Apparitions](Talents.md#apparitions) Talent, this can proc Apparitions by inflicting suffocation.  
         
     -   Prerequisites: 60 Galebreathe, 40 Shadowcast  
         
-    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Multi-Attunement\] \[Tempo\]
+    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\] \[Tempo\]
 
 ### Crystalline Gold
 
@@ -713,13 +717,13 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
     -   Prerequisites: [Static Link](Talents.md#static-link), 40 Frostdraw, 40 Thundercall  
         
-    -   Tags: \[Intelligence\] \[Frostdraw\] \[Thundercall\] \[Critical Attack\] \[Debuff\] \[Multi-Attunement\] \[Static Link\]
+    -   Tags: \[Intelligence\] \[Frostdraw\] \[Thundercall\] \[Critical Attack\] \[Debuff\] \[Multi-Attunement\] \[Static Link\] \[Weapon Attack\]
 
 ### Exotherm
 
 -   **Exotherm Path: Sanguine Blaze** \[Exotherm • Common Talent\] - Your blood is thick and oily, clinging to all it touches. Blood mantras leave foes coated in Black Blood, slowing them and stifling their healing, up to 3 stacks. Touch it with flame and it erupts. Your fire burns a searing pink.
     -   Turns your Flamecharm Mantras, status effects, related Enchantments, and weapons pink. Turns your Bloodrend Mantras and Blood Puddles black.
-    -   Bloodrend Mantras apply stacks of Black Blood on top of their previous effects of Blood Poison and blood drain. Black Blood applies a slow and [Anti-Heal](Status_Effects.md#anti-heal) effect.
+    -   Bloodrend Mantras apply stacks of Black Blood on top of their previous effects of Blood Poison and blood drain. Black Blood applies a slow and [Anti-Heal](Status_Effects.md#anti-heal) effect. However, all Blood Poison application is halved with this Attunement path.
     -   Dealing Flamecharm damage, through any source that is not Burn, to a target with Black Blood causes the blood to ignite and explode, dealing damage and knockback while consuming all Black Blood stacks and the burn used to proc it.  
         
     -   Prerequisites: 40 Bloodrend, 40 Flamecharm  
@@ -742,13 +746,17 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Tags: \[Bloodrend\] \[Flamecharm\] \[Burn\] \[Critical Attack\] \[Debuff\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Exothermic Finish** \[Exotherm • Common Talent\] - Igniting an enemy with Black Blood now flourishes them instead of knocking them back, inflicting all flourish talents.
-    
+    -   Does not trigger on [Moppet](Moppet.md)'s critical attack with [Critical Mass](Talents.md#critical-mass).
+    -   Does not proc [Dazing Finisher](Talents.md#dazing-finisher).  
+        
     -   Prerequisites: [Exotherm Path: Sanguine Blaze](Talents.md#exotherm-path-sanguine-blaze), 60 Bloodrend, 80 Flamecharm  
         
     -   Tags: \[Bloodrend\] \[Flamecharm\] \[Flourish\] \[Multi-Attunement\]
 
 -   **Pressure Bleed** \[Exotherm • Common Talent\] - Your [vents](Combat_Mechanics.md#tempo) turn pink, spraying explosive Black Blood puddles that ignite enemies.
-    -   Your Vent sprays multiple small Black Blood puddles in random nearby locations on the floor. After a short delay, these turn pink and explode, applying [Burn](Status_Effects.md#sanguine-burn) to those hit.  
+    -   Your Vent sprays multiple small Black Blood puddles in random nearby locations on the floor. After a short delay, these turn pink and explode, applying [Burn](Status_Effects.md#sanguine-burn) to those hit.
+    -   These will not deal damage if the caster is in hitstun.
+    -   In most cases, the knockback on successful Vents will prevent these from actually landing.  
         
     -   Prerequisites: [Exotherm Path: Sanguine Blaze](Talents.md#exotherm-path-sanguine-blaze), 50 Bloodrend, 50 Flamecharm  
         
@@ -756,13 +764,13 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 ### Flashfreeze
 
--   **Temperature Shock** \[Flashfreeze • Common Talent\] - Your fire mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now detonate any stacked crystals.
+-   **Temperature Shock** \[Flashfreeze • Common Talent\] - Your fire mantras now detonate any stacked crystals.
     -   Landing a Flamecharm Mantra detonates the [Crystals](Status_Effects.md#crystals) you've applied.
     -   This has a 4 second cooldown.  
         
     -   Prerequisites: [Glass Path: Crystallization](Talents.md#glass-path-crystallization), 40 Flamecharm, 40 Frostdraw  
         
-    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Multi-Attunement\]
+    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Mantra\] \[Multi-Attunement\]
 
 ### Frozen Lightning
 
@@ -778,23 +786,23 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 ### Heat Column
 
--   **Fan the Flames** \[Heat Column • Common Talent\] - Your stored Wind mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] can now empower your Fire mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Fan the Flames** \[Heat Column • Common Talent\] - Your stored Wind mantras can now empower your Fire mantras.
     -   The effects of [Inhale](Talents.md#inhale) (causing [Mantra Modifiers](Mantra_Modifiers.md) to transfer across Galebreathe Mantras) and the damage buff that Inhale grants, (Inhaled Mantra's level times 2)%, will now also affect Flamecharm Mantras. You cannot _inhale_ Flamecharm Mantras however.  
         
     -   Prerequisites: [Inhale](Talents.md#inhale), 40 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Galebreathe\] \[Damage Buff\] \[Multi-Attunement\]
+    -   Tags: \[Flamecharm\] \[Galebreathe\] \[Damage Buff\] \[Mantra\] \[Multi-Attunement\]
 
 ### Lichtenberg
 
--   **Scorched Peak** \[Lichtenberg • Common Talent\] - Blockbreaking an enemy on fire or with a fire mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] causes them to be struck by lightning.
+-   **Scorched Peak** \[Lichtenberg • Common Talent\] - Blockbreaking an enemy on fire or with a fire mantra causes them to be struck by lightning.
     -   "On fire" means currently [burning](Status_Effects.md#burn).
     -   Deals 10 Thundercall damage.
     -   Procs [Grounding Bolt](Talents.md#grounding-bolt).  
         
     -   Prerequisites: 25 Flamecharm, 50 Thundercall  
         
-    -   Tags: \[Flamecharm\] \[Thundercall\] \[Ether Proselyte\] \[Guardbreak\] \[Multi-Attunement\]
+    -   Tags: \[Flamecharm\] \[Thundercall\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\]
 
 ### Pyroclast
 

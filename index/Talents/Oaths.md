@@ -55,7 +55,7 @@ List of tags:
     -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
     -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
 -   Specific Terms; given if applicable:
-    -   Categories: \[Anti-Sustain\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
+    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
     -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
     -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
     -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
@@ -172,7 +172,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Dodge\] \[Mobility\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Dodge\] \[Mantra\] \[Mobility\]
 
 -   **Arc Module: Eject** \[Arcwarder • Oath Talent\] - In Arc Suit When blockbroken, eject from your suit.
     -   If your posture would reach 100% while in the [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit), you instantly eject from it instead of being guard broken, launching yourself backwards and preventing stun.
@@ -180,7 +180,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) 1 time // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Guardbreak\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Guardbreak\] \[Mantra\]
 
 -   **Arc Module: Enhance** \[Arcwarder • Oath Talent\] - In Arc Suit Your Arcwarder Mantras deal increased damage.
     -   Increases [Arc Wave](../Oath%253A_Arcwarder.md#arc-wave)'s base damage by 25%.
@@ -189,13 +189,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Damage Buff\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Arc Module: Guard** \[Arcwarder • Oath Talent\] - In Arc Suit You can block attacks from any direction and cannot be backstabbed.
     
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) 2 times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
 
 -   **Arc Module: Leap** \[Arcwarder • Oath Talent\] - In Arc Suit Holding Spacebar after double jumping propels you up for a short duration.
     -   Allows you to double jump while in [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit).
@@ -203,7 +203,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mobility\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mantra\] \[Mobility\]
 
 -   **Arc Module: Null** \[Arcwarder • Oath Talent\] - In Arc Suit Outgoing and incoming enchant effects are nullified. Can be toggled with N.
     -   Toggling Null on/off has a 5 second cooldown.
@@ -213,7 +213,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mantra\]
 
 ### Bladeharper
 
@@ -277,7 +277,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[[Blightsurger](../Oath%253A_Blightsurger.md)\] \[Strength\] \[Fortitude\] \[Agility\] \[Galebreathe\] \[Thundercall\] \[+Mantra Slots\] \[+PEN\]
 
--   **Anchor Shock** \[Blightsurger • Oath Talent\] - Your Blightshock prevents targets from using mobility mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Anchor Shock** \[Blightsurger • Oath Talent\] - Your Blightshock prevents targets from using mobility mantras.
     -   This puts your opponent's mobility slot Mantras on a 3 second cooldown whenever Blightshock is applied from a Blightsurger Mantra.
     -   This does **not** proc on the Blightshock from the Sovereign Bangle weapon.  
         
@@ -374,21 +374,23 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Contractor
 
 -   **Oath: Contractor** \[Contractor • Oath Talent\] - Your heart is forever now eternally tied to [Zi'eer, the 4th Prophet](../The_Lord_Regent.md) of the Ministry. You [swear](../Glossary.md#vows) to serve under his will, no matter the cost. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Contractor](../Oath%253A_Contractor.md)  
+    -   See [Oath: Contractor](../Oath%253A_Contractor.md) for more info.  
         
     -   Prerequisites: High [Etrea](../Etrea.md) [Reputation](../Reputation.md), neutral or higher [Ministry](../The_Ministry.md) [Reputation](../Reputation.md), learn what happened from [Yun'Shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) then return to [Lord Regent](../The_Lord_Regent.md)  
         
     -   Tags: \[[Contractor](../Oath%253A_Contractor.md)\] \[+Mantra Slots\] \[+PEN\]
 
--   **Hidden Tendril** \[Contractor • Oath Talent\] - Landing any physical mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] places a Hidden Tendril on the opponent. (+10 Ether)
-    -   Physical critical attacks, uppercuts, flourishes, and most [attunement-less](../Attunement-less.md) Mantras will apply a Hidden Tendril.  
+-   **Hidden Tendril** \[Contractor • Oath Talent\] - Landing any physical mantra places a Hidden Tendril on the opponent. (+10 Ether)
+    -   Physical critical attacks, uppercuts, flourishes, and most [attunement-less](../Attunement-less.md) Mantras will apply a Hidden Tendril.
+    -   Hidden Tendrils are thin black strings connecting the afflicted entity and the Contractor. These can only be seen by the caster.  
         
     -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), execute any player with an [Oath](../Oaths.md) in the [First Layer](../First_Layer.md), this will send them to the [Second Layer](../Second_Layer.md) // give 10 to [Lord Regent](../The_Lord_Regent.md), instantly skipping Contractor's progression (this can only be done if you've fully progressed Contractor at least once)  
         
     -   Tags: \[[Contractor](../Oath%253A_Contractor.md)\] \[+Ether\]
 
 -   **String Trick** \[Contractor • Oath Talent\] - Pulls together any two opponents you've attached [Hidden Tendril](../Talents.md#hidden-tendril) to.
-    -   Does not proc on non-humanoids. Deals a small amount of damage on proc.  
+    -   Does not proc on non-humanoids.
+    -   Deals a small amount of damage on proc.  
         
     -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), execute 3 players with [Oaths](../Oaths.md) in the [First Layer](../First_Layer.md), this will send them to the [Second Layer](../Second_Layer.md) // give 10 to [Lord Regent](../The_Lord_Regent.md), instantly skipping Contractor's progression (this can only be done if you've fully progressed Contractor at least once)  
         
@@ -397,47 +399,47 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Dawnwalker
 
 -   **Oath: Dawnwalker** \[Dawnwalker • Oath Talent\] - You [vow](../Glossary.md#vows) to forever reach towards the brilliant Light. There is no shadow that your [radiance](../Glossary.md#lightkeeping) cannot expunge. (+3 Combat Mantra Slots, +5% PEN)
-    -   See [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md).  
+    -   See [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more info.  
         
     -   Prerequisites: [Power](../Power.md) 10, Have 30 [Kyrsan Medallions](../Kyrsan_Medallions.md) and speak to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md)  
         
     -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[+Mantra Slots\] \[+PEN\]
 
--   **Absolute Radiance** \[Dawnwalker • Oath Talent\] - Dealing damage with Dawnwalker mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] briefly makes you immune to all elemental effects for a short period.
+-   **Absolute Radiance** \[Dawnwalker • Oath Talent\] - Dealing damage with Dawnwalker mantras briefly makes you immune to all elemental effects for a short period.
     -   All _elemental_ [Status Effects](../Status_Effects.md) cannot be applied to you during Absolute Radiance.
         -   This includes: [Burn](../Status_Effects.md#burn), [Chill](../Status_Effects.md#chill), [Shock](../Status_Effects.md#shock), [Winded](../Status_Effects.md#winded), [Suffocation](../Status_Effects.md#suffocation), [Metal Rods](../Status_Effects.md#metal-rods), and [Fear the Dark](../Status_Effects.md#fear-the-dark) (Fear the Dark, when procced via [Night Terror](../Talents.md#night-terror) bypasses this effect however).  
             
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 60 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Mantra\] \[Status Resistance\]
 
--   **Protagonist Syndrome** \[Dawnwalker • Oath Talent\] - The grasp of shadow is meaningless in the face of your blinding light. Your Dawnwalker mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] are empowered after getting hit by Shadowcast.
+-   **Protagonist Syndrome** \[Dawnwalker • Oath Talent\] - The grasp of shadow is meaningless in the face of your blinding light. Your Dawnwalker mantras are empowered after getting hit by Shadowcast.
     -   Increases your Dawnwalker Mantra damage by 30% after being hit by Shadowcast damage.
     -   [Shade Devour](../Shadowcast.md#shade-devour)'s self damage is typeless, so it will not proc this effect.  
         
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 75 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Luminous Flash** \[Dawnwalker • Oath Talent\] - After dealing a certain amount of damage in Absolute Radiance, gain a chance to empower your strikes with pure light.
     -   During Absolute Radiance, your M1 attacks have a small chance to proc Luminous Flash, increasing their damage by 50% in PvP or 75% in PvE (the damage modifier hardcap).  
         
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 75 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\] \[Weapon Attack\]
 
 ### Fadetrimmer
 
 -   **Oath: Fadetrimmer** \[Fadetrimmer • Oath Talent\] - You [vow](../Glossary.md#vows) to forever hone your precision with the scissors. There will never be another fringe incident again. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md)  
+    -   See [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md) for more info.  
         
     -   Prerequisites: [Power](../Power.md) 12, change your appearance 12 times at any [Barber](../Barber.md). (Can click accept without changing anything 12 times.)  
         
     -   Tags: \[[Fadetrimmer](../Oath%253A_Fadetrimmer.md)\] \[+Mantra Slots\] \[+PEN\]
 
 -   **Barber's Skillset** \[Fadetrimmer • Oath Talent\] - What type of look are we going for today?
-    -   Gives a Talent tool that opens an outdated version of the [Barber](../Barber.md) UI. Because this uses the outdated variant of this UI, it only has 4 hair slots.
-    -   When selecting others: Changes what haircut your Fadetrimmer Mantras apply on hit.
+    -   Gives a Talent tool that opens an outdated version of the [Barber](../Barber.md) UI. Because this uses the outdated variant of this UI, it only has 4 hair slots and it cannot preview the hair IDs chosen.
+    -   When selecting others: Changes the haircut your Fadetrimmer Mantras apply on hit.
     -   When selecting yourself: Changes your own hair.
     -   **Do not use hair IDs that can be seen as offensive. This is bannable. You are the one responsible for what hairs you give.**  
         
@@ -454,24 +456,27 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Hair Spray** \[Fadetrimmer • Oath Talent\] - Apply your Hair Products.
     -   Gives the Hair Spray Talent tool that applies the spray that was selected in the [Hair Products](../Talents.md#hair-products)' popup menu.
+    -   Has a 10 second cooldown.
+    -   The hitbox of this ability is extremely small.
     -   Flammable:
-        -   [Ignites](../Status_Effects.md#burn) your opponent or causes an Eruption on hit. 10s CD.
+        -   [Ignites](../Status_Effects.md#burn) your opponent on fire or causes an Eruption on hit.
         -   Does not directly deal damage, deals no posture damage and restores no posture if parried.
-        -   Parryable and blockable, but it applies the burn on the first tick, meaning if you don't frame perfect parry it, your parry won't do anything.
+        -   Deals (0) Flamecharm damage in the form of hitregistry, allowing it to proc things that require a specific damage type being applied (e.g. [Flashboil](../Talents.md#flashboil)).
+        -   Parryable and blockable, but it applies the burn on the first tick, meaning it will need to be parried on frame 1 to prevent status application. Ends early if parried.
     -   Charming:
-        -   [Charms](../Status_Effects.md#charm) your opponent for 15 seconds on hit. 10s CD.
+        -   [Charms](../Status_Effects.md#charm) your opponent for 15 seconds on hit.
         -   Does not deal damage, deals no posture damage and restores no posture if parried.
-        -   Parryable and blockable, but it applies the Charm on the first tick, meaning if you don't frame perfect parry it, your parry won't do anything.
+        -   Parryable and blockable, but it applies the Charm on the first tick, meaning it will need to be parried on frame 1 to prevent status application. Ends early if parried.
         -   Can be used as a substitute for the Lasting Charisma Talent in low/no Charisma builds.
     -   Revitalizing:
-        -   Heals a flat 10% health to any targets hit. 10s CD.
-        -   Can heal non-allies or even mobs.
+        -   Heals 10% health to any targets hit.
+        -   Can heal non-allies or even mobs (which includes [Bosses](../Bosses.md)).
         -   Unparryable and unblockable.
         -   Can become a damaging tool with the Bloodrend Talent, [Hemorrhaging Blow](../Talents.md#hemorrhaging-blow).  
             
     -   Prerequisites: [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md)  
         
-    -   Tags: \[[Fadetrimmer](../Oath%253A_Fadetrimmer.md)\] \[Charm\] \[Debuff\] \[Support\] \[Tool\]
+    -   Tags: \[[Fadetrimmer](../Oath%253A_Fadetrimmer.md)\] \[Burn\] \[Charm\] \[Debuff\] \[Support\] \[Tool\]
 
 ### Jetstriker
 
@@ -482,7 +487,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[Agility\] \[+Mantra Slots\] \[+PEN\]
 
--   **Acceleration Points** \[Jetstriker • Oath Talent\] - Striking an opponent in the back with mobility mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] or Basic Attacks now steals and grants additional momentum. (+5 Passive Agility)
+-   **Acceleration Points** \[Jetstriker • Oath Talent\] - Striking an opponent in the back with mobility mantras or Basic Attacks now steals and grants additional momentum. (+5 Passive Agility)
     -   Any Mantra equipped in Mobility Slots can activate this effect.  
         
     -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), speak to [Alirian](../Alirian.md) after collecting X Jetstriker Orbs OR pay 10 to Alirian to skip Jetstriker's progression entirely (requires you to have fully progressed the Oath at least once)  
@@ -504,7 +509,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), speak to [Alirian](../Alirian.md) after collecting X Jetstriker Orbs OR pay 10 to Alirian to skip Jetstriker's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[Flourish\]
+    -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[Flourish\] \[Weapon Attack\]
 
 -   **Rush of Ancients** \[Jetstriker • Oath Talent\] - Dashing at maximum sprint momentum makes you one with the wind itself. (+4 Passive Agility)
     -   Extends your dash distance and makes you invisible for a very brief duration when you dash.
@@ -741,7 +746,7 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
         
     -   Mutual Exclusives: [Murmur: Rhythm](../Talents.md#murmur-rhythm), [Murmur: Tacet](../Talents.md#murmur-tacet) (Unless the player is a [Soulbreaker](../Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\]
+    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Murmur • Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.

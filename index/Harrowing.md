@@ -16,7 +16,7 @@ notices:
 | droppable | No |
 | pass down | Yes |
 | desc | Obscures your opponent's health, posture, and armor bars. Also causes PvE to get Confusion on successful hits. |
-| obtainment | Harrowing Enchant Stone:, Any Blacksmith if you have the '23 Hallowtide Medal [10 Knowledge], Glaive Spellhardt [100 Joy], Goodie Bag |
+| obtainment | Harrowing Enchant Stone:, Any Blacksmith if you have the '23 Hallowtide Medal [10 Knowledge ], Glaive Spellhardt [100 Joy], Goodie Bag |
 
 ## Description
 

@@ -23,7 +23,7 @@ notices:
 | resistances | +25% Physical Armor , +25% Elemental Armor , +10% Lightning Armor |
 | buffs | +50% Ether Regen |
 | talents | Lightning Drop |
-| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [1 Crown], Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [1 Crown ], Goodie Bag, The Harvestman |
 | selling_price | 10 |
 | weight | 1 |
 

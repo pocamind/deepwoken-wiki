@@ -1,6 +1,6 @@
 ---
 title: Experience Tier
-revid: 235845
+revid: 235945
 source: https://deepwoken.fandom.com/wiki/Experience_Tier
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages]
@@ -10,7 +10,7 @@ notices:
 
 # Experience Tier
 
-**This section contains subjective information that was last updated on November 27th, 2026.**
+**This section contains subjective information that was last updated on November 29th, 2026.**
 
 ## Description
 
@@ -20,7 +20,7 @@ It is not known when such system was introduced, with the most likely implementa
 
 ### Effects
 
-In certain Game Aspects, you can only interact with your same Tier, such as obtaining [Voidwalker Origin](Voidwalker.md), or [Bounty-Hunting](Bounty_Hunting.md). (I.e: For Bounty-Hunting, the bounty will only appear to you, if you are within the same Tier.)
+In certain Game Aspects, you can only interact with your same Tier, such as [Bounty-Hunting](Bounty_Hunting.md). (I.e: You are unable to hunt those with lesser experience than you, "This bounty isn't enough of a challenge for you.", without showing your current Bounty stars.)
 
 It is unknown currently if this also affects [Guild Scores](Guilds.md).
 

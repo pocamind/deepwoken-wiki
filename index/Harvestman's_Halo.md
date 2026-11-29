@@ -26,7 +26,7 @@ notices:
 | droppable | No |
 | enchantable | Only on obtainment[1] |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the Harvestman Hallowtide Medal [10 Crowns], Lysander Spellhardt [2500 Joy], The Harvestman |
+| obtainment | Any Blacksmith if you have the Harvestman Hallowtide Medal [10 Crowns ], Lysander Spellhardt [2500 Joy], The Harvestman |
 | description | The steel-wrought crown of the Harvestman, a folklore figure among the peoples of Lumen. He is seen as a patron figure of harvests, a protector of crops, and is often associated with the Ardenstar - a brilliant star of the night sky, believed to be the Harvestman's home... |
 
 Harvestman Set

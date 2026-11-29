@@ -1536,8 +1536,7 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b><a href="Falchion.md">Alloyed Falchion</a></b><br>
   <div><br>
   <a href="#falchion">Falchion</a></div></td>
-  <td>75 MED<br>
-  OR <a href="Authority_Ensign.md">Authority Ensign</a></td>
+  <td>75 MED</td>
   <td>18</td>
   <td>MED: 7</td>
   <td>20%</td>
@@ -7295,8 +7294,7 @@ Pistols
   <td><b><a href="Falchion.md">Alloyed Falchion</a></b><br>
   <div><br>
   <a href="#falchion">Falchion</a></div></td>
-  <td>75 MED<br>
-  OR <a href="Authority_Ensign.md">Authority Ensign</a></td>
+  <td>75 MED</td>
   <td>18</td>
   <td>MED: 7</td>
   <td>20%</td>
@@ -8861,8 +8859,7 @@ Swords
   <td><b><a href="Falchion.md">Alloyed Falchion</a></b><br>
   <div><br>
   <a href="#falchion">Falchion</a></div></td>
-  <td>75 MED<br>
-  OR <a href="Authority_Ensign.md">Authority Ensign</a></td>
+  <td>75 MED</td>
   <td>18</td>
   <td>MED: 7</td>
   <td>20%</td>
@@ -16737,8 +16734,7 @@ For more in-depth info about the weapon class, see [Swords](Swords.md).
   <td><b><a href="Falchion.md">Alloyed Falchion</a></b><br>
   <div><br>
   <a href="#falchion">Falchion</a></div></td>
-  <td>75 MED<br>
-  OR <a href="Authority_Ensign.md">Authority Ensign</a></td>
+  <td>75 MED</td>
   <td>18</td>
   <td>MED: 7</td>
   <td>20%</td>
@@ -18432,8 +18428,7 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td><b><a href="Falchion.md">Alloyed Falchion</a></b><br>
   <div><br>
   <a href="#falchion">Falchion</a></div></td>
-  <td>75 MED<br>
-  OR <a href="Authority_Ensign.md">Authority Ensign</a></td>
+  <td>75 MED</td>
   <td>18</td>
   <td>MED: 7</td>
   <td>20%</td>
@@ -24916,8 +24911,7 @@ Every player-obtainable weapon, excluding offhands.
   <td><b><a href="Falchion.md">Alloyed Falchion</a></b><br>
   <div><br>
   <a href="#falchion">Falchion</a></div></td>
-  <td>75 MED<br>
-  OR <a href="Authority_Ensign.md">Authority Ensign</a></td>
+  <td>75 MED</td>
   <td>18</td>
   <td>MED: 7</td>
   <td>20%</td>

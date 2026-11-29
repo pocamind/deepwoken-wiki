@@ -21,7 +21,7 @@ categories: [Equipment, Head, Helmets, Event Item, Hallowtide]
 | droppable | No |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '22 Hallowtide Medal [3 Knowledge], Lysander Spellhardt [35 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '22 Hallowtide Medal [3 Knowledge ], Lysander Spellhardt [35 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
 | description | A familiar helm said to have been passed down by a wayward line of a distant land. |
 
 ## Description

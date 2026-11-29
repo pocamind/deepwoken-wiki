@@ -61,8 +61,7 @@ _This section is transcluded from [Talents § Gunslinger](Talents.md#gunslinger)
         -   For example: having 20% PEN + Armor Piercing is equivalent to having 28% PEN against blunt armor (+8).
     -   Specific rifles benefit less from Armor Piercing than others due to their damage typings.
         -   For [Rifle Spear](Rifle_Spear.md), this will only proc on critical, due to Rifle Spear being a slash based weapon.
-        -   For [Stormseye](Stormseye.md) and [Rosen's Hellflame](<Rosen's_Hellflame.md>), they will only circumstantially benefit from Armor Piercing, because of their elemental damage.
-            -   In some circumstances, Armor Piercing may give your opponent higher weighting on their elemental resistances by lowering their blunt resistance, causing them to resist your damage based on their elemental resistance instead. Alternatively, if they have higher elemental resistance than blunt resistance, Armor Piercing will do nothing at all.
+        -   For [Stormseye](Stormseye.md) and [Rosen's Hellflame](<Rosen's_Hellflame.md>), they will only circumstantially benefit from Armor Piercing, because of their elemental damage. In some circumstances, Armor Piercing may give your opponent higher weighting on their elemental resistances by lowering their blunt resistance, causing them to resist your damage based on their elemental resistance instead. Alternatively, if they have higher elemental resistance than blunt resistance, Armor Piercing will do nothing at all.
     -   Despite being obtainable on [Greatcannons](Greatcannons.md), this Talent does not function on this weapon type.
     -   **Note**: If you side with [Asius](Asius.md), adding [Bulletproof](Talents.md#bulletproof) to your Talent pool, then pay [Trig](Trig.md) 2,000 Notes as an apology, it will add [Armor Piercing](Talents.md#armor-piercing) to your Talent pool as well, allowing you to obtain both Bulletproof and [Armor Piercing](Talents.md#armor-piercing). This is not possible if you sided with [Trig](Trig.md) initially.  
         
@@ -81,10 +80,9 @@ _This section is transcluded from [Talents § Gunslinger](Talents.md#gunslinger)
         
 
 -   **Execution** \[Gunslinger • Rare Talent\] - Your offhand gun attacks now count as flourishes and do a flat 20 extra damage when used with no bullets.
-    -   Works with dual guns, adding 5 flat damage to every second shot.
-        -   The flourish aspect of the talent does not work with dual guns however.
-    -   The extra damage is true damage.
-    -   Does not work with [Unnecessary Theatrics](Talents.md#unnecessary-theatrics) and [Dazing Finisher](Talents.md#dazing-finisher).  
+    -   Works with dual guns, adding 5 true damage to every second shot. However, these shots will not count as a flourish.
+    -   The 'extra damage' is true damage.
+    -   Does not work with [Unnecessary Theatrics](Talents.md#unnecessary-theatrics) and [Dazing Finisher](Talents.md#dazing-finisher). Also does not work with [Enforcer's Technique](Talents.md#enforcers-technique) due to the true damage itself having the flourish tag.  
         
     -   Prerequisites: 90 Medium Weapon // 90 Heavy Weapon, 90 Light Weapon, Using a [Pistol](Pistols.md)  
         
@@ -98,8 +96,8 @@ _This section is transcluded from [Talents § Gunslinger](Talents.md#gunslinger)
         
 
 -   **Hip Shooter** \[Gunslinger • Rare Talent\] - When wielded with a Medium/Heavy weapon, your side gun can now fire a bullet projectile.
-    -   This requires you to have [bullets](Bullets.md) in your inventory.
-    -   5 second cooldown.  
+    -   5 second cooldown, independent of offhand shot cooldown.
+    -   Does not require you to have [Bullets](Bullets.md) in your inventory.  
         
     -   Prerequisites: 25 Light Weapon, 50 Medium Weapon // 50 Heavy Weapon, Using a Pistol  
         
@@ -139,8 +137,8 @@ _This section is transcluded from [Talents § Gunslinger](Talents.md#gunslinger)
         -   **[Thundercall](Thundercall.md)**: Your bullets apply [Shock](Status_Effects.md#shock)/1 [Surge Rod](Status_Effects.md#overloaded) (Surge Path)
         -   **[Galebreathe](Galebreathe.md)**: Your bullets After Cut and briefly apply [Winded](Status_Effects.md#winded)
         -   **[Shadowcast](Shadowcast.md)**: Your bullets [blinds](Status_Effects.md#obscured) the enemy/applies [Burn](Status_Effects.md#shadow-burn) (Twisted Puppets)
-        -   **[Ironsing](Ironsing.md)**: Your bullets apply [Metal Rods](Status_Effects.md#metal-rods)
-        -   **[Bloodrend](Bloodrend.md)**: Your bullets apply [Blood Poisoning](Status_Effects.md#blood-poisoning)
+        -   **[Ironsing](Ironsing.md)**: Your bullets apply [Metal Rods](Status_Effects.md#metal-rods)/[Composite Alloy](Status_Effects.md#composite-alloy) (Alloyblood)
+        -   **[Bloodrend](Bloodrend.md)**: Your bullets apply [Blood Poisoning](Status_Effects.md#blood-poisoning)/[Composite Alloy](Status_Effects.md#composite-alloy) (Alloyblood), additionally they drain Blood from the target
         -   If the user has multiple attunements at the same investment, it will use the leftmost one in this priority list: Thundercall > Bloodrend > Ironsing > Shadowcast > Flamecharm > Galebreathe > Frostdraw
     -   This Talent does not make guns scale off your attunement attributes, it just converts your Physical Damage to Elemental Damage.
     -   Despite the fact that you can obtain this from Greatcannons, this Talent does **nothing** on them.  

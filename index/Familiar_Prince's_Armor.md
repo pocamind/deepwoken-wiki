@@ -22,7 +22,7 @@ notices:
 | durability | 3250 |
 | resistances | +35% Physical Armor , +35% Elemental Armor |
 | talents | Light Piercer |
-| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [1 Crown], Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [1 Crown ], Goodie Bag, The Harvestman |
 | selling_price | 10 |
 | weight | 1 |
 

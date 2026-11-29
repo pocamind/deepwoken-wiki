@@ -22,7 +22,7 @@ categories: [Weapons, Shields, Event Item, Hallowtide, Offhand]
 | droppable | No |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '23 Hallowtide Medal [7 Knowledge], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag |
+| obtainment | Any Blacksmith if you have the '23 Hallowtide Medal [7 Knowledge ], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag |
 | description | ... |
 
 ## Description

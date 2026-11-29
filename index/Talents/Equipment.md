@@ -57,7 +57,7 @@ List of tags:
     -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
     -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
 -   Specific Terms; given if applicable:
-    -   Categories: \[Anti-Sustain\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
+    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
     -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
     -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
     -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
@@ -322,7 +322,7 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   This procs on [Motif](../Motifs.md) and [enchant](../Enchantments.md)\-granted criticals.
 
 -   Fondant Delicacy: [Fondant Splitter](../Fondant_Splitter.md) - Using your Critical will allow you to eat bits off your weapon, restoring small amounts of health. This is amplified if you possess [Artisan](../Talents.md#artisan-chef)/[Master Chef](../Talents.md#master-chef), or [Umami](../Talents.md#umami).
-    -   Upon using the Fondant Splitter critical, take two bites out of your sword to heal 15 total health (7.5 per tick). This healing can be increased by having the [Tavernkeep](../Talents.md#tavernkeep) Talents, up to 24 total healing (12 per tick) if you have all three Talents.{{ulid})
+    -   Upon using the Fondant Splitter critical, take two bites out of your sword to heal 15 total health (7.5 per tick). This healing can be increased by having the [Tavernkeep](../Talents.md#tavernkeep) Talents, up to 24 total healing (12 per tick) if you have all three Talents.
 
 -   Forced Fulfilment: [Metal Greatsword](../Metal_Greatsword.md) - Your Metal Greatsword now has [Metal Fakeout](../Ironsing.md#metal-fakeout) as its critical attack. Landing a critical attack using your Metal Greatsword attaches a heavy rod onto your opponent, heavily slowing them.
     -   The [Metal Fakeout](../Ironsing.md#metal-fakeout) critical will only work if your target is within Metal Fakeout's targeting range. Additionally, this critical counts as a weapon attack, and **not** a Mantra. Applies [Bleed](../Status_Effects.md#bleed) on hit.
@@ -966,6 +966,7 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   Increases _[Katana](../Katana.md)_ damage by 25%.
     -   Increases _[Shattered Katana](../Shattered_Katana.md), [Alloyed Katana](../Katana.md), [Palace Tachi](../Palace_Tachi.md)_ and _[Purple Cloud](../Purple_Cloud.md)_ damage by 5%.
     -   Counts as a damage modifier, so it will build up to and is affected by the damage modifier cap.
+    -   Only affects M1s and criticals with the M1 tag.
 
 -   Praise The Sun: [Revitalizing Pendant](../Revitalizing_Pendant.md) & [Radial Pendant](../Radial_Pendant.md) - When standing in sunlight increase your natural health regen and reduce how long antiheal effects last on you.
 

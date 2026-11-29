@@ -25,7 +25,7 @@ notices:
 | droppable | Yes |
 | pass down | No |
 | desc | A hearty gourd coveted by the residents of The Floating Keep. |
-| obtainment | Harvested during Hallowtide, Any Blacksmith if you have the '25 Hallowtide Medal [1 Knowledge], Goodie Bag |
+| obtainment | Harvested during Hallowtide, Any Blacksmith if you have the '25 Hallowtide Medal [1 Knowledge ], Goodie Bag |
 
 ## Description
 

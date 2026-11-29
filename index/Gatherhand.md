@@ -1,6 +1,6 @@
 ---
 title: Gatherhand
-revid: 235936
+revid: 235953
 source: https://deepwoken.fandom.com/wiki/Gatherhand
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, "Game-adjacent articles", Society and culture]
@@ -35,42 +35,133 @@ The transcribed texts below apply Gatherhand's listed rules above.
 
 ### Weapons
 
-| Image | Source | Transcribed Text |
-| --- | --- | --- |
-|  | [Oath: Saintsworn](Oath%253A_Saintsworn.md) Cosmetic | urektessajacetrinityfaust |
-|  | [Saintsblade](Oath%253A_Saintsworn.md#saintsblade) | fausturektessatrinityjace |
-|  | [Eyes of Ethiron](Eyes_of_Ethiron.md) | A murky gale slips thru town, Soft air hums a quiet curse, Folk fall as lambs go out, A whole mass wanes to nil |
-|  | [Hero Blades](Hero_Blades.md) | i, (hero name), one piece of a five pointed star, give my (attunement) to this blade five, we pledge our soul. let wielder blade heed our call. bear this torch beyond our fall |
-|  | [Markor's Inheritor](<Markor's_Inheritor.md>) | ignorance be thy tomb. to wander without wit is to stray into a battlefield without blade |
-|  | [Silas's Cenotaph](<Silas's_Cenotaph.md>) Critical Sigil | terrify - yfirret |
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Oath%253A_Saintsworn.md">Oath: Saintsworn</a></b> <small>(Cosmetic)</small></td>
+  <td>urektessajacetrinityfaust</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Oath%253A_Saintsworn.md#saintsblade">Saintsblade</a></b></td>
+  <td>fausturektessatrinityjace</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Eyes_of_Ethiron.md">Eyes of Ethiron</a></b></td>
+  <td><i>A murky gale slips thru town, Soft air hums a quiet curse, Folk fall as lambs go out, A whole mass wanes to nil</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Hero_Blades.md">Hero Blades</a></b></td>
+  <td><i>i, (hero name), one piece of a five pointed star, give my (attunement) to this blade five, we pledge our soul. let wielder blade heed our call. bear this torch beyond our fall</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Markor's_Inheritor.md">Markor's Inheritor</a></b></td>
+  <td><i>ignorance be thy tomb. to wander without wit is to stray into a battlefield without blade</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b> <small>(Critical Sigil)</small></td>
+  <td>terrify - yfirret</td>
+</tr>
+</tbody>
+</table>
 
 ### Equipment
 
-| Image | Source | Transcribed Text |
-| --- | --- | --- |
-|  | [Harvestman's Halo](<Harvestman's_Halo.md>) | at hallows tide with reaping blade o [ardenstar](Silas_Ardenstar.md) we call thy name |
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Harvestman's_Halo.md">Harvestman's Halo</a></b></td>
+  <td><i>at hallows tide with reaping blade o <a href="Silas_Ardenstar.md">ardenstar</a> we call thy name</i></td>
+</tr>
+</tbody>
+</table>
 
 ### Monsters
 
-| Image | Source | Transcribed Text |
-| --- | --- | --- |
-|  | [Rock Golem](Rock_Golem.md) | life into clay clay into life |
-|  | Rock Golem | ie ([Ishamon Erisia](Duke_Ishamon_Erisia.md)) |
-|  | Rock Golem | stalwart killer warder of all |
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Rock_Golem.md">Rock Golem</a></b></td>
+  <td><i>life into clay clay into life</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Rock_Golem.md">Rock Golem</a></b></td>
+  <td><i>ie (<a href="Duke_Ishamon_Erisia.md">Ishamon Erisia</a>)</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Rock_Golem.md">Rock Golem</a></b></td>
+  <td><i>stalwart killer warder of all</i></td>
+</tr>
+</tbody>
+</table>
 
 ### Locations
 
-| Image | Source | Transcribed Text |
-| --- | --- | --- |
-|  | [District of Commerce](District_of_Commerce.md) | let starlight guide the homeward path |
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="District_of_Commerce.md">District of Commerce</a></b></td>
+  <td><i>let starlight guide the homeward path</i></td>
+</tr>
+</tbody>
+</table>
 
 ### Merchandise
 
-| Image | Source | Transcribed Text |
-| --- | --- | --- |
-|  | Moonseye Tee | witness the end |
-|  | Suncross Tee | wandering star |
-|  | Factions Tee | the deep calls |
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b>Moonseye Tee</b></td>
+  <td><i>witness the end</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b>Suncross Tee</b></td>
+  <td><i>wandering star</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b>Factions Tee</b></td>
+  <td><i>the deep calls</i></td>
+</tr>
+</tbody>
+</table>
 
 ## Trivia
 

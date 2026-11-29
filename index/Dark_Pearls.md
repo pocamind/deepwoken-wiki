@@ -1,6 +1,6 @@
 ---
 title: Dark Pearls
-revid: 228699
+revid: 235949
 source: https://deepwoken.fandom.com/wiki/Dark_Pearls
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Ears, Relics, Equipment Relics]
@@ -36,7 +36,6 @@ When equipped, the pearls emit faint magic circles while ink blots out from with
 
 -   Dark Pearls stacks with [Imperator's Fury](<Imperator's_Fury.md>) and all other "on Vent" effects, though it doesn't make Imperator's Fury Vent black.
 -   Dark Pearls is the first, and currently only Relic **Ears** equipment, as all Relic equipment prior to Dark Pearls have been Torso equipment.
--   Dark Pearls is currently the only Ears equipment to grant health.
 -   Though exclusive to the Shadowcast attunement, these earrings are frequently sought after due to being the only Ears equipment that has a Talent while still being tradeable.
 -   These are one of very few items that grant negative stats.
 -   The lowest Posture possible is 17, when pairing [Citadel Frames](Citadel_Frames.md) with Dark Pearls.

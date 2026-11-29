@@ -21,7 +21,7 @@ categories: [Equipment, Torso, Ties, Hallowtide, Event Item]
 | droppable | No |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '25 Hallowtide Medal [3 Knowledge], Goodie Bag |
+| obtainment | Any Blacksmith if you have the '25 Hallowtide Medal [3 Knowledge ], Goodie Bag |
 | description | You may think this world is a dream come true... but you're wrong. |
 
 ## Description

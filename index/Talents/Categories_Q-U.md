@@ -55,7 +55,7 @@ List of tags:
     -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
     -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
 -   Specific Terms; given if applicable:
-    -   Categories: \[Anti-Sustain\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
+    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
     -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
     -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
     -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
@@ -1133,13 +1133,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         -   **[Flamecharm](../Flamecharm.md)**: [Burn](../Status_Effects.md#burn)/create an Eruption (Lava Serpent)/[spawn Puppets](../Status_Effects.md#puppet-burn) (Twisted Puppets)
         -   **[Frostdraw](../Frostdraw.md)**: [Chill](../Status_Effects.md#chill)/1 [Crystal](../Status_Effects.md#crystal) (Crystallization)
         -   **[Thundercall](../Thundercall.md)**: [Shock](../Status_Effects.md#shock)/1 [Surge Rod](../Status_Effects.md#overloaded) (Surge Path)
-        -   **[Galebreathe](../Galebreathe.md)**: Extremely brief [Winded](../Status_Effects.md#winded)
-        -   **[Shadowcast](../Shadowcast.md)**: [Blinds](../Status_Effects.md#obscured) the enemy/applies [Burn](../Status_Effects.md#shadow-burn) (Twisted Puppets)
-        -   **[Ironsing](../Ironsing.md)**: 1 [Metal Rod](../Status_Effects.md#metal-rod)
-        -   **[Bloodrend](../Bloodrend.md)**: [Blood Poisoning](../Status_Effects.md#blood-poisoning) and Blood Loss. Additionally, your basic attacks become eligible to proc [Gruesome Harvest](../Talents.md#gruesome-harvest).
+        -   **[Galebreathe](../Galebreathe.md)**: Extremely brief [Winded](../Status_Effects.md#winded).
+        -   **[Shadowcast](../Shadowcast.md)**: [Obscures](../Status_Effects.md#obscured) the enemy's vision/applies [Burn](../Status_Effects.md#shadow-burn) (Twisted Puppets)
+        -   **[Ironsing](../Ironsing.md)**: 1 [Metal Rod](../Status_Effects.md#metal-rod)/applies [Composite Alloy](../Status_Effects.md#composite-alloy) (Alloyblood)
+        -   **[Bloodrend](../Bloodrend.md)**: [Blood Poisoning](../Status_Effects.md#blood-poisoning)/applies [Composite Alloy](../Status_Effects.md#composite-alloy) (Alloyblood). Additionally, your basic attacks become eligible to proc [Gruesome Harvest](../Talents.md#gruesome-harvest) and apply Blood Loss.
         -   If the Overcharmed person has multiple Attunements at the same investment, it will use the leftmost one in this priority list: Thundercall > Bloodrend > Ironsing > Shadowcast > Flamecharm > Galebreathe > Frostdraw.
         -   If the Overcharmed person does not have an Attunement, this Talent **will not work**.
-        -   If the Overcharmed person would already proc an elemental effect on a basic attack, like the using an elemental weapon like the Ignition Deepcrusher, the elemental effect will proc twice in total.
+        -   If the Overcharmed person would already proc an elemental effect on a basic attack, like the using an elemental weapon or Enchantment, the elemental effect will proc twice in total. This is extremely useful for stack-based status effects, but is fairly inconsequential otherwise.
     -   Mutual Exclusives: [Tough Love](../Talents.md#tough-love)
     -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 40 Intelligence, 80 Charisma
 

@@ -1,6 +1,6 @@
 ---
 title: Moppet
-revid: 235044
+revid: 235942
 source: https://deepwoken.fandom.com/wiki/Moppet
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Daggers, Weapons with Unique Animations, Event Item, Hallowtide, Light Weapons]
@@ -30,7 +30,7 @@ categories: [Weapons, Daggers, Weapons with Unique Animations, Event Item, Hallo
 | droppable | No |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '25 Hallowtide Medal [7 Knowledge], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '25 Hallowtide Medal [7 Knowledge ], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
 | description | Just as we see likeness in objects, Vows can often be empowered by the imitative correspondence between an effigy and its target. |
 
 ## Description
@@ -60,7 +60,8 @@ The critical has a cooldown of **3 seconds**.
     -   For usage with [Critical Engine](Talents.md#critical-engine):
         -   [Blue Gem](Blue_Gem.md) has no cap for the Ether it can restore, potentially restoring all of your Ether on crit.
         -   [Bloodless Gem](Bloodless_Gem.md) has a cap of 15 health restored, granting exceptional lifesteal but requiring you to spread your damage between crits.
-        -   [Wayward Gem](Wayward_Gem.md) has a 500 stud range limit, though it is very good for this weapon in most scenarios.
+        -   [Wayward Gem](Wayward_Gem.md) has a 500 stud range limit, though it is very good for this weapon in most scenarios. This Gem will teleport you to the first target you stored damage on, chronologically, who is within Wayward Gem's range.
+            -   For example, if you hit person A with a basic attack, and then hit person B and used your critical attack while being within 500 studs of person A, your critical's Wayward Gem proc will Wayward Warp you to person A, but if you weren't in range of person A, it'll teleport you to person B instead (assuming you were in the range of person B). To prevent yourself from teleporting to person A whenever you use your critical attack while in range of them, you can trigger your Wayward Gem via a Mantra to place it on cooldown before using your critical, though using your critical will of course consume the stored damage on person A, so keep that in mind.
         -   The _innate_ effects of [Might](Might_Gem.md) and [Wrath Gems](Wrath_Gem.md) do not apply to Moppet's critical.
         -   All other [Deep Gems](Deep_Gems.md) work, but they aren't as notable or have no unique properties with this weapon.
 -   [Visionshaper](Oath%253A_Visionshaper.md) Clones cannot use Moppet's critical. Additionally, they will deal damage on M1 instead of storing it.

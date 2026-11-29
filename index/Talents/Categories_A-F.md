@@ -55,7 +55,7 @@ List of tags:
     -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
     -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
 -   Specific Terms; given if applicable:
-    -   Categories: \[Anti-Sustain\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
+    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
     -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
     -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
     -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
@@ -280,7 +280,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Intelligence\] \[Damage Buff\] \[Scale-down\] \[Weapon Attack\]
 
--   **Perfect Flash** \[Rare Talent\] - Having over 95% health causes your mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] to do +25% damage. This damage bonus will scale down to 10% if your enemies are far away.
+-   **Perfect Flash** \[Rare Talent\] - Having over 95% health causes your mantras to do +25% damage. This damage bonus will scale down to 10% if your enemies are far away.
     
     -   Prerequisites: 25 Intelligence  
         
@@ -399,7 +399,8 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Alley Cat
 
 -   **Endurance Runner** \[Common Talent\] - Your speed is decreased less by low health. (+2 Passive Agility)
-    -   Halve the speed penalty tied to lost health.
+    -   Reduces the movement speed penalty tied to lost health.
+    -   Does not affect the distance lost from Mobility Mantras while at low health.
     -   Currently does not work.  
         
     -   Prerequisites: 25 Fortitude, 25 Agility  
@@ -437,7 +438,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Alloyblood
 
 -   **Composite Path: Alloyblood** \[Common Talent\] - Fuse the Ironsing rods from Ironsing mantras and Blood Poison from Bloodrend mantras into a composite plasma that flows in your opponents blood. Your Bloodrend mantras are now silver.
-    -   Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.  
+    -   Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.
+    -   The built up Composite Alloy amount is displayed in a grey number over your opponent's head.
+    -   Not to be confused with [Iron Veins](../Talents.md#iron-veins), a Talent that used to be called "Alloyblood".  
         
     -   Prerequisites: 50 Bloodrend, 50 Ironsing  
         
@@ -446,14 +449,16 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Attunement Path\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Hypoferritinemia** \[Common Talent\] - Using [Rising Plasma](../Hybrid_Abilities.md#rising-plasma) now summons your [Metal Greatsword](../Metal_Greatsword.md) instead. Your Metal Greatsword now has an innate 75% chip, gaining even more chip based on how much composite plasma is inside your opponent.
-    -   The Rising Plasma Mantra now summons the Metal Greatsword instead of the [Alloyblood Axe](../Alloyblood_Axe.md).  
+    -   The Rising Plasma Mantra now summons the Metal Greatsword instead of the [Alloyblood Axe](../Alloyblood_Axe.md).
+    -   Keep in mind that Torture Mastery has a limit on the healing it can provide. Chip Damage however, has no cap, and having more than 100% chip makes your attacks deal more\* damage when blocked than landed.  
         
     -   Prerequisites: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), [Needleblade](../Talents.md#needleblade), [Torture Mastery](../Talents.md#torture-mastery), 30 Bloodrend, 30 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Chip Damage\] \[Multi-Attunement\]
 
 -   **Plasma Refresh** \[Common Talent\] - When casting an alloyblood hybrid mantra, refresh your critical attack cooldown. Your critical hits with alloyblood weaponry now add composite plasma to your opponent.
-    -   Keep in mind that all of the Alloyblood weapons ([Alloyblood Axe](../Alloyblood_Axe.md), [Alloyblood Daggers](../Alloyblood_Daggers.md), and [Alloyblood Spear](../Alloyblood_Spear.md) have the default critical attacks of their weapon types.  
+    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldownm. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](../Alloyblood_Axe.md), [Alloyblood Daggers](../Alloyblood_Daggers.md), and [Alloyblood Spear](../Alloyblood_Spear.md)), excluding the [Metal Greatsword](../Metal_Greatsword.md), have the default critical attacks of their weapon types.
+    -   This Talent procs on Mantra feint, and feinting an Alloyblood Mantra prevents your weapon from being swapped. This allows you to reset the cooldown of your equipped weapon's Critical Attack at any time, as long as your opponent has enough Composite Alloy for you to cast an Alloyblood Mantra.  
         
     -   Prerequisites: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 40 Bloodrend, 40 Ironsing, 60 Weapon  
         
@@ -578,7 +583,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Dodge\] \[Mobility\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Dodge\] \[Mantra\] \[Mobility\]
 
 -   **Arc Module: Eject** \[Oath Talent\] - In Arc Suit When blockbroken, eject from your suit.
     -   If your posture would reach 100% while in the [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit), you instantly eject from it instead of being guard broken, launching yourself backwards and preventing stun.
@@ -586,7 +591,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) 1 time // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Guardbreak\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Guardbreak\] \[Mantra\]
 
 -   **Arc Module: Enhance** \[Oath Talent\] - In Arc Suit Your Arcwarder Mantras deal increased damage.
     -   Increases [Arc Wave](../Oath%253A_Arcwarder.md#arc-wave)'s base damage by 25%.
@@ -595,13 +600,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Damage Buff\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Arc Module: Guard** \[Oath Talent\] - In Arc Suit You can block attacks from any direction and cannot be backstabbed.
     
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) 2 times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
 
 -   **Arc Module: Leap** \[Oath Talent\] - In Arc Suit Holding Spacebar after double jumping propels you up for a short duration.
     -   Allows you to double jump while in [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit).
@@ -609,7 +614,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mobility\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mantra\] \[Mobility\]
 
 -   **Arc Module: Null** \[Oath Talent\] - In Arc Suit Outgoing and incoming enchant effects are nullified. Can be toggled with N.
     -   Toggling Null on/off has a 5 second cooldown.
@@ -619,7 +624,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mantra\]
 
 ### Artisan
 
@@ -921,7 +926,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[[Blightsurger](../Oath%253A_Blightsurger.md)\] \[Strength\] \[Fortitude\] \[Agility\] \[Galebreathe\] \[Thundercall\] \[+Mantra Slots\] \[+PEN\]
 
--   **Anchor Shock** \[Oath Talent\] - Your Blightshock prevents targets from using mobility mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Anchor Shock** \[Oath Talent\] - Your Blightshock prevents targets from using mobility mantras.
     -   This puts your opponent's mobility slot Mantras on a 3 second cooldown whenever Blightshock is applied from a Blightsurger Mantra.
     -   This does **not** proc on the Blightshock from the Sovereign Bangle weapon.  
         
@@ -988,7 +993,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Bloodhound
 
--   **Bloodwarden's Sense** \[Common Talent\] - Enemies you attack with a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] above 60% Blood Poisoning are marked with **[Bloodwarden's Mark](../Status_Effects.md#bloodwardens-mark)** for 5s.
+-   **Bloodwarden's Sense** \[Common Talent\] - Enemies you attack with a mantra above 60% Blood Poisoning are marked with **[Bloodwarden's Mark](../Status_Effects.md#bloodwardens-mark)** for 5s.
     -   While affected by Bloodwarden's Mark, your character is highlighted red and you take 20% more [Blood Poisoning](../Status_Effects.md#blood-poisoning).  
         
     -   Prerequisites: 30 Bloodrend  
@@ -1034,7 +1039,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Common Talent\] \[Bloodrend\] \[+Health\] \[Hard Requirements\]
 
--   **Crimson Fountain** \[Common Talent\] - Blockbreaking or flourishing an enemy now spills a pool of blood below them. Blood mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] cast within blood pools have a reduced blood cost.
+-   **Crimson Fountain** \[Common Talent\] - Blockbreaking or flourishing an enemy now spills a pool of blood below them. Blood mantras cast within blood pools have a reduced blood cost.
     
     -   Prerequisites: 35 Bloodrend  
         
@@ -1093,7 +1098,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Bloodrend\] \[Critical Attack\] \[Debuff\] \[Weapon Attack\]
 
--   **Just a Taste** \[Common Talent\] - First Bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] you hit in combat has increased blood drain.
+-   **Just a Taste** \[Common Talent\] - First Bloodrend mantra you hit in combat has increased blood drain.
     -   Currently does not work.  
         
     -   Prerequisites: 20 Bloodrend  
@@ -1114,7 +1119,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Multi-Attunement\] \[Sustain\]
 
--   **Brain Death** \[Common Talent\] - Enemies that are already [suffocated](../Status_Effects.md#suffocation) will have their suffocation duration extended when hit by a bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Brain Death** \[Common Talent\] - Enemies that are already [suffocated](../Status_Effects.md#suffocation) will have their suffocation duration extended when hit by a bloodrend mantra.
     -   Applies a new stack of suffocation for 2.5s on proc.  
         
     -   Prerequisites: 40 Bloodrend, 40 Galebreathe  
@@ -1130,7 +1135,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Bloodrend\] \[Frostdraw\] \[Debuff\] \[Multi-Attunement\]
 
--   **Electrolyte** \[Common Talent\] - Hitting Bloodrend mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while having [temporary health](../Status_Effects.md#temporary-health) applies [Shocked](../Status_Effects.md#shock) while removing a portion of temporary health.
+-   **Electrolyte** \[Common Talent\] - Hitting Bloodrend mantras while having [temporary health](../Status_Effects.md#temporary-health) applies [Shocked](../Status_Effects.md#shock) while removing a portion of temporary health.
     -   Applies a [Surge Rod](../Status_Effects.md#surge-rod) instead if you have Surge Path: Unstable Capacitor.
     -   Takes 4 temporary health per proc.  
         
@@ -1138,13 +1143,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Bloodrend\] \[Thundercall\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Temporary Health\]
 
--   **Malevolent Sapper** \[Common Talent\] - The more blood poisoning your opponent has, the more [ether](../Ether.md) your shadow mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] steal from your opponent.
+-   **Malevolent Sapper** \[Common Talent\] - The more blood poisoning your opponent has, the more [ether](../Ether.md) your shadow mantras steal from your opponent.
     
     -   Prerequisites: 40 Bloodrend, 40 Shadowcast  
         
     -   Tags: \[Bloodrend\] \[Shadowcast\] \[Mantra\] \[Multi-Attunement\]
 
--   **Scorchblood** \[Common Talent\] - Guardbreaking your opponent using a bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] causes a blood explosion, setting your opponent on fire and poisoning their blood.
+-   **Scorchblood** \[Common Talent\] - Guardbreaking your opponent using a bloodrend mantra causes a blood explosion, setting your opponent on fire and poisoning their blood.
     -   Deals 16.5 damage in an AoE on proc.
     -   Applies burn before [Scorched Peak](../Talents.md#scorched-peak) does a check to see if your opponent is burning, meaning Scorched Peak will be instantly procced if you guardbreak with a Bloodrend Mantra.  
         
@@ -1419,7 +1424,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 25 Strength  
         
-    -   Tags: \[Strength\] \[Flourish\] \[Posture Damage Buff\]
+    -   Tags: \[Strength\] \[Flourish\] \[Posture Damage Buff\] \[Weapon Attack\]
 
 -   **Defiance** \[Rare Talent\] - Negative status effects are half as effective when you are below 35% HP.
     -   The Effectiveness of Defiance will be lessened if you do not meet its Willpower requirement.
@@ -1437,7 +1442,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
             
     -   Prerequisites: 70 Willpower  
         
-    -   Tags: \[Willpower\] \[Scale-down\]
+    -   Tags: \[Willpower\] \[Scale-down\] \[Status Resistance\]
 
 -   **Underdog** \[Common Talent\] - You deal 2.5% more damage to those with higher HP than you, scaling up to 4% at 60 WLL. Additionally, you deal +10% more damage to physically larger foes.
     -   Underdog's damage to enemies with higher HP than you scales with your Willpower investment.
@@ -1479,7 +1484,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Tags: \[Charisma\] \[Charm\] \[Damage Resistance\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
 
--   **Lasting Charisma** \[Common Talent\] - Enemies charmed by your mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] are charmed longer.
+-   **Lasting Charisma** \[Common Talent\] - Enemies charmed by your mantras are charmed longer.
     -   Lasting Charisma increases the duration of **[Charismatic Cast](../Talents.md#charismatic-cast)'s** Charm from 10s to 20s.
     -   If you do not meet Lasting Charisma's investment requirement, the additional Charm duration will be reduced, losing 0.166s for every point of Charisma you have under 55, capping at a minimum of 15.83 seconds of Charm with 30 Charisma.  
         
@@ -1504,13 +1509,14 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 -   **Dazing Finisher** \[Advanced Talent\] - Flourishing enemies that are **[Charmed](../Status_Effects.md#charm)** by you cause them to not be knocked back and **[Dazed](../Status_Effects.md#daze)** instead.
     -   Applies [Daze](../Status_Effects.md#daze) for 3.35 seconds on proc.
         -   This duration is reduced by 0.02 seconds for every point under 55 Charisma, having a minimum duration of 2.85 seconds at 30 Charisma.
-    -   Prevents you from knocking back charmed players with flourishes, instead, dazing them.  
+    -   Prevents you from knocking back charmed players with flourishes, instead, dazing them.
+    -   Does not work on abilities with the 'flourish tag'. Only works on Basic Attack flourishes.  
         
     -   Prerequisites: [Chaotic Charm](../Talents.md#chaotic-charm), [Charismatic Cast](../Talents.md#charismatic-cast), [Lasting Charisma](../Talents.md#lasting-charisma), [Tough Love](../Talents.md#tough-love), 55 Charisma  
         
     -   Mutual Exclusives: [Bulldozer](../Talents.md#bulldozer)  
         
-    -   Tags: \[Charisma\] \[Charm\] \[Debuff\] \[Flourish\] \[Scale-down\]
+    -   Tags: \[Charisma\] \[Charm\] \[Debuff\] \[Flourish\] \[Scale-down\] \[Weapon Attack\]
 
 ### Cold Phantom
 
@@ -1530,19 +1536,20 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 25 Strength, 40 Heavy Weapon, Use a [Greatsword](../Greatswords.md)  
         
-    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greatsword\]
+    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greatsword\] \[Parry\]
 
 -   **Heavy Hitter** \[Common Talent\] - Heavy Weapons Your posture damage is increased by 5%.
-    
+    -   Only affects weapon attacks.  
+        
     -   Prerequisites: 15 Strength, 25 Heavy Weapon  
         
-    -   Tags: \[Heavy Weapon\] \[Posture Damage\]
+    -   Tags: \[Heavy Weapon\] \[Posture Damage Buff\] \[Weapon Attack\]
 
 -   **Unstoppable Force** \[Rare Talent\] - Greathammer You take 15% less posture damage when parried. (+1 Posture)
     
     -   Prerequisites: [Unwavering Resolve](../Talents.md#unwavering-resolve), 25 Strength, 40 Heavy Weapon, Use a [Greathammer](../Greathammers.md)  
         
-    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greathammer\] \[Posture Resistance\]
+    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greathammer\] \[Parry\] \[Posture Resistance\]
 
 ### Comrade
 
@@ -1554,7 +1561,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Reinforce](../Attunement-less.md#reinforce) (Mantra), 40 Fortitude, 40 Shadowcast  
         
-    -   Tags: \[Fortitude\] \[Shadowcast\] \[Debuff\]
+    -   Tags: \[Fortitude\] \[Shadowcast\] \[Debuff\] \[Mantra\]
 
 -   **Grand Support** \[Rare Talent\] - Everyone you buff with [Reinforce](../Attunement-less.md#reinforce) is healed lightly. You're healed slightly if you heal others.
     -   Heals others by 3% of their maximum health.
@@ -1564,26 +1571,28 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Reinforce](../Attunement-less.md#reinforce) (Mantra), 40 Fortitude  
         
-    -   Tags: \[Fortitude\] \[Support\] \[Sustain\]
+    -   Tags: \[Fortitude\] \[Mantra\] \[Support\] \[Sustain\]
 
 ### Contractor
 
 -   **Oath: Contractor** \[Oath Talent\] - Your heart is forever now eternally tied to [Zi'eer, the 4th Prophet](../The_Lord_Regent.md) of the Ministry. You [swear](../Glossary.md#vows) to serve under his will, no matter the cost. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Contractor](../Oath%253A_Contractor.md)  
+    -   See [Oath: Contractor](../Oath%253A_Contractor.md) for more info.  
         
     -   Prerequisites: High [Etrea](../Etrea.md) [Reputation](../Reputation.md), neutral or higher [Ministry](../The_Ministry.md) [Reputation](../Reputation.md), learn what happened from [Yun'Shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) then return to [Lord Regent](../The_Lord_Regent.md)  
         
     -   Tags: \[[Contractor](../Oath%253A_Contractor.md)\] \[+Mantra Slots\] \[+PEN\]
 
--   **Hidden Tendril** \[Oath Talent\] - Landing any physical mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] places a Hidden Tendril on the opponent. (+10 Ether)
-    -   Physical critical attacks, uppercuts, flourishes, and most [attunement-less](../Attunement-less.md) Mantras will apply a Hidden Tendril.  
+-   **Hidden Tendril** \[Oath Talent\] - Landing any physical mantra places a Hidden Tendril on the opponent. (+10 Ether)
+    -   Physical critical attacks, uppercuts, flourishes, and most [attunement-less](../Attunement-less.md) Mantras will apply a Hidden Tendril.
+    -   Hidden Tendrils are thin black strings connecting the afflicted entity and the Contractor. These can only be seen by the caster.  
         
     -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), execute any player with an [Oath](../Oaths.md) in the [First Layer](../First_Layer.md), this will send them to the [Second Layer](../Second_Layer.md) // give 10 to [Lord Regent](../The_Lord_Regent.md), instantly skipping Contractor's progression (this can only be done if you've fully progressed Contractor at least once)  
         
     -   Tags: \[[Contractor](../Oath%253A_Contractor.md)\] \[+Ether\]
 
 -   **String Trick** \[Oath Talent\] - Pulls together any two opponents you've attached [Hidden Tendril](../Talents.md#hidden-tendril) to.
-    -   Does not proc on non-humanoids. Deals a small amount of damage on proc.  
+    -   Does not proc on non-humanoids.
+    -   Deals a small amount of damage on proc.  
         
     -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), execute 3 players with [Oaths](../Oaths.md) in the [First Layer](../First_Layer.md), this will send them to the [Second Layer](../Second_Layer.md) // give 10 to [Lord Regent](../The_Lord_Regent.md), instantly skipping Contractor's progression (this can only be done if you've fully progressed Contractor at least once)  
         
@@ -1591,21 +1600,21 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 
 ### Cosmic Wind
 
--   **Pressure Detonation** \[Common Talent\] - Block breaking an opponent with a Shadow mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] generates a small vacuum that [suffocates](../Status_Effects.md#suffocation) those hit and steals their [Tempo](../Combat_Mechanics.md#tempo).
+-   **Pressure Detonation** \[Common Talent\] - Block breaking an opponent with a Shadow mantra generates a small vacuum that [suffocates](../Status_Effects.md#suffocation) those hit and steals their [Tempo](../Combat_Mechanics.md#tempo).
     -   If the user has the [Apparitions](../Talents.md#apparitions) Talent, this can proc Apparitions by inflicting suffocation.  
         
     -   Prerequisites: 60 Galebreathe, 40 Shadowcast  
         
-    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Multi-Attunement\] \[Tempo\]
+    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\] \[Tempo\]
 
 ### Critical Specialist
 
 -   **Finishing Touch** \[Common Talent\] - Daggers Instantly execute enemies finished with the critical attack of your dagger.
-    -   Your critical must knock the opponent [Unconscious](../Status_Effects.md#unconscious) for this Talent to proc.  
+    -   Your critical **must** knock the opponent [Unconscious](../Status_Effects.md#unconscious) for this Talent to proc. If they are already Unconscious, nothing will happen.  
         
     -   Prerequisites: 50 Agility, 40 Light Weapon, [Dagger](../Daggers.md) equipped  
         
-    -   Tags: \[Agility\] \[Light Weapon\] \[Critical Attack\] \[Dagger\]
+    -   Tags: \[Agility\] \[Light Weapon\] \[Critical Attack\] \[Dagger\] \[Grip\] \[Weapon Attack\]
 
 -   **Knife's Journey** \[Rare Talent\] - Daggers Cancelling an enemy's Mantra windup with your Basic Attacks now deals 15% more damage.
     -   Displays a red particle on the target enemy after proccing.
@@ -1615,15 +1624,15 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
             
     -   Prerequisites: 30 Light Weapon, [Dagger](../Daggers.md) equipped  
         
-    -   Tags: \[Light Weapon\] \[Dagger\] \[Damage Buff\]
+    -   Tags: \[Light Weapon\] \[Dagger\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Decisive Blow** \[Common Talent\] - Hitting an enemy with your Critical Attack immediately after they dodge (or any time against mobs) now procs [Knife's Journey](../Talents.md#knifes-journey). Your Knife's Journey procs do 2x Armor damage.
     -   While the effect is active, gain a red trail on your weapon. The red trail will show up on non-daggers, but will have no effect unless you have the [Switchblade](../Talents.md#switchblade) Talent.
-    -   Compatible with [Switchblade](../Talents.md#switchblade) despite technically not being a Dagger Talent.  
+    -   Compatible with [Switchblade](../Talents.md#switchblade) despite not having the Daggers condition.  
         
     -   Prerequisites: [Knife's Journey](../Talents.md#knifes-journey)  
         
-    -   Tags: \[Light Weapon\] \[Critical Attack\] \[Dagger\]
+    -   Tags: \[Light Weapon\] \[Armor Durability\] \[Critical Attack\] \[Dagger\] \[Weapon Attack\]
 
 -   **Successive Throw** \[Common Talent\] - Daggers When you successfully flourish an enemy, you throw out a dagger afterwards.
     -   If your cursor isn't on an enemy after flourishing them, it will throw it at the enemy closest to your cursor. If your cursor is on a separate player from who you flourished, the dagger will be thrown at them instead.
@@ -1633,7 +1642,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 35 Light Weapon, [Dagger](../Daggers.md) equipped  
         
-    -   Tags: \[Light Weapon\] \[Dagger\] \[Flourish\]
+    -   Tags: \[Light Weapon\] \[Dagger\] \[Flourish\] \[Weapon Attack\]
 
 ### Crystalline Gold
 
@@ -1651,7 +1660,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 30 Frostdraw  
         
-    -   Tags: \[Frostdraw\] \[Flourish\]
+    -   Tags: \[Frostdraw\] \[Flourish\] \[Weapon Attack\]
 
 -   **Spike Traps** \[Common Talent\] - Press F during the wind up of your [Ice Spikes](../Frostdraw.md#ice-spikes) to create traps around you instead of spawning a spike in the normal spot.
     -   Activates a spike upon being stepped on.
@@ -1662,7 +1671,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Ice Spikes](../Frostdraw.md#ice-spikes) (Mantra), 30 Frostdraw  
         
-    -   Tags: \[Frostdraw\] \[Vaulted\]
+    -   Tags: \[Frostdraw\] \[Mantra\] \[Vaulted\]
 
 -   **Condensation Drip** \[Common Talent\] - Passively collect condensation from the air, greatly reducing your thirst.
     -   Slows thirst drain by approximately 3 times.  
@@ -1677,7 +1686,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 30 Frostdraw  
         
-    -   Tags: \[Frostdraw\]
+    -   Tags: \[Frostdraw\] \[Status Resistance\]
 
 -   **Fragile Freeze** \[Common Talent\] - Your Basic Attacks and Criticals now apply **[Frozen](../Status_Effects.md#frozen)** to **[Chilled](../Status_Effects.md#chill)** opponents on guardbreak.
     -   Guardbreaking a chilled opponent with a weapon attack will encase them in ice, removing their ability to move, parry, block, or dodge for a short amount of time.
@@ -1686,7 +1695,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 60 Frostdraw  
         
-    -   Tags: \[Frostdraw\] \[Debuff\] \[Guardbreak\]
+    -   Tags: \[Frostdraw\] \[Debuff\] \[Guardbreak\] \[Weapon Attack\]
 
 -   **Preceding Chill** \[Rare Talent\] - Enemies hit during the last moments of your ice beam are frozen.
     -   If the user has Crystallization, this Talent no longer freezes but instead causes crystals to explode.
@@ -1694,7 +1703,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Ice Beam](../Frostdraw.md#ice-beam) (Mantra), 60 Frostdraw  
         
-    -   Tags: \[Frostdraw\] \[Debuff\]
+    -   Tags: \[Frostdraw\] \[Debuff\] \[Mantra\]
 
 ### Cutthroat
 
@@ -1711,7 +1720,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 30 Agility  
         
-    -   Tags: \[Agility\] \[+Passive Agility\] \[Speed Boost\]
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Grip\] \[Speed Boost\]
 
 -   **Muffled Screams** \[Common Talent\] - You quieten the cries of help of those you execute, reducing the distance at which their allies will hear it and come to assist, and reducing the effectiveness of Talents that slow your executions. (+1 Passive Agility)
     -   NPCs have a shortened aggro range from executing their allies in proximity.
@@ -1719,28 +1728,28 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 50 Agility  
         
-    -   Tags: \[Agility\] \[+Passive Agility\]
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Grip\]
 
 ### Darksiphon
 
--   **Blighted Song** \[Common Talent\] - Attaching your [Shadow Chains](../Shadowcast.md#shadow-chains) to enemies disables yours and the enemy's ability to cast mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\]. You take reduced damage from enemies while this is applied.
-    -   Grants 20% damage reduction against attacks coming from entities that are not the caster or the person affected by Blighted Song.  
+-   **Blighted Song** \[Common Talent\] - Attaching your [Shadow Chains](../Shadowcast.md#shadow-chains) to enemies disables yours and the enemy's ability to cast mantras. You take reduced damage from enemies while this is applied.
+    -   Grants 20% damage reduction against attacks coming from entities that are not the caster or the person affected by Blighted Song. This is applied to both the caster and the target affected by this Talent.  
         
     -   Prerequisites: [Shadow Chains](../Shadowcast.md#shadow-chains) (Mantra), 10 Fortitude  
         
-    -   Tags: \[Fortitude\] \[Shadowcast\] \[Damage Resistance\] \[Debuff\]
+    -   Tags: \[Fortitude\] \[Shadowcast\] \[Damage Resistance\] \[Debuff\] \[Mantra\]
 
--   **Dark God** \[Common Talent\] - If a Shadowcast mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] would drain your opponent's Ether to 0, drain from their [Tempo](../Combat_Mechanics.md#tempo) instead and increase your Tempo. Shadowcast mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] will now raise your tempo if your ether is full.
+-   **Dark God** \[Common Talent\] - If a Shadowcast mantra would drain your opponent's Ether to 0, drain from their [Tempo](../Combat_Mechanics.md#tempo) instead and increase your Tempo. Shadowcast mantras will now raise your tempo if your ether is full.
     
     -   Prerequisites: 20 Shadowcast  
         
-    -   Tags: \[Shadowcast\] \[Tempo\]
+    -   Tags: \[Shadowcast\] \[Mantra\] \[Tempo\]
 
 -   **Dark Replenishment** \[Common Talent\] - Knocking out an enemy in combat restores a portion of your ether.
     
     -   Prerequisites: [Dark God](../Talents.md#dark-god), 25 Intelligence, 50 Shadowcast  
         
-    -   Tags: \[Intelligence\] \[Shadowcast\]
+    -   Tags: \[Intelligence\] \[Shadowcast\] \[Knock\]
 
 -   **Dark Synergy** \[Common Talent\] - Engulf your enemy in shadows when flourishing them.
     -   Deals 5 Shadowcast damage on proc.
@@ -1755,7 +1764,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 90 Shadowcast, 90 Weapon (90 Light // 90 Medium // 90 Heavy)  
         
-    -   Tags: \[Shadowcast\] \[Weapon\] \[Guardbreak\] \[Tempo\]
+    -   Tags: \[Shadowcast\] \[Weapon\] \[Guardbreak\] \[Tempo\] \[Weapon Attack\]
 
 -   **Dark Hours** \[Common Talent\] - Your Shadowcast Mantras deal 15% more damage at night and in realms the Sun does not reach.
     -   Night cycle is XX:50 to XX:10 in IRL time.
@@ -1763,81 +1772,82 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 35 Shadowcast  
         
-    -   Tags: \[Shadowcast\] \[Damage Buff\]
+    -   Tags: \[Shadowcast\] \[Damage Buff\] \[Mantra\]
 
 -   **Dark Rift** \[Rare Talent\] - Enter a rifted state when you successfully dodge, where you can't be damaged until its duration ends. Can be cancelled early if you attack.
     -   Blocking, parrying, dodging, or sliding will also cancel the effect.
     -   You cannot use Mantras during the effect.
     -   You hover with a dark outline while dark rift is active.
-    -   This ability lasts for 1.8 seconds and goes on a 20 second cooldown when it activates.  
+    -   This ability lasts for 1.8 seconds and goes on a 20 second cooldown when it activates.
+    -   Procs at the same time as [Risky Moves](../Talents.md#risky-moves) and [Ghost](../Talents.md#ghost), with all three sharing a 20 second cooldown. It is not recommended to use Dark Rift alongside either of these two Talents.  
         
     -   Prerequisites: [Dark Hours](../Talents.md#dark-hours), 60 Shadowcast  
         
     -   Tags: \[Shadowcast\] \[Dodge\]
 
 -   **Night Terror** \[Common Talent\] - Your light attacks now proc [Fear the Dark](../Talents.md#fear-the-dark).
-    -   Despite its description, this Talent applies the [Fear the Dark](../Status_Effects.md#fear-the-dark) status for 1 second with no cooldown (they are not required to run away from you).
+    -   Despite its description, this Talent applies the [Fear the Dark](../Status_Effects.md#fear-the-dark) status for 1 second, bypassing the proc condition of Fear the Dark (they are not required to run away from you). This has no cooldown.
     -   Night Terror's Fear the Dark proc completely bypasses [Dawnwalker](../Oath%253A_Dawnwalker.md)'s [Absolute Radiance](../Talents.md#absolute-radiance).
     -   Also procs on weapon criticals. Doesn't require said critical to have the m1 tag.  
         
     -   Prerequisites: [Fear the Dark](../Talents.md#fear-the-dark), 100 Shadowcast, 100 Weapon (100 Light // 100 Medium // 100 Heavy)  
         
-    -   Tags: \[Shadowcast\] \[Weapon\] \[Debuff\]
+    -   Tags: \[Shadowcast\] \[Weapon\] \[Debuff\] \[Weapon Attack\]
 
 -   **Overwhelming Drain** \[Common Talent\] - If multiple enemies are hit by your [Shadow Eruption](../Shadowcast.md#shadow-eruption), they are **[Dazed](../Status_Effects.md#daze)** for 0.7s.
     
     -   Prerequisites: [Shadow Eruption](../Shadowcast.md#shadow-eruption) (Mantra)  
         
-    -   Tags: \[Shadowcast\] \[Debuff\]
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Mantra\]
 
--   **Shadow Overflow** \[Common Talent\] - Extra ether stolen with mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] are exerted as dark energy, damaging and absorbing ether from those nearby.
+-   **Shadow Overflow** \[Common Talent\] - Extra ether stolen with mantras are exerted as dark energy, damaging and absorbing ether from those nearby.
     -   Has a 4 second cooldown.
     -   Deals 5 Shadowcast damage around you in a small aoe from the target you hit.  
         
     -   Prerequisites: [Dark God](../Talents.md#dark-god), 55 Shadowcast  
         
-    -   Tags: \[Shadowcast\]
+    -   Tags: \[Shadowcast\] \[Mantra\]
 
 ### Dawnwalker
 
 -   **Oath: Dawnwalker** \[Oath Talent\] - You [vow](../Glossary.md#vows) to forever reach towards the brilliant Light. There is no shadow that your [radiance](../Glossary.md#lightkeeping) cannot expunge. (+3 Combat Mantra Slots, +5% PEN)
-    -   See [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md).  
+    -   See [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more info.  
         
     -   Prerequisites: [Power](../Power.md) 10, Have 30 [Kyrsan Medallions](../Kyrsan_Medallions.md) and speak to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md)  
         
     -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[+Mantra Slots\] \[+PEN\]
 
--   **Absolute Radiance** \[Oath Talent\] - Dealing damage with Dawnwalker mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] briefly makes you immune to all elemental effects for a short period.
+-   **Absolute Radiance** \[Oath Talent\] - Dealing damage with Dawnwalker mantras briefly makes you immune to all elemental effects for a short period.
     -   All _elemental_ [Status Effects](../Status_Effects.md) cannot be applied to you during Absolute Radiance.
         -   This includes: [Burn](../Status_Effects.md#burn), [Chill](../Status_Effects.md#chill), [Shock](../Status_Effects.md#shock), [Winded](../Status_Effects.md#winded), [Suffocation](../Status_Effects.md#suffocation), [Metal Rods](../Status_Effects.md#metal-rods), and [Fear the Dark](../Status_Effects.md#fear-the-dark) (Fear the Dark, when procced via [Night Terror](../Talents.md#night-terror) bypasses this effect however).  
             
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 60 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Mantra\] \[Status Resistance\]
 
--   **Protagonist Syndrome** \[Oath Talent\] - The grasp of shadow is meaningless in the face of your blinding light. Your Dawnwalker mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] are empowered after getting hit by Shadowcast.
+-   **Protagonist Syndrome** \[Oath Talent\] - The grasp of shadow is meaningless in the face of your blinding light. Your Dawnwalker mantras are empowered after getting hit by Shadowcast.
     -   Increases your Dawnwalker Mantra damage by 30% after being hit by Shadowcast damage.
     -   [Shade Devour](../Shadowcast.md#shade-devour)'s self damage is typeless, so it will not proc this effect.  
         
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 75 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Luminous Flash** \[Oath Talent\] - After dealing a certain amount of damage in Absolute Radiance, gain a chance to empower your strikes with pure light.
     -   During Absolute Radiance, your M1 attacks have a small chance to proc Luminous Flash, increasing their damage by 50% in PvP or 75% in PvE (the damage modifier hardcap).  
         
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 75 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\] \[Weapon Attack\]
 
 ### Death Speaker
 
--   **Blackhole** \[Common Talent\] - Your singularity pulls everyone nearby in.
+-   **Blackhole** \[Common Talent\] - Your [singularity](../Talents.md#singularity) pulls everyone nearby in.
     -   Pulls anyone nearby in a medium sized AoE, to the closest opponent you hit with a Shadow Mantra.  
         
     -   Prerequisites: [Singularity](../Talents.md#singularity), 60 Shadowcast, [Power](../Power.md) 13  
         
-    -   Tags: \[Shadowcast\]
+    -   Tags: \[Shadowcast\] \[Mantra\]
 
 -   **Energy Siphon** \[Common Talent\] - Your [singularity](../Talents.md#singularity) now pulls ether from extra players affected by [Blackhole](../Talents.md#blackhole).
     -   Takes around 15 Ether from the affected opponents on proc.  
@@ -1869,7 +1879,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 
 ### Deepwoken
 
--   **Spell Shout** \[Quest Talent\] - You will now shout your mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] name upon cast.
+-   **Spell Shout** \[Quest Talent\] - You will now shout your mantra name upon cast.
     -   The player will say the name of the Mantra they cast in a chat bubble. E.G casting Fire Blade will make the player say "Fire Blade!"
     -   Renamed Mantras will use the new name. Casting Adrenaline Surge renamed to Speed Boost will say "Speed Boost!". You can rename Mantras by clicking on their name in the [Mantra Lectern](../Mantra_Lectern.md) menu.
     -   Mantra names are auto formatted so that caps are forced at the start of every word and cannot be elsewhere. Numbers also cannot be used. Casting a Mantra named "64 palms" will say "Palms!".
@@ -1880,6 +1890,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
             
     -   Prerequisites: Obtaining from [Valikor](../Valikor.md)  
         
+    -   Tags: \[Mantra\]
 
 ### Doomsday Engine
 
@@ -1890,7 +1901,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Static Link](../Talents.md#static-link), 40 Frostdraw, 40 Thundercall  
         
-    -   Tags: \[Intelligence\] \[Frostdraw\] \[Thundercall\] \[Critical Attack\] \[Debuff\] \[Multi-Attunement\] \[Static Link\]
+    -   Tags: \[Intelligence\] \[Frostdraw\] \[Thundercall\] \[Critical Attack\] \[Debuff\] \[Multi-Attunement\] \[Static Link\] \[Weapon Attack\]
 
 ### Dread Imperium
 
@@ -1900,7 +1911,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, [Command Division](../Authority_Ensign.md#command-division)  
         
-    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Support\]
+    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Knock\] \[Support\] \[Mantra\]
 
 -   **Buster Call** \[Faction Talent\] - Radio in [the Authority](../The_Central_Authority.md)'s navy for a buster call, sending out a barrage of bombardment wherever you see fit.
     -   1 day cooldown (24 IRL hours).
@@ -1915,13 +1926,13 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 -   **Officer's Slash** \[Faction Talent\] - You now gain an additional critical attack with Authority armory weaponry while your regular critical attack is on cooldown.
     -   20 second cooldown.
     -   This critical has the M1 tag.
-    -   Deals 35 flat damage with no scaling, though this can be buffed with damage modifiers.
-    -   This works with the following weapons: [Adretian Axe](../Adretian_Axe.md), [Central Dirk](../Central_Dirk.md), [Halberd](../Halberd.md), [Inquisitor's Greatsword](<../Inquisitor's_Greatsword.md>), [Inquisitor's Thorn](<../Inquisitor's_Thorn.md>), [Markor's Inheritor](<../Markor's_Inheritor.md>), [Officer Saber](../Officer_Saber.md), [Rifle Spear](../Rifle_Spear.md), [Sovereign's Punishment](<../Sovereign's_Punishment.md>), and [Warden Ceremonial Sword](../Warden_Ceremonial_Sword.md).
-    -   The Alloyed variants of all of the above weapons proc this effect as well.  
+    -   Deals 35 damage.
+    -   This works with the following weapons: [Adretian Axe](../Adretian_Axe.md), [Central Dirk](../Central_Dirk.md), [Falchion](../Falchion.md), [Halberd](../Halberd.md), [Inquisitor's Greatsword](<../Inquisitor's_Greatsword.md>), [Inquisitor's Thorn](<../Inquisitor's_Thorn.md>), [Markor's Inheritor](<../Markor's_Inheritor.md>), [Officer Saber](../Officer_Saber.md), [Rifle Spear](../Rifle_Spear.md), [Rite of Authority](../Rite_of_Authority.md), [Sovereign's Punishment](<../Sovereign's_Punishment.md>), and [Warden Ceremonial Sword](../Warden_Ceremonial_Sword.md).
+    -   The Alloyed variants of most of the above weapons proc this effect as well.  
         
     -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, [Command Division](../Authority_Ensign.md#command-division)  
         
-    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Critical Attack\] \[M1 Tag\]
+    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Critical Attack\] \[M1 Tag\] \[Weapon Attack\]
 
 -   **Officer's Training** \[Faction Talent\] - While using a [Sword](../Swords.md) or [Rapier](../Rapiers.md), take 30% less posture damage from criticals.
     
@@ -1951,7 +1962,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 20 Strength, 15 Fortitude  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[Debuff\] \[Flourish\]
+    -   Tags: \[Strength\] \[Fortitude\] \[Debuff\] \[Flourish\] \[Weapon Attack\]
 
 -   **Concussive Force** \[Common Talent\] - Enemies you knocked remain downed longer than usual.
     -   Enemies remain knocked [Unconscious](../Status_Effects.md#unconscious) for 15 seconds instead of 10.  
@@ -1960,7 +1971,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Blackleaf Helm](../Blackleaf_Helm.md) and [Gladiator Helm](../Gladiator_Helm.md)  
         
-    -   Tags: \[Strength\]
+    -   Tags: \[Strength\] \[Knock\]
 
 -   **Precise Swing** \[Common Talent\] - After landing a critical your next basic attack will gain 25% chip past your opponent's block. (+1 Passive Agility)
     -   If your critical lands, is parried, or is blocked, gain the [Precise Swing](../Status_Effects.md#precise-swing) status effect for 30 seconds.
@@ -1973,7 +1984,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Phalanx Helmet](../Phalanx_Helmet.md)  
         
-    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Chip Damage\] \[Critical Attack\]
+    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Chip Damage\] \[Critical Attack\] \[Weapon Attack\]
 
 -   **Spine Cutter** \[Rare Talent\] - Hitting an enemy in the back after a roll cancel will initiate a second attack that deals your weapon's raw damage. (+2 Passive Agility)
     -   5 second cooldown per enemy. The cooldown indicator may suggest the cooldown is per enemy type, but it isn't.
@@ -1985,7 +1996,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 20 Strength, 25 Agility  
         
-    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Backhit\] \[M1 Tag\]
+    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Backhit\] \[M1 Tag\] \[Weapon Attack\]
 
 -   **Steady Nerves** \[Common Talent\] - You dance from toe to toe - successful dodges restore posture. (+2 Passive Agility)
     -   Restores 2 flat posture on a successful dodge.  
@@ -2008,7 +2019,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Ignition Trailblazer](../Ignition_Trailblazer.md)  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[+Carry Load\]
+    -   Tags: \[Strength\] \[Fortitude\] \[+Carry Load\] \[Status Resistance\]
 
 -   **Tap Dancer** \[Rare Talent\] - Dodging immediately after a roll-cancel no longer puts your Dodge on a longer cooldown. (+1 Passive Agility)
     -   Negate the extra half a second cooldown added to the roll following a roll-cancel.  
@@ -2024,7 +2035,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Flame Blind](../Flamecharm.md#flame-blind) (Mantra), 25 Strength, 30 Flamecharm  
         
-    -   Tags: \[Strength\] \[Flamecharm\] \[Debuff\]
+    -   Tags: \[Strength\] \[Flamecharm\] \[Debuff\] \[Mantra\]
 
 ### Elemental Rebound
 
@@ -2034,17 +2045,18 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
             
     -   Prerequisites: 15 Strength, 20 Willpower  
         
-    -   Tags: \[Strength\] \[Willpower\] \[Damage Buff\]
+    -   Tags: \[Strength\] \[Willpower\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Nullifying Clarity** \[Common Talent\] - Deal 10% more damage to enemies with elemental status effects, but remove the status on hit.
     -   Procs if you land an M1 on a target who is affected by any of the following status effects: [Burn](../Status_Effects.md#burn), [Chill](../Status_Effects.md#chill), [Shock](../Status_Effects.md#shock), [Winded](../Status_Effects.md#winded), [Suffocation](../Status_Effects.md#suffocation), and [Fear the Dark](../Status_Effects.md#fear-the-dark) (from [Fear the Dark](../Talents.md#fear-the-dark) and [Night Terror](../Talents.md#night-terror)).
     -   Applied before [Immolation](../Talents.md#immolation) in proc order, allowing you to reapply your burn on the same hit.
     -   Applies Burn Imminity when extinguishing burn.
-    -   Does not work with Critical Attacks.  
+    -   Does not work with Critical Attacks.
+    -   Players who are using [One With Flame](../Talents.md#one-with-flame) gain full immunity to this Talent during their [Flame Within](../Talents.md#flame-within); their Flame Within cannot be extinguished, and no damage buff will be applied.  
         
     -   Prerequisites: 15 Strength, 5 Intelligence  
         
-    -   Tags: \[Strength\] \[Intelligence\] \[Damage Buff\]
+    -   Tags: \[Strength\] \[Intelligence\] \[Damage Buff\] \[Weapon Attack\]
 
 ### Empath
 
@@ -2066,7 +2078,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 35 Charisma  
         
-    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Investigator's Hat](<../Investigator's_Hat.md>) [Tophat](../Tophat.md)  
+    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Investigator's Hat](<../Investigator's_Hat.md>), [Tophat](../Tophat.md), [Wooden Staff](../Wooden_Staff.md)  
         
     -   Tags: \[Charisma\] \[Damage Resistance\] \[Support\]
 
@@ -2085,6 +2097,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Pathfinder's Backpack](<../Pathfinder's_Backpack.md>) and [Grand Pathfinder's Backpack](<../Grand_Pathfinder's_Backpack.md>)  
         
+    -   Tags: \[Grip\]
 
 ### Ether Conduit
 
@@ -2092,7 +2105,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     
     -   Prerequisites: 15 Intelligence  
         
-    -   Tags: \[Intelligence\]
+    -   Tags: \[Intelligence\] \[Mantra\]
 
 -   **Eureka** \[Rare Talent\] - Gain a stack of **[Inspiration](../Status_Effects.md#inspired)** every time you land or parry a Mantra. Whiffing a Mantra removes a stack of **[Inspiration](../Status_Effects.md#inspired)**.
     -   At 3 stacks, gain the Inspired buff for 30 seconds or until you cast a Mantra. Inspired increases the damage of your next Mantra cast by 10%.
@@ -2106,24 +2119,24 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Ministry Operative Cloak](../Ministry_Operative_Cloak.md)  
         
-    -   Tags: \[Intelligence\] \[Damage Buff\]
+    -   Tags: \[Intelligence\] \[Damage Buff\] \[Mantra\]
 
--   **Mantra Permanence** \[Common Talent\] - Knocking an enemy with a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] refunds the cost of the mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Mantra Permanence** \[Common Talent\] - Knocking an enemy with a mantra refunds the cost of the mantra.
     
     -   Prerequisites: 20 Intelligence  
         
-    -   Tags: \[Intelligence\]
+    -   Tags: \[Intelligence\] \[Knock\] \[Mantra\]
 
 ### Ether Endeavors
 
--   **Keen Recovery** \[Common Talent\] - Landing a basic attack after feinting a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] will restore the feinted mantra's \[_[sic](https://en.wikipedia.org/wiki/sic)_\] ether cost.
+-   **Keen Recovery** \[Common Talent\] - Landing a basic attack after feinting a mantra will restore the feinted mantra's ether cost.
     -   The amount of Ether restored scales on your Intelligence investment, being above the Mantra's cost if you have over 55 Intelligence.  
         
     -   Prerequisites: 55 Intelligence  
         
-    -   Tags: \[Intelligence\] \[Investment Scaling\] \[Scale-down\]
+    -   Tags: \[Intelligence\] \[Feint\] \[Investment Scaling\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
 
--   **Behind You** \[Common Talent\] - Landing a basic attack behind your enemy after feinting a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] will apply an ether slash, dealing extra damage based on how much ether you have left.
+-   **Behind You** \[Common Talent\] - Landing a basic attack behind your enemy after feinting a mantra will apply an ether slash, dealing extra damage based on how much ether you have left.
     -   This deals a separate instance of physical damage which is parriable, scaling on your current Ether%, dealing 30 damage when at full Ether.
     -   Deals 15 damage at full Ether when shrined down no matter the investment.
     -   Behind you has no cooldown.
@@ -2134,14 +2147,14 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Keen Recovery](../Talents.md#keen-recovery), 40 Agility, 70 Intelligence  
         
-    -   Tags: \[Intelligence\] \[Agility\] \[Backhit\] \[Scale-down\] \[M1 Tag\]
+    -   Tags: \[Intelligence\] \[Agility\] \[Backhit\] \[Feint\] \[M1 Tag\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
 
--   **Unwavering Focus** \[Common Talent\] - When your mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] are parried, receive less posture (scales with intelligence).
+-   **Unwavering Focus** \[Common Talent\] - When your mantras are parried, receive less posture (scales with intelligence).
     -   Grants 0.3% posture resistance per point in Intelligence, capping at +21% at 70 Intelligence.  
         
     -   Prerequisites: 10 Strength, 60 Intelligence  
         
-    -   Tags: \[Strength\] \[Intelligence\] \[Investment Scaling\] \[Posture Resistance\] \[Scale-down\]
+    -   Tags: \[Strength\] \[Intelligence\] \[Investment Scaling\] \[Mantra\] \[Parry\] \[Posture Resistance\] \[Scale-down\]
 
 ### Evil Endeavors
 
@@ -2156,7 +2169,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 
 -   **Exotherm Path: Sanguine Blaze** \[Common Talent\] - Your blood is thick and oily, clinging to all it touches. Blood mantras leave foes coated in Black Blood, slowing them and stifling their healing, up to 3 stacks. Touch it with flame and it erupts. Your fire burns a searing pink.
     -   Turns your Flamecharm Mantras, status effects, related Enchantments, and weapons pink. Turns your Bloodrend Mantras and Blood Puddles black.
-    -   Bloodrend Mantras apply stacks of Black Blood on top of their previous effects of Blood Poison and blood drain. Black Blood applies a slow and [Anti-Heal](../Status_Effects.md#anti-heal) effect.
+    -   Bloodrend Mantras apply stacks of Black Blood on top of their previous effects of Blood Poison and blood drain. Black Blood applies a slow and [Anti-Heal](../Status_Effects.md#anti-heal) effect. However, all Blood Poison application is halved with this Attunement path.
     -   Dealing Flamecharm damage, through any source that is not Burn, to a target with Black Blood causes the blood to ignite and explode, dealing damage and knockback while consuming all Black Blood stacks and the burn used to proc it.  
         
     -   Prerequisites: 40 Bloodrend, 40 Flamecharm  
@@ -2179,13 +2192,17 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     -   Tags: \[Bloodrend\] \[Flamecharm\] \[Burn\] \[Critical Attack\] \[Debuff\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Exothermic Finish** \[Common Talent\] - Igniting an enemy with Black Blood now flourishes them instead of knocking them back, inflicting all flourish talents.
-    
+    -   Does not trigger on [Moppet](../Moppet.md)'s critical attack with [Critical Mass](../Talents.md#critical-mass).
+    -   Does not proc [Dazing Finisher](../Talents.md#dazing-finisher).  
+        
     -   Prerequisites: [Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze), 60 Bloodrend, 80 Flamecharm  
         
     -   Tags: \[Bloodrend\] \[Flamecharm\] \[Flourish\] \[Multi-Attunement\]
 
 -   **Pressure Bleed** \[Common Talent\] - Your [vents](../Combat_Mechanics.md#tempo) turn pink, spraying explosive Black Blood puddles that ignite enemies.
-    -   Your Vent sprays multiple small Black Blood puddles in random nearby locations on the floor. After a short delay, these turn pink and explode, applying [Burn](../Status_Effects.md#sanguine-burn) to those hit.  
+    -   Your Vent sprays multiple small Black Blood puddles in random nearby locations on the floor. After a short delay, these turn pink and explode, applying [Burn](../Status_Effects.md#sanguine-burn) to those hit.
+    -   These will not deal damage if the caster is in hitstun.
+    -   In most cases, the knockback on successful Vents will prevent these from actually landing.  
         
     -   Prerequisites: [Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze), 50 Bloodrend, 50 Flamecharm  
         
@@ -2194,15 +2211,15 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 ### Fadetrimmer
 
 -   **Oath: Fadetrimmer** \[Oath Talent\] - You [vow](../Glossary.md#vows) to forever hone your precision with the scissors. There will never be another fringe incident again. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md)  
+    -   See [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md) for more info.  
         
     -   Prerequisites: [Power](../Power.md) 12, change your appearance 12 times at any [Barber](../Barber.md). (Can click accept without changing anything 12 times.)  
         
     -   Tags: \[[Fadetrimmer](../Oath%253A_Fadetrimmer.md)\] \[+Mantra Slots\] \[+PEN\]
 
 -   **Barber's Skillset** \[Oath Talent\] - What type of look are we going for today?
-    -   Gives a Talent tool that opens an outdated version of the [Barber](../Barber.md) UI. Because this uses the outdated variant of this UI, it only has 4 hair slots.
-    -   When selecting others: Changes what haircut your Fadetrimmer Mantras apply on hit.
+    -   Gives a Talent tool that opens an outdated version of the [Barber](../Barber.md) UI. Because this uses the outdated variant of this UI, it only has 4 hair slots and it cannot preview the hair IDs chosen.
+    -   When selecting others: Changes the haircut your Fadetrimmer Mantras apply on hit.
     -   When selecting yourself: Changes your own hair.
     -   **Do not use hair IDs that can be seen as offensive. This is bannable. You are the one responsible for what hairs you give.**  
         
@@ -2219,24 +2236,27 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 
 -   **Hair Spray** \[Oath Talent\] - Apply your Hair Products.
     -   Gives the Hair Spray Talent tool that applies the spray that was selected in the [Hair Products](../Talents.md#hair-products)' popup menu.
+    -   Has a 10 second cooldown.
+    -   The hitbox of this ability is extremely small.
     -   Flammable:
-        -   [Ignites](../Status_Effects.md#burn) your opponent or causes an Eruption on hit. 10s CD.
+        -   [Ignites](../Status_Effects.md#burn) your opponent on fire or causes an Eruption on hit.
         -   Does not directly deal damage, deals no posture damage and restores no posture if parried.
-        -   Parryable and blockable, but it applies the burn on the first tick, meaning if you don't frame perfect parry it, your parry won't do anything.
+        -   Deals (0) Flamecharm damage in the form of hitregistry, allowing it to proc things that require a specific damage type being applied (e.g. [Flashboil](../Talents.md#flashboil)).
+        -   Parryable and blockable, but it applies the burn on the first tick, meaning it will need to be parried on frame 1 to prevent status application. Ends early if parried.
     -   Charming:
-        -   [Charms](../Status_Effects.md#charm) your opponent for 15 seconds on hit. 10s CD.
+        -   [Charms](../Status_Effects.md#charm) your opponent for 15 seconds on hit.
         -   Does not deal damage, deals no posture damage and restores no posture if parried.
-        -   Parryable and blockable, but it applies the Charm on the first tick, meaning if you don't frame perfect parry it, your parry won't do anything.
+        -   Parryable and blockable, but it applies the Charm on the first tick, meaning it will need to be parried on frame 1 to prevent status application. Ends early if parried.
         -   Can be used as a substitute for the Lasting Charisma Talent in low/no Charisma builds.
     -   Revitalizing:
-        -   Heals a flat 10% health to any targets hit. 10s CD.
-        -   Can heal non-allies or even mobs.
+        -   Heals 10% health to any targets hit.
+        -   Can heal non-allies or even mobs (which includes [Bosses](../Bosses.md)).
         -   Unparryable and unblockable.
         -   Can become a damaging tool with the Bloodrend Talent, [Hemorrhaging Blow](../Talents.md#hemorrhaging-blow).  
             
     -   Prerequisites: [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md)  
         
-    -   Tags: \[[Fadetrimmer](../Oath%253A_Fadetrimmer.md)\] \[Charm\] \[Debuff\] \[Support\] \[Tool\]
+    -   Tags: \[[Fadetrimmer](../Oath%253A_Fadetrimmer.md)\] \[Burn\] \[Charm\] \[Debuff\] \[Support\] \[Tool\]
 
 ### Falling Star Guard
 
@@ -2250,10 +2270,11 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     -   Prerequisites: Any "Rising" Mantra, 25 Flamecharm
         -   [Rising Flame](../Flamecharm.md#rising-flame), [Rising Frost](../Frostdraw.md#rising-frost), [Rising Thunder](../Thundercall.md#rising-thunder), [Rising Wind](../Galebreathe.md#rising-wind), or [Rising Shadow](../Shadowcast.md#rising-shadow)  
             
-    -   Tags: \[Flamecharm\]
+    -   Tags: \[Flamecharm\] \[Aerial Attack\] \[Weapon Attack\]
 
 -   **Phoenix Impact** \[Common Talent\] - If you Meteor Slam an opponent whilst on fire, restore some HP and Ether.
-    -   Heals 4% max HP and restores 20 ether.  
+    -   Heals 4% max HP and restores 20 ether.
+    -   Despite what the description states, your Meteor Impact is not required to hit a target for it to proc. This is extremely useful for Mantras like [Flame Leap](../Flamecharm.md#flame-leap) that do not require a target to be hit to count as an 'uptilt'.  
         
     -   Prerequisites: [Meteor Impact](../Talents.md#meteor-impact), 40 Flamecharm  
         
@@ -2275,7 +2296,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: None  
         
-    -   Tags: \[Sustain\]
+    -   Tags: \[Knock\] \[Sustain\]
 
 -   **Landshark** \[Quest Talent\] - Killing a [megalodaunt](../Megalodaunt.md) will grant lifesteal on your attacks for 30 seconds.
     -   The lifesteal does not work in PvP.
@@ -2324,7 +2345,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Mutual Exclusives: [Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze), [Wraith Path: Twisted Puppets](../Talents.md#wraith-path-twisted-puppets)  
         
-    -   Tags: \[Willpower\] \[Flamecharm\] \[Damage Buff\] \[Posture Damage Buff\]
+    -   Tags: \[Willpower\] \[Flamecharm\] \[Burn\] \[Damage Buff\] \[Posture Damage Buff\]
 
 -   **Unyielding Inferno** \[Common Talent\] - Your flames burn just as strong even in the fiercest of storms.
     -   Negates the innate 10% damage debuff Flamecharm Mantras, [First Light](../First_Light.md)'s critical, and Twisted Puppets' Puppets receive during the [rain](../Environmental_Hazards.md).
@@ -2336,7 +2357,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 
 ### Flame Dancer
 
--   **Dancing Steps** \[Common Talent\] - Fire mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now move you in the direction you're facing.
+-   **Dancing Steps** \[Common Talent\] - Fire mantras now move you in the direction you're facing.
     -   Casting a Flamecharm Mantra will give you a moderate boost of horizontal movement in the direction your character is facing. This will still proc even if the Mantra is feinted.
     -   Very useful for closing distance and getting into close quarters combat.
     -   Despite what [Graceful Step](../Talents.md#graceful-step)'s Talent description implies, this Talent does **not** grant a speed boost.
@@ -2344,7 +2365,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 35 Flamecharm, [Power](../Power.md) 8  
         
-    -   Tags: \[Flamecharm\] \[Ether Proselyte\] \[Mobility\]
+    -   Tags: \[Flamecharm\] \[Ether Proselyte\] \[Mantra\] \[Mobility\]
 
 -   **Graceful Steps** \[Rare Talent\] - Your dancing steps now gives a faster speed boost.
     -   If you lack the ether to cast a Mantra, the speed boost will trigger regardless. Also triggers if the Mantra is feinted.
@@ -2356,7 +2377,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Tags: \[Flamecharm\] \[Ether Proselyte\] \[Speed Boost\]
 
--   **The Final Act** \[Rare Talent\] - Landing a fire mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] immediately after flourishing an opponent will cause them to explode.
+-   **The Final Act** \[Rare Talent\] - Landing a fire mantra immediately after flourishing an opponent will cause them to explode.
     -   Does not have a cooldown.
     -   Deals 5 Flamecharm damage.
     -   Does not proc on [Unconscious](../Status_Effects.md#unconscious) entities.
@@ -2366,12 +2387,12 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Mutual Exclusives: [Eruption Path: Lava Serpent](../Talents.md#eruption-path-lava-serpent)  
         
-    -   Tags: \[Flamecharm\] \[Ether Proselyte\] \[Flourish\]
+    -   Tags: \[Flamecharm\] \[Ether Proselyte\] \[Flourish\] \[Mantra\] \[Weapon Attack\]
 
 ### Flame Warden
 
 -   **Cauterized Wounds** \[Common Talent\] - Blood loss from all sources is lowered. (+1 Passive Agility)
-    -   Despite what the description states, this Talent only affects blood loss from directly taking damage. Blood drain effects (e.g. casting or being hit by [Bloodrend](../Bloodrend.md) Mantras, blood loss [Potions](../Alchemy.md), the blood loss [Corrupt Resonance](../Resonance.md) downside) are entirely unaffected by this Talent.
+    -   Despite what the description states, this Talent only affects blood loss from directly taking damage. Blood drain effects (e.g. casting or being hit by [Bloodrend](../Bloodrend.md) Mantras, blood drain [Potions](../Alchemy.md), the blood drain [Corrupt Resonance](../Resonance.md) downside, etc.) are entirely unaffected by this Talent.
     -   Effectiveness of this Talent is reduced if you are using the [Curse of the No Life King](../Curse_of_the_No_Life_King.md) enchantment.
     -   Stacks with other Talents that reduce blood loss, like [Iron Veins](../Talents.md#iron-veins).  
         
@@ -2381,21 +2402,21 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Tags: \[Fortitude\] \[Flamecharm\] \[+Passive Agility\]
 
--   **Warding Radiance** \[Rare Talent\] - Every fire mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] builds up one halo stack. At 3 stacks a halo appears that allows you to slide further. Hell's Partisan is also triggered passively while this is active. (+1 Passive Agility)
+-   **Warding Radiance** \[Rare Talent\] - Every fire mantra builds up one halo stack. At 3 stacks a halo appears that allows you to slide further. Hell's Partisan is also triggered passively while this is active. (+1 Passive Agility)
     -   Allows you to proc [Hell's Partisan](../Talents.md#hells-partisan) on Flamecharm Mantras that aren't [Fire Forge](../Flamecharm.md#fire-forge) while you have the halo active.
     -   This can be easily procced by landing a multi-hit fire Mantra.
     -   Doesn't have a cooldown, lasts for 60s, cannot be refreshed.  
         
     -   Prerequisites: 20 Agility, 30 Flamecharm  
         
-    -   Tags: \[Agility\] \[Flamecharm\] \[+Passive Agility\] \[Ether Proselyte\] \[Mobility\] \[Slide\]
+    -   Tags: \[Agility\] \[Flamecharm\] \[+Passive Agility\] \[Ether Proselyte\] \[Mantra\] \[Mobility\] \[Slide\]
 
 -   **Flamewalker** \[Common Talent\] - When [Warding Radiance](../Status_Effects.md#warding-radiance) is active you leave trails of flame when you slide. (+1 Passive Agility)
     -   When targets come into contact with the flame trail, they are set on fire. If you have Eruption Path, this will cause an Eruption instead.  
         
     -   Prerequisites: [Warding Radiance](../Talents.md#warding-radiance), 25 Agility, 40 Flamecharm  
         
-    -   Tags: \[Agility\] \[Flamecharm\] \[+Passive Agility\] \[Slide\]
+    -   Tags: \[Agility\] \[Flamecharm\] \[+Passive Agility\] \[Debuff\] \[Burn\] \[Slide\]
 
 -   **Hell's Partisan** \[Common Talent\] - After landing a flame dagger on an opponent, your next hit against them will impale with a divine spear from above. (+4 Sanity)
     -   "Flame dagger" refers to the [Fire Forge](../Flamecharm.md#fire-forge) Mantra.
@@ -2406,17 +2427,17 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Fire Forge](../Flamecharm.md#fire-forge) (Mantra) // [Warding Radiance](../Talents.md#warding-radiance), 35 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[+Sanity\]
+    -   Tags: \[Flamecharm\] \[+Sanity\] \[Debuff\] \[Burn\] \[Mantra\]
 
 ### Flashfreeze
 
--   **Temperature Shock** \[Common Talent\] - Your fire mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now detonate any stacked crystals.
+-   **Temperature Shock** \[Common Talent\] - Your fire mantras now detonate any stacked crystals.
     -   Landing a Flamecharm Mantra detonates the [Crystals](../Status_Effects.md#crystals) you've applied.
     -   This has a 4 second cooldown.  
         
     -   Prerequisites: [Glass Path: Crystallization](../Talents.md#glass-path-crystallization), 40 Flamecharm, 40 Frostdraw  
         
-    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Multi-Attunement\]
+    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Mantra\] \[Multi-Attunement\]
 
 ### Freak of Nature
 
@@ -2436,9 +2457,9 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 
 -   **Sclerosteosis** \[Advanced Talent\] - Anytime you lose 10% of your health in one hit, reduce the next instance of damage you take by 99%. \[5 sec CD\]
     -   You need to lose 10% of your health from a singular instance of damage, post mitigation, to proc this effect. Because of this, using the [Viscosity](../Viscosity.md) Enchantment will result in this Talent never proccing.
-    -   The damage resistance can only proc when taking damage from weapon attacks or Mantras.
+    -   Once procced, the damage resistance will only go into effect when taking damage from weapon attacks or Mantras that deal at least 10 damage.
     -   This Talent is significantly less effective against multi-hits, as the damage from each hit likely won't deal 10% of your maximum health, and the damage resistance will only affect the first instance of damage anyways.
-    -   While removing other sources of damage resistance _would_ increase the likelihood of this effect proccing, it is not guaranteed nor recommended, as most attacks don't deal enough damage to pass the 10% maximum health threshold to begin with. In a similar vain, although self damage can be used to proc this Talent, it is not recommended to intentionally take self damage to trigger this effect.
+    -   While removing other sources of damage resistance _would_ increase the likelihood of this effect proccing, it is not guaranteed nor recommended, as most attacks don't deal enough damage to pass the 10% maximum health threshold to begin with. In a similar vain, although self damage can be used to proc this Talent, it is not recommended to intentionally take self damage to trigger it.
     -   Briefly applies a [Reinforce](../Attunement-less.md#reinforce)\-like visual effect on resist proc.  
         
     -   Prerequisites: 100 Fortitude  
@@ -2497,7 +2518,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: [Ice Blade](../Frostdraw.md#ice-blade) (Mantra), 20 Agility, 20 Frostdraw  
         
-    -   Tags: \[Agility\] \[Frostdraw\]
+    -   Tags: \[Agility\] \[Frostdraw\] \[Mantra\] \[Slide\]
 
 ### Frostthorn
 
@@ -2511,7 +2532,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Mutual Exclusives: [Fists of Fortitude](../Talents.md#fists-of-fortitude)  
         
-    -   Tags: \[Frostdraw\] \[Damage Resistance\] \[Investment Scaling\] \[Scale-down\]
+    -   Tags: \[Frostdraw\] \[Damage Resistance\] \[Investment Scaling\] \[Parry\] \[Scale-down\]
 
 -   **Glacial Coasting** \[Common Talent\] - Sliding while Orbital Ice is active leaves trails of ice. (+1 Passive Agility)
     -   Creates ice patches as you slide, improving your slide speed.  
@@ -2540,4 +2561,4 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 60 Frostdraw  
         
-    -   Tags: \[Frostdraw\] \[Debuff\] \[Ether Proselyte\]
+    -   Tags: \[Frostdraw\] \[Debuff\] \[Ether Proselyte\] \[Mantra\]

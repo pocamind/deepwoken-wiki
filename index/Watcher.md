@@ -1,6 +1,6 @@
 ---
 title: Watcher
-revid: 225159
+revid: 235958
 source: https://deepwoken.fandom.com/wiki/Watcher
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Monsters]
@@ -171,3 +171,4 @@ This dialogue will be activated if you take off your Angel Mask while the Watche
 -   The Watcher by the Temple of the Forgotten Flame was, according to it, brought along with Erisia once it drifted out of the Voidsea.
 -   The Watcher’s appearance is a possible reference to the Demogorgon from Stranger Things.
 -   Each Watcher has a shared cooldown of 2 Minutes before they are able to spot the same entity again.
+-   In the Depths there are 13 Watchers total, 3 static in place and 10 that roam across the entire city.
