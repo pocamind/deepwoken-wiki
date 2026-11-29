@@ -1,6 +1,6 @@
 ---
 title: "Oath: Arcwarder"
-revid: 231665
+revid: 235914
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Arcwarder
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths, The Ignition Union]
@@ -73,7 +73,7 @@ The Arc Suit gives complete immunity to [Parasites](Second_Layer/The_Ethironal_S
     -   Because Enhance increases your Mantra's base damage, it bypasses the damage modifier cap and increases the efficiency of your damage multipliers.
 
 -   **Arc Module: Guard** - \[In Arc Suit\] You can block attacks from any direction and cannot be backstabbed.
-    -   While in Arc Suit, blocking prevents [Spine Cutter](Talents.md#spine-cutter) from proccing and grants 360 block to all attacks.
+    -   While in Arc Suit, blocking prevents [Spine Cutter](Talents.md#spine-cutter) from proccing ~and grants 360 block to all attacks~ this was shadow nerfed and completely removed from the talent.
 -   Obtained after second [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) / [Scion of Ethiron](Scion_of_Ethiron.md) kill.
 
 -   **Arc Module: Leap** - \[In Arc Suit\] Holding Spacebar after double jumping propels you up for a short duration.

@@ -1,6 +1,6 @@
 ---
 title: Gatherhand
-revid: 235793
+revid: 235936
 source: https://deepwoken.fandom.com/wiki/Gatherhand
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, "Game-adjacent articles", Society and culture]
@@ -57,6 +57,20 @@ The transcribed texts below apply Gatherhand's listed rules above.
 |  | [Rock Golem](Rock_Golem.md) | life into clay clay into life |
 |  | Rock Golem | ie ([Ishamon Erisia](Duke_Ishamon_Erisia.md)) |
 |  | Rock Golem | stalwart killer warder of all |
+
+### Locations
+
+| Image | Source | Transcribed Text |
+| --- | --- | --- |
+|  | [District of Commerce](District_of_Commerce.md) | let starlight guide the homeward path |
+
+### Merchandise
+
+| Image | Source | Transcribed Text |
+| --- | --- | --- |
+|  | Moonseye Tee | witness the end |
+|  | Suncross Tee | wandering star |
+|  | Factions Tee | the deep calls |
 
 ## Trivia
 

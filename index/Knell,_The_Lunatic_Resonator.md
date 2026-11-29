@@ -1,6 +1,6 @@
 ---
 title: "Knell, The Lunatic Resonator"
-revid: 235848
+revid: 235906
 source: https://deepwoken.fandom.com/wiki/Knell%2C_The_Lunatic_Resonator
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Anansi NPCs, Pathfinder Exclusive, Individuals with He/him pronouns, Bosses, Humanoid Bosses, Deceased characters, Voiced Characters]
@@ -400,6 +400,7 @@ Knell, The Lunatic Resonator executes his opponent after knocking them:
     -   This makes Knell the only boss to permanently die in the [Pathfinder](Pathfinder.md) gamemode without player input.
 -   Roblox clothing: [Shirt](https://www.roblox.com/catalog/131895593576238/Dolis-Tribal-Robes) • [Pants](https://www.roblox.com/catalog/131855934926710/Dolis-Tribal-Robes)
 -   When scaring Knell with a [Hallowtide Mask](Hallowtide_Mask.md), Knell will exclaim, "AAAAAAAAAAHHHHHHHHHHHahahahahaaaa!!! So Spooky! Spooky Spooky... Not spooky enough!"
+-   Knell's Hair id is 123903553526735
 
 ## References
 

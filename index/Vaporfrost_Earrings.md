@@ -1,6 +1,6 @@
 ---
 title: Vaporfrost Earrings
-revid: 225360
+revid: 235915
 source: https://deepwoken.fandom.com/wiki/Vaporfrost_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Equipment, Ears, Craftable, Equipment with Talents, Equipment with Exclusive Talents]
@@ -22,7 +22,7 @@ categories: [Pathfinder Exclusive, Equipment, Ears, Craftable, Equipment with Ta
 | enchantable | No |
 | pass down | Yes |
 | obtainment | Crafted w/ 1 Dew Drop Earrings + 5 Frigid Prism + 1 Frost Essence at the Lost Forge of Leiuna |
-| description | ... |
+| description | As you hold these earrings, a crisp chill lingers in the air, following your hand wherever you move it. Bringing them closer to your ear, you hear the soft whisper of a snowstorm - not unlike a hushed, fervent prayer. |
 
 Variants: [Vapordrop Earrings](Vapordrop_Earrings.md)
 

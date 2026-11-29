@@ -1,6 +1,6 @@
 ---
 title: Railblade
-revid: 234825
+revid: 235924
 source: https://deepwoken.fandom.com/wiki/Railblade
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Weapons, Criticals with M1 tag, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Weapons with Unique Animations, Greatswords, Heavy Weapons, Weapons with multiple Criticals, Weapons of The Ignition Union]
@@ -65,11 +65,10 @@ These criticals have the M1 tag, allowing them to proc M1-exclusive [Talents](Ta
 -   The Railblade was originally a Legendary Weapon and as such could not be enchanted, but was revised to later be a normal weapon during the 4/5/2024 update.
 -   This weapon was modelled by contributor oNoodlez.
     -   They took inspiration from Nagoriyuki's sword from _Guilty Gear -Strive-_ and Jetstream Sam's Murasama high-frequency blade from _Metal Gear Rising: Revengeance_.[\[3\]](#cite-note-railorigin-3)
--   The Railblade running attack originally dealt no knockback, this was later changed in a shadow update making it deal knockback like the rest.
--   The Railblade resembles the make of an Ōdachi or Nodachi, a great-katana from Japan.
--   The Railblade was originally intended to be a [Thundercall](Thundercall.md) Elemental Legendary weapon, hence the name Railblade (as railguns utilise electricity and it also had a thundering glow), was also supposed to be an Authority owned weapon instead of Ignition Union, hence the guard being shaped like the Central Authority logo, but was changed prior to release due to not fitting the whole theme of the Layer.[\[3\]](#cite-note-railorigin-3)[\[4\]](#cite-note-4)[\[5\]](#cite-note-5)
-    -   With the removal of the Central Authority connection, it's unknown why, in-universe, the Railblade's guard is shaped like the Central Authority logo, especially given the Union's views on the Authority. However, given their track record, it may simply be the Union being hypocritical again.
--   This weapon can only be used in the one-handed stance, allowing access to offhand guns, daggers, and shields.
+    -   oNoodlez originally intended the Railblade for it to be a [Thundercall](Thundercall.md) Legendary Weapon, with its name likely derived from [railguns](https://en.wikipedia.org/wiki/Railgun), a weapon that uses electromagnetic force to fire projectiles. It was also intended to be for the Authority, hence the shape of the guard resembling its emblem. Ultimately, it was altered to fit the Ignition Union due to their relevancy in the Second Layer.[\[3\]](#cite-note-railorigin-3)[\[4\]](#cite-note-4)[\[5\]](#cite-note-5)
+        -   Despite this weapon's correlation with the Authority being entirely absent, the guard still retains the shape of the Authority emblem.
+-   The Railblade's running attack originally dealt no knockback, this was later changed in a shadow update making it deal knockback like the rest.
+-   The Railblade resembles an ōdachi, a greatsword originating from Japan.
 -   NanoProdigy was rewarded with this weapon when he reached 1st place in the Lightborn tournament, making him the first Railblade user along with gifting him the unobtainable Lightborn aspect.
 -   Previously, Railblades dropping from Chaser were equivalent in rarity to items such as the [Curved Blade of Winds](Curved_Blade_of_Winds.md) dropping in the [First Layer](First_Layer.md).
 

@@ -1,6 +1,6 @@
 ---
 title: Pathfinder (NPC)
-revid: 225073
+revid: 235908
 source: https://deepwoken.fandom.com/wiki/Pathfinder_(NPC)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Enemies]
@@ -84,4 +84,4 @@ A Pathfinder executes the player after knocking them:
 
 ## Trivia
 
--   The Pathfinders are hostile towards Etrean and Authority forces.
+-   The Pathfinders are hostile towards Etrean, Authority, and Legion forces.

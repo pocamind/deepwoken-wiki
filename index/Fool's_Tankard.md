@@ -1,9 +1,9 @@
 ---
 title: "Fool's Tankard"
-revid: 225471
+revid: 235921
 source: https://deepwoken.fandom.com/wiki/Fool's_Tankard
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Criticals with M1 tag, Daggers, Light Weapons]
+categories: [Pathfinder Exclusive, Weapons, Criticals with M1 tag, Daggers, Light Weapons]
 ---
 
 # Fool's Tankard
@@ -34,13 +34,17 @@ categories: [Weapons, Criticals with M1 tag, Daggers, Light Weapons]
 
 Variants: [The Golden Fool](The_Golden_Fool.md)
 
+**[Pathfinder](Pathfinder.md) Exclusive**  
+This page describes content that is exclusive to the **Pathfinder** gamemode.  
+This content is not accessible outside of this gamemode.
+
 ## Description
 
 Essentially just an empty tankard, the **Fool's Tankard** is a blunt Dagger Weapon that requires 40 LHT to use.
 
 ## Critical
 
-Wind up your tankard and strike your target, applying [Daze](Status_Effects.md#dazed) and dealing 22 posture damage if blocked.
+The user winds up their tankard before slamming it on the target, applying [Daze](Status_Effects.md#dazed) and dealing 22 posture damage if blocked.
 
 This attack has a scaled damage multiplier of 1.25x.
 
@@ -50,4 +54,5 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
 
 ## Trivia
 
+-   This critical is shared with [The Pastry Paster](The_Pastry_Paster.md).
 -   This is the first dagger weapon to deal blunt damage.

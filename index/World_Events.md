@@ -1,6 +1,6 @@
 ---
 title: World Events
-revid: 228664
+revid: 235902
 source: https://deepwoken.fandom.com/wiki/World_Events
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [World Event, Bosses]
@@ -38,7 +38,7 @@ Disasters are events that occur globally on the server without a UI pop-up, it's
     -   [Etris](Etris.md) is being raided by [The Central Authority](The_Central_Authority.md), where you may help them or oppose them.
     -   "Defend Etris or bring it to its knees"
 -   **Caeranthil's Wake**
-    -   Defeat [**The Doom of Caeranthil**](The_Doom_of_Caeranthil.md) within the Etrean Luminant before it causes further doom upon [Isle of Vigils](Isle_of_Vigils.md) or Etris.
+    -   Defeat [**The Doom of Caeranthil**](The_Doom_of_Caeranthil.md) within the Etrean Luminant before it causes further doom upon [Isle of Vigils](Isle_of_Vigils.md) or [Etris](Etris.md).
     -   "Slay the Doom of Caeranthil before it lays waste to the Luminant"
 
 ## Rewards

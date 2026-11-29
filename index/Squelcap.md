@@ -1,6 +1,6 @@
 ---
 title: Squelcap
-revid: 230058
+revid: 235899
 source: https://deepwoken.fandom.com/wiki/Squelcap
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Ingredients, Harvestables, Mushrooms]

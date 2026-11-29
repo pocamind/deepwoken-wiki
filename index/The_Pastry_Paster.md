@@ -1,6 +1,6 @@
 ---
 title: The Pastry Paster
-revid: 228897
+revid: 235920
 source: https://deepwoken.fandom.com/wiki/The_Pastry_Paster
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Weapons with Unique Criticals, Clubs, Medium Weapons, "Core-Attribute based weapons"]
@@ -47,7 +47,7 @@ Equipping the The Pastry Paster grants its unique [weapon Talent](Talents.md#wea
 
 ## Critical
 
-Wind up your rolling pin and strike your target, applying [Daze](Status_Effects.md#dazed) and dealing 22 posture damage if blocked.
+The user winds up the rolling pin before striking the target, applying [Daze](Status_Effects.md#dazed) and dealing 22 posture damage if blocked.
 
 This attack has a scaled damage multiplier of 1.25x.
 
@@ -58,4 +58,5 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
 ## Trivia
 
 -   A part of the chef weapon set, along with [The Long Tong of the Law](The_Long_Tong_of_the_Law.md) and [The Flippers of Fate](The_Flippers_of_Fate.md).
+-   This critical is shared with the [Fool's Tankard](<Fool's_Tankard.md>).
 -   The weapon's description, "Anyone can cook, but only the fearless can be great." is a direct quote from Chef Gusteau from Pixar's _[Ratatouille](<https://en.wikipedia.org/wiki/Ratatouille_(film)>)_.

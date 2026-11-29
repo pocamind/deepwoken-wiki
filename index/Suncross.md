@@ -1,6 +1,6 @@
 ---
 title: Suncross
-revid: 235455
+revid: 235883
 source: https://deepwoken.fandom.com/wiki/Suncross
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, In progress without reason, InProgressPages, Natural phenomena]
@@ -29,6 +29,6 @@ Although it is an infrequently-used symbol in Deepwoken compared to the Moonseye
 
 ### Religion
 
-The Kyrsans have a unique depiction of the Suncross, which is referred to as Ameda. Within Old Kyrsa is the Amedan Temple which still stands amongst the ruins of the city, but none make their pilgrimage to to the temple.
+The Kyrsans have an alternate object which functions similarly to Suncross, which is referred to as [Ameda](Ameda.md). Within Old Kyrsa is the [Amedan Temple](Amedan_Temple.md) which still stands amongst the ruins of the city, but none make their pilgrimage to to the temple.
 
 The Starkindred Faith shows followers who view the Suncross as a Celestial, while others do not. As a whole, it remains as a sacred object to the Faith.

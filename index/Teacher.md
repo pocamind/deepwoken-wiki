@@ -1,6 +1,6 @@
 ---
 title: Teacher
-revid: 224963
+revid: 235907
 source: https://deepwoken.fandom.com/wiki/Teacher
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Enemies, NPCs]
@@ -32,7 +32,7 @@ The Teacher is a Pathfinder NPC that spawns during the [Pathfinder Gathering](Ra
 
 After a story has been told, you will have to wait until another event spawn to listen to another story.
 
-The Teacher spawns along with two more NPCs sitting next to a campfire with set races and features (one being an Adret, the other Etrean), two of which wield powerful modified [Frostdraw](Frostdraw.md) Mantras. They seem to be hostile on-sight towards the Authority and Etrean forces.
+The Teacher spawns along with two more NPCs sitting next to a campfire with set races and features (one being an Adret, the other Etrean), two of which wield powerful modified [Frostdraw](Frostdraw.md) Mantras. They seem to be hostile on-sight towards the Authority, Etrean, and Legion forces.
 
 ## Moveset
 

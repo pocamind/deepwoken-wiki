@@ -1,6 +1,6 @@
 ---
 title: Simforea
-revid: 235675
+revid: 235901
 source: https://deepwoken.fandom.com/wiki/Simforea
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Eastern Luminant, Voidzones]
@@ -58,7 +58,7 @@ Simforea is scattered with bells and pipes across its landscape.
 
 ### Ministry Encounter
 
-[The Ministry](The_Ministry.md) may surround pipes dug up from the ground that leak a white particle's. Seemingly sent by someone to preform some kind of research.
+Three [Ministry Scouts](Ministry_Scout.md) may surround pipes dug up from the ground that leak a white particles. Seemingly sent by someone to perform some kind of research.
 
 #### Ministry Dialogue
 
@@ -193,8 +193,6 @@ Simforea is scattered with bells and pipes across its landscape.
 ### Wildlife
 
 Simforea contains unique wildlife and flowers. You can also find certain [Ingredients](Ingredients.md) called [Grudgeroot](Grudgeroot.md), [Squelcap](Squelcap.md) and [Latchgrain](Latchgrain.md)
-
-  
 
 ### Graffiti
 

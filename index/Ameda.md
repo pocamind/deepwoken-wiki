@@ -1,6 +1,6 @@
 ---
 title: Ameda
-revid: 229159
+revid: 235882
 source: https://deepwoken.fandom.com/wiki/Ameda
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Natural phenomena]
@@ -12,4 +12,6 @@ notices:
 
 ## Description
 
-Ameda is a celestial object worshipped by the [Kyrsans](Kyrsgarde.md). It is their unique depiction of the Suncross. Within Old Kyrsa is the [Amedan Temple](Amedan_Temple.md) which still stands amongst the ruins of the city, but none make their pilgrimage to to the temple.
+Ameda is a celestial object worshipped by the [Kyrsans](Kyrsgarde.md). It is their variant of [Suncross](Suncross.md). Within Old Kyrsa is the [Amedan Temple](Amedan_Temple.md) which still stands amongst the ruins of the city, but none make their pilgrimage to to the temple.
+
+Ameda is capable of speech via telepathic means, as it spoke to [Naerotiv](Naerotiv.md) when he completed his pilgrimage to the [Amedan Temple](Amedan_Temple.md).

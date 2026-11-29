@@ -1,6 +1,6 @@
 ---
 title: Wooden Staff
-revid: 235491
+revid: 235913
 source: https://deepwoken.fandom.com/wiki/Wooden_Staff
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Staves, Medium Weapons]
@@ -44,7 +44,7 @@ The Wooden Staff is a [Staff](Staves.md) weapon in the Medium category. It is a 
 
 Equipping the Wooden Staff grants its unique [weapon Talent](Talents.md#weapon-talents)(s). Weapon Talents will be lost upon equipping any other weapon, including ability-bound weapons, like from the [Crazy Slots](Crazy_Slots.md) Resonance.
 
-[**Give and Take**](Talents.md#give-and-take) causes allies to take 35% less damage from you and deal 35% less damage to you. This does not apply to self damage.
+[**Give and Take**](Talents.md#give-and-take) causes allies to take 20% less damage from you and deal 20% less damage to you. This does not apply to self damage.
 
 ## Critical
 

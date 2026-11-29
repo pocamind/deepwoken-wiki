@@ -1,6 +1,6 @@
 ---
 title: Flamecharm
-revid: 234446
+revid: 235930
 source: https://deepwoken.fandom.com/wiki/Flamecharm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -1407,6 +1407,8 @@ Puppets turn purple if they've been alive for 15 seconds, signifying that they o
     -   [Shadow Burn](Status_Effects.md#shadow-burn) from Twisted Puppets deals 75% less damage than base burn with the same tick rate and scaling. This gives [Shadow Burn](Status_Effects.md#shadow-burn) a DPS of 2 at 0 Flamecharm and 3 at 100 Flamecharm. Additionally, this [burn](Status_Effects.md#shadow-burn) type drains 6.25 Ether per tick (15 Ether per second) from affected targets.
 -   [Burn](Status_Effects.md#burn) didn't always scale on your Flamecharm investment, nor was it always affected by Flamecharm resistance. This was added in the [October 31st, 2024](Version_History/2024.md#october-31st-2024) update.
 -   [Burn](Status_Effects.md#burn) benefits from **general** PEN, such as PEN from [Strength](Attributes.md#str) or from having an [Oath](Oaths.md).
+-   There are seven different colors of [Burn](Status_Effects.md#burn).
+    -   This includes: Flamecharm's default orange, Azure Flame's blue, Twisted Puppets' black, [Exotherm](https://deepwoken.fandom.com/wiki/Hybrid_Abilities#Exotherm)'s pink, [Pyre Keeper](<Ysley's_Pyre_Keeper.md>)'s green, [Cursed Flames](Cursed_Flames.md)' purple, and Corrupt [Shard Bow](Shard_Bow.md)'s white.
 -   **Searing Snare** has the same sound effects as [Chaser's](Chaser,_Scholar_of_the_Crimson_Contract.md) Burning Blood Explosion move.
 -   All Flamecharm Mantras deal 10% reduced damage in the rain, unless the user has the _Unyielding Inferno_ Talent.
     -   This also applies to the [First Light](First_Light.md) Critical and Twisted Puppets' Puppets.

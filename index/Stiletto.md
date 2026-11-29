@@ -1,6 +1,6 @@
 ---
 title: Stiletto
-revid: 223577
+revid: 235880
 source: https://deepwoken.fandom.com/wiki/Stiletto
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, "Weapons with Multi-Hit Criticals", Daggers, Light Weapons]
