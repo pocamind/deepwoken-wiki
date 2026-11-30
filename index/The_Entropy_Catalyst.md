@@ -1,11 +1,9 @@
 ---
 title: The Entropy Catalyst
-revid: 230249
+revid: 235965
 source: https://deepwoken.fandom.com/wiki/The_Entropy_Catalyst
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Stub pages with reason, StubPages, Locations, Locations in the Eastern Luminant, Voidzones]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Needs new location picture"
+categories: [Locations, Locations in the Eastern Luminant, Voidzones]
 ---
 
 # The Entropy Catalyst

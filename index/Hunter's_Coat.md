@@ -1,6 +1,6 @@
 ---
 title: "Hunter's Coat"
-revid: 235753
+revid: 236049
 source: https://deepwoken.fandom.com/wiki/Hunter's_Coat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Arms, Coats]
@@ -18,12 +18,18 @@ categories: [Equipment with Styles, Equipment, Arms, Coats]
 | styles | Dark, Hunter's Own, Light |
 | innate stats | +5 Health , +1 Posture , +2 Rare Pips , +1 Legendary Pip |
 | innate talent | N/A |
+| set | Hunter's Chapeau, Hunter's Coat |
+| set talent | N/A |
 | bankable | Yes, (it costs 1 to unbank) |
 | droppable | No |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Raudra, the Winged Lion (unlocked after completing 10 daily quests) |
+| obtainment | Raudra, the Winged Lion for 25 (unlocked after completing 10 daily quests) |
 | description | ... |
+
+Hunter Set
+
+Variants: [Chapeau](<Hunter's_Chapeau.md>)
 
 ## Description
 

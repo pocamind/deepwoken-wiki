@@ -1,6 +1,6 @@
 ---
 title: Loading Screen
-revid: 235610
+revid: 236018
 source: https://deepwoken.fandom.com/wiki/Loading_Screen
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages]
@@ -108,6 +108,7 @@ During the loading processes, the resources are rendered in so the player can in
 
 ### Oaths
 
+-   An [Oath](Oaths.md) is an extension of the Song through a Vow taken by its user. Obtaining one will grant you considerable strength and a plethora of new abilities!
 -   [Arcwarders](Oath%253A_Arcwarder.md) are bulwarks of fortitude that wield an adaptive suit of armor crafted by [the Ignition Union](The_Ignition_Union.md). Seekers of this [Oath](Oaths.md) should seek out the brave Union Delvers carving their way through the Depths below...
 -   [Blindseers](Oath%253A_Blindseer.md) are bastions of hope in a world ravaged by nightmares. By willingly blinding themselves, they soothe the minds of others and fight back the horrors of the Deep. Seekers of this [Oath](Oaths.md) should look to the [ruins of old](Cathedral_of_the_Interstice.md)...
 -   [Chainwardens](Oath%253A_Chainwarden.md) are resilient enforcers that utilise their chains to bind and restrain their foes. Those who seek this [Oath](Oaths.md) must seek out [those that mete out punishment](Vice_Warden_Morredh.md) and enforce their own sense of justice...
@@ -115,10 +116,12 @@ During the loading processes, the resources are rendered in so the player can in
 -   [Dawnwalkers](Oath%253A_Dawnwalker.md) are resplendent beacons of light that dedicate themselves to the eradication of [the Depths](The_Depths.md). A product of the genius mind of [Klaris Llfiend](Klaris_Llfiend,_Mother_of_Lights.md), those that seek this [Oath](Oaths.md) will need to prove themselves to her...
 -   [Fadetrimmers](Oath%253A_Fadetrimmer.md) are [Barbers](Barber.md). If you seek this [Oath](Oaths.md), ask nicely and they might lend you their scissors.
 -   [Jetstrikers](Oath%253A_Jetstriker.md) are flowing and agile sprinters who drift wherever the winds take them. Lovers of competition, seekers of this [Oath](Oaths.md) should find [a Jetstriker in need of a rival](Alirian.md)...
--   [Saltchemists](Oath%253A_Saltchemist.md) are geniuses of [chemistry](Alchemy.md) who sling all forms of concoctions at their foes and allies alike. Those who seek this [Oath](Oaths.md) may be in need of a research partner and a laboratory to conduct their studies...
+-   [Saltchemists](Oath%253A_Saltchemist.md) are geniuses of [chemistry](Alchemy.md) who sling all forms of concoctions at their foes and allies alike. Those who seek this [Oath](Oaths.md) may be in need of a [research partner](Adrofalis.md) and a laboratory to conduct their studies...
 -   [Silenthearts](Oath%253A_Silentheart.md) are fierce avengers who reject the Words of the Song. Feared by many, those who seek its vengeance must find the [Heart of Dread](The_Dreadstar.md) at the [furthest reaches of Lumen](Voidsea.md)...
 -   [Starkindreds](Oath%253A_Starkindred.md) are sworn adherents to their faith that adopt the shapeshifting capabilities of their [Gods](Celestial.md) to adapt to any situation in battle. Those who seek this Oath must prove themselves as dedicated and pious servants of [the Starkindred Faith](The_Starkindred_Church.md)...
 -   [Visionshapers](Oath%253A_Visionshaper.md) are duplicitous and cunning illusionists that bend and warp reality to fool others. Those who seek this [Oath](Oaths.md) must seek [those that adopt the mannerisms](Surge.md) of the [Owls](Deep_Owl.md), those that inspired the Visionshaper creed...
+-   [Linkstriders](Oath%253A_Linkstrider.md) are peculiar folk that exist in the boundary between two states. This unique perspective grants them perception of the Bonds between all. Those who seek this Oath will need to sacrifice many to [Catalyse their pursuit of Entropy](The_Entropy_Catalyst.md)...
+-   Those who swear themselves to the [Oathless](Oath%253A_Oathless.md) Vow cast aside their desire for an [Oath](Oaths.md) and seek their own path. These free thinkers can be found in quiet contemplation in secluded corners of the world.
 
 ### Roblox Chat
 
@@ -164,12 +167,6 @@ During the loading processes, the resources are rendered in so the player can in
 -   Dashing backwards in midair performs a flip that greatly reduces your velocity, letting you recover from knockback.
 -   The depth of water you fish at affects what you'll catch. Some fish are best caught at the shore, and others far out on a boat!
 -   Most fish are either freshwater or saltwater fish - though some are euryhaline, meaning they can be found in either!
-
-### Oaths
-
--   An Oath is an extension of the Song through a Vow taken by its user. Obtaining one will grant you considerable strength and a plethora of new abilities!
--   Linkstriders are peculiar folk that exist in the boundary between two states. This unique perspective grants them perception of the Bonds between all. Those who seek this Oath will need to sacrifice many to Catalyse their pursuit of Entropy...
--   Those who swear themselves to the Oathless Vow cast aside their desire for an Oath and seek their own path. These free thinkers can be found in quiet contemplation in secluded corners of the world.
 
 ### World Building
 

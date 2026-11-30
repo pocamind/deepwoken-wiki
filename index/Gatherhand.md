@@ -1,11 +1,9 @@
 ---
 title: Gatherhand
-revid: 235953
+revid: 235989
 source: https://deepwoken.fandom.com/wiki/Gatherhand
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with reason, InProgressPages, "Game-adjacent articles", Society and culture]
-notices:
-  - "This page is currently being worked on. Missing texts on locations, monsters, equipment, and promotional material."
+categories: ["Game-adjacent articles", Society and culture]
 ---
 
 # Gatherhand
@@ -21,11 +19,11 @@ Thus, this article focuses on that.
 
 Gatherhand is a writing system used to transcribe [common](Common.md).
 
-The system dates back to before the drowning of the [Southern Luminant](Luminants.md), as the statues representing the previous lords of Erisia have names written in Gatherhand.[\[1\]](#cite-note-1) [Simforea](Simforea.md) bears Gatherhand writing from both Ten and [Knell](Knell,_The_Lunatic_Resonator.md), however the time at which Ten was still alive is undeterminated, so it cannot be used to verify when Gatherhand was first used.
+The system dates back to before the drowning of the [Southern Luminant](Luminants.md#southern-luminant), as the statues representing the previous lords of Erisia have names written in Gatherhand.[\[1\]](#cite-note-1) [Simforea](Simforea.md) bears Gatherhand writing from both [Ten](Ten.md) and [Knell](Knell,_The_Lunatic_Resonator.md), however the time at which Ten was still alive is undeterminated, so it cannot be used to verify when Gatherhand was first used.
 
 Some rules are applied to the writing system:
 
--   The letter X or Q does not make an ingame appearance, and is instead based off of pronunciation. ("Q" is written as "K," and "X" is written as "KS")
+-   The letter X or Q does not exist, and is instead based off of pronunciation.[\[2\]](#cite-note-2) ("Q" is written as "K," and "X" is written as "KS")
 -   Gatherhand 'O' will mirror itself when used at the end of a word.
 -   Letters in Gatherhand that are underlined represent capitalization.
 
@@ -116,6 +114,11 @@ The transcribed texts below apply Gatherhand's listed rules above.
   <td><b><a href="Rock_Golem.md">Rock Golem</a></b></td>
   <td><i>stalwart killer warder of all</i></td>
 </tr>
+<tr>
+  <td></td>
+  <td><b><a href="The_Harvestman.md">The Harvestman</a></b></td>
+  <td><i>at hallows tide with reaping blade o <a href="Silas_Ardenstar.md">ardenstar</a> we call thy name</i></td>
+</tr>
 </tbody>
 </table>
 
@@ -132,6 +135,53 @@ The transcribed texts below apply Gatherhand's listed rules above.
   <td></td>
   <td><b><a href="District_of_Commerce.md">District of Commerce</a></b></td>
   <td><i>let starlight guide the homeward path</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="The_Entropy_Catalyst.md">The Entropy Catalyst</a></b></td>
+  <td><i>fraction between states number between whole<br>
+  all virtue lies between</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Etris.md">Etris</a></b></td>
+  <td><i>Lance's Food<br>
+  Home of the Megurger</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
+  <td><i>Duke <a href="Irivien_Erisia.md">Irivien Erisia</a>, The Sea's Savant</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
+  <td><i>Duchess <a href="Thera_Erisia.md">Thera Erisia</a>, The Needle's Eye</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
+  <td><i>Duke <a href="Nir_Erisia.md">Nir Erisia</a>, The Noble</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
+  <td><i>Duke <a href="Ferasci_Erisia.md">Ferasci Erisia</a>, The Songspeller</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
+  <td><i>Duke <a href="Percimion_Erisia.md">Percimion Erisia</a>, The Dramatic</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
+  <td><i>Duke <a href="Iskeban_Erisia.md">Iskeban Erisia</a>, The Wind's Guide</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
+  <td><i><a href="Duke_Ishamon_Erisia.md">Duke Ishamon Erisia</a>, The Stonelife Lord</i></td>
 </tr>
 </tbody>
 </table>
@@ -163,6 +213,114 @@ The transcribed texts below apply Gatherhand's listed rules above.
 </tbody>
 </table>
 
+### Artwork
+
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>my fumes are flickering<br>
+  the weight of my souls</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>my organ. it was successful, but the load was unbearable</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>Red text: what does it even mean?<br>
+  Black text: my whole island is crumbling, as am i, my form is growing more grotesque</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>they haven't seen me for a while now. i fear my time is up</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>how dare they lure me here</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>i see it now! the machine is</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>cant think straight</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>its we!</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>theyre screaming within my vessel</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Simforea.md">Simforea</a></b></td>
+  <td><i>why not me?<br>
+  why not me?</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Corvus_Manor.md">Corvus Manor</a></b></td>
+  <td><i>Our Venerable Forefather<br>
+  Marquis Suetonius Corvus</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Corvus_Manor.md">Corvus Manor</a></b></td>
+  <td><i>Lady Valeria Corvus</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Corvus_Manor.md">Corvus Manor</a></b></td>
+  <td><i>Lord Valentino Corvus</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Corvus_Manor.md">Corvus Manor</a></b></td>
+  <td><i>unveiling of the starlight plaza mosaic</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Corvus_Manor.md">Corvus Manor</a></b></td>
+  <td><i>dawnwalker</i></td>
+</tr>
+</tbody>
+</table>
+
+### Misc.
+
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b>Hallowtide's event page 2026</b></td>
+  <td><i>hallowtide calls</i></td>
+</tr>
+</tbody>
+</table>
+
 ## Trivia
 
 -   Gatherhand is derived from a basic script written by Naktigonis during his time in high school.
@@ -171,3 +329,4 @@ The transcribed texts below apply Gatherhand's listed rules above.
 ## References
 
 1.  [↑](#cite-ref-1) [Pathfinder's Respite](<Pathfinder's_Respite.md>)
+2.  [↑](#cite-ref-2)

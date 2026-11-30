@@ -1,6 +1,6 @@
 ---
 title: Cavalry Saber
-revid: 224530
+revid: 236032
 source: https://deepwoken.fandom.com/wiki/Cavalry_Saber
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Authority Faction Item, Weapons, Criticals with M1 tag, Swords, Weapons with Unique Criticals, Alloyable Weapons, "Weapons with Multi-Hit Criticals", Medium Weapons]

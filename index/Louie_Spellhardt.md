@@ -1,9 +1,11 @@
 ---
 title: Louie Spellhardt
-revid: 224850
+revid: 236054
 source: https://deepwoken.fandom.com/wiki/Louie_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Lightborn NPCs, Individuals with He/him pronouns, Vendors, NPCs, NPCs located in The Floating Keep, Hallowtide, Members of the Spellhardt family, Humanoids with Unobtainable Outfits]
+categories: [Lightborn NPCs, Individuals with He/him pronouns, Event Only Content, Vendors, NPCs, NPCs located in The Floating Keep, Hallowtide, Members of the Spellhardt family, Humanoids with Unobtainable Outfits]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Louie Spellhardt

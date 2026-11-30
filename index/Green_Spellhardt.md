@@ -1,9 +1,11 @@
 ---
 title: Green Spellhardt
-revid: 235654
+revid: 236051
 source: https://deepwoken.fandom.com/wiki/Green_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Lightborn NPCs, Individuals with He/him pronouns, NPCs, NPCs located in The Floating Keep, Members of the Spellhardt family, Hallowtide]
+categories: [Lightborn NPCs, Individuals with He/him pronouns, Event Only Content, NPCs, NPCs located in The Floating Keep, Members of the Spellhardt family, Hallowtide]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Green Spellhardt

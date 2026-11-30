@@ -1,6 +1,6 @@
 ---
 title: Oaths
-revid: 235875
+revid: 235983
 source: https://deepwoken.fandom.com/wiki/Oaths
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths, Character, Talents, Mechanics]
@@ -259,12 +259,12 @@ Proof of Time Magic's existence and it being an "Oath"
 -   This oath is given by the [Second Prophet](Second_Prophet.md) of the ministry.
 -   It's vows are capable of being altered as such with [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) and [Vyrelda](Vyrelda,_Master_of_Blood.md), this ability allowed [Vyrelda](Vyrelda,_Master_of_Blood.md) to keep Bloodrend after leaving.
 -   This oath has no visual.
--   Upon breaking the oath the oathbreaker loses access to Bloodrend
+-   Upon breaking the oath the oathbreaker loses access to Bloodrend.
     
 
 ## Trivia
 
--   It's possible to obtain every Oath on a single character without wiping by using [Shrine of Order](Deep_Shrines/Shrine_of_Order.md) and [Yun'Shul](<Yun'Shul,_Keeper_of_Hearts.md>) wishes from [Misérables](Misérables.md)
+-   It's possible to obtain every Oath on a single character without wiping by using [Shrine of Order](Deep_Shrines/Shrine_of_Order.md) and [Yun'Shul](<Yun'Shul,_Keeper_of_Hearts.md>) wishes from [Misérables](Misérables.md).
     -   This was confirmed on March 21st, 2025 when Deepwoken Content Creator Always\_Afk released his Oathbreaker Abridged video.
 -   There is a common misconception that being a Pathfinder and having an Oath are mutually exclusive. This is not true. A Pathfinder is merely treated as being without an Oath for gameplay purposes, as _[Oathless](Oath%253A_Oathless.md)_ cannot be used as a term given it is an actual Oath.
     -   Probably because "Person without an Oath" would be too long to fit onto a Wanted Poster.
@@ -286,9 +286,9 @@ Proof of Time Magic's existence and it being an "Oath"
     -   For Soulbreaker, this is probably due to it being added after the Oath skip update, though this Oath can be fully progressed by spending less than 10 Knowledge anyways.
     -   For Bladeharper, its progression is _supposed_ to be skippable, though it currently isn't due to an oversight.
     -   And finally for Blightsurger, its prog not being skippable is entirely intentional, even going as far as [Brutus](Brutus.md) having unique dialogue if you attempt to skip the Oath's progression.
--   [Contractor](Oath%253A_Contractor.md), [Chainwarden](Oath%253A_Chainwarden.md) and [Silentheart](Oath%253A_Silentheart.md) are the only oaths which are locked out of equipping certain weapons
-    -   Chainwardens cannot equip [Guiding star](Guiding_Star.md), With the message "The guiding light of Navae eludes you, your vow to bind others shackle you from wielding it." appearing when attempting to do so
-    -   Contractors cannot equip [Gran Sudaruska](Gran_Sudaruska.md), With the message "The weapon rejects your very soul, the antithesis to your ideals." appearing when attempting to do so
+-   [Contractor](Oath%253A_Contractor.md), [Chainwarden](Oath%253A_Chainwarden.md) and [Silentheart](Oath%253A_Silentheart.md) are the only oaths which are locked out of equipping certain weapons.
+    -   Chainwardens cannot equip [Guiding star](Guiding_Star.md), With the message "The guiding light of Navae eludes you, your vow to bind others shackle you from wielding it." appearing when attempting to do so.
+    -   Contractors cannot equip [Gran Sudaruska](Gran_Sudaruska.md), With the message "The weapon rejects your very soul, the antithesis to your ideals." appearing when attempting to do so.
 
 ## References
 

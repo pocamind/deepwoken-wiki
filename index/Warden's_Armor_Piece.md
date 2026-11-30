@@ -1,6 +1,6 @@
 ---
 title: "Warden's Armor Piece"
-revid: 230651
+revid: 235992
 source: https://deepwoken.fandom.com/wiki/Warden's_Armor_Piece
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
@@ -41,5 +41,5 @@ This content is not accessible outside of this gamemode.
 
 ## Trivia
 
--   This item and the [Titus' Armor Piece](<Titus'_Armor_Piece.md>) have the third highest sell value out of all other items in the game, being 6,000.
+-   This, [Titus' Armor Piece](<Titus'_Armor_Piece.md>), and the [Dread Serpent's Mane](<Dread_Serpent's_Mane.md>) have the third highest sell value out of all other items in the game, being 6,000.
     -   With [Snake Oil](Talents.md#snake-oil), you can sell this for 8,400.

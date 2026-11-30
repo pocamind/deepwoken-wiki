@@ -1,6 +1,6 @@
 ---
 title: Flamecharm
-revid: 235930
+revid: 235991
 source: https://deepwoken.fandom.com/wiki/Flamecharm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -252,7 +252,7 @@ Fire [ResistanceFlamecharm](Flamecharm.md) + [Burn](Status_Effects.md#burn)
 -   Can be modified with [Drift](Mantra_Modifiers.md#regular-modifiers)/[Rush Shards](Mantra_Modifiers.md#regular-modifiers) to make the bullets travel faster and further.
 -   Can be ended early through right clicking. Also ends early if parried.
 -   If shift-lock is active, the projectiles will instead fire directly forwards.
--   In almost all scenarios, using either of the Sparks on this Mantra will result in a loss of dps.
+-   In almost all scenarios, using either of the Sparks on this Mantra will result in a loss of DPS. However, using the sparks will drastically increase the terrain DPS, making this Mantra a great pick for sinking [boats](Ships_&_Sailing.md).
 
  |
 | 

@@ -1,6 +1,6 @@
 ---
 title: Forgotten Gladius
-revid: 225921
+revid: 236035
 source: https://deepwoken.fandom.com/wiki/Forgotten_Gladius
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Medium Weapons]
