@@ -1,9 +1,11 @@
 ---
 title: Bloodbane
-revid: 234869
+revid: 236173
 source: https://deepwoken.fandom.com/wiki/Bloodbane
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Named Weapons, Named Items, Weapons with Talents, Greatswords, Heavy Weapons, Legendary Weapons]
+categories: [Weapons, Named Weapons, Weapons with Talents, Greatswords, Heavy Weapons, Legendary Weapons]
+notices:
+  - "Vaulted All 'Named' weapons were removed from lootpools. Any existing copies have had their stats and Talents reverted to their non named counterpart, solely existing as cosmetic variants that remain unenchantable and degrade upon death."
 ---
 
 # Bloodbane
@@ -32,7 +34,7 @@ categories: [Weapons, Named Weapons, Named Items, Weapons with Talents, Greatswo
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Elder Primadon (extremely rare) |
+| obtainment | Elder Primadon |
 | description | An heirloom of the Canor Borderwatchers, this bloodsoaked zweihander has been passed down by its leaders for generations. At times, you swear you can feel a heartbeat resounding from within. |
 
 Variants: [Zweihander](Zweihander.md)

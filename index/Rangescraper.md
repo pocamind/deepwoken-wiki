@@ -1,9 +1,11 @@
 ---
 title: Rangescraper
-revid: 234355
+revid: 236130
 source: https://deepwoken.fandom.com/wiki/Rangescraper
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pathfinder Exclusive, Weapons, Named Weapons, Named Items, Weapons with Talents, "Weapons with Multi-Hit Criticals", Daggers, Light Weapons, Legendary Weapons]
+categories: [Weapons, Named Weapons, Weapons with Talents, "Weapons with Multi-Hit Criticals", Daggers, Light Weapons, Legendary Weapons]
+notices:
+  - "Vaulted All 'Named' weapons were removed from lootpools. Any existing copies have had their stats and Talents reverted to their non named counterpart, solely existing as cosmetic variants that remain unenchantable and degrade upon death."
 ---
 
 # Rangescraper
@@ -32,14 +34,10 @@ categories: [Pathfinder Exclusive, Weapons, Named Weapons, Named Items, Weapons 
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Heart of Enmity (extremely rare) |
+| obtainment | Heart of Enmity |
 | description | Passing from one hand to another, the phantom of this blade seems to have been captured by the void. The uncanny way that it distorts the space around it no doubt contributes to it's fragility, though however many times it's shattered, it always reemerges. |
 
 Variants: [Gilded Knife](Gilded_Knife.md)
-
-**[Pathfinder](Pathfinder.md) Exclusive**  
-This page describes content that is exclusive to the **Pathfinder** gamemode.  
-This content is not accessible outside of this gamemode.
 
 ## Description
 
@@ -62,6 +60,5 @@ Rangescraper uses the default Dagger critical, a series of 3 quick slashes. The 
 ## Trivia
 
 -   Despite deteriorating into the [Gilded Knife](Gilded_Knife.md), the weapon more closely resembles the [Canor Fang](Canor_Fang.md).
-
 -   The first person to turn in the Rangescraper to the developer Agamatsu received the custom title "Diesel, One Who Scraped the Horizon."
 -   The previous description of the dagger was. "An unusual dagger owned by a once famous [outlaw](Unidentified_Outlaw.md). The only details they gave on how their dagger worked was it "kinda was phasing in and out of reality". They also have claimed that it was created in the [void sea](Voidsea.md), but is unsure who or what made it."

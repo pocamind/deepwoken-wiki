@@ -1,6 +1,6 @@
 ---
 title: Cursed Flames
-revid: 235742
+revid: 236171
 source: https://deepwoken.fandom.com/wiki/Cursed_Flames
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Event Only Content, Weapons, Weapons with Talents, Swords, Medium Weapons, Hallowtide, Event Item, Weapons with Unique Animations, "Attunement-based Weapons", "Core-Attribute based weapons"]
@@ -52,7 +52,7 @@ Equipping the Cursed Flames grants its unique [weapon Talent](Talents.md#weapon-
 
 [**Accursed Flame**](Talents.md#accursed-flame) changes your Uppercut and Aerial Attacks:
 
--   On Uppercut, the user performs an upperhand slash and fires a purple fireball, applying [Burn](Status_Effects.md#burn) if it lands. This adds an 8 second cooldown to your Uppercut and removes the uptilt.
+-   On Uppercut, the user performs a 0.5 second windup before unleashing an upperhand slash that fires a purple fireball, applying [Burn](Status_Effects.md#burn) if it lands. This adds an 8 second cooldown to your Uppercut and removes the uptilt.
 -   On Aerial Attack, the user leaps backwards and unleashes a wide slash, applying [Cursed Burn](Status_Effects.md#cursed-burn) to targets in its radius. This adds a 6 second cooldown to your Aerial Attack.
 
 However, wielding this weapon triples the cooldown of all your Mantras.

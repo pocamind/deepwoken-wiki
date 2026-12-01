@@ -1,6 +1,6 @@
 ---
 title: Ossified Black Helm
-revid: 234252
+revid: 236183
 source: https://deepwoken.fandom.com/wiki/Ossified_Black_Helm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Equipment, Craftable, Helmets, Head, Equipment with Set Bonuses, Equipment with Talents, Equipment with Exclusive Talents]
@@ -11,8 +11,8 @@ categories: [Pathfinder Exclusive, Equipment, Craftable, Helmets, Head, Equipmen
 | Ossified Black Helm | |
 |---|---|
 | type | Head |
-| rarity | Rare |
-| selling price | 25 |
+| rarity | Legendary |
+| selling price | 50 |
 | requirements | LVL 8 |
 | weight | 1 |
 | innate stats | +10 Health , +1 Uncommon Pip , +1 Rare Pip |

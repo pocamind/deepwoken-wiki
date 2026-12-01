@@ -1,6 +1,6 @@
 ---
 title: Cut Content
-revid: 234915
+revid: 236159
 source: https://deepwoken.fandom.com/wiki/Cut_Content
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content]
@@ -632,6 +632,46 @@ This page is about content that has either been removed or changed drastically i
 
 -   **Wildfire** \[Common Talent, Flamecharm\] - Pressing F before releasing your Fire Palm will release a wider but shorter flame.
     -   In the [August 16th, 2024](Version_History/2024.md#august-16th-2024) update, Wildfire became base behavior Fire Palm.
+
+### Weapon Talents
+
+-   Aegis of Tenacity: [Tenacity](Tenacity.md) - You gain resistance to Guardbreaks, but your posture isn't reset when broken. Reduce all posture damage you take by 75%.
+
+-   Blood Drinker: [Bloodbane](Bloodbane.md) - Recover health on hit. When landing a critical, deal 30 bleed damage over 5 seconds.
+    -   Restores 4% of the user's maximum health upon landing M1 attacks.
+        -   This also procs on [Silentheart](Oath%253A_Silentheart.md) abilities.
+    -   This bleed damage is not like normal bleed damage, as it deals 6 damage per tick regardless of the initial hit's damage, and it ticks 5 times over 5 seconds instead of 3 ticks immediately. Additionally, this bleed has no cooldown and procs on [Motif](Motifs.md)\-applied criticals.
+    -   If you are knocked during the duration of this 'bleed' effect, you will be automatically gripped.
+    -   This Talent was formerly called "Bloodthirsty".
+    -   In the [November 30th, 2026](Version_History/2026.md#november-30th-2026) update, Blood Drinker was removed with the retiring of the Named Item system.
+
+-   Continuation: [Rangescraper](Rangescraper.md) - Everytime you swing your weapon, fire a series of slashes forward after that act as another light attack when landing.
+    -   Light attacks fire projectiles that have the M1 tag.
+    -   This effect has no cooldown.
+    -   In the [November 30th, 2026](Version_History/2026.md#november-30th-2026) update, Continuation was removed with the retiring of the Named Item system.
+
+-   Extension: [Rangescraper](Rangescraper.md) - For every hit you land with Rangescraper, extend the weapons range by 1 for 8 seconds. This effect stacks.
+    -   In the [November 30th, 2026](Version_History/2026.md#november-30th-2026) update, Extension was removed with the retiring of the Named Item system.
+
+-   Pugnacious: [Warmonger](Warmonger.md) - Become stronger the more you are combat tagged. Gain even more strength whenever you grip a player.
+    -   Gain various stacking buffs scaling on the amount of combat tags you have. This effect is greatly improved whenever you grip a player.
+    -   On basic attack, gain +10% to the following stats: damage, posture damage, elemental damage resistance, physical damage resistance, chip damage, and speed boost per combat tag you have.
+        -   The damage, posture damage, and chip damage bonuses are additive and ignore the damage and posture damage modifier caps. These effects cap at +30% (3 or more combat tags), and are applied to Mantras as well. The chip damage bonus will only apply if some amount of chip is already present.
+        -   The elemental and physical damage resistance bonuses are multiplicative to other resistance sources.
+        -   The speed boost has no cap and is applied **per M1**. For example, if you land 5 m1s and are combat tagged by 5 people, you will gain +250% speed. Each speed boost stack lasts 5 seconds and does not refresh upon acquiring another. Additionally, being hit by an attack will also proc this bonus.
+    -   In the [November 30th, 2026](Version_History/2026.md#november-30th-2026) update, Pugnacious was removed with the retiring of the Named Item system.
+
+-   Sacrificial Boon: [Ritual Sacrifice](Ritual_Sacrifice.md) - Sacrifice 5 knowledge to activate Blessing, giving you a random blessing from Navae.
+    -   Grants a Talent tool that consumes 10 Knowledge on use (not 5) to grant the user a random buff within a set pool.
+    -   Though not mentioned in the description, executing a player with the Ritual Sacrifice will award you with 50 Knowledge.
+    -   This Talent has a 5 second cooldown, and you can overlap the buffs.
+    -   The potential buffs are:
+        -   20% damage buff. This is also applied to Mantras
+        -   Hyperarmor for 10 seconds
+        -   Instantly heal 50 health
+        -   Stomach and Thirst restoration
+        -   Speed boost for 10 seconds
+    -   In the [November 30th, 2026](Version_History/2026.md#november-30th-2026) update, Sacrificial Blessing was removed with the retiring of the Named Item system.
 
 ### Legendary Talents
 

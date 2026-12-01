@@ -1,6 +1,6 @@
 ---
 title: Karita Plating
-revid: 229506
+revid: 236126
 source: https://deepwoken.fandom.com/wiki/Karita_Plating
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Weapons, Weapons with Talents, Weapons with Unique Criticals, "Core-Attribute based weapons", Fists, Justicars, Legendary Weapons, Weapons with multiple Criticals, Jus Karita Weapons]
@@ -20,7 +20,7 @@ categories: [Pathfinder Exclusive, Weapons, Weapons with Talents, Weapons with U
 | swing speed | 1.13x |
 | attack duration | 0.5s |
 | penetration | 25% |
-| talent | Slider Style - Raise the cap of how fast you are able to slide. Your Jus Karita fighting style gains a new sliding crit. Its power scales on how fast you are sliding when using the critical attack. |
+| talent | Slider Style - Raise the cap of how fast you are able to slide. Your Jus Karita fighting style gains a new sliding crit. Its power scales on how fast you are sliding when using the critical attack.Konga's Frenzy - Your slide no longer gets stopped when getting parried. |
 | stances | 1 Handed |
 | rarity | Mythical |
 | selling price | 100 |
@@ -51,6 +51,8 @@ It was created by [Konga the 2nd](Konga_the_2nd.md) for use in conjunction with 
 Equipping the Karita Plating grants its unique [weapon Talent](Talents.md#weapon-talents)(s). Weapon Talents will be lost upon equipping any other weapon, including ability-bound weapons, like from the [Crazy Slots](Crazy_Slots.md) Resonance.
 
 [**Slider Style**](Talents.md#slider-style) raises the limit on slide speed, and gives your Jus Karita a new sliding critical.
+
+[**Konga's Frenzy**](Talents.md#kongas-frenzy) - Your slide no longer gets stopped when getting parried.
 
 The damage of this sliding critical will increase the faster you are sliding, even sparking and applying **[Burn](Status_Effects.md#burn)** if you have enough momentum. This critical applies **[Daze](Status_Effects.md#dazed)** on hit.
 

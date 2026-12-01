@@ -1,6 +1,6 @@
 ---
 title: Navaen Nomad Robes
-revid: 232967
+revid: 236077
 source: https://deepwoken.fandom.com/wiki/Navaen_Nomad_Robes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, The Children of Navae, Outfits with Talents, Outfits with Exclusive Talents]
@@ -21,7 +21,7 @@ notices:
 | durability | 1800 |
 | resistances | +10% Physical Armor , +10% Blunt Armor , +10% Elemental Armor , +15% Ice Armor , +15% Shadow Armor |
 | buffs | +50% Stealth |
-| talents | Fists of Navae |
+| talents | Resounding Strikes |
 | obtainment | Nomad camp at Etris, Sold by Traan Zakshun for 200 Chests from:, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Moon's Eyrie, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs |
 | selling_price | 10 |
 | weight | 1 |
@@ -42,4 +42,4 @@ This Outfit has 1800 durability, grants +10% Physical resistance ResistancePhysi
 
 -   Because related resistances from non-[Equipment](Equipment.md) stat sources are combined multiplicatively, and not additively, the total resistances are: 19% Blunt ResistanceBlunt, 10% Slash ResistanceSlash, 23.5% Frostdraw [ResistanceFrostdraw](Frostdraw.md), 23.5% Shadowcast [ResistanceShadowcast](Shadowcast.md), 10% Elemental [ResistanceBloodrend](Bloodrend.md) [ResistanceFlamecharm](Flamecharm.md) [ResistanceGalebreathe](Galebreathe.md) [ResistanceIronsing](Ironsing.md) [ResistanceThundercall](Thundercall.md).
 
-The [Fists of Navae](Talents.md#fists-of-navae) Talent doubles the amount of Ether gained from landed basic attacks.
+The [Resounding Strikes](Talents.md#resounding-strikes) Talent doubles the amount of Ether gained from landed basic attacks.

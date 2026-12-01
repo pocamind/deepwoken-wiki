@@ -1,6 +1,6 @@
 ---
 title: Deepshore Fossil
-revid: 227298
+revid: 236103
 source: https://deepwoken.fandom.com/wiki/Deepshore_Fossil
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Items]

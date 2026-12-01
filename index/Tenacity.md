@@ -1,9 +1,11 @@
 ---
 title: Tenacity
-revid: 231470
+revid: 236138
 source: https://deepwoken.fandom.com/wiki/Tenacity
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Named Weapons, Named Items, Weapons with Talents, Shields, Offhand]
+categories: [Weapons, Named Weapons, Weapons with Talents, Shields, Offhand]
+notices:
+  - "Vaulted All 'Named' weapons were removed from lootpools. Any existing copies have had their stats and Talents reverted to their non named counterpart, solely existing as cosmetic variants that remain unenchantable and degrade upon death."
 ---
 
 # Tenacity

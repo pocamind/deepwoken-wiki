@@ -1,6 +1,6 @@
 ---
 title: "Oath: Silentheart"
-revid: 236058
+revid: 236144
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Silentheart
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -53,13 +53,13 @@ _For a more in-depth walkthrough, consider watching [this video](https://youtu.b
 
 This Oath is progressed via the killing of [Attunement Trainers](Attunement_Trainers.md) (excluding [Regek](Regek.md), and [Beatra](Beatra.md) ).
 
-This can be done in any order; however, the recommended order is [Nell](Nell,_Master_of_Frost.md), [Friid](Friid,_Master_of_Gale.md), [Amashi](Amashi,_Master_of_Flame.md), [Vyrelda](Vyrelda,_Master_of_Blood.md), [Funke](Funke,_Master_of_Thunder.md), [Adar](Adar,_Master_of_Metal.md), and [Nostor](Nostor,_Master_of_Shadow.md) due to their locations. However, you can choose to skip over one of them, as Silentheart can still be maxed without killing Adar as he does not currently spawn due to a bug.
+This can be done in any order; however, the recommended order is [Nell](Nell,_Master_of_Frost.md), [Friid](Friid,_Master_of_Gale.md), [Amashi](Amashi,_Master_of_Flame.md), [Vyrelda](Vyrelda,_Master_of_Blood.md), [Funke](Funke,_Master_of_Thunder.md), [Adar](Adar,_Master_of_Metal.md), and [Nostor](Nostor,_Master_of_Shadow.md) due to their locations. However, you can choose to skip over one of them as only killing 6 of them are required.
 
 Note that killing the Spelltrainers **will make you lose Reputation** with some factions :
 
--   Nell and Friid with Etrea
--   Funke with Summer Company
--   Adar with Ignition Union
+-   Nell and Friid with [Etrea](Etrea.md)
+-   Funke with [Summer Company](The_Summer_Company.md)
+-   Adar with [Ignition Union](The_Ignition_Union.md)
 
 Alternatively, if you've fully progressed the Oath previously, 10 [Knowledge](Knowledge.md) can be spent to immediately unlock all related Talents.
 
@@ -83,15 +83,17 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
 -   **Dread Fighter** - Parrying and getting hit by mantras now give you stacks of **[Dread](Status_Effects.md#dread)**. Each stack lasts for 15 seconds.
     -   Dread stacks grant 5% Mantra resistance per stack, stacking up to 25% with 5 stacks.
     -   Stacks of dread are represented as a halo that grows from your chest. Each stack makes the halo larger and raises your mantra resistance.
+-   Obtained with the Oath.
 
 -   **Merciless Blade** - Increases your Execute speed by 40%.
     -   Reduces execution animation duration by 1.2 seconds (3 seconds down to 1.8).
-    -   Comes with the Oath.
+-   Obtained with the Oath.
 
 -   **True Vantage** - [Venting](Combat_Mechanics.md#tempo) makes you invisible briefly, as well as boosting your speed.
     -   This turns your Vents Red which is purely cosmetic.
         -   If you have used Dyes, instead turns your vents to your tattoo colour.
         -   This does not affect [Brute Strength](Talents.md#brute-strength)'s Vent.
+-   Obtained after killing 3 Attunement trainers.
 
 -   **Unmatched Dexterity** - Press X to Quick Swap between weapons within your toolbar.
     -   Swaps your current weapon with a random one on your hotbar.
@@ -99,6 +101,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
         -   You can use this to confirm a weapon swap while using 3 weapons.
     -   This Talent passively allows Silenthearts to manually swap equipment or weapons while in danger as well.
     -   Notably, the [Curse of the No Life King](Curse_of_the_No_Life_King.md) and [Curse of Void](Curse_of_Void.md) curse effects of always having a stained healthbar have their durations extended for 60 seconds upon taking damage. This means you cannot avoid being sent to [The Depths](The_Depths.md) by swapping to a non-cursed weapon just before being knocked Unconscious.
+-   Obtained after killing 1 Attunement trainer.
 
 #### Talent Abilities
 
@@ -113,6 +116,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
         -   May add additional effects to certain Silentheart abilities.
         -   Shortens the windup of most Silentheart abilities.
         -   Adds a loud whooshing sound effect right before you do the move.
+-   Obtained after killing 3 Attunement trainers.
 
 -   **Ankle Cutter** - You can now do a special ground slash while sliding, applying a temporary speed debuff to those hit, as well as preventing jumping.
     -   Deals **37.5/52.5** damage with innate [Bleed](Status_Effects.md#bleed).
@@ -120,6 +124,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
     -   Can be used while sliding down slopes at no cost to your speed.
     -   Flow State shortens the windup and increases the damage.
     -   5 second cooldown.
+-   Obtained after killing 2 Attunement trainers.
 
 -   **Mayhem** - Initiate a special dash attack by pressing M1 during the start of your dodge.
     -   16s CD per weapon type, 6s CD if feinted.
@@ -129,6 +134,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
     -   Light - deals **7.5** Oath damage with 40 Light Weapon scaling, dealing **37.5** damage at 100 Light Weapon. Flow State adds **+2.5** damage.
     -   Medium - deals **6** Oath damage with 40 Medium Weapon scaling, dealing **30** damage at 100 Medium Weapon. Flow State adds **+22.5** damage.
     -   Heavy - deals **9** Oath damage with 40 Heavy Weapon scaling, dealing **45** damage at 100 Heavy Weapon. Flow State adds **+7.5** damage.
+-   Obtained after killing 5 Attunement trainers.
 
 -   **Relentless Hunt** - M1 while doing an Aerial Attack to initiate a special gap closer attack.
     -   20s CD per weapon type, 6s CD if feinted.
@@ -139,6 +145,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
     -   Light - **3.6** Oath damage with 40 Light Weapon scaling, dealing **18** damage at 100 Light Weapon. This ability hits twice in Flow State, moving you back to the cast position. The second hit from Flow State deals the same amount of damage as the initial hit.
     -   Medium - **3.6** Oath damage per hit (2), with 40 Medium Weapon scaling, dealing **18** damage per hit (2) at 100 Medium Weapon. Flow State adds **9** damage to each hit (2).
     -   Heavy - **6** Oath damage with 40 Heavy Weapon scaling, dealing **30** damage at 100 Heavy Weapon. Flow State adds **+7.5** damage.
+-   Obtained after killing 3 Attunement trainers.
 
 -   **Rising Star** - Press CTRL + M2 to activate a special uppercut attack.
     -   12s CD per weapon type, 4s CD if feinted. This cooldown is per weapon type; using Light then switching to Heavy will allow you to immediately use the Heavy Variant.
@@ -150,6 +157,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
     -   Medium - **9** Oath damage with 40 Medium Weapon scaling, dealing **45** damage at 100 Medium Weapon. Flow State adds **+15** damage.
     -   Heavy - **12** Oath damage with 40 Heavy Weapon scaling, dealing **60** damage at 100 Heavy Weapon. This ability has a lower windup in Flow State; 0.25s -> 0.2s.
     -   Light and Medium Rising Star variants give user brief momentum (view in gifs below).
+-   Obtained after killing 4 Attunement trainers.
 
 -   **Vengeful Pursuit** - Your running M1's that don't hit send out a special mid-range crescent projectile that slows on hit. Tracks onto those with their backs turned to you.
     -   Deals slash damage.
@@ -160,19 +168,24 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
         -   Heavy - **25.2** Base Damage with **3** STR and **3** HVY scaling.
     -   8 second cooldown.
     -   This attack procs [Bear Trap](Talents.md#bear-trap).
+-   Obtained after killing 5 Attunement trainers.
 
 -   **Silent Cascade** - Landing any physical attacks on your opponent charges up your Silent Cascade, a devastating barrage that can be unleashed with Ctrl + M2.
     -   Landing 8 weapon attacks or Silentheart abilities grants the Silent Cascade status effect, allowing you to use the Silent Cascade attack. This effect lasts 30 seconds or until you use Silent Cascade.
     -   Deals 7.5 Oath damage per hit (6) regardless of your equipped weapon.
+    -   Dealts X Posture damage per hit (6)
     -   Has autoparry frames.
     -   This attack is nearly identical to [Old Silentheart's](Oath%253A_Silentheart/Old_Silentheart.md) Mani Katti with a few key differences:
         -   The old Mani Katti had a stronger echo/reverb effect for the slashes and startup/ending sound
-        -   It also was hitting twice as much with slight scaling on your weapon's scaled damage and type (light weapons did more damage, while heavy did less, medium stayed the same)
-            -   This made it deal a ridiculous amount of damage before it's removal
+        -   It also was hitting almost twice as much with slight scaling on your weapon's scaled damage and type (light weapons did more damage, while heavy did less, and medium stayed the same)
+            -   This made it deal a ridiculous amount of damage before its removal
         -   The visuals remained largely the same, other than the afterimages/shadows not moving as much as before
+        -   Before, it dealt 7 posture damage per hit, adding up to 40-50 posture damage total. Which would instantly block break your opponent back then
+-   Obtained after killing 6 Attunement trainers.
 
 ## Notes
 
+-   It is recommended **NOT** to get Silent Cascade due to it having auto parry frames throughout the whole move and the damage not being that good. (Only kill 5 Attunement trainers if you wish not to get this ability.)
 -   If you have 0% Tempo, your Rising Star, Relentless Hunt, and Mayhem deal reduced damage, posture damage, and will have longer windups.
     -   Heavy: -15 damage, -5 posture damage / Medium: -15 damage, -4 posture damage / Light: -7.5 damage, -1 posture damage.
 -   All Silentheart abilities count as weapon damage, proccing [Talents](Talents.md) and [Enchantments](Enchantments.md). However, Silentheart has a 30 second cooldown on a Silentheart Ability proccing an Enchantment.

@@ -1,6 +1,6 @@
 ---
 title: Gatherhand
-revid: 235989
+revid: 236116
 source: https://deepwoken.fandom.com/wiki/Gatherhand
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Game-adjacent articles", Society and culture]
@@ -139,8 +139,15 @@ The transcribed texts below apply Gatherhand's listed rules above.
 <tr>
   <td></td>
   <td><b><a href="The_Entropy_Catalyst.md">The Entropy Catalyst</a></b></td>
-  <td><i>fraction between states number between whole<br>
-  all virtue lies between</i></td>
+  <td><i>Top Text: fraction between states number between whole<br>
+  Bottom Text: all virtue lies between</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b><a href="Etris.md">Etris</a></b></td>
+  <td><i><center>The Rumbling<br>
+  1291 ce<br>
+  May the Depths be merciful to the souls we lost on that dreaded day.</center></i></td>
 </tr>
 <tr>
   <td></td>
@@ -182,45 +189,6 @@ The transcribed texts below apply Gatherhand's listed rules above.
   <td></td>
   <td><b><a href="Lower_Erisia.md">Lower Erisia</a></b></td>
   <td><i><a href="Duke_Ishamon_Erisia.md">Duke Ishamon Erisia</a>, The Stonelife Lord</i></td>
-</tr>
-</tbody>
-</table>
-
-### Merchandise
-
-<table>
-<tbody>
-<tr>
-  <td>Image</td>
-  <td>Source</td>
-  <td>Transcribed Text</td>
-</tr>
-<tr>
-  <td></td>
-  <td><b>Moonseye Tee</b></td>
-  <td><i>witness the end</i></td>
-</tr>
-<tr>
-  <td></td>
-  <td><b>Suncross Tee</b></td>
-  <td><i>wandering star</i></td>
-</tr>
-<tr>
-  <td></td>
-  <td><b>Factions Tee</b></td>
-  <td><i>the deep calls</i></td>
-</tr>
-</tbody>
-</table>
-
-### Artwork
-
-<table>
-<tbody>
-<tr>
-  <td>Image</td>
-  <td>Source</td>
-  <td>Transcribed Text</td>
 </tr>
 <tr>
   <td></td>
@@ -300,6 +268,33 @@ The transcribed texts below apply Gatherhand's listed rules above.
   <td></td>
   <td><b><a href="Corvus_Manor.md">Corvus Manor</a></b></td>
   <td><i>dawnwalker</i></td>
+</tr>
+</tbody>
+</table>
+
+### Merchandise
+
+<table>
+<tbody>
+<tr>
+  <td>Image</td>
+  <td>Source</td>
+  <td>Transcribed Text</td>
+</tr>
+<tr>
+  <td></td>
+  <td><b>Moonseye Tee</b></td>
+  <td><i>witness the end</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b>Suncross Tee</b></td>
+  <td><i>wandering star</i></td>
+</tr>
+<tr>
+  <td></td>
+  <td><b>Factions Tee</b></td>
+  <td><i>the deep calls</i></td>
 </tr>
 </tbody>
 </table>

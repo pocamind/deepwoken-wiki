@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 235919
+revid: 236160
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -215,7 +215,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Time To Go** \[Common Talent\] - Taking a life grants a speed boost for 10 seconds. Taking a player's life doubles the speed boost and the duration. (+1 Passive Agility)
     -   Provides a 25% speed boost, doubling to 50% when killing a player.
-        -   Procs all speed boost related talents. (ex. [Speed Demon](#speed-demon))
+        -   Procs all speed boost related Talents. (ex. [Speed Demon](#speed-demon))
     -   Duration is visually represented by a red glow by the user's eyes.
     -   Can stack, allowing the user to build tremendous speed by executing multiple targets at once.  
         
@@ -404,8 +404,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Endurance Runner** \[Common Talent\] - Your speed is decreased less by low health. (+2 Passive Agility)
     -   Reduces the movement speed penalty tied to lost health.
-    -   Does not affect the distance lost from Mobility Mantras while at low health.
-    -   Currently does not work.  
+    -   Does not affect the distance lost from Mobility Mantras while at low health.  
         
     -   Prerequisites: 25 Fortitude, 25 Agility  
         
@@ -461,7 +460,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Chip Damage\] \[Multi-Attunement\]
 
 -   **Plasma Refresh** \[Common Talent\] - When casting an alloyblood hybrid mantra, refresh your critical attack cooldown. Your critical hits with alloyblood weaponry now add composite plasma to your opponent.
-    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldownm. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](Alloyblood_Axe.md), [Alloyblood Daggers](Alloyblood_Daggers.md), and [Alloyblood Spear](Alloyblood_Spear.md)), excluding the [Metal Greatsword](Metal_Greatsword.md), have the default critical attacks of their weapon types.
+    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldown. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](Alloyblood_Axe.md), [Alloyblood Daggers](Alloyblood_Daggers.md), and [Alloyblood Spear](Alloyblood_Spear.md)), excluding the [Metal Greatsword](Metal_Greatsword.md), have the default critical attacks of their weapon types.
     -   This Talent procs on Mantra feint, and feinting an Alloyblood Mantra prevents your weapon from being swapped. This allows you to reset the cooldown of your equipped weapon's Critical Attack at any time, as long as your opponent has enough Composite Alloy for you to cast an Alloyblood Mantra.  
         
     -   Prerequisites: [Composite Path: Alloyblood](#composite-path-alloyblood), 40 Bloodrend, 40 Ironsing, 60 Weapon  
@@ -782,9 +781,16 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
             -   Base: 50% PEN vs 50% physical armor; 50 × (1 - 50%) = 25% resistance after PEN.
             -   Reinforced Armor: 50% PEN vs 30% RA; 50 × (1 - 30%) = 35% PEN. 35% PEN vs 50% physical armor = 50 × (1 - 35%) = 32.5% resistance after PEN.  
                 
-    -   Prerequisites: [Battle Tendency](#battle-tendency), [Braced Collapse](#braced-collapse), [Moving Fortress](#moving-fortress), [Perseverance](#perseverance), 90 Fortitude  
+    -   Prerequisites: [Braced Collapse](#braced-collapse), [Moving Fortress](#moving-fortress), 90 Fortitude  
         
-    -   Tags: \[Fortitude\] \[Willpower\] \[PEN\] \[Scale-down\]
+    -   Tags: \[Fortitude\] \[PEN\] \[Scale-down\]
+
+-   **Rolling Boulder** \[Rare Talent\] - Your Minimum Speed now scales with your Fortitude.
+    -   The minimum movement speed you can move at, after slowing effects have been applied, scales on your Fortitude investment.  
+        
+    -   Prerequisites: [Braced Collapse](#braced-collapse), 25 Fortitude  
+        
+    -   Tags: \[Fortitude\] \[Investment Scaling\] \[Scale-down\] \[Status Resistance\]
 
 ### Battle Readiness
 
@@ -2786,7 +2792,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Mutual Exclusives: [Hip Shooter](#hip-shooter)  
         
-    -   Tags: \[Light Weapon\] \[Medium Weapon\] \[Heavy Weapon\] \[Flourish\] \[Offhand Pistol\] \[Pistol\] \[Weapon Attack\]
+    -   Tags: \[Light Weapon\] \[Medium Weapon\] \[Heavy Weapon\] \[Flourish\] \[Offhand Pistol\] \[Pistol\] \[True Damage\] \[Weapon Attack\]
 
 -   **Gunpowder Blast** \[Common Talent\] - Pistol shots without bullets deal 2 extra posture. \[Dual Gun\]
     -   Increases the posture damage of your blast shots by 2 if you do not have physical [bullets](Bullets.md) in your inventory.  
@@ -2858,7 +2864,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: [True Ether Bullets](#true-ether-bullets), 60 Intelligence, 90 Light Weapon, Using a [Pistol](Pistols.md)  
         
-    -   Tags: \[Intelligence\] \[Light Weapon\] \[Dual Pistols\] \[Investment Scaling\] \[Pistol\]
+    -   Tags: \[Intelligence\] \[Light Weapon\] \[Dual Pistols\] \[Investment Scaling\] \[Pistol\] \[Weapon Attack\]
 
 ### Hammer Rage
 
@@ -3939,7 +3945,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Diver's Light Plate](<Diver's_Light_Plate.md>) and [Enforcer Boots](Enforcer_Boots.md)  
         
-    -   Tags: \[Willpower\] \[+Sanity\] \[Sanity\]
+    -   Tags: \[Willpower\] \[+Sanity\] \[Grip\] \[Sanity\]
 
 -   **Disbelief** \[Common Talent\] - Reduces the duration of illusions cast on you by 30%. Halves the duration of the **[Charmed](Status_Effects.md#charm)** status on you. (+5 Sanity)
     -   [Visionshaper](Oath%253A_Visionshaper.md) clones that are targeting you have their duration reduced by 30%.
@@ -4117,6 +4123,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: "Ploom's Embers" Quest in [Etris](Etris.md), 50 Charisma // 40 Flamecharm // by completing quest requirements  
         
+    -   Tags: \[Charisma\] \[Flamecharm\]
 
 -   **Polite Awakening** \[Common Talent\] - Upon recovering from being **[Unconscious](Status_Effects.md#unconscious)**, your health is restored up to a minimum of 15% of your max health. (+1 Passive Agility)
     
@@ -4132,7 +4139,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Royal Pathfinder](Royal_Pathfinder.md)  
         
-    -   Tags: \[Damage Resistance\]
+    -   Tags: \[Fortitude\] \[Damage Resistance\]
 
 -   **Replenishing Knockout** \[Common Talent\] - You gain more health and posture from downing enemies.
     -   Knocking enemies [Unconscious](Status_Effects.md#unconscious) will replenish 1.5x more of your health and posture (50% -> 75%).
@@ -4163,7 +4170,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Mutual Exclusives: [Murmur: Rhythm](#murmur-rhythm), [Murmur: Tacet](#murmur-tacet) (Unless the player is a [Soulbreaker](Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](Murmur.md)\] \[Posture Damage Buff\] \[Weapon Attack\]
+    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.
@@ -5696,6 +5703,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   Flashboil \[Common Talent, Dual Attunement, Flamecharm, Frostdraw\] - Landing Ice/fire attacks on burning/chilled enemies extinguishes the flame and generates steam.
     -   Dealing Frostdraw damage to a burning target or Flamecharm damage to a chilled target removes the burn and creates a _stationary_ steam cloud.
         -   The burn status effect doesn't count as "Flamecharm damage" for this Talent, meaning if you apply burn via Agitating Spark, Immolation, or some other non-Flamecharm damaging source to a chilled target, nothing will happen.
+        -   Certain status effect applicators deal elemental damage as hitregistry for their status effect, even if they do not visibly deal any direct damage, allowing them to immediately create a steam cloud when used on a target who is afflicted with the opposing status effect type (such as (unexhaustive list): [Hair Spray](#hair-spray) (Flammable), [Blazing](Blazing.md) Enchantment, [Frozen Web](#frozen-web), [Frozen Anchor](#frozen-anchor), [Ice Fissure](Frostdraw.md#ice-fissure), etc.). On the other hand, single-hit attacks that directly deal elemental damage (usually) will not immediately create a steam cloud, even when applying the opposing status effect simultaneously (e.g. applying Burn on a [Gran Sudaruska](Gran_Sudaruska.md) light attack will not instantly proc this Talent).
     -   Steam clouds deal 2 typeless damage per tick in an AoE at 6 ticks per second. Has a DPS of 12.
     -   Steam clouds are unparryable, unblockable, and bypass armor resistances.
     -   Steam clouds last 5 seconds and have an internal proc cooldown **per target** of 5 seconds.
@@ -5896,8 +5904,6 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   Upon using an aerial attack, throw a fire projectile diagonally downwards and in front of you, applying [Cursed Burn](Status_Effects.md#cursed-burn) if it lands.
     -   Cursed Burn is a unique burn modifier that turns your burn light purple, overriding any other recolor, and triples its damage output.
 
--   Aegis of Tenacity: [Tenacity](Tenacity.md) - You gain resistance to Guardbreaks, but your posture isn't reset when broken. Reduce all posture damage you take by 75%.
-
 -   Ancient Metalwork: [Dissonant Chimecaller](Dissonant_Chimecaller.md) - Your critical hit can channel the effects of your [Ironsing](Ironsing.md) Rods and disrupt the [resonances](Resonance.md) of others, disabling them for 15 seconds.
     -   Landing a weapon critical puts your opponent's [Resonance](Resonance.md) on a 15 second cooldown. This does not require Ironsing Rods to proc.
 
@@ -5931,14 +5937,6 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   Decreases Prominence Draw's windup by 0.1s (from 0.55s to 0.45s).
     -   Adds a new sound effect to Prominence Draw.
 
--   Blood Drinker: [Bloodbane](Bloodbane.md) - Recover health on hit. When landing a critical, deal 30 bleed damage over 5 seconds.
-    -   Restores 4% of the user's maximum health upon landing M1 attacks.
-        -   This also procs on [Silentheart](Oath%253A_Silentheart.md) abilities.
-    -   This bleed damage is not like normal bleed damage, as it deals 6 damage per tick regardless of the initial hit's damage, and it ticks 5 times over 5 seconds instead of 3 ticks immediately. Additionally, this bleed has no cooldown and procs on [Motif](Motifs.md)\-applied criticals.
-    -   If you are knocked during the duration of this 'bleed' effect, you will be automatically gripped.
-    -   This Talent was formerly called "Bloodthirsty".
-    -   For the [Bloodbane](Bloodbane.md)'s other Talent, view [Devastating Recovery](#devastating-recovery).
-
 -   Bloodstained: [Flareblood Kamas](Flareblood_Kamas.md) & [Withered Death Knell](Withered_Death_Knell.md) - Your Critical Attack applies Blood Poison and restores a small amount of blood on successful hit.
 
 -   Blunt Force Trauma: [Pernach](Pernach.md) - All mantras that deal blunt damage gain 15% extra PEN. The mantras deal additional PEN if the opponent has more than 30% physical armor, scaling on how much more they have.
@@ -5968,11 +5966,6 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
 -   Conducting Impact: [Boltcrusher](Boltcrusher.md) - Your weapon will inflict your Thundercall elemental effect on basic attacks. Additionally, you can mine [ores](Ores.md) with the weapon itself.
     -   Apply [Shock](Status_Effects.md#shock) or [Surge Rods](Status_Effects.md#surge-rod) on basic attacks.
     -   Replaces the pickaxe mining animation with one of you using your weapon. Does not work on [Saramaed Hollow](Saramaed_Hollow.md) fuel. The Ironsing [Cantrip](Elemental_Cantrips.md) overrides this effect.
-
--   Continuation: [Rangescraper](Rangescraper.md) - Everytime you swing your weapon, fire a series of slashes forward after that act as another light attack when landing.
-    -   Light attacks fire projectiles that have the M1 tag.
-    -   This effect has no cooldown.
-    -   For the [Rangescraper](Rangescraper.md)'s other Talent, view [Extension](#extension).
 
 -   Continuous Bleed: [Razor Cutlass](Razor_Cutlass.md) - Every time you land a crit, flourish or uppercut, increase the amount of [bleed](Status_Effects.md#bleed) damage you deal for 15 seconds. This is stackable.
     -   Each stack reduces the bleed damage you deal by 5%, while increasing the amount of damage instances of your bleed by +1.
@@ -6033,9 +6026,6 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   This cannot guardbreak.
     -   This does not benefit from posture damage modifiers. Additionally, your weapon's damage and weight stat have no impact on this Talent's effects.
 
--   Extension: [Rangescraper](Rangescraper.md) - For every hit you land with Rangescraper, extend the weapons range by 1 for 8 seconds. This effect stacks.
-    -   For the [Rangescraper](Rangescraper.md)'s other Talent, view [Continuation](#continuation).
-
 -   Eyes On Me: [Sancticar](Sancticar.md) - Landing a [Both End's](#both-ends) staff strike will cause all damage your opponent does to be reduced by 20% for the next 20 seconds to any target besides you.
     -   For clarification: Affected targets deal 20% less damage to anyone who **is not you** for 20 seconds.
 
@@ -6062,6 +6052,9 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   Grants a Talent tool that grants the [Fortified](Status_Effects.md#fortified) status effect, granting 15% damage reduction at the cost of reducing your movement speed by 36%.
 
 -   Frenzied Slash: [Darksteel Greatsword](Darksteel_Greatsword.md) & [Darkalloy Greatsword](Darksteel_Greatsword.md) - Any damage you take during your Critical Attack's windup gets added to the damage of the Critical Attack.
+
+-   Konga's Frenzy: [Karita Plating](Karita_Plating.md) - Your slide no longer stops when getting parried.
+    -   For Karita Plating's other Talent, view [Slider Style](#slider-style).
 
 -   Hunter's Chase: [Serrated Warspear](Serrated_Warspear.md) - Double the range you are able to chase down enemies with a running attack. Your Running attacks now also proc [Bear Trap](#bear-trap) and deals 15% more base damage.
 
@@ -6106,19 +6099,12 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
 -   Pastry Platter: [The Pastry Paster](The_Pastry_Paster.md) - Guardbreaking your opponent with a critical attack gives you a random non-boss food buff for 30 seconds.
     -   This cannot give the [Brain](Status_Effects.md#brain), [Scale](Status_Effects.md#scale), [Strength](Status_Effects.md#strength), or [Throat](Status_Effects.md#throat) food buffs.
 
--   Phantom: [Withered Phantomcleave](Withered_Phantomcleave.md) - After landing your critical, for the next 6 seconds, your next basic attack bypasses block, whilst also granting 0.02 additional swingspeed for the duration. \[45 second CD\]
+-   Phantom: [Withered Phantomcleave](Withered_Phantomcleave.md) - After landing your critical, for the next 6 seconds, your next basic attack bypasses block, whilst also granting 0.03 additional swingspeed for the duration. \[45 second CD\]
     -   Also triggers if your critical is dodged. If your critical is blocked, nothing will happen. If your critical is parried, then this Talent will go on cooldown without providing any benefits.
     -   When bypassing an opponent's block, your attack quite literally phases their their block and hits them directly, applying hitstun and [Shaky Block](Combat_Mechanics.md#posture) while dealing the full damage. This is **not** 100% Chip Damage.
 
 -   Pierce Through: [Ritual Spear](Ritual_Spear.md) & [Ritual Sacrifice](Ritual_Sacrifice.md) - Remove the autoparry frames the first hit of your base spear critical has.
     -   The **default** spear critical no longer gets canceled if the first hit is parried. Additionally, parrying the first hit of this critical does not provide autoparry frames.
-
--   Pugnacious: [Warmonger](Warmonger.md) - Become stronger the more you are combat tagged. Gain even more strength whenever you grip a player.
-    -   Gain various stacking buffs scaling on the amount of combat tags you have. This effect is greatly improved whenever you grip a player.
-    -   On basic attack, gain +10% to the following stats: damage, posture damage, elemental damage resistance, physical damage resistance, chip damage, and speed boost per combat tag you have.
-        -   The damage, posture damage, and chip damage bonuses are additive and ignore the damage and posture damage modifier caps. These effects cap at +30% (3 or more combat tags), and are applied to Mantras as well. The chip damage bonus will only apply if some amount of chip is already present.
-        -   The elemental and physical damage resistance bonuses are multiplicative to other resistance sources.
-        -   The speed boost has no cap and is applied **per M1**. For example, if you land 5 m1s and are combat tagged by 5 people, you will gain +250% speed. Each speed boost stack lasts 5 seconds and does not refresh upon acquiring another. Additionally, being hit by an attack will also proc this bonus.
 
 -   Punishing Riposte: [Crucible Rapier](Crucible_Rapier.md) - When parrying a guardbreak, enhance your critical for the next 15 seconds. If you land your crit on your opponent's block while it is enhanced, immediately guardbreak your opponent.
     -   After parrying a guard break, gain the [Punishing Riposte](Status_Effects.md#punishing-riposte) status effect for 15 seconds, making your critical guaranteed guardbreak if it hits block.
@@ -6145,24 +6131,13 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   This cannot reduce an attack's damage below 1.
     -   This effect lasts 10 seconds.
 
--   Sacrificial Boon: [Ritual Sacrifice](Ritual_Sacrifice.md) - Sacrifice 5 knowledge to activate Blessing, giving you a random blessing from Navae.
-    -   Grants a Talent tool that consumes 10 Knowledge on use (not 5) to grant the user a random buff within a set pool.
-    -   Though not mentioned in the description, executing a player with the Ritual Sacrifice will award you with 50 Knowledge.
-    -   This Talent has a 5 second cooldown, and you can overlap the buffs.
-    -   The potential buffs are:
-        -   20% damage buff. This is also applied to Mantras
-        -   Hyperarmor for 10 seconds
-        -   Instantly heal 50 health
-        -   Stomach and Thirst restoration
-        -   Speed boost for 10 seconds
-    -   For the [Ritual Sacrifice](Ritual_Sacrifice.md)'s other Talent, view [Pierce Through](#pierce-through).
-
 -   Scammer: [Scoundrel's Saber](<Scoundrel's_Saber.md>) - If your opponent tries to parry the fake hit of your critical attack, your critical attack will inflict a stronger daze upon your opponent.
     -   If your opponent attempts to parry the 'fakeout' attack in the Scoundrel Saber critical, they will take a stronger [Dazed](Status_Effects.md#dazed) effect.
 
 -   Slider Style: [Karita Plating](Karita_Plating.md) - Raise the cap of how fast you are able to slide. Your [Jus Karita](Jus_Karita.md) [fighting style](Fists.md#styles) gains a new sliding crit. Its power scales on how fast you are sliding when using the critical attack.
     -   Increases the slide speed cap.
     -   The sliding critical applies [Daze](Status_Effects.md#daze) on hit. It will additionally apply [Burn](Status_Effects.md#burn) if you have enough momentum.
+    -   See [Konga's Frenzy](#kongas-frenzy) for Karita Plating's other Talent.
 
 -   Soar: [Withered Gale Pale](Withered_Gale_Pale.md) - Retain full walkspeed while using your crit.
     -   Using your critical attack will no longer slow you.
@@ -6539,11 +6514,6 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
         
     -   Tags: \[Miscellaneous • Common Talent\] \[Outfit\] \[Damage Resistance\]
 
--   **Fists of Navae**: [Navaen Nomad Robes](Navaen_Nomad_Robes.md) - Double the amount of ether you gain on successful light attacks.
-    -   Doubles the Ether gained from landed M1 attacks.  
-        
-    -   Tags: \[Nomadic Way • Common Talent\] \[Outfit\] \[Weapon Attack\]
-
 -   **Flashwind**: [Specialist Boots](Specialist_Boots.md) - Anytime you proc [Air Pressure](#air-pressure) or [Overcharge](#overcharge), give yourself the ability to have enhanced dashes again for a few seconds.
     -   After using a Lightning or Gale dash, all dashes within the next 3 seconds will become enhanced. These enhanced dashes have the same effectiveness as Lightning and Gale dashes.
     -   While similar to Lightning/Gale dashes, this is its own thing and ignores their cooldowns.  
@@ -6808,6 +6778,11 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
 
 -   Repeated Propulsion: [Cindergarb](Cindergarb.md) - Reduce the cooldown of [Dancing Steps](#dancing-steps) and [Graceful Steps](#graceful-steps) to 1 second.
     -   Reduces the cooldown of Dancing Steps and Graceful Steps from 5 seconds to 1.
+
+-   **Resounding Strikes**: [Navaen Nomad Robes](Navaen_Nomad_Robes.md) - Double the amount of ether you gain on successful light attacks.
+    -   Doubles the Ether gained from landed M1 attacks.  
+        
+    -   Tags: \[Nomadic Way • Common Talent\] \[Outfit\] \[Weapon Attack\]
 
 -   **Revitalizing Pumpkin**: [Wreath of the Ardenstar](Wreath_of_the_Ardenstar.md) - Pumpkins from [Pumpkin Pitch](Pumpkin_Pitch.md) that hit your opponent heal you for 1% of your max health.
     

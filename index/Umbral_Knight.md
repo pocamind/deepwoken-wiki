@@ -1,6 +1,6 @@
 ---
 title: Umbral Knight
-revid: 217981
+revid: 236085
 source: https://deepwoken.fandom.com/wiki/Umbral_Knight
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments]
@@ -13,7 +13,7 @@ categories: [Enchantments, Weapon Enchantments]
 | bankable | Yes |
 | droppable | No |
 | pass down | Yes |
-| desc | On hit, the Umbral Knight will strike your foes for 20% of your weapon's damage after a 0.25s delay. 5s CD. |
+| desc | On hit, the Umbral Knight will strike your foes for 35% of your weapon's damage after a 0.25s delay. 5s CD. |
 | obtainment | Finding a Umbral Knight enchanted weapon in a chest, LaplaceUmbral Knight Enchant Stone:, Exchanging 5 to Klaris (grants a random non-exclusive Enchant Stone), War Mode, Hell Mode, Scion of Ethiron, Maestro Evengarde Rest, Dread Serpent, Heart of Enmity, Chaser, Scholar of the Crimson Contract, Saramaed Hollow, Second Layer, Diluvian Mechanism, Galewax Room in the Second Layer, Crafting :, Any Enchant Stone, Insignia Gem, Umbral Obsidian, Any Enchant Stone, Insignia Gem, Pure Umbrite |
 
 ## Description
@@ -22,7 +22,7 @@ Umbral Knight is a damage dealing [enchantment](Enchantments.md) that strikes yo
 
 ## Effect
 
-On weapon hit, Umbral Knight causes a red slash after a 0.25 second delay, dealing 20% of your weapon's scaled damage. This has a 5 second cooldown.
+On weapon hit, Umbral Knight causes a red slash after a 0.25 second delay, dealing 35% of your weapon's scaled damage as typeless damage. This has a 7 second cooldown.
 
 ### Notes
 

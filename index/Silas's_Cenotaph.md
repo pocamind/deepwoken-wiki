@@ -1,6 +1,6 @@
 ---
 title: "Silas's Cenotaph"
-revid: 235749
+revid: 236089
 source: https://deepwoken.fandom.com/wiki/Silas's_Cenotaph
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Greatswords, Hallowtide, Weapons with Unique Criticals, Weapons with Unique Animations, "Weapons with Multi-Hit Criticals", Event Item, "Core-Attribute based weapons", Heavy Weapons]
@@ -13,7 +13,7 @@ categories: [Weapons, Weapons with Talents, Greatswords, Hallowtide, Weapons wit
 | type | Greatsword |
 | damage type | Slash |
 | requirements | 100 HVY; 50 MND |
-| damage | 25 |
+| damage | 24 |
 | scaling | 10 HVY; 3 MND |
 | posture damage | 12 |
 | range | 9.5 Sweep |
@@ -45,11 +45,11 @@ Equipping the Silas's Cenotaph grants its unique [weapon Talent](Talents.md#weap
 
 [**Crushing Fate**](Talents.md#crushing-fate) applies knockback on every basic attack with the Cenotaph.
 
-[**Eye of Silas**](Talents.md#eye-of-silas) applies a true stun on the first hit of your Critical Attack. This stun lasts long enough to fully confirm the second and third hits. Targets who are stunned by this will play the 'Panicking' (Tier 3) [Insanity](Insanity.md) animation.
+[**Eye of Silas**](Talents.md#eye-of-silas) applies a true stun on the first hit of your Critical Attack. This stun lasts long enough to fully confirm the second and third hits. Targets who are stunned by this will play the 'Panicking' (Tier 3) [Insanity](Insanity.md) animation. [Visionshaper](Oath%253A_Visionshaper.md) clones cannot trigger this Talent when using the Cenotaph's critical.
 
 ## Critical
 
-The user displays the mummified head of Silas Ardenstar, stunning the target with fear. It is then followed up with two weighted swings. The second swing guardbreaks if blocked.
+The user displays the mummified head of Silas Ardenstar. It is then followed up with two weighted swings. The second swing guardbreaks if blocked.
 
 This critical has a cooldown of **12 seconds**.
 
@@ -57,6 +57,6 @@ This critical has a cooldown of **12 seconds**.
 
 -   The [Gatherhand](Gatherhand.md) Sigil appearing on the critical reads "TERRIFY - YFIRRET".
 -   Contrary to popular belief, the first hit of this critical can be both parried and blocked.
--   Interestingly, the first hit of the critical does not proc Manipulator at all, allowing you to gain full benefit from the talent on the second hit.
+-   Interestingly, the first hit of the critical does not proc Manipulator at all, allowing you to gain full benefit from the Talent on the second hit.
 -   It is the second slowest weapon in the game, first place goes to [Hivelord's Hubris](<Hivelord's_Hubris.md>).
 -   When wielding with one-hand, the player will drag the weapon across the floor, creating small debris particles depending on the surface. Debris particles will also generate when swinging the weapon and it striking a surface.

@@ -1,6 +1,6 @@
 ---
 title: Enchantments
-revid: 234450
+revid: 236084
 source: https://deepwoken.fandom.com/wiki/Enchantments
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Weapons, Equipment]
@@ -1130,13 +1130,13 @@ Tears of the Edenkite [Enchant Stone](Enchant_Stone.md):
 
 [Enchant Umbral Knight](Umbral_Knight.md)
 
-_On hit, the Umbral Knight will strike your foes for 20% of your weapon's damage after a 0.25s delay. 5s CD._
+_On hit, the Umbral Knight will strike your foes for 35% of your weapon's damage after a 0.25s delay. 5s CD._
 
  | 
 
 **Effect:**
 
-On hit, a red slash will follow up after a 0.25s delay, dealing 20% of your weapon's scaled damage. This has a 5 second cooldown.
+On hit, a red slash will follow up after a 0.25s delay, dealing 35% of your weapon's scaled damage as typeless damage. This has a 7 second cooldown.
 
 Umbral Knight can be parried, blocked, and dodged.
 

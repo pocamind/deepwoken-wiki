@@ -1,6 +1,6 @@
 ---
 title: Maljuror
-revid: 235395
+revid: 236117
 source: https://deepwoken.fandom.com/wiki/Maljuror
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enemies, Random Encounters, The Starkindred Church, Humanoids with Unobtainable Outfits]
@@ -120,4 +120,9 @@ Killing them rewards you with a [chest](Chests_&_Sacks.md) with regular [Songsee
 
 ## References
 
-1.  [↑](#cite-ref-samael-1-0) [Samael](Samael.md)
+1.  [↑](#cite-ref-samael-1-0)
+    
+    -   Shirt: [https://www.roblox.com/catalog/10001544447/Prisoner-Alternate](https://www.roblox.com/catalog/10001544447/Prisoner-Alternate)
+    -   Pants: [https://www.roblox.com/catalog/10001551316/Prisoner](https://www.roblox.com/catalog/10001551316/Prisoner)
+    
+    [Samael](Samael.md)

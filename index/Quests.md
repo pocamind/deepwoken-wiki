@@ -1,6 +1,6 @@
 ---
 title: Quests
-revid: 231773
+revid: 236063
 source: https://deepwoken.fandom.com/wiki/Quests
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [SpoilerPages, Quests, Mechanics]
@@ -30,7 +30,7 @@ The following quests grant the _Bravery_ Talent hand on top of their other rewar
 <tbody>
 <tr>
   <td><div><p><b>Quest Location</b>: <a href="Songseeker_Wilds.md">Songseeker Wilds</a><br>
-  <b>Guide</b>: Talk to the NPC named Lucian outside the entrance of the <a href="Mudskipper.md#mineskipper">Mudskipper</a> mine (near the Voidzone entrance). They will ask you to kill 5 Mineskippers. Do so and return.<br>
+  <b>Guide</b>: Talk to the NPC named Lucian outside the entrance of the <a href="Mudskipper.md#mineskipper">Mudskipper</a> mine (near the Voidzone entrance). They will ask you to kill all the remaining Mineskippers. Do so and return.<br>
   <b>Reward(s)</b>: <a href="Talents.md#family-recipe">Family Recipe</a>, Bravery, 3 Full Training points</p></div></td>
   <td><figure><figcaption><p></p><div><a href="Lucien.md">Lucien</a></div><p></p></figcaption></figure></td>
 </tr>

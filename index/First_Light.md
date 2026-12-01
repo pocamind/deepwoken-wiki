@@ -1,6 +1,6 @@
 ---
 title: First Light
-revid: 234873
+revid: 236078
 source: https://deepwoken.fandom.com/wiki/First_Light
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Greatswords, Weapons with Unique Criticals, Weapons with Unique Animations, "Weapons with Multi-Hit Criticals", Heavy Weapons]
@@ -43,7 +43,7 @@ The weapon has unique animations and a unique critical.
 
 ## Critical
 
-With an animation akin to the [Fire Eruption](Flamecharm.md#fire-eruption) Mantra, The user plunges the greatsword into the ground. This is then followed up with waves of flaming swords raining from the sky for **10 seconds**, similar to the [Crimson Megalodaunt](Crimson_Megalodaunt.md)'s Pyroclastic Roar. **Both** parts of this critical scale solely on your **[Flamecharm](Flamecharm.md) investment**. If this plunge is parried, the flaming swords will not spawn.
+With an animation akin to the [Fire Eruption](Flamecharm.md#fire-eruption) Mantra, the user plunges the greatsword into the ground. This is then followed up with waves of flaming swords raining from the sky for **10 seconds**, similar to the [Crimson Megalodaunt](Crimson_Megalodaunt.md)'s Pyroclastic Roar. **Both** parts of this critical scale solely on your **[Flamecharm](Flamecharm.md) investment**. If this plunge is parried, the flaming swords will not spawn. Similarly, if the user is stunned, the flaming swords will do no damage.
 
 The plunge deals 25 [Flamecharm](Flamecharm.md) damage with 5 Flamecharm scaling (gains 0.125 damage per point in Flamecharm), 5 posture damage, and **applies burn. Only the plunge can proc "on critical" talent effects.**
 
