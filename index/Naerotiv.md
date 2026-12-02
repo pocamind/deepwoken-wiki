@@ -1,6 +1,6 @@
 ---
 title: Naerotiv
-revid: 229446
+revid: 236203
 source: https://deepwoken.fandom.com/wiki/Naerotiv
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Kyrsan NPCs, Pathfinder Exclusive, NPCs, NPCs located in the Second Floor of the Second Layer, Individuals with unspecified pronouns]
@@ -57,24 +57,24 @@ Naerotiv urges the Pathfinder to set his kind free by completing the ritual and 
   <td colspan="12">So, the bravery of man prevails. But, adventurer, this place is not welcoming. To the likes of myself, and you as well.</td>
 </tr>
 <tr>
-  <td colspan="10">1. Why's that?</td>
-  <td colspan="2">2. What happened here?</td>
+  <td colspan="10">Why's that?</td>
+  <td colspan="2">What happened here?</td>
 </tr>
 <tr>
   <td colspan="10">Ethiron's Scion, his puppet, has awoken. Our ritual to lull him to sleep.. <i>The Ninefold Blessings of Marrow</i>, had not succeeded, despite the eras of it doing so. Now, my kind are enthralled to his will.</td>
   <td colspan="2">[See first instance]</td>
 </tr>
 <tr>
-  <td colspan="8">1. A ritual?</td>
-  <td colspan="2">2. Generations?</td>
+  <td colspan="8">A ritual?</td>
+  <td colspan="2">Generations?</td>
 </tr>
 <tr>
   <td colspan="8">Indeed. Ethiron's Avatar has laid dormant here for generations, our city built to be not only a shrine to it, but to ensure it remains asleep. The Ninefold Blessings would lull his puppet to sleep for one hundred years, but we grew foolish.</td>
   <td colspan="2">[See first instance]</td>
 </tr>
 <tr>
-  <td colspan="6">1. Generations?</td>
-  <td colspan="2">2. What happened here?</td>
+  <td colspan="6">Generations?</td>
+  <td colspan="2">What happened here?</td>
 </tr>
 <tr>
   <td colspan="6">The Scholars say it had always been here. That the Architects built New Kyrsa over its resting place knowing full well what would come of it.. nightjewels drawn to flame. We should've known it was doomed from the start.</td>
@@ -123,8 +123,8 @@ Naerotiv urges the Pathfinder to set his kind free by completing the ritual and 
   <td colspan="6">I wish you good luck frinwalter.. Should you succeed in whatever it is that you're doing down here, for the sake of my people, set them free..</td>
 </tr>
 <tr>
-  <td colspan="4">1. Thank you, I'll try.</td>
-  <td colspan="2">2. Your kin, are they still here?</td>
+  <td colspan="4">Thank you, I'll try.</td>
+  <td colspan="2">Your kin, are they still here?</td>
 </tr>
 <tr>
   <td colspan="4">Your support is a beacon of hope in our darkest hour. Invoke the blessings, and my people's souls will be with you.</td>
@@ -156,7 +156,13 @@ Naerotiv urges the Pathfinder to set his kind free by completing the ritual and 
   <td colspan="12">Begin Dialogue</td>
 </tr>
 <tr>
-  <td colspan="4">[End Dialogue]</td>
+  <td colspan="12">Aelahi, frinwalter. It is good to see you once more.</td>
+</tr>
+<tr>
+  <td colspan="12">What happened here?</td>
+</tr>
+<tr>
+  <td colspan="12">[See Base Dialogue]</td>
 </tr>
 </tbody>
 </table>

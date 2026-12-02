@@ -1,6 +1,6 @@
 ---
 title: Trenti
-revid: 224984
+revid: 236228
 source: https://deepwoken.fandom.com/wiki/Trenti
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Etrean Luminant]
@@ -81,6 +81,8 @@ Trenti is located in the [Etris](Etris.md) inn, leaning against a wall beside th
 
 **Unlockable Dialogue:**
 
+**First Encounter:**
+
 This Dialogue is unlocked if the player is a [Castaway](Castaway.md).
 
 <table>
@@ -93,7 +95,8 @@ This Dialogue is unlocked if the player is a [Castaway](Castaway.md).
 </tr>
 <tr>
   <td>Err... Thanks?</td>
-  <td>What happened to our ship? My crew?</td>
+  <td><font>[If Tutorial was completed]</font><br>
+  What happened to our ship? My crew?</td>
   <td>How can I earn some money?</td>
   <td>How do I get stronger?</td>
   <td>Where can I get some clothes?</td>
@@ -105,6 +108,29 @@ This Dialogue is unlocked if the player is a [Castaway](Castaway.md).
 </tr>
 <tr>
   <td colspan="2">[End Dialogue]</td>
+</tr>
+</tbody>
+</table>
+
+**Subsequent Encounters:**
+
+This Dialogue is unlocked if the player is a [Castaway](Castaway.md).
+
+<table>
+<tbody>
+<tr>
+  <td colspan="3">Begin Dialogue</td>
+</tr>
+<tr>
+  <td colspan="3">Ah, you're back! ...And looking much better without that sea water dripping from your hair. What can I do for ya?</td>
+</tr>
+<tr>
+  <td>How can I earn some money?</td>
+  <td>How do I get stronger?</td>
+  <td>Where can I get some clothes?</td>
+</tr>
+<tr>
+  <td colspan="3">[See other instances]</td>
 </tr>
 </tbody>
 </table>

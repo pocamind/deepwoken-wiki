@@ -1,6 +1,6 @@
 ---
 title: Withered Phantomcleave
-revid: 236180
+revid: 236193
 source: https://deepwoken.fandom.com/wiki/Withered_Phantomcleave
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Katanas, Weapons with Unique Criticals, Medium Weapons, Legendary Weapons, Reforged Weapons]
@@ -38,7 +38,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Katan
 
 ## Description
 
-The Withered Phantomcleave is a Medium Weapon obtained by interacting with the [Lost Forge](Lost_Forge_of_Leiuna.md) with a [Katana](Katana.md) equipped or held.
+The Withered Phantomcleave is a Medium Weapon obtained by interacting with the [Lost Forge](Lost_Forge_of_Leiuna.md) with a [Alloyed Katana](Katana.md) equipped or held.
 
 ## Talents
 

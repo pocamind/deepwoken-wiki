@@ -1,6 +1,6 @@
 ---
 title: Mounts
-revid: 235265
+revid: 236215
 source: https://deepwoken.fandom.com/wiki/Mounts
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Mechanics]
@@ -24,13 +24,13 @@ Mounts are tamed creatures or objects that can be used to traverse terrain quick
 
 ### Thresher
 
--   _**Obtainment:**_ The Thresher mount can be purchased at [Sordino](Sordino.md) after completing his quest. Doing so will unlock his shop permanently across all slots for 3.
+-   _**Obtainment:**_ The Thresher mount can be purchased at [Sordino](Sordino.md) after completing his quest. Doing so will unlock his shop permanently across all slots for 2500.
     -   The Thresher walks with speed of 22 stud/sec and runs with speed of 34.5 stud/s.
     -   The Thresher mount's movement speed is affected by any movement speed modifiers you currently have, though the effectiveness of your movement speed modifiers will be greatly reduced.
 
 ### Felwind Broom
 
--   _**Obtainment:**_ The Felwind Broom mount can be purchased at [Carmilla Spellhardt](Carmilla_Spellhardt.md) in [The Floating Keep](The_Floating_Keep.md) for 1000 joy. Once you had bought it from Carmilla, this mount will be unlocked permanently across all slots at [Sordino](Sordino.md) for a price of 5.
+-   _**Obtainment:**_ The Felwind Broom mount can be purchased at [Carmilla Spellhardt](Carmilla_Spellhardt.md) in [The Floating Keep](The_Floating_Keep.md) for 1000 joy. Once you had bought it from Carmilla, this mount will be unlocked permanently across all slots at [Sordino](Sordino.md) for a price of 5000.
     -   Using the critical while mounted will cause the broom to do a dash that costs 50 flat [Ether](Ether.md).
     -   The critical will go the same distance, even in water.
 

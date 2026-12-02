@@ -1,6 +1,6 @@
 ---
 title: Crowns
-revid: 236167
+revid: 236204
 source: https://deepwoken.fandom.com/wiki/Crowns
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Currency, Mechanics]
@@ -146,7 +146,7 @@ Crowns are able to be exchanged for Knowledge or Notes by interacting with the i
 
 Some NPCs only exchange Crowns for goods and services, these are:
 
--   [Sev](Sev.md), the Dye Vendor, exchanging 1 Crown per [Dye Packet](Dye_Packet.md), or 20 Crowns for the Manycolored Equipment unlock, allowing free and infinite dye usage on _equipment_.
+-   [Sev](Sev.md), the Dye Vendor, exchanging 1 Crown per [Dye Packet](Dye_Packet.md), or 15 Crowns for the Manycolored Equipment unlock, allowing free and infinite dye usage on _equipment_.
 -   While [Traan Zakshun](Traan_Zakshun.md) sells goods for Notes normally, his Black Market wares are sold exclusively for Crowns.
 
 ## **Trivia**

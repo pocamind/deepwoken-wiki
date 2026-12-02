@@ -1,6 +1,6 @@
 ---
 title: Tenacity
-revid: 236138
+revid: 236237
 source: https://deepwoken.fandom.com/wiki/Tenacity
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Named Weapons, Weapons with Talents, Shields, Offhand]
@@ -34,7 +34,7 @@ Variants: [Old World Greatshield](Old_World_Greatshield.md)
 
 ## Description
 
-**Tenacity** is a shield, an enhanced variant of the [Old World Greatshield](Old_World_Greatshield.md).
+**Tenacity** is a shield. It was formerly an enhanced variant of the [Old World Greatshield](Old_World_Greatshield.md).
 
 The **Max Posture Bonus** stat can be increased with **Weight Quality Stars**.
 

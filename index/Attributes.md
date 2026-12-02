@@ -1,6 +1,6 @@
 ---
 title: Attributes
-revid: 233455
+revid: 236250
 source: https://deepwoken.fandom.com/wiki/Attributes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attributes, Character, Mechanics]
@@ -116,7 +116,7 @@ Body **(BDY)** and Mind **(MND)** are categories for the Core Attributes. Talent
     -   Charisma can be used in certain dialogue checks that require charisma.
     -   NPCs and players will positively respond to your citations from _How To Make Friends_ at 33 charisma, and eagerly at 66 charisma.
     -   The [Kyrsieger](Kyrsieger.md), [The Weaving Web](The_Weaving_Web.md), and [Vortex Echo](Vortex_Echo.md) need charisma to be equipped.
--   Gain Charisma EXP by selling or purchasing items, getting good reputation with a faction, playing [Instruments](Instruments.md), using the [Encyclopedia](Training_Gear.md#attribute-training-gears) (sets **intent** on Intelligence), [Math Textbook](Training_Gear.md#attribute-training-gears), or How To Make Friends book.
+-   Gain Charisma EXP by selling or purchasing items, getting good reputation with a faction, playing [Instruments](Instruments.md), using the [Encyclopedia](Training_Gear.md#attribute-training-gears) (sets **intent** on Intelligence), [Math Textbook](Training_Gear.md#attribute-training-gears), or [How to Make Friends](How_to_Make_Friends.md) book.
 -   _**[Unbounded](Attributes_Unbound.md#charisma-unbound) by completing the [Karliah](Karliah.md) quest and telling her to return to [Etris](Etris.md).**_
 
 ## Weapon Attributes

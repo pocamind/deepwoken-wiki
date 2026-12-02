@@ -1,6 +1,6 @@
 ---
 title: Loot Tables
-revid: 235168
+revid: 236195
 source: https://deepwoken.fandom.com/wiki/Loot_Tables
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages, Stub pages without reason, StubPages]
@@ -775,10 +775,7 @@ All bosses have differing loot tables found here
   <td>
   <ul>
     <li><b>Legendary Weapons</b>:</li>
-    <li><b>Unenchantable Weapons</b>:
-  <ol>
-    <li><b>Heavy Weapons</b>: <a href="Bloodbane.md">Bloodbane</a></li>
-  </ol></li>
+    <li><b>Unenchantable Weapons</b>:</li>
   </ul></td>
 </tr>
 <tr>
@@ -1255,7 +1252,7 @@ All bosses have differing loot tables found here
     <li><b>Medium Weapons</b>:</li>
     <li><b>Heavy Weapons</b>:</li>
   </ol></li>
-    <li><b>Offhand Weapons</b>: <a href="Tenacity.md">Tenacity</a> (extremely rare)</li>
+    <li><b>Offhand Weapons</b>:</li>
   </ul></td>
 </tr>
 <tr>

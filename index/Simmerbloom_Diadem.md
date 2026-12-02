@@ -1,6 +1,6 @@
 ---
 title: Simmerbloom Diadem
-revid: 234508
+revid: 236211
 source: https://deepwoken.fandom.com/wiki/Simmerbloom_Diadem
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Head, Ornaments, The Covenant of Flame, Equipment with Talents, Equipment with Exclusive Talents]
@@ -19,14 +19,14 @@ categories: [Equipment, Head, Ornaments, The Covenant of Flame, Equipment with T
 | innate talent | Simmerbloom |
 | bankable | Yes |
 | droppable | Yes |
-| enchantable | No |
+| enchantable | Only on obtainment[1] |
 | pass down | Yes |
-| obtainment | Saramaed Hollow, Sold in Traan Zakshun's black market for 25 , AskaVow of Iron:, Flame Worshipper Memento |
+| obtainment | Saramaed Hollow, Sold in Traan Zakshun's black market for 15 , AskaVow of Iron:, Flame Worshipper Memento |
 | description | Another relic of Aska's, this ancient artifact was once in the hands of the elusive pioneer of flamecharm. Bestowed by flame worshippers and seldom seen, its precise origins are shrouded in mystery. The flame that flickers within its adorned flower suggests a hidden power, making it a priceless treasure for those who truly understand its significance. |
 
 ## Description
 
-The **Simmerbloom Diadem** is an [Equipment](Equipment.md) item under the "Head" category.
+The **Simmerbloom Diadem** is an **unenchantable**[\[1\]](#cite-note-unenchantable-1) [Equipment](Equipment.md) item under the "Head" category.
 
 [Simmerbloom](Talents.md#simmerbloom) augments your [Pleeksty's Inferno](<Pleeksty's_Inferno.md>), allowing your M1s to apply burn or proc Eruptions on hit.
 
@@ -36,3 +36,7 @@ This includes inflicting burn on downed people, making it a good option to keep 
 
 -   This was the second equipment item with to have the 'Unique' rarity.
 -   Was previously first piece of equipment to require investment into an Attunement, and the first to require investment into [Flamecharm](Flamecharm.md) by extension. However, this requirement was removed in the [May 2nd, 2026](Version_History/2026.md#may-2nd-2026) (Free Week) update.
+
+## References
+
+1.  ↑ [1.0](#cite-ref-unenchantable-1-0) [1.1](#cite-ref-unenchantable-1-1) This equipment item cannot be [enchanted](Enchantments.md) via [Enchant Grease](Enchant_Grease.md), but there is an extremely small chance that it may be enchanted with a non-exclusive Equipment Enchantment upon being obtained.

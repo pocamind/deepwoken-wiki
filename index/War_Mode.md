@@ -1,6 +1,6 @@
 ---
 title: War Mode
-revid: 233676
+revid: 236198
 source: https://deepwoken.fandom.com/wiki/War_Mode
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -129,7 +129,6 @@ Warchest
   <td><b><a href="Weapons.md">Weapons</a></b></td>
   <td>
   <ul>
-    <li><b>Named Weapons</b>: <a href="Warmonger.md">Warmonger</a></li>
     <li><b>Legendary Weapons</b>: <a href="Curved_Blade_of_Winds.md"><font>Curved Blade of Winds</font></a></li>
     <li><b>Generic Weapons</b>:
   <ol>

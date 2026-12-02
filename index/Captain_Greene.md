@@ -1,9 +1,9 @@
 ---
 title: Captain Greene
-revid: 229117
+revid: 236184
 source: https://deepwoken.fandom.com/wiki/Captain_Greene
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Individuals with He/him pronouns, "Content not present in-game"]
+categories: [Individuals with He/him pronouns]
 ---
 
 # Captain Greene
@@ -13,10 +13,7 @@ categories: [Individuals with He/him pronouns, "Content not present in-game"]
 | name | Greene |
 | alias | Cpt. |
 | pronouns | He/him |
-
-**Content is not present in-game**  
-The subject of this page is mentioned in-game, but is not tangibly implemented into the game.  
-E.G. a character mentioned in a book doesn't exist as an interactible NPC.
+| affiliation | The Summer Company |
 
 ## Description
 

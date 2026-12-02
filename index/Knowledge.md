@@ -1,6 +1,6 @@
 ---
 title: Knowledge
-revid: 231737
+revid: 236223
 source: https://deepwoken.fandom.com/wiki/Knowledge
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Mechanics, Currency]
@@ -89,12 +89,12 @@ Each transaction is conducted via dialogue option, with Knowledge being _consume
     -   Using Shrine of Blasphemy when below Power 17 will level you up 3 times, almost offsetting the Knowledge cost entirely.
 -   Engaging in a deal with the **[Shrine of Ego](Deep_Shrines/Shrine_of_Ego.md) costs 1 Knowledge.**
 -   Purchasing [Clarity](<Yun'Shul,_Keeper_of_Hearts.md>) from [Misérables](Misérables.md), costs 15 Knowledge. If you wish to stack Clarity wishes, it costs an extra 5 on top of the previous Knowledge cost. (e.g. 15 -> 20 -> 25 -> 30; by stacking a mere 4 wishes, you have spent a total of 90 Knowledge.)
--   Purchasing an item from a [Blacksmith](Blacksmith.md) using [Seasonal Medals](Seasonal_Medals.md), this can range from 1 to 10 Knowledge depending on the item.
+-   Purchasing an item from a [Blacksmith](Blacksmith.md) using [Seasonal Medals](Seasonal_Medals.md), this can range from 1 to 15 Knowledge depending on the item.
 -   Purchasing [Enchant Grease](Enchant_Grease.md) from [Laplace](Laplace.md), costs 5 Knowledge per Grease.
 -   Fully progressing your [Oath](Oaths.md), costs 10 Knowledge. This can only be done if you've fully progressed the Oath previously on another character. Speak to the Oath giver to perform this action. Note: [Bladeharper](Oath%253A_Bladeharper.md), [Chainwarden](Oath%253A_Chainwarden.md), [Blightsurger](Oath%253A_Blightsurger.md), and [Soulbreaker](Oath%253A_Soulbreaker.md) cannot be skipped this way.
 -   Changing your [Resonance](Resonance.md) shape at a [Barber](Barber.md), costs 1 Knowledge.
 -   Withdrawing an item that requires a _Vow of Safekeeping_ to be placed in the bank, costs 1 Knowledge. The _Vow of Safekeeping_ allows you to [bank](Item_Bank.md) any [Enchanted](Enchantments.md) item, any Soulbound item, or any [Relic](Relics.md)\-tier item.
--   Using the Sacrificial Boon Talent on [Ritual Sacrifice](Ritual_Sacrifice.md), consuming 5 Knowledge per use.
+-   Exchanging knowledge via the [Soothsayer](Soothsayer.md) for 300 Notes and Ministry reputation
 
 ## Trivia
 

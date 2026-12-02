@@ -1,6 +1,6 @@
 ---
 title: Weapons
-revid: 235598
+revid: 236206
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Character, Mechanics]
@@ -84,9 +84,7 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b><br>
-  <div><br>
-  <a href="#rangescraper">Rangescraper</a></div></td>
+  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b></td>
   <td>25 LHT</td>
   <td>14.5</td>
   <td>LHT: 8</td>
@@ -110,21 +108,6 @@ All weapons within the game have the chance of being found with or without diffe
   <td>1.2x</td>
   <td>19.6</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Rangescraper.md">Rangescraper</a></b><br>
-  <div><br>
-  <a href="#gilded-knife">Gilded Knife</a></div></td>
-  <td>35 LHT</td>
-  <td>18</td>
-  <td>LHT: 7.5</td>
-  <td>-</td>
-  <td>-</td>
-  <td>2</td>
-  <td>11</td>
-  <td>1.3x</td>
-  <td>28.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Canor_Fang.md">Canor Fang</a></b></td>
@@ -1039,13 +1022,13 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b><a href="Repeater.md">Repeater</a></b></td>
   <td>65 LHT</td>
   <td>14.5</td>
-  <td>LHT: 8</td>
+  <td>LHT: 8.5</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
   <td>12</td>
   <td>1.25x</td>
-  <td>23.2</td>
+  <td>23.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -2022,9 +2005,7 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b><br>
-  <div><br>
-  <a href="#ritual-sacrifice">Ritual Sacrifice</a></div></td>
+  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b></td>
   <td>35 MED</td>
   <td>19</td>
   <td>MED: 5</td>
@@ -2035,21 +2016,6 @@ All weapons within the game have the chance of being found with or without diffe
   <td>0.9x</td>
   <td>26.1</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Ritual_Sacrifice.md">Ritual Sacrifice</a></b><br>
-  <div><br>
-  <a href="#ritual-spear">Ritual Spear</a></div></td>
-  <td>35 MED</td>
-  <td>25</td>
-  <td>MED: 7</td>
-  <td>25%</td>
-  <td>-</td>
-  <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
-  <td>38.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
@@ -3000,7 +2966,6 @@ All weapons within the game have the chance of being found with or without diffe
 <tr>
   <td><b><a href="Zweihander.md">Zweihander</a></b><br>
   <div><br>
-  <a href="#bloodbane">Bloodbane</a><br>
   <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -3159,23 +3124,6 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodbane.md">Bloodbane</a></b><br>
-  <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>23</td>
-  <td>HVY: 7</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>33.6</td>
-  <td><b>✓</b> <b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
   <td>65 HVY<br>
   55 ICE<br>
@@ -3237,8 +3185,7 @@ All weapons within the game have the chance of being found with or without diffe
 <tr>
   <td><b><a href="Zweihander.md">Alloyed Zweihander</a></b><br>
   <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#bloodbane">Bloodbane</a></div></td>
+  <a href="#zweihander">Zweihander</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>23</td>
@@ -3380,7 +3327,7 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b></td>
   <td>100 HVY<br>
   50 MND</td>
-  <td>25</td>
+  <td>24</td>
   <td>HVY: 10<br>
   MND: 3</td>
   <td>-</td>
@@ -3389,7 +3336,7 @@ All weapons within the game have the chance of being found with or without diffe
   <td>9.5</td>
   <td>0.66x<br>
   0.1s end.</td>
-  <td>49.4</td>
+  <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
@@ -3453,7 +3400,6 @@ All weapons within the game have the chance of being found with or without diffe
 <tr>
   <td><b><a href="Steel_Maul.md">Steel Maul</a></b><br>
   <div><br>
-  <a href="#warmonger">Warmonger</a><br>
   <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -3515,23 +3461,6 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Warmonger.md">Warmonger</a></b><br>
-  <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>27</td>
-  <td>HVY: 10</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>47.3</td>
-  <td><b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Great_Maul.md">Great Maul</a></b></td>
   <td>75 HVY<br>
   30 STR</td>
@@ -3561,8 +3490,7 @@ All weapons within the game have the chance of being found with or without diffe
 <tr>
   <td><b><a href="Steel_Maul.md">Alloyed Steel Maul</a></b><br>
   <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#warmonger">Warmonger</a></div></td>
+  <a href="#steel-maul">Steel Maul</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>24</td>
@@ -4693,9 +4621,7 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b><br>
-  <div><br>
-  <a href="#rangescraper">Rangescraper</a></div></td>
+  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b></td>
   <td>25 LHT</td>
   <td>14.5</td>
   <td>LHT: 8</td>
@@ -4719,21 +4645,6 @@ All weapons within the game have the chance of being found with or without diffe
   <td>1.2x</td>
   <td>19.6</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Rangescraper.md">Rangescraper</a></b><br>
-  <div><br>
-  <a href="#gilded-knife">Gilded Knife</a></div></td>
-  <td>35 LHT</td>
-  <td>18</td>
-  <td>LHT: 7.5</td>
-  <td>-</td>
-  <td>-</td>
-  <td>2</td>
-  <td>11</td>
-  <td>1.3x</td>
-  <td>28.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Canor_Fang.md">Canor Fang</a></b></td>
@@ -5648,13 +5559,13 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b><a href="Repeater.md">Repeater</a></b></td>
   <td>65 LHT</td>
   <td>14.5</td>
-  <td>LHT: 8</td>
+  <td>LHT: 8.5</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
   <td>12</td>
   <td>1.25x</td>
-  <td>23.2</td>
+  <td>23.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -5771,9 +5682,7 @@ Daggers
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b><br>
-  <div><br>
-  <a href="#rangescraper">Rangescraper</a></div></td>
+  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b></td>
   <td>25 LHT</td>
   <td>14.5</td>
   <td>LHT: 8</td>
@@ -5797,21 +5706,6 @@ Daggers
   <td>1.2x</td>
   <td>19.6</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Rangescraper.md">Rangescraper</a></b><br>
-  <div><br>
-  <a href="#gilded-knife">Gilded Knife</a></div></td>
-  <td>35 LHT</td>
-  <td>18</td>
-  <td>LHT: 7.5</td>
-  <td>-</td>
-  <td>-</td>
-  <td>2</td>
-  <td>11</td>
-  <td>1.3x</td>
-  <td>28.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Canor_Fang.md">Canor Fang</a></b></td>
@@ -6777,13 +6671,13 @@ Pistols
   <td><b><a href="Repeater.md">Repeater</a></b></td>
   <td>65 LHT</td>
   <td>14.5</td>
-  <td>LHT: 8</td>
+  <td>LHT: 8.5</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
   <td>12</td>
   <td>1.25x</td>
-  <td>23.2</td>
+  <td>23.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -7780,9 +7674,7 @@ Pistols
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b><br>
-  <div><br>
-  <a href="#ritual-sacrifice">Ritual Sacrifice</a></div></td>
+  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b></td>
   <td>35 MED</td>
   <td>19</td>
   <td>MED: 5</td>
@@ -7793,21 +7685,6 @@ Pistols
   <td>0.9x</td>
   <td>26.1</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Ritual_Sacrifice.md">Ritual Sacrifice</a></b><br>
-  <div><br>
-  <a href="#ritual-spear">Ritual Spear</a></div></td>
-  <td>35 MED</td>
-  <td>25</td>
-  <td>MED: 7</td>
-  <td>25%</td>
-  <td>-</td>
-  <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
-  <td>38.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
@@ -9379,9 +9256,7 @@ Spears
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b><br>
-  <div><br>
-  <a href="#ritual-sacrifice">Ritual Sacrifice</a></div></td>
+  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b></td>
   <td>35 MED</td>
   <td>19</td>
   <td>MED: 5</td>
@@ -9392,21 +9267,6 @@ Spears
   <td>0.9x</td>
   <td>26.1</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Ritual_Sacrifice.md">Ritual Sacrifice</a></b><br>
-  <div><br>
-  <a href="#ritual-spear">Ritual Spear</a></div></td>
-  <td>35 MED</td>
-  <td>25</td>
-  <td>MED: 7</td>
-  <td>25%</td>
-  <td>-</td>
-  <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
-  <td>38.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
@@ -10445,7 +10305,6 @@ Bows
 <tr>
   <td><b><a href="Zweihander.md">Zweihander</a></b><br>
   <div><br>
-  <a href="#bloodbane">Bloodbane</a><br>
   <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -10604,23 +10463,6 @@ Bows
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodbane.md">Bloodbane</a></b><br>
-  <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>23</td>
-  <td>HVY: 7</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>33.6</td>
-  <td><b>✓</b> <b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
   <td>65 HVY<br>
   55 ICE<br>
@@ -10682,8 +10524,7 @@ Bows
 <tr>
   <td><b><a href="Zweihander.md">Alloyed Zweihander</a></b><br>
   <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#bloodbane">Bloodbane</a></div></td>
+  <a href="#zweihander">Zweihander</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>23</td>
@@ -10825,7 +10666,7 @@ Bows
   <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b></td>
   <td>100 HVY<br>
   50 MND</td>
-  <td>25</td>
+  <td>24</td>
   <td>HVY: 10<br>
   MND: 3</td>
   <td>-</td>
@@ -10834,7 +10675,7 @@ Bows
   <td>9.5</td>
   <td>0.66x<br>
   0.1s end.</td>
-  <td>49.4</td>
+  <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
@@ -10898,7 +10739,6 @@ Bows
 <tr>
   <td><b><a href="Steel_Maul.md">Steel Maul</a></b><br>
   <div><br>
-  <a href="#warmonger">Warmonger</a><br>
   <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -10960,23 +10800,6 @@ Bows
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Warmonger.md">Warmonger</a></b><br>
-  <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>27</td>
-  <td>HVY: 10</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>47.3</td>
-  <td><b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Great_Maul.md">Great Maul</a></b></td>
   <td>75 HVY<br>
   30 STR</td>
@@ -11006,8 +10829,7 @@ Bows
 <tr>
   <td><b><a href="Steel_Maul.md">Alloyed Steel Maul</a></b><br>
   <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#warmonger">Warmonger</a></div></td>
+  <a href="#steel-maul">Steel Maul</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>24</td>
@@ -11612,7 +11434,6 @@ Greatswords
 <tr>
   <td><b><a href="Zweihander.md">Zweihander</a></b><br>
   <div><br>
-  <a href="#bloodbane">Bloodbane</a><br>
   <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -11771,23 +11592,6 @@ Greatswords
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodbane.md">Bloodbane</a></b><br>
-  <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>23</td>
-  <td>HVY: 7</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>33.6</td>
-  <td><b>✓</b> <b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
   <td>65 HVY<br>
   55 ICE<br>
@@ -11849,8 +11653,7 @@ Greatswords
 <tr>
   <td><b><a href="Zweihander.md">Alloyed Zweihander</a></b><br>
   <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#bloodbane">Bloodbane</a></div></td>
+  <a href="#zweihander">Zweihander</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>23</td>
@@ -11992,7 +11795,7 @@ Greatswords
   <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b></td>
   <td>100 HVY<br>
   50 MND</td>
-  <td>25</td>
+  <td>24</td>
   <td>HVY: 10<br>
   MND: 3</td>
   <td>-</td>
@@ -12001,7 +11804,7 @@ Greatswords
   <td>9.5</td>
   <td>0.66x<br>
   0.1s end.</td>
-  <td>49.4</td>
+  <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
@@ -12082,7 +11885,6 @@ Greathammers
 <tr>
   <td><b><a href="Steel_Maul.md">Steel Maul</a></b><br>
   <div><br>
-  <a href="#warmonger">Warmonger</a><br>
   <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -12144,23 +11946,6 @@ Greathammers
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Warmonger.md">Warmonger</a></b><br>
-  <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>27</td>
-  <td>HVY: 10</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>47.3</td>
-  <td><b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Great_Maul.md">Great Maul</a></b></td>
   <td>75 HVY<br>
   30 STR</td>
@@ -12190,8 +11975,7 @@ Greathammers
 <tr>
   <td><b><a href="Steel_Maul.md">Alloyed Steel Maul</a></b><br>
   <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#warmonger">Warmonger</a></div></td>
+  <a href="#steel-maul">Steel Maul</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>24</td>
@@ -13510,20 +13294,10 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b><br>
-  <div><br>
-  <a href="Tenacity.md">Tenacity</a></div></td>
+  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b></td>
   <td>30 FTD</td>
   <td>5</td>
   <td><b>✗</b></td>
-</tr>
-<tr>
-  <td><b><a href="Tenacity.md">Tenacity</a></b><br>
-  <div><br>
-  <a href="Old_World_Greatshield.md">Old World Greatshield</a></div></td>
-  <td>30 FTD</td>
-  <td>5</td>
-  <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
@@ -13759,20 +13533,10 @@ Shields
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b><br>
-  <div><br>
-  <a href="Tenacity.md">Tenacity</a></div></td>
+  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b></td>
   <td>30 FTD</td>
   <td>5</td>
   <td><b>✗</b></td>
-</tr>
-<tr>
-  <td><b><a href="Tenacity.md">Tenacity</a></b><br>
-  <div><br>
-  <a href="Old_World_Greatshield.md">Old World Greatshield</a></div></td>
-  <td>30 FTD</td>
-  <td>5</td>
-  <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
@@ -14051,7 +13815,6 @@ Pressing Y will change your stance, changing the way you wield your weapon.
     -   Relic: [Relic](Relics.md) rarity weapons that are functionally identical to Legendary Weapons, though they often have more unique obtainment methods. These will be treated as Legendary Weapons as they are functionally identical with only differing drop sources.
         
 -   Alloyed Weapon: Weapons stats from the [Alloyed](Pluripotent_Alloy.md) version. Stats which remain white are the same as the non-alloyed version.
--   Named Items: Similar to Alloyed weapons, these weapons are enhanced variants of a normal weapon, having unique traits and differing stats from their base variants. Stats which remain white are the same as their non-Named versions.
 -   Hallowtide: Weapons only obtainable during the [Hallowtide event](Hallowtide.md), which occurs yearly to celebrate Halloween, or with [Hallowtide Medals](Seasonal_Medals.md) at [Blacksmiths](Blacksmith.md) outside of the event. These weapons cannot be dropped but can be passed down normally through the [Hippocampal Pool](Hippocampal_Pool.md) located in the [Fragments of Self](Fragments_of_Self.md).
 -   **Boss Weapon:** Weapons that can only be obtained by killing certain [Bosses](Bosses.md). Boss Weapons with additional tags (e.g. Legendary Weapon) will have the other tags prioritized instead.
 -   [**Origin Weapon:**](Origins.md) Weapons exclusive to a specific [Origin](Origins.md). These weapons often have unique obtainment methods.
@@ -14113,9 +13876,7 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b><br>
-  <div><br>
-  <a href="#rangescraper">Rangescraper</a></div></td>
+  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b></td>
   <td>25 LHT</td>
   <td>14.5</td>
   <td>LHT: 8</td>
@@ -14139,21 +13900,6 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>1.2x</td>
   <td>19.6</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Rangescraper.md">Rangescraper</a></b><br>
-  <div><br>
-  <a href="#gilded-knife">Gilded Knife</a></div></td>
-  <td>35 LHT</td>
-  <td>18</td>
-  <td>LHT: 7.5</td>
-  <td>-</td>
-  <td>-</td>
-  <td>2</td>
-  <td>11</td>
-  <td>1.3x</td>
-  <td>28.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Canor_Fang.md">Canor Fang</a></b></td>
@@ -14957,13 +14703,13 @@ For more in-depth info about the weapon class, see [Pistols](Pistols.md).
   <td><b><a href="Repeater.md">Repeater</a></b></td>
   <td>65 LHT</td>
   <td>14.5</td>
-  <td>LHT: 8</td>
+  <td>LHT: 8.5</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
   <td>12</td>
   <td>1.25x</td>
-  <td>23.2</td>
+  <td>23.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -15257,9 +15003,7 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b><br>
-  <div><br>
-  <a href="#rangescraper">Rangescraper</a></div></td>
+  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b></td>
   <td>25 LHT</td>
   <td>14.5</td>
   <td>LHT: 8</td>
@@ -15283,21 +15027,6 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>1.2x</td>
   <td>19.6</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Rangescraper.md">Rangescraper</a></b><br>
-  <div><br>
-  <a href="#gilded-knife">Gilded Knife</a></div></td>
-  <td>35 LHT</td>
-  <td>18</td>
-  <td>LHT: 7.5</td>
-  <td>-</td>
-  <td>-</td>
-  <td>2</td>
-  <td>11</td>
-  <td>1.3x</td>
-  <td>28.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Canor_Fang.md">Canor Fang</a></b></td>
@@ -16212,13 +15941,13 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td><b><a href="Repeater.md">Repeater</a></b></td>
   <td>65 LHT</td>
   <td>14.5</td>
-  <td>LHT: 8</td>
+  <td>LHT: 8.5</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
   <td>12</td>
   <td>1.25x</td>
-  <td>23.2</td>
+  <td>23.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -17106,9 +16835,7 @@ For more in-depth info about the weapon class, see [Spears](Spears.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b><br>
-  <div><br>
-  <a href="#ritual-sacrifice">Ritual Sacrifice</a></div></td>
+  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b></td>
   <td>35 MED</td>
   <td>19</td>
   <td>MED: 5</td>
@@ -17119,21 +16846,6 @@ For more in-depth info about the weapon class, see [Spears](Spears.md).
   <td>0.9x</td>
   <td>26.1</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Ritual_Sacrifice.md">Ritual Sacrifice</a></b><br>
-  <div><br>
-  <a href="#ritual-spear">Ritual Spear</a></div></td>
-  <td>35 MED</td>
-  <td>25</td>
-  <td>MED: 7</td>
-  <td>25%</td>
-  <td>-</td>
-  <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
-  <td>38.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
@@ -18914,9 +18626,7 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b><br>
-  <div><br>
-  <a href="#ritual-sacrifice">Ritual Sacrifice</a></div></td>
+  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b></td>
   <td>35 MED</td>
   <td>19</td>
   <td>MED: 5</td>
@@ -18927,21 +18637,6 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>0.9x</td>
   <td>26.1</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Ritual_Sacrifice.md">Ritual Sacrifice</a></b><br>
-  <div><br>
-  <a href="#ritual-spear">Ritual Spear</a></div></td>
-  <td>35 MED</td>
-  <td>25</td>
-  <td>MED: 7</td>
-  <td>25%</td>
-  <td>-</td>
-  <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
-  <td>38.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
@@ -19936,7 +19631,6 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
 <tr>
   <td><b><a href="Zweihander.md">Zweihander</a></b><br>
   <div><br>
-  <a href="#bloodbane">Bloodbane</a><br>
   <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -20095,23 +19789,6 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodbane.md">Bloodbane</a></b><br>
-  <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>23</td>
-  <td>HVY: 7</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>33.6</td>
-  <td><b>✓</b> <b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
   <td>65 HVY<br>
   55 ICE<br>
@@ -20173,8 +19850,7 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
 <tr>
   <td><b><a href="Zweihander.md">Alloyed Zweihander</a></b><br>
   <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#bloodbane">Bloodbane</a></div></td>
+  <a href="#zweihander">Zweihander</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>23</td>
@@ -20316,7 +19992,7 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b></td>
   <td>100 HVY<br>
   50 MND</td>
-  <td>25</td>
+  <td>24</td>
   <td>HVY: 10<br>
   MND: 3</td>
   <td>-</td>
@@ -20325,7 +20001,7 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>9.5</td>
   <td>0.66x<br>
   0.1s end.</td>
-  <td>49.4</td>
+  <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
@@ -20408,7 +20084,6 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
 <tr>
   <td><b><a href="Steel_Maul.md">Steel Maul</a></b><br>
   <div><br>
-  <a href="#warmonger">Warmonger</a><br>
   <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -20470,23 +20145,6 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Warmonger.md">Warmonger</a></b><br>
-  <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>27</td>
-  <td>HVY: 10</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>47.3</td>
-  <td><b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Great_Maul.md">Great Maul</a></b></td>
   <td>75 HVY<br>
   30 STR</td>
@@ -20516,8 +20174,7 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
 <tr>
   <td><b><a href="Steel_Maul.md">Alloyed Steel Maul</a></b><br>
   <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#warmonger">Warmonger</a></div></td>
+  <a href="#steel-maul">Steel Maul</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>24</td>
@@ -21127,7 +20784,6 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
 <tr>
   <td><b><a href="Zweihander.md">Zweihander</a></b><br>
   <div><br>
-  <a href="#bloodbane">Bloodbane</a><br>
   <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -21286,23 +20942,6 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodbane.md">Bloodbane</a></b><br>
-  <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>23</td>
-  <td>HVY: 7</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>33.6</td>
-  <td><b>✓</b> <b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
   <td>65 HVY<br>
   55 ICE<br>
@@ -21364,8 +21003,7 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
 <tr>
   <td><b><a href="Zweihander.md">Alloyed Zweihander</a></b><br>
   <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#bloodbane">Bloodbane</a></div></td>
+  <a href="#zweihander">Zweihander</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>23</td>
@@ -21507,7 +21145,7 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b></td>
   <td>100 HVY<br>
   50 MND</td>
-  <td>25</td>
+  <td>24</td>
   <td>HVY: 10<br>
   MND: 3</td>
   <td>-</td>
@@ -21516,7 +21154,7 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>9.5</td>
   <td>0.66x<br>
   0.1s end.</td>
-  <td>49.4</td>
+  <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
@@ -21580,7 +21218,6 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
 <tr>
   <td><b><a href="Steel_Maul.md">Steel Maul</a></b><br>
   <div><br>
-  <a href="#warmonger">Warmonger</a><br>
   <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -21642,23 +21279,6 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Warmonger.md">Warmonger</a></b><br>
-  <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>27</td>
-  <td>HVY: 10</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>47.3</td>
-  <td><b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Great_Maul.md">Great Maul</a></b></td>
   <td>75 HVY<br>
   30 STR</td>
@@ -21688,8 +21308,7 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
 <tr>
   <td><b><a href="Steel_Maul.md">Alloyed Steel Maul</a></b><br>
   <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#warmonger">Warmonger</a></div></td>
+  <a href="#steel-maul">Steel Maul</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>24</td>
@@ -22906,20 +22525,10 @@ Shields are defensive tools that when wielded in your offhand, apply their postu
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b><br>
-  <div><br>
-  <a href="Tenacity.md">Tenacity</a></div></td>
+  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b></td>
   <td>30 FTD</td>
   <td>5</td>
   <td><b>✗</b></td>
-</tr>
-<tr>
-  <td><b><a href="Tenacity.md">Tenacity</a></b><br>
-  <div><br>
-  <a href="Old_World_Greatshield.md">Old World Greatshield</a></div></td>
-  <td>30 FTD</td>
-  <td>5</td>
-  <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
@@ -23167,20 +22776,10 @@ For more in-depth info about the weapon class, see [Pistols](Pistols.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b><br>
-  <div><br>
-  <a href="Tenacity.md">Tenacity</a></div></td>
+  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b></td>
   <td>30 FTD</td>
   <td>5</td>
   <td><b>✗</b></td>
-</tr>
-<tr>
-  <td><b><a href="Tenacity.md">Tenacity</a></b><br>
-  <div><br>
-  <a href="Old_World_Greatshield.md">Old World Greatshield</a></div></td>
-  <td>30 FTD</td>
-  <td>5</td>
-  <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
@@ -23459,9 +23058,7 @@ Every player-obtainable weapon, excluding offhands.
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b><br>
-  <div><br>
-  <a href="#rangescraper">Rangescraper</a></div></td>
+  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b></td>
   <td>25 LHT</td>
   <td>14.5</td>
   <td>LHT: 8</td>
@@ -23485,21 +23082,6 @@ Every player-obtainable weapon, excluding offhands.
   <td>1.2x</td>
   <td>19.6</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Rangescraper.md">Rangescraper</a></b><br>
-  <div><br>
-  <a href="#gilded-knife">Gilded Knife</a></div></td>
-  <td>35 LHT</td>
-  <td>18</td>
-  <td>LHT: 7.5</td>
-  <td>-</td>
-  <td>-</td>
-  <td>2</td>
-  <td>11</td>
-  <td>1.3x</td>
-  <td>28.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Canor_Fang.md">Canor Fang</a></b></td>
@@ -24414,13 +23996,13 @@ Every player-obtainable weapon, excluding offhands.
   <td><b><a href="Repeater.md">Repeater</a></b></td>
   <td>65 LHT</td>
   <td>14.5</td>
-  <td>LHT: 8</td>
+  <td>LHT: 8.5</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
   <td>12</td>
   <td>1.25x</td>
-  <td>23.2</td>
+  <td>23.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -25397,9 +24979,7 @@ Every player-obtainable weapon, excluding offhands.
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b><br>
-  <div><br>
-  <a href="#ritual-sacrifice">Ritual Sacrifice</a></div></td>
+  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b></td>
   <td>35 MED</td>
   <td>19</td>
   <td>MED: 5</td>
@@ -25410,21 +24990,6 @@ Every player-obtainable weapon, excluding offhands.
   <td>0.9x</td>
   <td>26.1</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Ritual_Sacrifice.md">Ritual Sacrifice</a></b><br>
-  <div><br>
-  <a href="#ritual-spear">Ritual Spear</a></div></td>
-  <td>35 MED</td>
-  <td>25</td>
-  <td>MED: 7</td>
-  <td>25%</td>
-  <td>-</td>
-  <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
-  <td>38.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
@@ -26375,7 +25940,6 @@ Every player-obtainable weapon, excluding offhands.
 <tr>
   <td><b><a href="Zweihander.md">Zweihander</a></b><br>
   <div><br>
-  <a href="#bloodbane">Bloodbane</a><br>
   <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -26534,23 +26098,6 @@ Every player-obtainable weapon, excluding offhands.
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodbane.md">Bloodbane</a></b><br>
-  <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>23</td>
-  <td>HVY: 7</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>33.6</td>
-  <td><b>✓</b> <b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
   <td>65 HVY<br>
   55 ICE<br>
@@ -26612,8 +26159,7 @@ Every player-obtainable weapon, excluding offhands.
 <tr>
   <td><b><a href="Zweihander.md">Alloyed Zweihander</a></b><br>
   <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#bloodbane">Bloodbane</a></div></td>
+  <a href="#zweihander">Zweihander</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>23</td>
@@ -26755,7 +26301,7 @@ Every player-obtainable weapon, excluding offhands.
   <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b></td>
   <td>100 HVY<br>
   50 MND</td>
-  <td>25</td>
+  <td>24</td>
   <td>HVY: 10<br>
   MND: 3</td>
   <td>-</td>
@@ -26764,7 +26310,7 @@ Every player-obtainable weapon, excluding offhands.
   <td>9.5</td>
   <td>0.66x<br>
   0.1s end.</td>
-  <td>49.4</td>
+  <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
@@ -26828,7 +26374,6 @@ Every player-obtainable weapon, excluding offhands.
 <tr>
   <td><b><a href="Steel_Maul.md">Steel Maul</a></b><br>
   <div><br>
-  <a href="#warmonger">Warmonger</a><br>
   <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -26890,23 +26435,6 @@ Every player-obtainable weapon, excluding offhands.
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Warmonger.md">Warmonger</a></b><br>
-  <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>27</td>
-  <td>HVY: 10</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>47.3</td>
-  <td><b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Great_Maul.md">Great Maul</a></b></td>
   <td>75 HVY<br>
   30 STR</td>
@@ -26936,8 +26464,7 @@ Every player-obtainable weapon, excluding offhands.
 <tr>
   <td><b><a href="Steel_Maul.md">Alloyed Steel Maul</a></b><br>
   <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#warmonger">Warmonger</a></div></td>
+  <a href="#steel-maul">Steel Maul</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>24</td>
@@ -28082,9 +27609,7 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
     -   Scaling: [Par's Glaive](<Par's_Glaive.md>) (30 CHA)
     -   Weight: [Sovereign's Punishment](<Sovereign's_Punishment.md>) (13)
     -   Range: [Darksteel Cleaver](Darksteel_Cleaver.md) (13)
-        
-        -   Honorable mention: [Rangescraper](Rangescraper.md) (11, Talent gives it a scaling range bonus)
-    -   Swing speed: [Rangescraper](Rangescraper.md), [Infected](Infected.md) (1.3x)
+    -   Swing speed: [Infected](Infected.md) (1.3x)
     -   Quantity of unique criticals: [Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>) (5)
 -   Both of the Rifle Basic Attacks have the same range.
 -   Rifles are the only weapon type that have four basic m1s before a flourish.
@@ -28096,7 +27621,6 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
 -   The critical attacks of the [First Light](First_Light.md), [Formless Shard](Formless_Shard.md), [Hero Blades](Hero_Blades.md), [Ignition Deepcrusher](Ignition_Deepcrusher.md), [Iron Requiem](Iron_Requiem.md), [Krulian Knife](Krulian_Knife.md), [Kyrsieger](Kyrsieger.md), [Markor's Inheritor](<Markor's_Inheritor.md>), [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), and [Stoneheart](Stoneheart.md) are mechanically different from all others, having a separate base damage value from the weapons they're tied to.
     -   The First Light, Hero Blades, Ignition Deepcrusher, Iron Requiem, Krulian Knife, and Saintsblade criticals additionally have separate investment scaling from their equipped weapon.
     -   The Formless Shard, Kyrseiger, Sovereign Bangle, and Stoneheart criticals deal flat damage with no investment scaling.
--   The [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), [Handcuffs](Handcuffs.md), and [Formless Shard](Formless_Shard.md) are the only weapons to lack a scaling stat. To make up for this, Saintsblade and Sovereign Bangle have very high base damage; Formless Shard on the other hand...
+-   The [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), [Metal Greatsword](Metal_Greatsword.md), [Handcuffs](Handcuffs.md), and [Formless Shard](Formless_Shard.md) are the only weapons to lack a scaling stat. To make up for this, Saintsblade, Metal Greatsword, and Sovereign Bangle have very high base damage; Formless Shard and Handcuffs on the other hand...
     -   The above weapons are also the only weapons in the game that do not naturally benefit from [Proficiency](Traits.md#proficiency)'s weapon scaling increase buff. Scaling Rings will still benefit from your Proficiency even on these weapons, however.
--   Named Weapons are heavily inspired by Artifacts from _Dark and Darker_, weapons that bear the same appearance and stats as a certain regular weapon but come with a special ability, very similarly to Named weapons.
 -   Medium has both the highest individual weapon count, as well as the highest amount of weapon categories, out of all three weapon stats.

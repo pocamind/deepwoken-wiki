@@ -1,6 +1,6 @@
 ---
 title: Dialogue
-revid: 224158
+revid: 236229
 source: https://deepwoken.fandom.com/wiki/Dialogue
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -40,7 +40,7 @@ Talking to Guards
 -   Ally Reputation - "Ah, one of my favorite comrades." | "The empire appreciates your contributions \[Name\] keep it up!"
 -   Friend Reputation - "Good to see you again, comrade."| "Good to see you again fellow leigonaire."
 -   Neutral Reputation - "Stay out of trouble traveller trouble lies everywhere here." | "The empire appreciates your contributions traveller."
--   Enemy Reputation - "The Empire's wrath will come down on you if you stay on this path..." | "..."
+-   Enemy Reputation - "The empire's wrath will come down on you if you stay on this path..." | "..."
 
 ## [Authorityiconfaction](The_Central_Authority.md) The Central Authority Reputation
 

@@ -1,6 +1,6 @@
 ---
 title: Ritual Sacrifice
-revid: 236174
+revid: 236236
 source: https://deepwoken.fandom.com/wiki/Ritual_Sacrifice
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Named Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons, Legendary Weapons]
@@ -42,7 +42,7 @@ Variants: [Ritual Spear](Ritual_Spear.md)
 
 ## Description
 
-The **Ritual Sacrifice** is a Medium Spear, an enhanced version of the [Ritual Spear](Ritual_Spear.md). This weapon bears a blue appearance with a light blue shimmer emanating from the spear's tip and a blue swing trail, distinguishing it from base Ritual Spear.
+The **Ritual Sacrifice** is a Medium Spear. It was formerly an enhanced version of the [Ritual Spear](Ritual_Spear.md). This weapon bears a blue appearance with a light blue shimmer emanating from the spear's tip and a blue swing trail, distinguishing it from base Ritual Spear.
 
 Being knocked [Unconscious](Status_Effects.md#unconscious) with this weapon equipped or in your inventory causes it to **permanently deteriorate into a [Ritual Spear](Ritual_Spear.md)**. This will also apply when unlocking your [Resonance](Resonance.md). In the [Chime of Conflict](Chime_of_Conflict.md), the Ritual Sacrifice will be **temporarily** degraded into the aforementioned weapon. Ritual Sacrifice **cannot** be enchanted.
 
