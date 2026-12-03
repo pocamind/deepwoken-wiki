@@ -1,6 +1,6 @@
 ---
 title: Candle
-revid: 229300
+revid: 236393
 source: https://deepwoken.fandom.com/wiki/Candle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Tools]
@@ -18,7 +18,7 @@ categories: [Pathfinder Exclusive, Items, Tools]
 | droppable | No |
 | pass down | No |
 | desc | Candle, Great for setting the mood, not so much for keeping warm.Umbral Candle, Extinct Deactivated Salute. |
-| obtainment | Candle:, Crafting: 1 Fiber + 1 BeeswaxUmbral Candle:, Crafting: 1 Candle + 1 Umbral Obsidian, Sold in Traan Zakshun's black market for 1 |
+| obtainment | Candle:, Crafting: 1 Fiber + 1 BeeswaxUmbral Candle:, Crafting: 1 Candle + 1 Umbral Obsidian, Sold by Traan Zakshun in the Black Market for 1 |
 
 Variants: [Sanguine Candle](Sanguine_Candle.md)
 

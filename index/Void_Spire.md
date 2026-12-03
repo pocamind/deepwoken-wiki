@@ -1,6 +1,6 @@
 ---
 title: Void Spire
-revid: 235766
+revid: 236347
 source: https://deepwoken.fandom.com/wiki/Void_Spire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Relics, Items, Spires]
@@ -19,7 +19,7 @@ categories: [Relics, Items, Spires]
 | droppable | No |
 | pass down | No |
 | desc | Call forth the void to your location. Those who die within its field will be sent straight to the Depths. |
-| obtainment | First Layer, Second Layer, Chaser, The Diluvian Mechanism, Scion of Ethiron, Moon Knight Chest, Pure Astruline/Umbrite Turn-ins, Chime of Conflict, The Doom of Caeranthil, Primadon, Titan of the East, Elder Primadon, The Titan Warlord, Bounties, Lodestar Bounty job, Hell Mode, War Mode, Fishing, Sold in Traan Zakshun's black market for 1 , Derelict Highchurch (Vyrelda Quest), Saramaed Hollow |
+| obtainment | Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Chaser, The Diluvian Mechanism, Scion of Ethiron, Moon Knight Chest, Pure Astruline/Umbrite Turn-ins, Chime of Conflict, The Doom of Caeranthil, Primadon, Titan of the East, Elder Primadon, The Titan Warlord, Bounties, Lodestar Bounty job, Hell Mode, War Mode, Fishing, Sold by Traan Zakshun in the Black Market for 1 , Saramaed Hollow |
 
 _This page is about the [Relic](Relics.md). For the Location, see [Void Spire (location)](<Void_Spire_(location).md>)._
 

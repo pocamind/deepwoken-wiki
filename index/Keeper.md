@@ -1,6 +1,6 @@
 ---
 title: Keeper
-revid: 232907
+revid: 236465
 source: https://deepwoken.fandom.com/wiki/Keeper
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits]
@@ -22,7 +22,7 @@ notices:
 | durability | 1000 |
 | resistances | +5% Physical Armor , +5% Elemental Armor , +10% Ice Armor , +10% Wind Armor |
 | buffs | +20% Ether Regen |
-| obtainment | Sold by Nyanna for 80 , Sold in Traan Zakshun's regular shop for 80 , Fishing, Lodestar Bounty job, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobsVow of Iron:, Sold in Naan Zakshun's regular shop for 80 |
+| obtainment | Sold by Nyanna for 80 , Sold by Traan Zakshun in the Salvaged Stock for 80 , Fishing, Lodestar Bounty job, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobsVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 80 |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

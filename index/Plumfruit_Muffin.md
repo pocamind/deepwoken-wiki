@@ -1,6 +1,6 @@
 ---
 title: Plumfruit Muffin
-revid: 219918
+revid: 236442
 source: https://deepwoken.fandom.com/wiki/Plumfruit_Muffin
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Food]
@@ -20,7 +20,7 @@ categories: [Food]
 | droppable | Yes |
 | pass down | No |
 | desc | A common dessert in Etrea. |
-| obtainment | Sold in Traan Zakshun's black market for 1 |
+| obtainment | Sold by Traan Zakshun in the Black Market for 1 |
 
 ## Description
 
@@ -37,3 +37,7 @@ When consumed, it replenishes 18% Stomach and 10% Water.
 ### Recipe
 
 -   1 [Gathered Wheat](Gathered_Wheat.md) and 1 [Plumfruit](Plumfruit.md) at a [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md).
+
+## Trivia
+
+-   During the [Deepwoken OG](Version_History/2026.md#april-1st-2026) April Fools update, Plumfruit Muffins were sold for 1 in [Traan Zakshun's](Traan_Zakshun.md#bankrupt-extravaganza) Bankrupt Extravaganza.

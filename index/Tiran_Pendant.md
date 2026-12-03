@@ -1,6 +1,6 @@
 ---
 title: Tiran Pendant
-revid: 222724
+revid: 236355
 source: https://deepwoken.fandom.com/wiki/Tiran_Pendant
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Torso, Necklaces, Relics, Equipment with Talents, Equipment with Exclusive Talents]
@@ -22,7 +22,7 @@ categories: [Equipment with Styles, Equipment, Torso, Necklaces, Relics, Equipme
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Primadon, The Diluvian Mechanism, Fishing, Lysander Spellhardt, Sold in Traan Zakshun's black market for 5 |
+| obtainment | Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Primadon, The Diluvian Mechanism, Fishing, Lysander Spellhardt, Sold by Traan Zakshun in the Black Market for 5 |
 | description | Worn by Tiran spiritual leaders, the wielder is safeguarded against the numerous sheer drops and falls of the Tiran homelands. Thought to have originated from a particularly gruesome succession crisis where a leader was shoved unceremoniously off a cliff following a sermon. |
 
 ## Description

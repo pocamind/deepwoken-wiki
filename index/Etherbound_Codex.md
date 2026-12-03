@@ -1,6 +1,6 @@
 ---
 title: Etherbound Codex
-revid: 234697
+revid: 236438
 source: https://deepwoken.fandom.com/wiki/Etherbound_Codex
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Ingredients]
@@ -19,7 +19,7 @@ categories: [Items, Ingredients]
 | droppable | No |
 | pass down | No |
 | desc | A manuscript scant in information on methods to further reinforce armor with Ether. Only a select few pages are legible. |
-| obtainment | Battle Royale (5 Points/Victory), War Mode (rare drop), Weird Trader, Sold in Traan Zakshun's black market for 7 , Sold in Raudra, the Winged Lion's victorious grandeur for 10 , Jeremiah |
+| obtainment | Battle Royale (5 Points/Victory), War Mode (rare drop), Weird Trader, Sold by Traan Zakshun in the Black Market for 7 , Sold by Raudra, the Winged Lion for 10 , Jeremiah |
 
 ## Description
 

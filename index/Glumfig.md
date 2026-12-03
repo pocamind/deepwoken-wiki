@@ -1,6 +1,6 @@
 ---
 title: Glumfig
-revid: 229933
+revid: 236399
 source: https://deepwoken.fandom.com/wiki/Glumfig
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Consumables, Alchemy]
@@ -21,7 +21,7 @@ categories: [Consumables, Alchemy]
 | droppable | Yes |
 | pass down | No |
 | desc | Heralding from the west. These are sweet, tart and almost a little... melancholy? |
-| obtainment | Sold in Traan Zakshun's black market for 5 , Sold in Traan Zakshun's regular shop for 2,500 |
+| obtainment | Sold by Traan Zakshun in the Black Market for 5 , Sold by Traan Zakshun in the Salvaged Stock for 2,500 |
 
 “ What in Alsin's name is a Glumfig.. ”
 

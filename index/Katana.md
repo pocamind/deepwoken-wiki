@@ -1,6 +1,6 @@
 ---
 title: Katana
-revid: 227379
+revid: 236287
 source: https://deepwoken.fandom.com/wiki/Katana
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Swords, Katanas, Weapons with Unique Criticals, Alloyable Weapons, Medium Weapons, Weapons of Etrea]
@@ -33,7 +33,7 @@ categories: [Weapons, Criticals with M1 tag, Swords, Katanas, Weapons with Uniqu
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Minityrsa, Merchant Ships, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Pure Erisore turn-in, Moon's Eyrie, The Diluvian Mechanism, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Sold in Traan Zakshun's regular shop for 300 , Crypt of the Unbroken, Faction Ambushes (The Ministry), Chime of Conflict, Saramaed HollowAlloyed:, Alloying a Katana, Maestro Evengarde Rest |
+| obtainment | Minityrsa, Merchant Ships, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Pure Erisore turn-in, Moon's Eyrie, The Diluvian Mechanism, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Sold by Traan Zakshun in the Salvaged Stock for 300 , Crypt of the Unbroken, Faction Ambushes (The Ministry), Chime of Conflict, Saramaed HollowAlloyed:, Alloying a Katana, Maestro Evengarde Rest |
 | description | An exquisite blade of Etrean make, it's said to have put the early Kingdom of Etrea's name on the map. |
 
 ## Description

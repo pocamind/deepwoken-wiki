@@ -1,6 +1,6 @@
 ---
 title: Serrated Warspear
-revid: 230373
+revid: 236312
 source: https://deepwoken.fandom.com/wiki/Serrated_Warspear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Drops, Medium Weapons]
@@ -34,7 +34,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Corrupted King Thresher, Corrupted Thresher, Void Thresher, Nightmare Thresher, Sold in Traan Zakshun's regular shop for 650 |
+| obtainment | Corrupted King Thresher, Corrupted Thresher, Void Thresher, Nightmare Thresher, Sold by Traan Zakshun in the Salvaged Stock for 650 |
 | description | ... |
 
 ## Description

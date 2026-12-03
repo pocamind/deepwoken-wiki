@@ -1,6 +1,6 @@
 ---
 title: "Familiar Arachnid's Cloak"
-revid: 235524
+revid: 236267
 source: https://deepwoken.fandom.com/wiki/Familiar_Arachnid's_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content]
@@ -23,7 +23,7 @@ notices:
 | resistances | +20% Physical Armor , +15% Elemental Armor , +10% Shadow Armor |
 | buffs | +40% Ether Regen |
 | talents | Arachnid Surge |
-| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [2 Crowns ], Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [5 Knowledge ], Goodie Bag, The Harvestman |
 | selling_price | 10 |
 | weight | 1 |
 

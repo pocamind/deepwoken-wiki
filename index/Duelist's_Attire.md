@@ -1,6 +1,6 @@
 ---
 title: "Duelist's Attire"
-revid: 232898
+revid: 236457
 source: https://deepwoken.fandom.com/wiki/Duelist's_Attire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, Outfits]
@@ -18,7 +18,7 @@ categories: [Adept Outfits, Outfits]
 | droppable | Yes |
 | durability | 1200 |
 | resistances | +20% Physical Armor , +10% Slash Armor |
-| obtainment | Sold by Nyanna, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event)Vow of Iron:, Spear Dancer Memento (automatically crafted) |
+| obtainment | Sold by Nyanna for 80 , Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event)Vow of Iron:, Spear Dancer Memento (automatically crafted) |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

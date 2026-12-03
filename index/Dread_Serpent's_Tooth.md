@@ -1,6 +1,6 @@
 ---
 title: "Dread Serpent's Tooth"
-revid: 227014
+revid: 236357
 source: https://deepwoken.fandom.com/wiki/Dread_Serpent's_Tooth
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Drops, Ingredients, Monster Mantra Ingredients]
@@ -19,7 +19,7 @@ categories: [Items, Drops, Ingredients, Monster Mantra Ingredients]
 | droppable | Yes |
 | pass down | No |
 | desc | A tooth pulled from the mouth of a dread serpent, a daunting task indeed... |
-| obtainment | Dread Serpent (direct drop), Sold in Traan Zakshun's black market for 7 |
+| obtainment | Dread Serpent (direct drop), Sold by Traan Zakshun in the Black Market for 5 |
 
 ## Description
 
@@ -37,4 +37,4 @@ The **Dread Serpent's Tooth** is used to gain the "[Dread Breath](Monster_Mantra
 ## Trivia
 
 -   The old model for the Dread Serpent's Tooth was a [Dark Feather](Dark_Feather.md).
--   The new model for the Dread Serpent's Tooth is a stretched [Thresher Spine](Thresher_Spine.md) without the texture.
+-   The current model for the Dread Serpent's Tooth is a stretched [Thresher Spine](Thresher_Spine.md) without the texture.

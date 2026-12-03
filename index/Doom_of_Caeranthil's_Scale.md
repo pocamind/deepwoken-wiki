@@ -1,6 +1,6 @@
 ---
 title: "Doom of Caeranthil's Scale"
-revid: 234349
+revid: 236434
 source: https://deepwoken.fandom.com/wiki/Doom_of_Caeranthil's_Scale
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Drops, Ingredients]
@@ -19,7 +19,7 @@ categories: [Items, Drops, Ingredients]
 | droppable | Yes |
 | pass down | No |
 | desc | A much-prized trophy you prised off the beast. |
-| obtainment | The Doom of Caeranthil (direct drop), Sold in Traan Zakshun's black market for 30 |
+| obtainment | The Doom of Caeranthil (direct drop), Sold by Traan Zakshun in the Black Market for 15 |
 
 ## Description
 
@@ -41,4 +41,4 @@ The Doom of Caeranthil's Scale is a direct drop from [The Doom of Caeranthil](Th
 
 ## Trivia
 
--   This item's model is identical to the [Lionfish Scale](Lionfish_Scale.md) but upscaled and BLUE.
+-   This item's model is identical to the [Lionfish Scale](Lionfish_Scale.md) but upscaled and blue.

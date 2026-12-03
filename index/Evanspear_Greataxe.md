@@ -1,6 +1,6 @@
 ---
 title: Evanspear Greataxe
-revid: 234826
+revid: 236327
 source: https://deepwoken.fandom.com/wiki/Evanspear_Greataxe
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Greataxes, Heavy Weapons, The Hundred Legions]
@@ -31,7 +31,7 @@ categories: [Weapons, Greataxes, Heavy Weapons, The Hundred Legions]
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Rare Drop from Legion Captains and Crimson Terrapods, Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Bought from Traan Zakshun for 1,250 |
+| obtainment | Rare Drop from Legion Captains and Crimson Terrapods, Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Sold by Traan Zakshun in the Salvaged Stock for 1,250 |
 | description | ... |
 
 ## Description

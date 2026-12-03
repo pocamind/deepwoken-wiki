@@ -1,6 +1,6 @@
 ---
 title: Pathfinder Sorcerer
-revid: 235030
+revid: 236326
 source: https://deepwoken.fandom.com/wiki/Pathfinder_Sorcerer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Starter Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
@@ -22,7 +22,7 @@ notices:
 | durability | 1000 |
 | resistances | +5% Physical Armor , +10% Elemental Armor |
 | talents | Mantra Permanence |
-| obtainment | Sold by Nyanna and Traan Zakshun for 200 , Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's Eyrie |
+| obtainment | Sold by Nyanna for 200 , Sold by Traan Zakshun in the Salvaged Stock for 200 , Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's Eyrie |
 | selling_price | 10 |
 | weight | 1 |
 

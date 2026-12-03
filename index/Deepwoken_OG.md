@@ -1,6 +1,6 @@
 ---
 title: Deepwoken OG
-revid: 219910
+revid: 236446
 source: https://deepwoken.fandom.com/wiki/Deepwoken_OG
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, In progress without reason, InProgressPages, "April Fools' Day events", Events]
@@ -61,4 +61,8 @@ During this event, all [Traan Zakshun](Traan_Zakshun.md) stocks were replaced wi
 
 -   The reversion of combat mechanics to those of Verse 1 references a long-running sentiment from players for the game to return to the way it was in Verse 1, and in presentation intending to mimic _Fortnite: Battle Royale'_s widely celebrated "OG" updates that revert the game's map, items, and mechanics to those of some of its oldest versions.
 -   Deepwoken OG was the fifth annual April Fools' event.
-    -   The four events prior were, in order of release: [Mudwoken](Mudwoken.md), [Coral Fever](Destroyman_III.md), [Warring States Era](Warring_States_Era.md), and [Deepwoken Battlegrounds](Deepwoken_Battlegrounds.md).
+-   The Traan Zakshun shop line "_PLEAAASE PATHFINDER I NEEEED THIIISSSS_" is a reference to a viral clip from the streamer iShowSpeed.[\[1\]](#cite-note-1)
+
+## References
+
+1.  [↑](#cite-ref-1) [https://www.youtube.com/watch?v=YJdCpltq-\_k](https://www.youtube.com/watch?v=YJdCpltq-_k)

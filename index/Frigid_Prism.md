@@ -1,6 +1,6 @@
 ---
 title: Frigid Prism
-revid: 228616
+revid: 236274
 source: https://deepwoken.fandom.com/wiki/Frigid_Prism
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Elemental Ingredients]
@@ -18,7 +18,7 @@ categories: [Items, Elemental Ingredients]
 | droppable | Yes |
 | pass down | No |
 | desc | Cold enough to hurt. |
-| obtainment | Eastern Nomad, Eastern Nomad Leader, Songseeker Frostdrawer, Authority Lieutenant, Blizzard Knight, Glacial Lionfish, Interluminary Parasol, Sold in Traan Zakshun's normal shop for 100 |
+| obtainment | Eastern Nomad, Eastern Nomad Leader, Songseeker Frostdrawer, Authority Lieutenant, Blizzard Knight, Glacial Lionfish, Interluminary Parasol, Sold by Traan Zakshun in the Salvaged Stock for 100 |
 
 ## Description
 

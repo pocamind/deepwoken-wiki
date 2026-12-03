@@ -1,6 +1,6 @@
 ---
 title: Ardour Manifestation
-revid: 231500
+revid: 236331
 source: https://deepwoken.fandom.com/wiki/Ardour_Manifestation
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Relics]
@@ -15,12 +15,12 @@ categories: [Items, Relics]
 | stack | x4 |
 | type | Relic |
 | rarity | Common |
-| usage | Spawn a Dread Serpent in the Voidsea |
+| usage | Spawn a Dread Serpent when used in the Voidsea |
 | bankable | No |
 | droppable | No |
 | pass down | No |
 | desc | A manifestation of dark energy. While holding it, you feel drawn to the Voidsea itself, as if... something were calling to you, waiting for you there. |
-| obtainment | Sold in Traan Zakshun's black market for 2 , Rare drop from most Bosses |
+| obtainment | Sold by Traan Zakshun in the Black Market for 2 , From most Bosses |
 
 ## Description
 
@@ -31,4 +31,4 @@ If another Dread Serpent is already present from use by another player's Ardour 
 ## Trivia
 
 -   Ardour Manifestation has no model, but is still held out like any other item.
--   [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md) does not drop Ardour Manifestation nor [Pluripotent Alloy](Pluripotent_Alloy.md).
+-   [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md) does not drop Ardour Manifestation.

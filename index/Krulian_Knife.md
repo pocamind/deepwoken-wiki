@@ -1,6 +1,6 @@
 ---
 title: Krulian Knife
-revid: 234385
+revid: 236286
 source: https://deepwoken.fandom.com/wiki/Krulian_Knife
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Talents, Criticals with M1 tag, Daggers, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Light Weapons, Weapons with multiple Criticals]
@@ -33,7 +33,7 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons wi
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Ferryman (Winter), Ferryman Chests, Merchant Ships, Sold by Traan Zakshun for 1,000 |
+| obtainment | Ferryman (Winter), Ferryman Chests, Merchant Ships, Sold by Traan Zakshun in the Salvaged Stock for 1,000 |
 | description | An exceptionally sharp knife forged by unknown means. Carries an aura of intense foreboding. |
 
 ## Description

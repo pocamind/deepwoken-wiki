@@ -1,6 +1,6 @@
 ---
 title: Pathfinder Cloak
-revid: 232915
+revid: 236452
 source: https://deepwoken.fandom.com/wiki/Pathfinder_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, Outfits with Exclusive Talents]
@@ -22,7 +22,7 @@ notices:
 | durability | 1200 |
 | resistances | +18% Physical Armor , +8% Elemental Armor |
 | talents | Survivalist |
-| obtainment | Sold by Nyanna, Sold near FriidChests from:, Moon's Eyrie |
+| obtainment | Sold by Nyanna for 200 , Sold near FriidChests from:, Moon's Eyrie |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

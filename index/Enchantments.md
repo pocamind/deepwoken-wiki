@@ -1,6 +1,6 @@
 ---
 title: Enchantments
-revid: 236084
+revid: 236277
 source: https://deepwoken.fandom.com/wiki/Enchantments
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Weapons, Equipment]
@@ -90,7 +90,10 @@ Astral Enchant Stone can be obtained from:
 
 -   Direct drop from [Star](Star_Knight.md) and [Moon Knights](Moon_Knight.md).
 -   [Moon's Eyrie](<Moon's_Eyrie.md>) chest.
--   Sold in [Traan Zakshun](Traan_Zakshun.md)'s black market for 15 or obtained through trading with the [Weird Trader](Weird_Trader.md).
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 10
+
+-   [Weird Trader](Weird_Trader.md).
     
 
   
@@ -166,8 +169,8 @@ Bluster is exclusively obtained from its [Enchant Stone](Enchant_Stone.md).
 Bluster Enchant Stone can be obtained from:
 
 -   Chest drop from [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md).
--   Sold in [Traan Zakshun](Traan_Zakshun.md)'s black market for 5.
-    
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 5
 
   
 
@@ -957,8 +960,8 @@ Stone [Enchant Stone](Enchant_Stone.md):
 -   [Crafting](Crafting_Recipes.md) [CraftingEmpty](Crafting_Recipes.md):
     1.  Any [Enchant Stone](Enchant_Stone.md), Golem Chunk
     2.  Any [Enchant Stone](Enchant_Stone.md), [Blessed Gem](Blessed_Gem.md), [Rock](Ores.md#rock)
--   Sold in [Traan Zakshun's](Traan_Zakshun.md) black market for 5.
-    
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 5
 
   
 
@@ -1204,8 +1207,8 @@ Vampirism [Enchant Stone](Enchant_Stone.md):
 -   [Galewax](Galewax.md) Room in the [Second Layer](Second_Layer.md)
 -   [Crafting](Crafting_Recipes.md) [CraftingEmpty](Crafting_Recipes.md):
     1.  Any [Enchant Stone](Enchant_Stone.md), [Ashes](Ashes.md), [Bloodless Gem](Bloodless_Gem.md)
--   Sold in [Traan Zakshun's](Traan_Zakshun.md) black market for 5.
-    
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 5
 
   
 
@@ -1603,7 +1606,9 @@ Curse of Ysley's Ember is exclusively obtained from its [Enchant Stone](Enchant_
 Curse of Ysley's Ember Enchant Stone can be obtained from:
 
 -   Chests from the following bosses, events, and locations: [Primadon](Primadon,_Titan_of_the_East.md), [Elder Primadon](Elder_Primadon,_The_Titan_Warlord.md), [Starswept Valley](The_Starswept_Valley.md), [The Diluvian Mechanism](The_Diluvian_Mechanism.md), and [Fishing](Fishing.md).
--   Sold in [Traan Zakshun's](Traan_Zakshun.md) black market for 8.
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 5
+
 -   Directly dropped from [Hive](Hive_Construct.md) and [Rogue Constructs](Rogue_Construct.md).
 -   Turning in an [Artifact](Artifacts.md) to bankers in the [Eastern Luminant](Luminants.md).
     
@@ -1733,8 +1738,8 @@ Allure [Enchant Grease](Enchant_Grease.md):
 -   [Galewax](Galewax.md) Room in the [Second Layer](Second_Layer.md)
 -   [Crafting](Crafting_Recipes.md) [CraftingEmpty](Crafting_Recipes.md):
     1.  Any [Enchant Grease](Enchant_Grease.md), [Insignia Gem](Insignia_Gem.md), [Magnet Spark](Mantra_Modifiers.md#sparks)
--   Sold in [Traan Zakshun](Traan_Zakshun.md)'s black market for 5
-    
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 5
 
   
 
@@ -1836,8 +1841,8 @@ Drowned [Enchant Grease](Enchant_Grease.md):
 -   [Galewax](Galewax.md) Room in the [Second Layer](Second_Layer.md)
 -   [Crafting](Crafting_Recipes.md) [CraftingEmpty](Crafting_Recipes.md):
     1.  Any [Enchant Grease](Enchant_Grease.md), [Insignia Gem](Insignia_Gem.md), [Umbral Obsidian](Umbral_Obsidian.md)
--   Sold in [Traan Zakshun](Traan_Zakshun.md)'s Black Market for 10
-    
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 5
 
   
 
@@ -2020,8 +2025,8 @@ Stench [Enchant Grease](Enchant_Grease.md):
 -   [Galewax](Galewax.md) Room in the [Second Layer](Second_Layer.md)
 -   [Crafting](Crafting_Recipes.md) [CraftingEmpty](Crafting_Recipes.md):
     1.  Any [Enchant Grease](Enchant_Grease.md), [Chum](Chum.md), [Wind Gem](Wind_Gem.md)
--   Sold in [Traan Zakshun's](Traan_Zakshun.md) black market for 5
-    
+
+-   Sold by [Traan Zakshun](Traan_Zakshun.md) in the [Black Market](Traan_Zakshun.md#black-market) for 5
 
   
 

@@ -1,6 +1,6 @@
 ---
 title: Legendary Boot
-revid: 229139
+revid: 236306
 source: https://deepwoken.fandom.com/wiki/Legendary_Boot
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, NPCs, NPCs located in the Etrean Luminant]
@@ -106,4 +106,4 @@ The Legendary Boot is located in [Erisia](Erisia.md) on top of a rock, that is i
 
 ## Trivia
 
--   The Legendary Boot is mentioned as "trash" in one of [Traan Zakshun's](Traan_Zakshun.md) Black Market lines.
+-   The Legendary Boot is mentioned as "trash" in one of [Traan Zakshun](Traan_Zakshun.md)'s Black Market lines.

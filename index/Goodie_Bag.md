@@ -1,6 +1,6 @@
 ---
 title: Goodie Bag
-revid: 233722
+revid: 236428
 source: https://deepwoken.fandom.com/wiki/Goodie_Bag
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Event Only Content, Relics, Items, Hallowtide]
@@ -12,6 +12,8 @@ notices:
 
 | Goodie Bag | |
 |---|---|
+| value | N/A |
+| weight | 0 |
 | stack | x25 |
 | type | Treasure |
 | rarity | Relic |
@@ -20,7 +22,7 @@ notices:
 | droppable | Yes |
 | pass down | No |
 | desc | A gift of festive curiosities, thrown down from The Floating Keep. Joyous Hallowtide! |
-| obtainment | Any chest during the Hallowtide event (more common from World Boss chests), Sold by Traan Zakshun for 10,000-15,000 or 2 , Lysander Spellhardt |
+| obtainment | Any chest during the Hallowtide event (more common from World Boss chests), Sold by Traan Zakshun in the Salvaged Stock for 10,000 , Sold by Traan Zakshun in the Black Market for 2 , Lysander Spellhardt |
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
@@ -100,4 +102,8 @@ Despite them being purchasable from [Traan Zakshun](Traan_Zakshun.md), they cann
 
 ## Trivia
 
--   Attempting to open a Goodie Bag while in the [Fragments of Self](Fragments_of_Self.md) will prompt the message, "Yo. it's me, the little pumpkin on the goodie bag. Why open me here man? Not cool man, not cool."
+-   Attempting to open a Goodie Bag while in the [Fragments of Self](Fragments_of_Self.md) will prompt the message, "Yo. it's me, the little pumpkin on the goodie bag. Why open me here man? Not cool man, not cool."[\[1\]](#cite-note-1)
+
+## References
+
+1.  [↑](#cite-ref-1)

@@ -1,6 +1,6 @@
 ---
 title: Parasol Membrane
-revid: 235951
+revid: 236344
 source: https://deepwoken.fandom.com/wiki/Parasol_Membrane
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Ingredients, Drops]
@@ -19,7 +19,7 @@ categories: [Pathfinder Exclusive, Items, Ingredients, Drops]
 | droppable | Yes |
 | pass down | No |
 | desc | The membrance of the Parasol, a clue to how the Parasol is able to spread the horrors of the depths [sic] across Lumen. Despite not regenerating itself, it was discovered to strangely aid in healing agents when combined with other materials. |
-| obtainment | Interluminary Parasol, Sold in Traan Zakshun's black market for 12 |
+| obtainment | Interluminary Parasol, Sold by Traan Zakshun in the Black Market for 10 |
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

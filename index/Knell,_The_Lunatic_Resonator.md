@@ -1,6 +1,6 @@
 ---
 title: "Knell, The Lunatic Resonator"
-revid: 236230
+revid: 236321
 source: https://deepwoken.fandom.com/wiki/Knell%2C_The_Lunatic_Resonator
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Anansi NPCs, Pathfinder Exclusive, Individuals with He/him pronouns, Bosses, Humanoid Bosses, Deceased characters, Voiced Characters]
@@ -21,9 +21,9 @@ categories: [Anansi NPCs, Pathfinder Exclusive, Individuals with He/him pronouns
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-“ Oh... I see it now. Yes... enough. Every brilliant song reaches its e=Knell ”
+“ Oh... I see it now. Yes... enough. Every brilliant song reaches its end! ”
 
-― {{{author}}}
+― Knell
 
 ## Description
 

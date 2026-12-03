@@ -1,6 +1,6 @@
 ---
 title: Grudgeroot
-revid: 225323
+revid: 236256
 source: https://deepwoken.fandom.com/wiki/Grudgeroot
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Ingredients, Harvestables, Alchemy]
@@ -32,3 +32,11 @@ This content is not accessible outside of this gamemode.
 ## Description
 
 Grudgeroot is a species of root native to [Simforea](Simforea.md).
+
+## Crafting
+
+The Grudgeroot can be used to craft pieces of Broodplate equipment:
+
+-   [Broodplate Helmet](Broodplate_Helmet.md): 3x Grudgeroot, 5x [Indichite](Ores.md#indichite), 1x [Broodalloy Cestus](Coral_Cestus.md)
+-   [Broodplate Cuirass](Broodplate_Cuirass.md): 5x Grudgeroot, 1x [Necrotic Membrane](Necrotic_Membrane.md), 1x [Grand Authority Plate](Grand_Authority_Plate.md)
+-   [Broodplate Sabatons](Broodplate_Sabatons.md): 3x Grudgeroot, 1x [Grand Authority Sabatons](Grand_Authority_Sabatons.md), 1x [Ring of Pestilence](Ring_of_Pestilence.md)

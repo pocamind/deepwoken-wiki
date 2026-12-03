@@ -1,6 +1,6 @@
 ---
 title: Heartstar
-revid: 192690
+revid: 236380
 source: https://deepwoken.fandom.com/wiki/Heartstar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Elemental Ingredients]
@@ -18,7 +18,7 @@ categories: [Items, Elemental Ingredients]
 | droppable | Yes |
 | pass down | No |
 | desc | A hardened crystal of blood extracted from a student of the Second Prophet. Seems to contain a great deal of power within it... |
-| obtainment | Chaser, Ministry Bloodrender, Sold in Traan Zakshun's normal shop for 100 |
+| obtainment | Chaser, Ministry Bloodrender, Sold by Traan Zakshun in the Salvaged Stock for 100 |
 
 ## Description
 

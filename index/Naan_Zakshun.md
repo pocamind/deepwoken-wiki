@@ -1,6 +1,6 @@
 ---
 title: Naan Zakshun
-revid: 234673
+revid: 236377
 source: https://deepwoken.fandom.com/wiki/Naan_Zakshun
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Vow of Iron Exclusive, Vendors, NPCs, NPCs located in the First Layer, Circle of Honour members]
@@ -256,7 +256,7 @@ Sold Items
     <li><b>Heavy Weapons</b>: <a href="Darksteel_Greatsword.md">Darkalloy Greatsword</a></li>
   </ul></li>
     <li><b>For 1,000 </b>: <a href="Night_Axe.md">Night Axe</a></li>
-    <li><b>For 4,500 </b>: <a href="Hero's_Blade_of_Lightning.md">Hero's Blade of Lightning</a>, <a href="Hero's_Blade_of_Shadow.md">Hero's Blade of Shadow</a></li>
+    <li><b>For 4,500 </b>: <a href="Hero's_Blade_of_Flame.md">Hero's Blade of Flame</a>, <a href="Hero's_Blade_of_Frost.md">Hero's Blade of Frost</a>, <a href="Hero's_Blade_of_Lightning.md">Hero's Blade of Lightning</a>, <a href="Hero's_Blade_of_Shadow.md">Hero's Blade of Shadow</a>, <a href="Hero's_Blade_of_Wind.md">Hero's Blade of Wind</a></li>
   </ul></td>
 </tr>
 <tr>

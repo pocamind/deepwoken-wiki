@@ -1,6 +1,6 @@
 ---
 title: Traan Zakshun
-revid: 236208
+revid: 236444
 source: https://deepwoken.fandom.com/wiki/Traan_Zakshun
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Pathfinder Exclusive, Vendors, Individuals with He/him pronouns, NPCs, NPCs located in the Etrean Luminant]
@@ -402,7 +402,7 @@ Sold Items
   <td><b><a href="Outfits.md">Outfit Schematics</a></b></td>
   <td>
   <ul>
-    <li><b>For 25 </b>: <a href="Darkened_Bastion.md">Darkened Bastion</a></li>
+    <li><b>For 20 </b>: <a href="Darkened_Bastion.md">Darkened Bastion</a></li>
     <li><b>For 45 </b>: <a href="Celtorian_Tideknight.md">Celtorian Tideknight</a></li>
   </ul></td>
 </tr>
@@ -415,17 +415,17 @@ Sold Items
     <li><b>For 2 </b>: <a href="Ardour_Manifestation.md">Ardour Manifestation</a>, <a href="Broken_Gatling_Gun.md">Broken Gatling Gun</a>, <a href="Forge_Needle.md">Forge Needle</a>, <a href="Goodie_Bag.md">Goodie Bag</a> (<a href="Hallowtide.md">Hallowtide</a> only)</li>
     <li><b>For 3 </b>: <a href="Smith's_Alloy.md">Smith's Alloy</a></li>
     <li><b>For 4 </b>: <a href="Moonseye_Tome.md">Moonseye Tome</a>, <a href="Idol_of_Yun'Shul.md">Idol of Yun'Shul</a></li>
-    <li><b>For 5 </b>: <a href="Dread_Serpent's_Mane.md">Dread Serpent's Mane</a>, <a href="Glumfig.md">Glumfig</a>, <a href="Gilded_Needle.md">Gilded Needle</a>
+    <li><b>For 5 </b>: <a href="Dread_Serpent's_Mane.md">Dread Serpent's Mane</a>, <a href="Dread_Serpent's_Tooth.md">Dread Serpent's Tooth</a>, <a href="Glumfig.md">Glumfig</a>, <a href="Gilded_Needle.md">Gilded Needle</a>, <a href="Sinner's_Ash.md">Sinner's Ash</a>, <a href="Trickster_Dust.md">Trickster Dust</a>
   <ul>
-    <li><a href="Enchant_Stone.md"><b>Enchant Stones</b></a> &amp; <a href="Enchant_Grease.md"><b>Enchant Grease</b></a>: <a href="Allure.md">Allure</a>, <a href="Bluster.md">Bluster</a>, <a href="Curse_of_Ysley's_Ember.md">Curse of Ysley's Ember</a>, <a href="Drowned.md">Drowned</a>, <a href="Stench.md">Stench</a>, <a href="Stone.md">Stone</a>, <a href="Vampirism.md">Vampirism</a></li>
+    <li><a href="Enchant_Stone.md"><b>Enchant Stones</b></a> &amp; <a href="Enchant_Grease.md"><b>Enchant Grease</b></a>: <a href="Allure.md">Allure</a>, <a href="Astral.md">Astral</a>, <a href="Bluster.md">Bluster</a>, <a href="Curse_of_Ysley's_Ember.md">Curse of Ysley's Ember</a>, <a href="Drowned.md">Drowned</a>, <a href="Stench.md">Stench</a>, <a href="Stone.md">Stone</a>, <a href="Vampirism.md">Vampirism</a></li>
   </ul></li>
-    <li><b>For 6 </b>: <a href="Sinner's_Ash.md">Sinner's Ash</a></li>
-    <li><b>For 7 </b>: <a href="Dread_Serpent's_Tooth.md">Dread Serpent's Tooth</a>, <a href="Nautilodaunt_Beak.md">Nautilodaunt Beak</a>, <a href="Etherbound_Codex.md">Etherbound Codex</a>, <a href="Trickster_Dust.md">Trickster Dust</a></li>
+    <li><b>For 7 </b>: <a href="Etherbound_Codex.md">Etherbound Codex</a>, <a href="Nautilodaunt_Beak.md">Nautilodaunt Beak</a></li>
     <li><b>For 8 </b>: <a href="Crimson_Terrapod_Shell.md">Crimson Terrapod Shell</a></li>
-    <li><b>For 10 </b>: <a href="Astral.md">Astral</a> <a href="Enchant_Stone.md">Enchant Stone</a></li>
-    <li><b>For 12 </b>: <a href="Ethereal_Bone_Dust.md">Ethereal Bone Dust</a>, <a href="Parasol_Membrane.md">Parasol Membrane</a></li>
-    <li><b>For 20 </b>: <a href="Ethereal_Osseous_Plate.md">Ethereal Osseous Plate</a>, <a href="Frost_Essence.md">Frost Essence</a>, <a href="Gale_Essence.md">Gale Essence</a></li>
-    <li><b>For 30 </b>: <a href="Charged_Parasol_Part.md">Charged Parasol Part</a>, <a href="Doom_of_Caeranthil's_Scale.md">Doom of Caeranthil's Scale</a></li>
+    <li><b>For 10 </b>: <a href="Parasol_Membrane.md">Parasol Membrane</a></li>
+    <li><b>For 12 </b>: <a href="Ethereal_Bone_Dust.md">Ethereal Bone Dust</a></li>
+    <li><b>For 15 </b>: <a href="Doom_of_Caeranthil's_Scale.md">Doom of Caeranthil's Scale</a>, <a href="Frost_Essence.md">Frost Essence</a>, <a href="Gale_Essence.md">Gale Essence</a></li>
+    <li><b>For 20 </b>: <a href="Ethereal_Osseous_Plate.md">Ethereal Osseous Plate</a></li>
+    <li><b>For 30 </b>: <a href="Charged_Parasol_Part.md">Charged Parasol Part</a></li>
     <li><b>For 38 </b>: <a href="Champion's_Alloy.md">Champion's Alloy</a></li>
   </ul></td>
 </tr>
@@ -456,11 +456,8 @@ Sold Items
     <li><b>For 2 </b>: <a href="Aazel's_Horns.md">Aazel's Horns</a>, <a href="Brilliant_Cape.md">Brilliant Cape</a></li>
     <li><b>For 5 </b>: <a href="Lightkeeper's_Medallion.md">Lightkeeper's Medallion</a>, <a href="Tiran_Pendant.md">Tiran Pendant</a>, <a href="Warmaster's_Medallion.md">Warmaster's Medallion</a></li>
     <li><b>For 15 </b>: <a href="Simmerbloom_Diadem.md">Simmerbloom Diadem</a></li>
-    <li><b>For 30 </b>:
-  <ul>
-    <li><b>Torso</b>: <a href="Jadeite_Megalodaunt.md">Jadeite Megalodaunt</a></li>
-    <li><b>Ears</b>: <a href="Dark_Pearls.md">Dark Pearls</a></li>
-  </ul></li>
+    <li><b>For 20 </b>: <a href="Dark_Pearls.md">Dark Pearls</a></li>
+    <li><b>For 30 </b>: <a href="Jadeite_Megalodaunt.md">Jadeite Megalodaunt</a></li>
     <li><b>For 175 </b>: <a href="Whistling_Periapt.md">Whistling Periapt</a></li>
   </ul></td>
 </tr>
@@ -480,6 +477,11 @@ Sold Items
     -   "_Got somethin' that might interest ya..._" is a reference to a line from the Merchant in _Resident Evil 4_.
 -   As stated by Traan himself and Nuttoons, the developer who made the character, Traan mugs freshies and bandits around Erisia for the wares that they sell in his regular shop rotation.[\[3\]](#cite-note-0-3) This draws similarity to the [Loot Bag Gacha](Loot_Bag_Gacha.md) NPCs, although unlike Traan, the loot bag gacha NPCs collect their goods off of corpses rather than getting his hands dirty himself.
 -   Traan's original appearance did not have a scar, nor green makeup.
+-   During the [Deepwoken OG](Version_History/2026.md#april-1st-2026) event, all of Traan Zakshun's stocks were replaced with "Traan Zakshun's Bankrupt Extravaganza." In this unique stock, Traan Zakshun sold the following items: [Erebus](Erebus.md) Enchant Stone for 1,000, and [Plumfruit Muffin](Plumfruit_Muffin.md), [Egg](Egg.md), and [Magic Beans](Magic_Bean.md) for 1 each. On top of this, each item came with a new shop UI description:
+    -   _"PLEAAASE PATHFINDER I NEEEED THIIISSSS"_
+    -   _"I'm literally selling my last valuable belongings along side these damn beans... the least you could do is BUY something......."_
+    -   _"Short a crown?"_
+    -   _"You seriously can't spare one more crown?..."_
 
 ## Reference s
 

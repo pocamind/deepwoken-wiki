@@ -1,6 +1,6 @@
 ---
 title: "Warmaster's Medallion"
-revid: 222759
+revid: 236354
 source: https://deepwoken.fandom.com/wiki/Warmaster's_Medallion
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Torso, Necklaces, Relics, Equipment Relics, Equipment with Talents, Equipment with Exclusive Talents]
@@ -22,7 +22,7 @@ categories: [Equipment with Styles, Equipment, Torso, Necklaces, Relics, Equipme
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Chaser, Scholar of the Crimson Contract, Hell Mode, The Diluvian Mechanism, War Mode, Lysander Spellhardt, Sold in Traan Zakshun's black market for 5 , Authority Ensign Missions, Heart of EnmityVow of Iron:, Sold in Naan Zakshun's black market for 5,000 |
+| obtainment | Chaser, Scholar of the Crimson Contract, Hell Mode, The Diluvian Mechanism, War Mode, Lysander Spellhardt, Sold by Traan Zakshun in the Black Market for 5 , Authority Ensign Missions, Heart of EnmityVow of Iron:, Sold by Naan Zakshun in the Black Market for 5,000 |
 | description | A Medallion thought to be gifted to trainee Warmaster adherents during the Canticlysm. Bolsters one's martial prowess in exchange for ampering the amplitude of one's Resonance. |
 
 ## Description

@@ -1,9 +1,9 @@
 ---
 title: Talents
-revid: 236160
+revid: 236317
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
+categories: [Pages using duplicate arguments in template calls, In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
 notices:
   - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
@@ -2941,7 +2941,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 -   **Sin Stacker** \[Rare Talent\] - Your All The Dead Gods' duration is now based on how many stacks of antiheal you already have on your opponent, increase your PvE **[Heal Boost](Status_Effects.md#heal-boost)** to 10% instead. (+8 Sanity)
     -   Affects all sources of Anti-Heal, not just [All the Dead Gods](#all-the-dead-gods).
     -   By proccing additional instances of Anti-Heal on an Anti-Healed target, you can increase the duration of subsequently applied Anti-Heal stacks by 1 second, per Anti-Heal stack applied.
-        -   Using [All the Dead Gods](#all-the-dead-gods) as an example: At 1 Anti-Heal stack, your All the Dead aGods Anti-Heal lasts 8 seconds. Applying another stack of Anti-Heal will make the second stack last 9 seconds, and applying another will make the third stack last 10 seconds, etc.
+        -   Using [All the Dead Gods](#all-the-dead-gods) as an example: At 1 Anti-Heal stack, your All the Dead Gods Anti-Heal lasts 8 seconds. Applying another stack of Anti-Heal will make the second stack last 9 seconds, and applying another will make the third stack last 10 seconds, etc.
         -   As Anti-Heal stacks decay, the additional duration they apply to future stacks is nullified. For example, if you apply Stack 1 for 8 seconds and Stack 2 for 9 seconds, then wait until Stack 1 runs out of duration before landing another hit, Anti-Heal from the third hit will only last 9 seconds.
     -   The [Heal Boost](Status_Effects.md#heal-boost) status effect increases all offensive healing (such as from [Bloodless Gems](Bloodless_Gem.md)) gained from targeting PvE enemies who are currently affected by your [Anti-Heal](Status_Effects.md#anti-heal). All Heal Boost sources are additive to eachother, and are applied as long as the target is suffering from any type of [Anti-Heal](Status_Effects.md#anti-heal). This Talent grants +10% Heal Boost.  
         
@@ -4366,90 +4366,143 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Tags: \[Intelligence\] \[Mantra\] \[Scale-down\]
 
-## Temporary
-
 ### Operator's Technique
 
--   **Absolute Force** \[Faction Talent, [Authority Ensign](Authority_Ensign.md) Exclusive\] - Evolve the technique of your Oppressive Force, letting both hits of your flourish deal 50% more posture damage.
-    -   Because the second hit of Oppressive Force cannot receive posture damage modifiers, this Talent only benefits the initial hit of your Oppressive Force flourish.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, Shock Corps Division, Oppressive Force
+-   **Absolute Force** \[Faction Talent\] - Evolve the technique of your [Oppressive Force](#oppressive-force), letting both hits of your flourish deal 50% more posture damage.
+    -   Because the second hit of Oppressive Force cannot receive posture damage modifiers, this Talent only benefits the initial hit of your Oppressive Force flourish.  
+        
+    -   Prerequisites: [Oppressive Force](#oppressive-force), Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Flourish\] \[Posture Damage Buff\]
 
--   **Amp Overdrive** \[Faction Talent, [Authority Ensign](Authority_Ensign.md) Exclusive\] - Guardbreaking an opponent causes them to take extra thunder damage and applies Electrify for 7 seconds.
+-   **Amp Overdrive** \[Faction Talent\] - Guardbreaking an opponent causes them to take extra thunder damage and applies Electrify for 7 seconds.
     -   Deals 15 Thundercall damage.
-    -   The Electrify status effect changes your opponent's damage type to Thundercall and gives you 10% damage reduction to their attacks.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, Shock Corps Division
+    -   The Electrify status effect changes your opponent's damage type to Thundercall on their light attacks and gives you 10% damage reduction to their light attacks.  
+        
+    -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Damage Resistance\] \[Debuff\] \[Guardbreak\]
 
--   **Martial Brutality** \[Faction Talent, [Authority Ensign](Authority_Ensign.md) Exclusive\] - The less health your opponent has, the more posture damage you deal to them.
-    -   Increases your posture damage by 0.1% per 1% health missing, up to a maximum of +10% posture damage against someone at 0% health.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, Shock Corps Division
+-   **Martial Brutality** \[Faction Talent\] - The less health your opponent has, the more posture damage you deal to them.
+    -   Increases your posture damage by 0.1% per 1% health missing, up to a maximum of +10% posture damage against someone at 0% health.  
+        
+    -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Posture Damage Buff\]
 
--   **Shocking Reverb** \[Faction Talent, [Authority Ensign](Authority_Ensign.md) Exclusive\] - Landing enough [lightning](Thundercall.md) mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] without getting hit grants you a defensive lightning cloak for 15 seconds, letting you negate damage from light attacks and [ironsing](Ironsing.md).
+-   **Shocking Reverb** \[Faction Talent\] - Landing enough [lightning](Thundercall.md) mantras without getting hit grants you a defensive lightning cloak for 15 seconds, letting you negate damage from light attacks and [ironsing](Ironsing.md).
     -   Goes on a 2 minute cooldown on proc.
     -   You need to reach a threshold of 150 scaled damage with [Thundercall](Thundercall.md) Mantras without getting hit to proc this Talent.
     -   The damage buildup to reach the threshold is unaffected by resistances and damage modifiers.
-    -   Also negates damage from critical attacks and [Silentheart](Oath%253A_Silentheart.md) abilities.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, Shock Corps Division
+    -   Also negates damage from critical attacks and [Silentheart](Oath%253A_Silentheart.md) abilities.  
+        
+    -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Damage Resistance\] \[Mantra\] \[Weapon Attack\]
 
 ### Outlaw
 
--   Lock n Load \[Common Talent, Light Weapon\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
-    -   Prerequisites: 60 Light Weapon, using a Pistol
+-   **Lock n Load** \[Common Talent\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
+    
+    -   Prerequisites: 60 Light Weapon, using a Pistol  
+        
+    -   Tags: \[Light Weapon\] \[Damage Buff\] \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
 
--   Rapid Fire \[Common Talent, Light Weapon\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
+-   **Rapid Fire** \[Common Talent\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
     -   The Rapid Fire status effect entirely removes your Pistol critical cooldown for its duration, allowing you to spam it.
-    -   Procs on dodge, block, and hit.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+    -   Procs on dodge, block, and hit.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
+    -   Tags: \[Light Weapon\] \[Critical Attack\] \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
 
--   Rapid Reload \[Common Talent, Light Weapon\] - 1H Guns You have 20% faster reload when reloading an empty pistol.
-    -   It takes 0.4 seconds to reload each bullet of an empty gun instead of 0.5 seconds.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+-   **Rapid Reload** \[Common Talent\] - You have 20% faster reload when reloading an empty pistol.
+    -   It takes 0.4 seconds to reload each bullet of an empty gun instead of the default 0.5 seconds.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
+    -   Tags: 1H Guns
 
--   Sleight of Hands \[Common Talent, Light Weapon\] - 1H Guns When you flourish an opponent you instantly load a bullet.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+-   **Sleight of Hands** \[Common Talent\] - When you flourish an opponent you instantly load a bullet.
+    -   Also works on dual guns, allowing you to utilize [Iron Requiem](Iron_Requiem.md)'s running critical while using this sub-weapon type.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
+    -   Tags: 1H Guns
 
--   Ultrakill \[Common Talent, Light Weapon\] - 1H Guns When under the effects of **[Rapid Fire](Status_Effects.md#rapid-fire)** you reload 2X as fast.
-    -   Prerequisites: Rapid Fire, 55 Light Weapon, using a Pistol
+-   **Ultrakill** \[Common Talent\] - 1H Guns When under the effects of **[Rapid Fire](Status_Effects.md#rapid-fire)** you reload 2X as fast.
+    -   While active, each bullet will take 0.25s to load instead of the default 0.5s. This can be reduced to 0.2s if reloading from empty with [Rapid Reload](#rapid-reload).  
+        
+    -   Prerequisites: [Rapid Fire](#rapid-fire), 55 Light Weapon, using a Pistol  
+        
+    -   Tags: \[Light Weapon\] \[Pistol\] \[Single Pistol\]
 
 ### Politician
 
--   Cult of Personality \[Common Talent, Charisma\] - You gain +3% PEN for each person Charmed, capping at +15% PEN.
-    -   The PEN gain per target will be reduced if you do not meet Cult of Personality's Charisma requirement.
-    -   Prerequisite: 90 Charisma
+-   **Cult of Personality** \[Common Talent\] - You gain +3% PEN for each person Charmed, capping at +15% PEN.
+    -   The PEN gain per target will be reduced if you do not meet Cult of Personality's Charisma requirement.  
+        
+    -   Prerequisites: 90 Charisma  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[PEN\] \[Scale-down\]
 
--   Pardon Me \[Common Talent, Charisma\] - Crimes you commit in allied territories are often ignored. Who's asking?
-    -   Guards from faction which you are at or above neutral reputation will not aggro on you.
-        -   Crimes still induce reputation loss however, guards will turn hostile/react to crimes when your reputation becomes negative.
-    -   Prerequisite: 85 Charisma
+-   **Pardon Me** \[Common Talent\] - Crimes you commit in allied territories are often ignored. Who's asking?
+    -   Guards from factions which you are at or above neutral [reputation](Reputation.md) with will not aggro on you when you commit crimes.
+        -   Crimes still induce reputation loss however, and guards will turn hostile/react to crimes when your reputation becomes negative.  
+            
+    -   Prerequisites: 85 Charisma  
+        
+    -   Tags: \[Charisma\]
 
 ### Prospector
 
--   _Excavator_ \[Quest Talent\] - Chance to receive two sets of ore when mining, mine ores a lot faster.
-    -   Prerequisite: Turn in 5 [Pure Ores](Ores.md) at a [Blacksmith](Blacksmith.md).
-    -   The [Miner's Hardhat](<Miner's_Hardhat.md>) has this Talent.
+-   **Excavator** \[Quest Talent\] - Chance to receive two sets of ore when mining, mine ores a lot faster.
+    -   Stacks with [Rock Blaster](#rock-blaster) from the [Miner's Hardhat](<Miner's_Hardhat.md>) to have a chance for 4 [ores](Ores.md) per ore node mined.
+    -   On top of obtaining this Talent, you will also receive 3 Full Trainings as a quest reward.  
+        
+    -   Prerequisites: Turn in 5 [Pure Ores](Ores.md) at a [Blacksmith](Blacksmith.md)  
+        
+    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Miner's Hardhat](<Miner's_Hardhat.md>)  
+        
 
--   _Harvester_ \[Quest Talent\] - Chance to receive two sets of ingredients when harvesting.
-    -   Prerequisite: Complete [Ciea](Ciea.md)'s Quest 3 times.
+-   **Harvester** \[Quest Talent\] - Chance to receive two sets of ingredients when harvesting.
+    -   Only affects ingredients that are harvested from the game world. Does not affect [Ores](Ores.md).  
+        
+    -   Prerequisites: Complete [Ciea](Ciea.md)'s Quest 3 times  
+        
 
 ### Psychopath
 
--   Guilt Trip \[Common Talent, Charisma\] - Enhance your charm with the ability to affect one's emotions negatively, doubling the cooldown of their mantra feints.
+-   **Guilt Trip** \[Common Talent\] - Enhance your charm with the ability to affect one's emotions negatively, doubling the cooldown of their mantra feints.
     -   Turns your [Charm](Status_Effects.md#charm) blue.
-    -   Also procs on allies.
-    -   Prerequisite: 100 Charisma
+    -   Also procs on allies.  
+        
+    -   Prerequisites: 100 Charisma  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[Debuff\] \[Feint\] \[Mantra\]
 
--   Rage Bait \[Common Talent, Willpower, Charisma\] - Proccing manipulator now enrages opponents, causing their mantras to deal 10% more damage. Anytime you block their enraged mantras however, laugh in their face causing extreme mental damage, dealing 1% of their max health. \[5 sec CD\]
+-   **Rage Bait** \[Common Talent\] - Proccing manipulator now enrages opponents, causing their mantras to deal 10% more damage. Anytime you block their enraged mantras however, laugh in their face causing extreme mental damage, dealing 1% of their max health. \[5 sec CD\]
     -   Rage Bait's duration is equal to: (Charisma + Willpower) × 0.12. At requirements, this has a 15.6s duration.
         -   At 90 combined investment (the minimum possible with [Shrine of Order](Deep_Shrines/Shrine_of_Order.md)), this has a 9.6s duration, which is shorter than [Manipulator](#manipulator)'s cooldown and is not long enough for you to be able to properly benefit from Rage Bait more than once per proc instance. It is not recommended to use this Talent at minimum investment.
         -   Has a 22.8s duration at 190 combined investment, and a 24s duration at 200 combined investment.
     -   Goes on cooldown when the Mantra is blocked, not when the Talent initially procs.
-    -   On proc, steam will visually come out of your opponent's head, and a high-pitched angry growl sound effect will play.
-    -   Also procs on allies.
-    -   Prerequisites: [Manipulator](#manipulator), 40 Willpower, 90 Charisma
+    -   On proc, steam will visually come out of your opponent's head, and a sound effect will play.
+    -   Also procs on allies.  
+        
+    -   Prerequisites: [Manipulator](#manipulator), 40 Willpower, 90 Charisma  
+        
+    -   Tags: \[Willpower\] \[Charisma\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\]
 
--   _Depressive State_ \[Rare Talent, Willpower, Charisma\] - Activating [Rage Bait](#rage-bait) while your opponent has the enhanced charm from the [Guilt Trip](#guilt-trip) talent buffs your Rage Bait effect. Decrease your opponents damage multiplier hard cap from 50% to 5% while Rage Bait is active on them.
-    -   Also procs on allies.
+-   **Depressive State** \[Rare Talent\] - Activating [Rage Bait](#rage-bait) while your opponent has the enhanced charm from the [Guilt Trip](#guilt-trip) talent buffs your Rage Bait effect. Decrease your opponents damage multiplier hard cap from 50% to 5% while Rage Bait is active on them.
+    -   You'll ideally want high Charisma and Willpower, as Rage Bait's duration, and Depressive State's by proxy, scales on those attributes.
+    -   Also procs on allies.  
+        
     -   Prerequisites: [Guilt Trip](#guilt-trip), [Rage Bait](#rage-bait), 90 Willpower, 90 Charisma
-        -   Keep in mind that Guilt Trip requires 100 Charisma
+        -   Keep in mind that Guilt Trip requires 100 Charisma  
+            
+    -   Tags: \[Willpower\] \[Charisma\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
+
+## Temporary
 
 ### Public Figure
 
@@ -4905,7 +4958,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield.
 
 -   Turtle Shell \[Common Talent, Fortitude\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
-    -   Grants 25% damage reduction to attacks from the back.
+    -   Grants 12.5% damage reduction to attacks from the back.
     -   Turtle Shell is pretty inconsistent, as some attacks will bypass it entirely and deal their full damage. Ex: [Sightless Beam](Oath%253A_Blindseer.md#sightless-beam) and [Radiant Dawn](Oath%253A_Dawnwalker.md#radiant-dawn).
     -   Each time this Talent takes effect, white square particles will release from around the user.
         -   This shares a visual effect with the [Arc Module: Guard](Oath%253A_Arcwarder.md#arc-module-guard) Talent.

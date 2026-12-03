@@ -1,6 +1,6 @@
 ---
 title: "Imperator's Edge"
-revid: 234890
+revid: 236369
 source: https://deepwoken.fandom.com/wiki/Imperator's_Edge
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Weapons with Unique Criticals, "Core-Attribute based weapons", The Hundred Legions, Legendary Weapons, Spears, Medium Weapons, "Weapons with Multi-Hit Criticals"]
@@ -31,7 +31,7 @@ categories: [Weapons, Weapons with Talents, Weapons with Unique Criticals, "Core
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Primadon, Titan of the East, Elder Primadon, The Titan Warlord, Fishing, Titus Fulminus Destellus, Sold in Traan Zakshun's black market for 4 Vow of Iron:, Theros Disciple Memento |
+| obtainment | Primadon, Titan of the East, Elder Primadon, The Titan Warlord, Fishing, Titus Fulminus Destellus, Sold by Traan Zakshun in the Black Market for 4 Vow of Iron:, Theros Disciple Memento |
 | description | A gargantuan greatspear, its tip infused with the very essence of light, shines like a beacon of unyielding strength and fortitude. Carried at the forefront of the Hundred Legions, it illuminates their path with a blinding brilliance, a symbol of resilience that pierces the shadows and leads them to inevitable victory. |
 
 ## Description

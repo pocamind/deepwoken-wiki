@@ -1,6 +1,6 @@
 ---
 title: Deconstruction of Shrine
-revid: 231517
+revid: 236417
 source: https://deepwoken.fandom.com/wiki/Deconstruction_of_Shrine
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Weapons, Shields, Offhand]
@@ -22,7 +22,7 @@ categories: [Pathfinder Exclusive, Weapons, Shields, Offhand]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Sold in Traan Zakshun's black market for 10 |
+| obtainment | Sold by Traan Zakshun in the Black Market for 10 |
 | description | An artistic deconstruction of the enigmatic shrines of the deep scattered among the surface. By L. O. Dise [sic] |
 
 **[Pathfinder](Pathfinder.md) Exclusive**  

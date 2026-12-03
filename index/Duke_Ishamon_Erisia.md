@@ -1,6 +1,6 @@
 ---
 title: Duke Ishamon Erisia
-revid: 236224
+revid: 236398
 source: https://deepwoken.fandom.com/wiki/Duke_Ishamon_Erisia
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Celtor NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, Bosses, Humanoid Bosses, Voiced Characters, Members of the Erisia family]
@@ -566,9 +566,3 @@ Exhaustive Loot Table
     -   "Vermin! You seek to Let [Celtor](Lost_Celtor.md) Repeat?"
     -   "No! I won't let this be the end!"
     -   "Can't you see what I'm doing for humanity!?"
-
-## Bugs
-
--   Killing Duke Ishamon Erisia while your character has an attunement you've obtained through the respective quest will cause (\[Attunement\] Attained) to appear twice, even if you have the respective attunement unlocked on that account. It won't mean anything if you already uncapped attunement and is just a simple bug that has been in the game.
--   Can instantly cast Aero Spear if his head is caught under something, especially the pipes found around the edges of his arena.
--   Binding Tempest is currently invisible.

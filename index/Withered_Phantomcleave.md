@@ -1,6 +1,6 @@
 ---
 title: Withered Phantomcleave
-revid: 236193
+revid: 236318
 source: https://deepwoken.fandom.com/wiki/Withered_Phantomcleave
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Katanas, Weapons with Unique Criticals, Medium Weapons, Legendary Weapons, Reforged Weapons]
@@ -58,6 +58,6 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
 
 -   This weapon is very likely a reference to the [Darkdrift](https://darksouls3.wiki.fextralife.com/Darkdrift) from _Dark Souls 3_, with both weapons being a nearly transparent-bladed Katana with a unique trait (or Weapon Art in Darkdrift's case) that bypass block.
 -   Though classified as a Katana, [Paired Soul](Talents.md#paired-soul) does not apply any of it's effects when using this weapon.
--   Once the Phantom talent has procced it stays active until the 6 seconds has passed even if you swap your weapon with [Silentheart](Oath%253A_Silentheart.md) or [Crazy slots](Crazy_Slots.md).
--   Before 30/11/2026 it shared a critical with the [Shattered Katana](Shattered_Katana.md) when one handed and the [Katana](Katana.md).
--   After 30/11/2026 the Unique swing trail was made to be a constant effect on the weapon.
+-   Once the Phantom talent has procced, it stays active until the 6 seconds has passed, even if you swap your weapon with [Silentheart](Oath%253A_Silentheart.md) or [Crazy Slots](Crazy_Slots.md).
+-   Before November 30th, 2026, it shared a critical with the [Shattered Katana](Shattered_Katana.md) when one handed and the [Katana](Katana.md).
+-   After November 30th, 2026, the unique swing trail was made to be a constant effect on the weapon.

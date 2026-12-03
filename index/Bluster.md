@@ -1,6 +1,6 @@
 ---
 title: Bluster
-revid: 226198
+revid: 236409
 source: https://deepwoken.fandom.com/wiki/Bluster
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments]
@@ -14,7 +14,7 @@ categories: [Enchantments, Weapon Enchantments]
 | droppable | No |
 | pass down | Yes |
 | desc | After landing a few stacks of Bluster, start a countdown to an explosion that scales off your m1 damage. Land attacks during this countdown to make it explode faster. This explosion scales with your weapon investment. |
-| obtainment | Bluster Enchant Stone:, Titus Fulminus Destellus, Sold in Traan Zakshun's black market for 5 |
+| obtainment | Bluster Enchant Stone:, Titus Fulminus Destellus, Sold by Traan Zakshun in the Black Market for 5 |
 
 ## Description
 

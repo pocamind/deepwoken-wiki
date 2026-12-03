@@ -1,6 +1,6 @@
 ---
 title: "Oath: Silentheart"
-revid: 236144
+revid: 236262
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Silentheart
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -172,7 +172,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
 
 -   **Silent Cascade** - Landing any physical attacks on your opponent charges up your Silent Cascade, a devastating barrage that can be unleashed with Ctrl + M2.
     -   Landing 8 weapon attacks or Silentheart abilities grants the Silent Cascade status effect, allowing you to use the Silent Cascade attack. This effect lasts 30 seconds or until you use Silent Cascade.
-    -   Deals 7.5 Oath damage per hit (6) regardless of your equipped weapon.
+    -   Deals 15 Oath damage per hit (6) regardless of your equipped weapon.
     -   Dealts X Posture damage per hit (6)
     -   Has autoparry frames.
     -   This attack is nearly identical to [Old Silentheart's](Oath%253A_Silentheart/Old_Silentheart.md) Mani Katti with a few key differences:

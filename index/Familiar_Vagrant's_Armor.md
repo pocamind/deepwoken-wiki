@@ -1,6 +1,6 @@
 ---
 title: "Familiar Vagrant's Armor"
-revid: 235948
+revid: 236271
 source: https://deepwoken.fandom.com/wiki/Familiar_Vagrant's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Event Item, Outfits with Talents, Outfits with Exclusive Talents]
@@ -23,7 +23,7 @@ notices:
 | resistances | +20% Physical Armor , +30% Elemental Armor , +10% Fire Armor |
 | buffs | +25% Ether Regen |
 | talents | Grapple |
-| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [1 Crown ], Goodie Bag, The Harvestman |
+| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [3 Knowledge ], Goodie Bag, The Harvestman |
 | selling_price | 10 |
 | weight | 1 |
 
@@ -41,7 +41,7 @@ This Outfit additionally requires the player to be at least [Power](Power.md) 15
 
 This Outfit has 2500 durability and grants +25% Physical resistance ResistancePhysical, +30% Elemental Armor [ResistanceElemental](Attunements.md), +10% Fire Armor [ResistanceFlamecharm](Flamecharm.md), and +25% Ether Regen [IconEther](Ether.md). Additionally, it provides the [Grapple](Talents.md#grapple) Talent.
 
--   Due to resistances being combined multiplicatively instead of additively, the total resistances are: 20% Physical ResistancePhysical, 37% Flamecharm [ResistanceFlamecharm](Flamecharm.md), and 30% Elemental [ResistanceBloodrend](Bloodrend.md) [ResistanceFrostdraw](Frostdraw.md) [ResistanceGalebreathe](Galebreathe.md) [ResistanceIronsing](Ironsing.md) [ResistanceShadowcast](Shadowcast.md) [ResistanceThundercall](Thundercall.md).
+-   Because related resistances from non-[Equipment](Equipment.md) stat sources are combined multiplicatively, and not additively, the total resistances are: 25% Physical ResistancePhysical, 37% Flamecharm [ResistanceFlamecharm](Flamecharm.md), 30% Elemental [ResistanceBloodrend](Bloodrend.md) [ResistanceFrostdraw](Frostdraw.md) [ResistanceGalebreathe](Galebreathe.md) [ResistanceIronsing](Ironsing.md) [ResistanceShadowcast](Shadowcast.md) [ResistanceThundercall](Thundercall.md).
 
 The [Grapple](Talents.md#grapple) Talent grants a Talent tool that can only be used if the user is using the [Familiar Prosthetic Arm](Familiar_Prosthetic_Arm.md) equipment item.
 

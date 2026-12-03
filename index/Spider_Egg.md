@@ -1,6 +1,6 @@
 ---
 title: Spider Egg
-revid: 220011
+revid: 236400
 source: https://deepwoken.fandom.com/wiki/Spider_Egg
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Harvestables, Ingredients, Alchemy]

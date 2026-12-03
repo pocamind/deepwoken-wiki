@@ -1,6 +1,6 @@
 ---
 title: Simmerbloom Diadem
-revid: 236211
+revid: 236363
 source: https://deepwoken.fandom.com/wiki/Simmerbloom_Diadem
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Head, Ornaments, The Covenant of Flame, Equipment with Talents, Equipment with Exclusive Talents]
@@ -21,7 +21,7 @@ categories: [Equipment, Head, Ornaments, The Covenant of Flame, Equipment with T
 | droppable | Yes |
 | enchantable | Only on obtainment[1] |
 | pass down | Yes |
-| obtainment | Saramaed Hollow, Sold in Traan Zakshun's black market for 15 , AskaVow of Iron:, Flame Worshipper Memento |
+| obtainment | Saramaed Hollow, Sold by Traan Zakshun in the Black Market for 15 , AskaVow of Iron:, Flame Worshipper Memento |
 | description | Another relic of Aska's, this ancient artifact was once in the hands of the elusive pioneer of flamecharm. Bestowed by flame worshippers and seldom seen, its precise origins are shrouded in mystery. The flame that flickers within its adorned flower suggests a hidden power, making it a priceless treasure for those who truly understand its significance. |
 
 ## Description

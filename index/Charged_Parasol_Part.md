@@ -1,6 +1,6 @@
 ---
 title: Charged Parasol Part
-revid: 236207
+revid: 236487
 source: https://deepwoken.fandom.com/wiki/Charged_Parasol_Part
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
@@ -17,7 +17,8 @@ categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
 | bankable | Yes |
 | droppable | No |
 | pass down | No |
-| obtainment | Interluminary Parasol (Direct Drop), Sold in Traan Zakshun's black market for 30 , Weird Trader |
+| desc | A piece of the parasol that managed to stay charged when chopped off. The fact that ether flows throughout it despite being removed from the host is a miracle. |
+| obtainment | Interluminary Parasol (Direct Drop), Sold by Traan Zakshun in the Black Market for 30 , Weird Trader |
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

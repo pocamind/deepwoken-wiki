@@ -1,6 +1,6 @@
 ---
 title: "Champion's Chestplate"
-revid: 235059
+revid: 236481
 source: https://deepwoken.fandom.com/wiki/Champion's_Chestplate
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Stub pages with reason, StubPages, Arms, Equipment]
@@ -26,7 +26,7 @@ notices:
 | droppable | No |
 | enchantable | Yes |
 | pass down | ? |
-| obtainment | Raudra, the Winged Lion |
+| obtainment | Sold by Raudra, the Winged Lion for 25 |
 | description | ... |
 
 Champion Set

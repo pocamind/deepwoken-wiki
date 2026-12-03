@@ -1,6 +1,6 @@
 ---
 title: Summer Company Uniform
-revid: 232968
+revid: 236294
 source: https://deepwoken.fandom.com/wiki/Summer_Company_Uniform
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents", Outfits of The Summer Company]
@@ -22,7 +22,7 @@ notices:
 | durability | 1500 |
 | resistances | +10% Physical Armor , +10% Slash Armor , +5% Elemental Armor , +25% Shadow Armor |
 | talents | Armor Piercing |
-| obtainment | Summer Isle (inside the gun store), Sold in Traan Zakshun's regular stock for 200 Chests from:, Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Moon's Eyrie |
+| obtainment | Summer Isle (inside the gun store), Sold by Traan Zakshun in the Salvaged Stock for 200 Chests from:, Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Moon's Eyrie |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

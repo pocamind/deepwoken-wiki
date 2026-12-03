@@ -1,6 +1,6 @@
 ---
 title: Vigil Longsword
-revid: 221526
+revid: 236478
 source: https://deepwoken.fandom.com/wiki/Vigil_Longsword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Alloyable Weapons, Weapons with Unique Criticals, Medium Weapons, Weapons of Etrea]
@@ -32,7 +32,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Alloy
 | droppable | Yes / No |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Minityrsa, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Miner's Landing, Faction Ambushes (The Ignition Union), Sold at The Floating Keep Blacksmith for 100 , Sold by Traan Zakshun for 300 , Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Crypt of the Unbroken, Faction Ambushes (The Ministry), Chime of Conflict, Voidwalker chestsVow of Iron:, Sold in Naan Zakshun's regular shop for 300 Alloyed:, Alloying a Vigil Longsword |
+| obtainment | Minityrsa, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Miner's Landing, Faction Ambushes (The Ignition Union), Sold at The Floating Keep Blacksmith for 100 , Sold by Traan Zakshun in the Salvaged Stock for 300 , Sold by Nyanna for 300 , Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Crypt of the Unbroken, Faction Ambushes (The Ministry), Chime of Conflict, Voidwalker chestsVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 300 Alloyed:, Alloying a Vigil Longsword |
 | description | Despite the popularity of the Katana, the Vigil Longsword represents Etrea's need for more cost-efficient production processes in blades. Regarded as an equally fine blade, nonetheless. |
 
 ## Description

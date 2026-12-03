@@ -1,6 +1,6 @@
 ---
 title: "Hero's Blade of Wind"
-revid: 224581
+revid: 236375
 source: https://deepwoken.fandom.com/wiki/Hero's_Blade_of_Wind
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Unique Criticals, Swords, Legendary Weapons, "Attunement-based Weapons", Medium Weapons, Hero Blades]
@@ -31,7 +31,7 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons wi
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Defeating Blizzard Knights in Valley of Heroes, Fishing, Sold in Traan Zakshun's black market for 3 Vow of Iron:, Inheritor of the Gale Memento |
+| obtainment | Defeating Blizzard Knights in Valley of Heroes, Fishing, Sold by Traan Zakshun in the Salvaged Stock for 4,500 , Sold by Traan Zakshun in the Black Market for 3 Vow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 4,500 , Sold by Naan Zakshun in the Black Market for 3,000 , Inheritor of the Gale Memento |
 | description | A blade said to be enruned with a passage of the song, it evokes the inescapable force of a hurricane. |
 
 ## Description

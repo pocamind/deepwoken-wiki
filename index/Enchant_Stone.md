@@ -1,6 +1,6 @@
 ---
 title: Enchant Stone
-revid: 230949
+revid: 236332
 source: https://deepwoken.fandom.com/wiki/Enchant_Stone
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Relics, Enchantments, Weapon Enchantments]
@@ -20,7 +20,7 @@ categories: [Items, Relics, Enchantments, Weapon Enchantments]
 | droppable | No |
 | pass down | No |
 | desc | A shard of enchantment; it can apply its given Enchant to your currently equipped weapon. |
-| obtainment | Purchasing from Klaris Llfiend for 5 , Saramaed Hollow, The Diluvian Mechanism, Second Layer, Maestro Evengarde Rest, Chaser, Heart of Enmity, Scion of Ethiron, War Mode, Hell Mode |
+| obtainment | Purchasing from Klaris Llfiend for 5 , Saramaed Hollow, The Diluvian Mechanism, Second Layer, Maestro Evengarde Rest, Chaser, Heart of Enmity, Scion of Ethiron, War Mode, Hell Mode, Sold by Traan Zakshun in the Black Market for |
 
 ## Description
 
@@ -39,14 +39,14 @@ Most of the game's Enchant Stones have non-exclusive obtainment locations, meani
 -   Chance to obtain from a chest from several dungeons including: [Second Layer](Second_Layer.md), [The Diluvian Mechanism](The_Diluvian_Mechanism.md), and [Saramaed Hollow](Saramaed_Hollow.md).
 -   Chance to obtain from [War Mode](War_Mode.md) and [Hell Mode](Hell_Mode.md).
 -   Unlocking the [Galewax](Galewax.md) Room from the [Second Layer](Second_Layer.md). This room always contains three tiny chests, that have a **25%** chance of providing a random non-exclusive Enchant Stone per chest. If not an Enchant Stone, it's a random [Kyrsweapon](Weapons.md).
--   Certain enchants can additionally be sold during [Traan Zakshun's](Traan_Zakshun.md) black market for 5, but are otherwise non-exclusive enchants.
+-   Certain enchants can additionally be sold during [Traan Zakshun](Traan_Zakshun.md)'s black market for 5, but are otherwise non-exclusive enchants.
 -   [Crafting](Crafting_Recipes.md) them with any other Enchant Stone and two catalyst ingredients. The recipe depends on the Enchant Stone; see their individual pages or the main [Enchantments](Enchantments.md) page.
 
 ### Exclusive Enchants
 
 These Enchant Stones can only be obtained through certain methods. These are: Astral, Bluster, Curse of Ysley's Ember, Curse of The Authoritative, Curse of Void, Harrowing, Nightbringer, Parasol's Blight, and Windswept.
 
--   _**[Astral](Astral.md)**_ can only be obtained from the [Weird Trader](Weird_Trader.md), in the chest at [Moon's Eyrie](<Moon's_Eyrie.md>), or as a drop from [Star Knights](Star_Knight.md) and [Moon Knights](Moon_Knight.md). Astral can also be sold for 10 in [Traan Zakshun's](Traan_Zakshun.md) black market.
+-   _**[Astral](Astral.md)**_ can only be obtained from the [Weird Trader](Weird_Trader.md), in the chest at [Moon's Eyrie](<Moon's_Eyrie.md>), or as a drop from [Star Knights](Star_Knight.md) and [Moon Knights](Moon_Knight.md). Astral can also be sold for 10 in [Traan Zakshun](Traan_Zakshun.md)'s black market.
 -   _**[Bluster](Bluster.md)**_ can be obtained from [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md) or bought from [Traan Zakshun](Traan_Zakshun.md) in his black market for 5.
 -   _**[Curse of the Authoritative](Curse_of_the_Authoritative.md)**_ can only be obtained from [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md).
 -   _**[Curse of the Covetous](Curse_of_the_Covetous.md)**_ can be exclusively bought from [The Gaunt Man](The_Gaunt_Man.md) for 1 [Exotic Hide](Exotic_Hide.md).

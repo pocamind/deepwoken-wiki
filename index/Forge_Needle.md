@@ -1,6 +1,6 @@
 ---
 title: Forge Needle
-revid: 223124
+revid: 236360
 source: https://deepwoken.fandom.com/wiki/Forge_Needle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics]
@@ -15,11 +15,11 @@ categories: [Pathfinder Exclusive, Relics]
 | type | Utility |
 | rarity | Relic |
 | usage | Increasing the quality star count on Equipment items. |
-| bankable | Yes, for 1 |
+| bankable | Yes, (it costs 1 to unbank) |
 | droppable | Yes, but not on death |
 | pass down | No |
 | desc | When coated with Smith's Alloy, an Armorer's Needle can be used to elevate the qualities inherent with Equipment. |
-| obtainment | Crafting, Sold in Traan Zakshun's black market for 2 |
+| obtainment | Crafting, Sold by Traan Zakshun in the Black Market for 2 |
 
 Variants: [Armorer's Needle](<Armorer's_Needle.md>) · [Gilded Needle](Gilded_Needle.md)
 

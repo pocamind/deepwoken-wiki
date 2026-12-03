@@ -1,6 +1,6 @@
 ---
 title: Crimson Terrapod Shell
-revid: 231029
+revid: 236447
 source: https://deepwoken.fandom.com/wiki/Crimson_Terrapod_Shell
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
@@ -19,7 +19,7 @@ categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
 | droppable | Yes |
 | pass down | No |
 | desc | A shell fragment of the rare Crimson Terrapod. |
-| obtainment | Crimson Terrapod (direct drop), Sold in Traan Zakshun's black market for 10 , Jeremiah |
+| obtainment | Crimson Terrapod (direct drop), Sold by Traan Zakshun in the Black Market for 10 , Jeremiah |
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

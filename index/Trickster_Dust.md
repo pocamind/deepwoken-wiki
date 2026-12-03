@@ -1,6 +1,6 @@
 ---
 title: Trickster Dust
-revid: 233681
+revid: 236435
 source: https://deepwoken.fandom.com/wiki/Trickster_Dust
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items]
@@ -19,7 +19,7 @@ categories: [Pathfinder Exclusive, Relics, Items]
 | droppable | No |
 | pass down | No |
 | desc | Traces of extremely powerful illusory magic. It seems to reshape the flow of ether around it. Without its director, the flow appear to invert somehow. |
-| obtainment | Carnival of Hearts, Weird Trader, Sold in Traan Zakshun's black market for 7 |
+| obtainment | Carnival of Hearts, Weird Trader, Sold by Traan Zakshun in the Black Market for 5 |
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

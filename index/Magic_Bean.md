@@ -1,6 +1,6 @@
 ---
 title: Magic Bean
-revid: 219909
+revid: 236440
 source: https://deepwoken.fandom.com/wiki/Magic_Bean
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Food]
@@ -21,7 +21,7 @@ categories: [Food]
 | droppable | Yes |
 | pass down | No |
 | desc | It smells so real! |
-| obtainment | Sold in Traan Zakshun's black market (999 ) |
+| obtainment | Sold by Traan Zakshun in the Black Market for 999 |
 
 ## Description
 
@@ -37,3 +37,4 @@ When consumed, it replenishes 1% Stomach and 1% Water.
 
 -   When held out, stench lines emanate from the food.
 -   Upon consumption, a unique SFX will play, similar to a munching sound.
+-   During the [Deepwoken OG](Version_History/2026.md#april-1st-2026) April Fools update, the Magic Bean was sold for 1 in [Traan Zakshun's](Traan_Zakshun.md#bankrupt-extravaganza) Bankrupt Extravaganza.

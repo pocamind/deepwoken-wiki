@@ -1,6 +1,6 @@
 ---
 title: Fists
-revid: 236252
+revid: 236315
 source: https://deepwoken.fandom.com/wiki/Fists
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Weapons with Multi-Hit Criticals", Criticals with M1 tag, Weapons, Light Weapons, Fists, Weapon Classes]
@@ -64,7 +64,7 @@ Using the [Navaen War Chief](Navaen_War_Chief.md) Outfit will grant +10% PEN to 
 
 While wielding a Fist Weapon, gain a 2.5% damage buff to all sources of Blunt damage, and a 5% damage buff to weapon attacks in PvE for every Fist Talent you have. This is dealt as a separate damage instance. This effect benefits from [Chain of Perfection](Talents.md#chain-of-perfection) separately.
 
-At maximum, gain +25% weapon damage and +12.5% Blunt Mantra damage.
+At maximum, gain +30% weapon damage and +15% Blunt Mantra damage.
 
 Eligible Fist Talents:
 
@@ -73,6 +73,7 @@ Eligible Fist Talents:
 -   [Dirty Boxing](Talents.md#dirty-boxing)
 -   [Fists of Fortitude](Talents.md#fists-of-fortitude)
 -   [Pocket Sand](Talents.md#pocket-sand)
+-   [Resounding Strikes](Talents.md#resounding-strikes) Outfit Talent
 
 Ineligible Fist Talents:
 

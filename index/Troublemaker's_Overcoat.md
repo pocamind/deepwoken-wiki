@@ -1,6 +1,6 @@
 ---
 title: "Troublemaker's Overcoat"
-revid: 223279
+revid: 236475
 source: https://deepwoken.fandom.com/wiki/Troublemaker's_Overcoat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Expert Outfits, Outfits]
@@ -19,7 +19,7 @@ categories: [Expert Outfits, Outfits]
 | droppable | Yes |
 | durability | 2500 |
 | resistances | +25% Physical Armor , +20% Elemental Armor |
-| obtainment | Chests from:, Moon's Eyrie, The Doom of Caeranthil, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Interluminary Parasol, Primadon, Titan of the East |
+| obtainment | Moon's Eyrie, The Doom of Caeranthil, Sold by Nyanna for 200 , Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Interluminary Parasol, Primadon, Titan of the East |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

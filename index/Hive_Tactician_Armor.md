@@ -1,6 +1,6 @@
 ---
 title: Hive Tactician Armor
-revid: 223273
+revid: 236459
 source: https://deepwoken.fandom.com/wiki/Hive_Tactician_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Expert Outfits, Outfits, The Hive, Outfits with Talents, Outfits with Exclusive Talents]
@@ -19,7 +19,7 @@ categories: [Expert Outfits, Outfits, The Hive, Outfits with Talents, Outfits wi
 | durability | 1200 |
 | resistances | +30% Physical Armor , +20% Elemental Armor , +10% Ironsing Armor |
 | talents | Brunt |
-| obtainment | Chests from:, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Moon's Eyrie, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Minityrsa, Primadon, Titan of the EastSold by Nyanna for 80 , Sold by Traan Zakshun for 200 |
+| obtainment | Chests from:, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Moon's Eyrie, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Minityrsa, Primadon, Titan of the East, Sold by Nyanna for 80 , Sold by Traan Zakshun in the Salvaged Stock for 80 |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

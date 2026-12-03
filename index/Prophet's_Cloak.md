@@ -1,6 +1,6 @@
 ---
 title: "Prophet's Cloak"
-revid: 232876
+revid: 236463
 source: https://deepwoken.fandom.com/wiki/Prophet's_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Master Outfits, Outfits, Outfits with Talents, Outfits with Exclusive Talents, Outfits of The Ministry]
@@ -21,7 +21,7 @@ categories: [Master Outfits, Outfits, Outfits with Talents, Outfits with Exclusi
 | resistances | +25% Physical Armor , +25% Elemental Armor , +20% Ice Armor , +20% Fire Armor |
 | buffs | +50% Ether Regen |
 | talents | Crippling Darkness |
-| obtainment | Sold by Nyanna for 200 , Sold in Traan Zakshun's regular shop for 200 , Glaive SpellhardtChests from:, Saramaed Hollow, Primadon, Titan of the East, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, The UnderstrandVow of Iron:, Sold in Naan Zakshun's regular shop for 200 |
+| obtainment | Sold by Nyanna for 200 , Sold by Traan Zakshun in the Salvaged Stock for 200 , Glaive SpellhardtChests from:, Saramaed Hollow, Primadon, Titan of the East, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, The UnderstrandVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 200 |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

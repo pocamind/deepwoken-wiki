@@ -1,6 +1,6 @@
 ---
 title: Allure
-revid: 235049
+revid: 236384
 source: https://deepwoken.fandom.com/wiki/Allure
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Equipment Enchantments]
@@ -14,7 +14,7 @@ categories: [Enchantments, Equipment Enchantments]
 | droppable | No |
 | pass down | Yes |
 | desc | Incoming hits may Charm your attacker for 10s. |
-| obtainment | Finding an Allure enchanted item in a chestAllure Enchant Grease:, Exchanging 5 to Klaris (grants a random non-exclusive Enchant Grease), Exchanging 5 to Laplace (grants a random non-exclusive Enchant Grease), The Diluvian Mechanism, War Mode, Galewax Room in the Second Layer, Crafting :, Any Enchant Grease, Insignia Gem, Magnet Spark, Sold in Traan Zakshun's black market for 5 |
+| obtainment | Finding an Allure enchanted item in a chestAllure Enchant Grease:, Exchanging 5 to Klaris (grants a random non-exclusive Enchant Grease), Exchanging 5 to Laplace (grants a random non-exclusive Enchant Grease), The Diluvian Mechanism, War Mode, Galewax Room in the Second Layer, Crafting :, Any Enchant Grease, Insignia Gem, Magnet Spark, Sold by Traan Zakshun in the Black Market for 5 |
 
 ## Description
 

@@ -1,6 +1,6 @@
 ---
 title: Egg
-revid: 233899
+revid: 236443
 source: https://deepwoken.fandom.com/wiki/Egg
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Food, Harvestables, Food Ingredients]
@@ -23,7 +23,7 @@ categories: [Food, Harvestables, Food Ingredients]
 | droppable | Yes |
 | pass down | No |
 | desc | A raw egg. |
-| obtainment | Sold in Traan Zakshun's black market for 1 |
+| obtainment | Found on nests, Sold by Traan Zakshun in the Black Market for 1 |
 
 _Not to be confused with [Thresher Eggs](Thresher_Egg.md), a separate item._
 
@@ -89,3 +89,8 @@ When consumed, it replenishes 3% Stomach and 3% Water.
 
 -   Eggs will very rarely spawn in as golden.
     -   This provides no benefit whatsoever and still acts as a normal egg when collected.
+-   During the [Deepwoken OG](Version_History/2026.md#april-1st-2026) April Fools update, Eggs were sold for 1 in [Traan Zakshun's](Traan_Zakshun.md#bankrupt-extravaganza) Bankrupt Extravaganza.
+
+## Navigation
+
+{{History}\]

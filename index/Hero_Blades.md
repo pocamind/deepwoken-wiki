@@ -1,6 +1,6 @@
 ---
 title: Hero Blades
-revid: 227122
+revid: 236281
 source: https://deepwoken.fandom.com/wiki/Hero_Blades
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Swords, "Attunement-based Weapons", Legendary Weapons, Weapons with Unique Criticals, Hero Blades]
@@ -31,7 +31,7 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons, Swords, "A
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Defeating Blizzard Knights in Valley of Heroes, Fishing, Hell Mode, The Diluvian Mechanism, Sold in Traan Zakshun's for 4,500 or in his black market for 3 |
+| obtainment | Defeating Blizzard Knights in Valley of Heroes, Fishing, Hell Mode, The Diluvian Mechanism, Sold by Traan Zakshun in the Black Market for 3 , Sold by Traan Zakshun in the Salvaged Stock for 4,500 |
 | description | A blade said to be enruned with a passage of the song, it evokes the element within. |
 
 ## Description

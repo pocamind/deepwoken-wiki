@@ -1,6 +1,6 @@
 ---
 title: "Hero's Blade of Flame"
-revid: 235136
+revid: 236372
 source: https://deepwoken.fandom.com/wiki/Hero's_Blade_of_Flame
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Unique Criticals, Swords, Legendary Weapons, "Attunement-based Weapons", Medium Weapons, Hero Blades]
@@ -31,7 +31,7 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons wi
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Defeating Blizzard Knight event in Valley of Heroes, Fishing, The Diluvian Mechanism, Sold in Traan Zakshun's black market for 3 , Sold in Traan Zakshun's regular shop for 4,500 |
+| obtainment | Defeating Blizzard Knight event in Valley of Heroes, Fishing, The Diluvian Mechanism, Sold by Traan Zakshun in the Salvaged Stock for 4,500 , Sold by Traan Zakshun in the Black Market for 3 Vow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 4,500 , Sold by Naan Zakshun in the Black Market for 3,000 |
 | description | A blade enruned with the words of a Hero, it evokes the overwhelming heat of the geothermal vents. |
 
 ## Description

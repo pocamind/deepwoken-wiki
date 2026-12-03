@@ -1,6 +1,6 @@
 ---
 title: Merchant Robes
-revid: 234681
+revid: 236453
 source: https://deepwoken.fandom.com/wiki/Merchant_Robes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Starter Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, Outfits with Exclusive Talents]
@@ -21,7 +21,7 @@ notices:
 | durability | 1200 |
 | resistances | +10% Physical Armor , +5% Elemental Armor |
 | talents | Merchant's Accord |
-| obtainment | Sold from:, Traan Zakshun's regular shop for 200 , Nyanna for 200 Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Fishing, Moon's Eyrie |
+| obtainment | Sold from:, Sold by Traan Zakshun in the Salvaged Stock for 200 , Sold by Nyanna for 200 Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Fishing, Moon's Eyrie |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

@@ -1,6 +1,6 @@
 ---
 title: True Seraph Spear
-revid: 226485
+revid: 236325
 source: https://deepwoken.fandom.com/wiki/True_Seraph_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Spears, Drops, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Medium Weapons]
@@ -32,7 +32,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Spears, Drops
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Direct Drops (rare):, Corrupted King Thresher, Glacial LionfishOther:, Sold in Traan Zakshun's regular shop for 750 |
+| obtainment | Corrupted King Thresher (Direct drop), Glacial Lionfish (Direct drop), Sold by Traan Zakshun in the Salvaged Stock for 750 |
 | description | ... |
 
 ## Description

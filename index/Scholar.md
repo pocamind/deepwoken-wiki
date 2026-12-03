@@ -1,6 +1,6 @@
 ---
 title: Scholar
-revid: 235031
+revid: 236338
 source: https://deepwoken.fandom.com/wiki/Scholar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Starter Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, Outfits with Exclusive Talents]
@@ -21,7 +21,7 @@ notices:
 | durability | 1000 |
 | resistances | +8% Physical Armor , +10% Elemental Armor |
 | talents | Scholar's Intuition |
-| obtainment | Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's EyrieSold by Traan Zakshun and Nyanna for 200 |
+| obtainment | Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's Eyrie, Sold by Traan Zakshun in the Salvaged Stock for 200 , Sold by Nyanna for 200 |
 | selling_price | 10 |
 | weight | 1 |
 
