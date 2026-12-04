@@ -1,6 +1,6 @@
 ---
 title: Deep Gems
-revid: 234336
+revid: 236550
 source: https://deepwoken.fandom.com/wiki/Deep_Gems
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Mantras, Treasures, Deep Gems]
