@@ -1,9 +1,11 @@
 ---
 title: Mikhail Spellhardt
-revid: 231962
+revid: 236508
 source: https://deepwoken.fandom.com/wiki/Mikhail_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Lightborn NPCs, Individuals with He/him pronouns, NPCs, Hallowtide, Vendors, NPCs located in The Floating Keep, Members of the Spellhardt family]
+categories: [Lightborn NPCs, Individuals with He/him pronouns, Event Only Content, NPCs, Hallowtide, Vendors, NPCs located in The Floating Keep, Members of the Spellhardt family]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Mikhail Spellhardt

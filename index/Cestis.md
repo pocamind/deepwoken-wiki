@@ -1,6 +1,6 @@
 ---
 title: Cestis
-revid: 229113
+revid: 236505
 source: https://deepwoken.fandom.com/wiki/Cestis
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Ganymede NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, The Ministry, Quests, NPCs located in the Eastern Luminant]
@@ -110,5 +110,5 @@ This dialogue is unlocked if the player already has a murmur that isnt tacet
 -   Cestis was originally located in [The Hidden Village](The_Hidden_Village.md).
 -   For those trying to get [Murmur: Tacet](Murmur%253A_Tacet.md), doing bounties from territories like [Etris](Etris.md), [Summer Isle](Summer_Isle.md), or even [Fort Merit](Fort_Merit.md) will count towards your required number of assassinations in order to obtain Tacet from Cestis.
     -   Furthermore, if you already have 5 bounties completed you will still be able to obtain Tacet with positive Etrean Reputation. After teaching you he will revert to his Good Etrean Reputation Dialogue. - Note, You require Hunted reputation with Etrea, Not Enemy.
--   Cestis still grants the Tacet Murmur, but he can no longer give Bounties, as this feature has been removed.
--   It is unknown why you used to require Hunted reputation with Etrea to get a bounty from him, given that Etrea is under the control of the Ministry.
+-   Cestis used to give out Bounties before its eventual removal.
+-   It is unknown why you used to require Hunted reputation with Etrea to get a bounty from him, given that Etrea is under the control of [the Ministry](The_Ministry.md).

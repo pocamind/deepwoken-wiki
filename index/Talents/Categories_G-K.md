@@ -345,7 +345,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Mutual Exclusives: [Hip Shooter](../Talents.md#hip-shooter)  
         
-    -   Tags: \[Light Weapon\] \[Medium Weapon\] \[Heavy Weapon\] \[Flourish\] \[Offhand Pistol\] \[Pistol\] \[Weapon Attack\]
+    -   Tags: \[Light Weapon\] \[Medium Weapon\] \[Heavy Weapon\] \[Flourish\] \[Offhand Pistol\] \[Pistol\] \[True Damage\] \[Weapon Attack\]
 
 -   **Gunpowder Blast** \[Common Talent\] - Pistol shots without bullets deal 2 extra posture. \[Dual Gun\]
     -   Increases the posture damage of your blast shots by 2 if you do not have physical [bullets](../Bullets.md) in your inventory.  
@@ -417,7 +417,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [True Ether Bullets](../Talents.md#true-ether-bullets), 60 Intelligence, 90 Light Weapon, Using a [Pistol](../Pistols.md)  
         
-    -   Tags: \[Intelligence\] \[Light Weapon\] \[Dual Pistols\] \[Investment Scaling\] \[Pistol\]
+    -   Tags: \[Intelligence\] \[Light Weapon\] \[Dual Pistols\] \[Investment Scaling\] \[Pistol\] \[Weapon Attack\]
 
 ### Hammer Rage
 
@@ -494,7 +494,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 -   **Sin Stacker** \[Rare Talent\] - Your All The Dead Gods' duration is now based on how many stacks of antiheal you already have on your opponent, increase your PvE **[Heal Boost](../Status_Effects.md#heal-boost)** to 10% instead. (+8 Sanity)
     -   Affects all sources of Anti-Heal, not just [All the Dead Gods](../Talents.md#all-the-dead-gods).
     -   By proccing additional instances of Anti-Heal on an Anti-Healed target, you can increase the duration of subsequently applied Anti-Heal stacks by 1 second, per Anti-Heal stack applied.
-        -   Using [All the Dead Gods](../Talents.md#all-the-dead-gods) as an example: At 1 Anti-Heal stack, your All the Dead aGods Anti-Heal lasts 8 seconds. Applying another stack of Anti-Heal will make the second stack last 9 seconds, and applying another will make the third stack last 10 seconds, etc.
+        -   Using [All the Dead Gods](../Talents.md#all-the-dead-gods) as an example: At 1 Anti-Heal stack, your All the Dead Gods Anti-Heal lasts 8 seconds. Applying another stack of Anti-Heal will make the second stack last 9 seconds, and applying another will make the third stack last 10 seconds, etc.
         -   As Anti-Heal stacks decay, the additional duration they apply to future stacks is nullified. For example, if you apply Stack 1 for 8 seconds and Stack 2 for 9 seconds, then wait until Stack 1 runs out of duration before landing another hit, Anti-Heal from the third hit will only last 9 seconds.
     -   The [Heal Boost](../Status_Effects.md#heal-boost) status effect increases all offensive healing (such as from [Bloodless Gems](../Bloodless_Gem.md)) gained from targeting PvE enemies who are currently affected by your [Anti-Heal](../Status_Effects.md#anti-heal). All Heal Boost sources are additive to eachother, and are applied as long as the target is suffering from any type of [Anti-Heal](../Status_Effects.md#anti-heal). This Talent grants +10% Heal Boost.  
         
@@ -718,7 +718,7 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
     -   Passively obtain the benefits of the [Autodidact](../Boons_and_Flaws.md#autodidact) Boon, gaining 3 Free Training Attribute points to spend every level. This effect stacks with the Boon in question.
     -   Increases [reputation](../Reputation.md) gain with factions and your starting reputation with all factions.  
         
-    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Adret](../Adret.md)\] \[Aspect\]
+    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Adret](../Adret.md)\] \[Aspect\] \[Reputation\]
 
 -   **Loyalty**: [Canor](../Canor.md) - Your bond with your allies is strong enough to reduce damage between you.
     -   Allies take 35% less damage from you and deal 35% less damage to you. This can stack with the [Give and Take](../Talents.md#give-and-take) Talent, totaling to 48% damage reduction.
@@ -753,7 +753,7 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
 -   **Seaborne**: [Celtor](../Celtor.md) - You have a keen understanding of ships and their maintenance.
     -   [Ships](../Ships_&_Sailing.md) cost 20% less Notes to construct and repair, turn 20% faster, and have 10% more health.  
         
-    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Celtor](../Celtor.md)\] \[Aspect\] \[Economy\]
+    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Celtor](../Celtor.md)\] \[Aspect\] \[Economy\] \[Water\]
 
 -   **Mothwing Dust**: [Chrysid](../Chrysid.md) - You release Mothwing Dust when others are the first to strike, granting you vision of your attacker. Your antennae improve your peripheral senses, narrowing the angle at which you can be backstabbed.
     -   When you are hit at the start of combat, the player who hit you will be highlighted with a translucent red outline. This effect lasts 10 seconds.

@@ -198,7 +198,7 @@ Fire [ResistanceFlamecharm](../Flamecharm.md) + [Burn](../Status_Effects.md#burn
 -   Can be modified with [Drift](../Mantra_Modifiers.md#regular-modifiers)/[Rush Shards](../Mantra_Modifiers.md#regular-modifiers) to make the bullets travel faster and further.
 -   Can be ended early through right clicking. Also ends early if parried.
 -   If shift-lock is active, the projectiles will instead fire directly forwards.
--   In almost all scenarios, using either of the Sparks on this Mantra will result in a loss of dps.
+-   In almost all scenarios, using either of the Sparks on this Mantra will result in a loss of DPS. However, using the sparks will drastically increase the terrain DPS, making this Mantra a great pick for sinking [boats](../Ships_&_Sailing.md).
 
  |
 | 
@@ -3399,6 +3399,7 @@ Wind [ResistanceGalebreathe](../Galebreathe.md)
 -   The Tempest Wind variant has a base damage of 15/22.5/30/37.5/45 per level with 2.75 Galebreathe scaling.
 -   The default variant deals 12 posture damage regardless of level, while the Tempest Wind variant deals 4/5/6/7/8 posture damage per level.
 -   Both variants have a windup of 0.425 seconds.
+-   with a 14~16 second cooldown.
 -   Projectile lasts about 3-5 seconds
 -   Modifying with a [Drift](../Mantra_Modifiers.md#regular-modifiers)/[Rush Shards](../Mantra_Modifiers.md#regular-modifiers) will increase projectile's speed significantly.
 -   Casting Wind Blade while sliding will perform the "**Tempest Wind**" variant of the Mantra. This version deals increased damage at the cost of range, as well as proccing the [Suffocation](../Status_Effects.md#suffocation) status effect innately.

@@ -1,6 +1,6 @@
 ---
 title: The Diluvian Mechanism
-revid: 234171
+revid: 236489
 source: https://deepwoken.fandom.com/wiki/The_Diluvian_Mechanism
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer, Dungeons, Layer 1]
@@ -95,27 +95,27 @@ Based on the power of the user(s), the starting wave will differ;
 
 | Wave | Enemies | Tips |
 | --- | --- | --- |
-| 1 (Deepbound "Trial of One") | 
+| 1 | 
 2 [Crabs](Crab.md)  
 3 [Gigameds](Gigamed.md)
 
  | Use the Gigameds as healthpacks because the Crabs have comically strange hitboxes, and you're really not going to have a good time with them. the gigameds could also be why you might get stunlocked if going in at early powers if you're not careful |
-| 2 (Deepbound "Trial of One") | 
+| 2 | 
 
 1 [Thresher](Thresher.md)
 
  |  |
-| 3 (Deepbound "Trial of One") | 
+| 3 | 
 
 1 [Rock Golem](Rock_Golem.md)
 
  |  |
-| 4 (Deepbound "Trial of One") | 
+| 4 | 
 
 1 [Corrupted](Monsters.md#scyphozia) [Lionfish](Lionfish.md)
 
  |  |
-| 5 (Deepbound "Trial of One") | 
+| 5 | 
 
 1 [Corrupted](Monsters.md#scyphozia) [Megalodaunt](Megalodaunt.md)
 

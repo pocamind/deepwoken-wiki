@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 236317
+revid: 236543
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages using duplicate arguments in template calls, In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -569,7 +569,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](Power.md) 11  
         
-    -   Tags: \[+Passive Agility\] \[Debuff\] \[Slow\]
+    -   Tags: \[+Passive Agility\] \[Debuff\] \[Slow\] \[Water\]
 
 ### Arcwarder
 
@@ -2328,14 +2328,14 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: None  
         
-    -   Tags: \[Knock\] \[Sustain\]
+    -   Tags: \[Knock\] \[Sustain\] \[Water\]
 
 -   **Landshark** \[Quest Talent\] - Killing a [megalodaunt](Megalodaunt.md) will grant lifesteal on your attacks for 30 seconds.
     -   The lifesteal does not work in PvP.
     -   This procs when killing any [Megalodaunt variant](<Megalodaunt_(disambiguation).md>)
     -   This Talent is unobtainable.  
         
-    -   Tags: \[Sustain\]
+    -   Tags: \[Grip\] \[Sustain\]
 
 ### Fang and Coil
 
@@ -3165,7 +3165,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Passively obtain the benefits of the [Autodidact](Boons_and_Flaws.md#autodidact) Boon, gaining 3 Free Training Attribute points to spend every level. This effect stacks with the Boon in question.
     -   Increases [reputation](Reputation.md) gain with factions and your starting reputation with all factions.  
         
-    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Adret](Adret.md)\] \[Aspect\]
+    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Adret](Adret.md)\] \[Aspect\] \[Reputation\]
 
 -   **Loyalty**: [Canor](Canor.md) - Your bond with your allies is strong enough to reduce damage between you.
     -   Allies take 35% less damage from you and deal 35% less damage to you. This can stack with the [Give and Take](#give-and-take) Talent, totaling to 48% damage reduction.
@@ -3200,7 +3200,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Seaborne**: [Celtor](Celtor.md) - You have a keen understanding of ships and their maintenance.
     -   [Ships](Ships_&_Sailing.md) cost 20% less Notes to construct and repair, turn 20% faster, and have 10% more health.  
         
-    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Celtor](Celtor.md)\] \[Aspect\] \[Economy\]
+    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Celtor](Celtor.md)\] \[Aspect\] \[Economy\] \[Water\]
 
 -   **Mothwing Dust**: [Chrysid](Chrysid.md) - You release Mothwing Dust when others are the first to strike, granting you vision of your attacker. Your antennae improve your peripheral senses, narrowing the angle at which you can be backstabbed.
     -   When you are hit at the start of combat, the player who hit you will be highlighted with a translucent red outline. This effect lasts 10 seconds.
@@ -3805,7 +3805,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Tags: \[Willpower\] \[+Sanity\] \[Damage Buff\]
 
--   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras require no ether to cast for 11 seconds. (+10 Sanity)
+-   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras require no ether to cast for 11 seconds. \[60s CD\] (+10 Sanity)
     -   Lasts 30 seconds with a 90 second cooldown, despite what the description states.  
         
     -   Prerequisites: 35 Willpower  
@@ -4373,7 +4373,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Oppressive Force](#oppressive-force), Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
         
-    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Flourish\] \[Posture Damage Buff\]
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Flourish\] \[Posture Damage Buff\] \[Weapon Attack\]
 
 -   **Amp Overdrive** \[Faction Talent\] - Guardbreaking an opponent causes them to take extra thunder damage and applies Electrify for 7 seconds.
     -   Deals 15 Thundercall damage.
@@ -4381,7 +4381,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
         
-    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Damage Resistance\] \[Debuff\] \[Guardbreak\]
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Damage Resistance\] \[Debuff\] \[Guardbreak\] \[Weapon Attack\]
 
 -   **Martial Brutality** \[Faction Talent\] - The less health your opponent has, the more posture damage you deal to them.
     -   Increases your posture damage by 0.1% per 1% health missing, up to a maximum of +10% posture damage against someone at 0% health.  
@@ -4452,7 +4452,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
             
     -   Prerequisites: 85 Charisma  
         
-    -   Tags: \[Charisma\]
+    -   Tags: \[Charisma\] \[Reputation\]
 
 ### Prospector
 
@@ -4491,7 +4491,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Manipulator](#manipulator), 40 Willpower, 90 Charisma  
         
-    -   Tags: \[Willpower\] \[Charisma\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\]
+    -   Tags: \[Willpower\] \[Charisma\] \[Critical Attack\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
 
 -   **Depressive State** \[Rare Talent\] - Activating [Rage Bait](#rage-bait) while your opponent has the enhanced charm from the [Guilt Trip](#guilt-trip) talent buffs your Rage Bait effect. Decrease your opponents damage multiplier hard cap from 50% to 5% while Rage Bait is active on them.
     -   You'll ideally want high Charisma and Willpower, as Rage Bait's duration, and Depressive State's by proxy, scales on those attributes.
@@ -4502,149 +4502,220 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
             
     -   Tags: \[Willpower\] \[Charisma\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
 
-## Temporary
-
 ### Public Figure
 
--   Celebrity \[Common Talent, Charisma\] - Your base reputation with factions is higher and your reputation caps out higher. Reduces the penalty for committing crimes.
-    -   Whenever you are knocked by town guards from a faction in which you have good reputation, the town guards will scold you instead of gripping you, letting you live.
-    -   Angering a faction by attacking a player ally of their own will prevent guards from aggroing on you.
-    -   Prerequisite: 40 Charisma
+-   **Celebrity** \[Common Talent\] - Your base reputation with factions is higher and your reputation caps out higher. Reduces the penalty for committing crimes.
+    -   Whenever you are knocked Unconscious by town guards from a faction in which you have good reputation, the town guards will scold you instead of executing you, letting you live.
+    -   Angering a faction by attacking a player ally of their own will prevent guards from aggroing on you.  
+        
+    -   Prerequisites: 40 Charisma  
+        
+    -   Tags: \[Charisma\] \[Reputation\]
 
--   Under The Radar \[Common Talent, Charisma\] - The negative reputation threshold for a faction to put out posters of you is now higher. (+1 health)
-    -   If it is stacked with the "Celebrity" Talent you can immediately avoid being hunted by [Voidwalkers](Voidwalker.md) until you lose one of the two Talents or continue to have a very bad reputation with [The Knives of Eylis](The_Knives_of_Eylis.md) or some other [faction](Reputation.md).
-    -   Prerequisite: 60 Charisma
+-   **Under The Radar** \[Common Talent\] - The negative reputation threshold for a faction to put out posters of you is now higher. (+1 Health)
+    -   If it is stacked with the "Celebrity" Talent you can immediately avoid being hunted by [Voidwalkers](Voidwalker.md) until you lose one of the two Talents or continue to have a very bad reputation with [The Knives of Eylis](The_Knives_of_Eylis.md) or some other [faction](Reputation.md).  
+        
+    -   Prerequisites: 60 Charisma  
+        
+    -   Tags: \[Charisma\] \[+Health\] \[Reputation\]
 
--   You'll Need To Get Past Me \[Common Talent, Charisma\] - When you're attacked, one of your many allies will leap into action to protect their boss.
-    -   Spawns in an NPC to attack whoever hits you. The 3 known NPCs are [Bandits](Bandit.md), [Bandit Leaders](Bandit_Leader.md), or [Bounty Hunters](<Bounty_Hunter_(NPC).md>).
+-   **You'll Need To Get Past Me** \[Common Talent\] - When you're attacked, one of your many allies will leap into action to protect their boss.
+    -   Spawns in an NPC to attack whoever hits you, with the NPCs type scaling on the level of the attacking player. The 3 known NPCs are [Bandits](Bandit.md), [Bandit Leaders](Bandit_Leader.md), or [Bounty Hunters](<Bounty_Hunter_(NPC).md>).
     -   The cooldown of this Talent scales on your Charisma investment, having a base cooldown of 69.286 seconds and every investment point into Charisma decreasing this by 0.143 seconds.
         -   At requirements, this Talent will have a 58.57 second cooldown, has a maximum cooldown of 62.14 seconds at 50 Charisma, has a minimum cooldown of 55 seconds at 100 Charisma.
     -   The spawned NPC is considered your ally for proccing Talents.
     -   The spawned NPC applies a player combat tag on hit.
-    -   Note that an ally appearing with the Talent only works with players and is scaled by the level of the attacking enemy.
-        -   An ally is able to appear anywhere on the map and in any locations (aka Luminants, Depths and Dungeons).
-        -   The ally will perform just like a normal NPC
     -   You'll Need to Get Past Me can only proc when hit while outside of combat.
-    -   The NPC can drop their weapon on death.
-    -   Prerequisite: 75 Charisma
+    -   The NPC can drop items on death, like the normal version of the NPC.  
+        
+    -   Prerequisites: 75 Charisma  
+        
+    -   Tags: \[Charisma\] \[Combat Tag\] \[Investment Scaling\] \[Scale-down\]
 
 ### Pursuer
 
--   _Going Nowhere_ \[Rare Talent, Strength, Agility\] - When enemies dodge your attacks, their momentum is killed and they're briefly prevented from sprinting. (+6 Passive Agility)
-    -   When an enemy dodges your attack, halts their momentum and disables their ability to sprint for 1 second.
-    -   Prerequisites: 25 Strength, 25 Agility
+-   **Going Nowhere** \[Rare Talent\] - When enemies dodge your attacks, their momentum is killed and they're briefly prevented from sprinting. (+6 Passive Agility)
+    -   When an enemy dodges your attack, halts their momentum and disables their ability to sprint for 1 second.  
+        
+    -   Prerequisites: 25 Strength, 25 Agility  
+        
+    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Debuff\] \[Dodge\]
 
 ### Pyroclast
 
--   _**Volcanic Glass**_ \[Advanced Talent, Dual Attunement, Flamecharm, Frostdraw\] - Detonating crystals causes an eruption soon after.
-    -   Prerequisites: Eruption Path: Lava Serpent, Glass Path: Crystallization
+-   **Volcanic Glass** \[Advanced Talent\] - Detonating crystals causes an eruption soon after.
+    -   An Eruption is triggered whenever you cause a Crystal detonation.
+    -   This respects the Eruption cooldown, and will not trigger if Eruptions are on cooldown.  
+        
+    -   Prerequisites: [Eruption Path: Lava Serpent](#eruption-path-lava-serpent), [Glass Path: Crystallization](#glass-path-crystallization)  
+        
+    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Multi-Attunement\]
 
 ### Pyromancer
 
--   Hungry Flames \[Common Talent, Fortitude, Flamecharm\] - When you have no Ether, consume Stomach and Water to instantly cast your next fire mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
-    -   15 second cooldown.
-    -   Prerequisites: 30 Flamecharm, 15 Fortitude
+-   **Hungry Flames** \[Common Talent\] - When you have no Ether, consume Stomach and Water to instantly cast your next fire mantra.
+    -   15 second cooldown.  
+        
+    -   Prerequisites: 15 Fortitude, 30 Flamecharm  
+        
+    -   Tags: \[Flamecharm\] \[Fortitude\] \[Food\] \[Mantra\]
 
 ### Quest
 
--   _Beiruul's Vengeance_ \[Quest Talent\] - Deal 5% more damage to factions that despise you. Serves them right.
-    -   Prerequisites: Complete [Beiruul](Beiruul.md)'s quest
+-   **Beiruul's Vengeance** \[Quest Talent\] - Deal 5% more damage to factions that despise you. Serves them right.
+    -   Works identically to, and stacks with, the [Pariah's Keepsake](<Pariah's_Keepsake.md>).
+    -   Only works in PvE.
+    -   Applies against the dummies.  
+        
+    -   Prerequisites: Complete [Beiruul](Beiruul.md)'s quest  
+        
+    -   Tags: \[Damage Buff\] \[Reputation\]
 
--   _Kj's Courage_ \[Quest Talent\] - Gain 10% more Knowledge from all sources, rounded down.
-    -   This will only impact you if you gain 10 or more Knowledge in one instance.
-    -   Prerequisite: Complete [Apprentice Kj](Apprentice_Kj.md)'s quest, then return to him
+-   **Kj's Courage** \[Quest Talent\] - Gain 10% more [Knowledge](Knowledge.md) from all sources, rounded down.
+    -   This will only affect you if you gain 10 or more Knowledge in one instance.  
+        
+    -   Prerequisites: Complete [Apprentice Kj](Apprentice_Kj.md)'s quest, then return to him  
+        
+    -   Tags: \[Economy\]
 
--   _Nanji's Training_ \[Quest Talent\] - Nanji shows you a better way to properly block attacks using a weapon, granting you 1 Posture. (+1 Posture)
-    -   Prerequisite: Complete [Nanji](Nanji.md)'s quest
+-   **Nanji's Training** \[Quest Talent\] - Nanji shows you a better way to properly block attacks using a weapon, granting you 1 Posture. (+1 Posture)
+    
+    -   Prerequisites: Complete [Nanji](Nanji.md)'s quest  
+        
+    -   Tags: \[+Posture\]
 
--   _Supernatural Sense_ \[Quest Talent\] - After dealing with real actual literal ghosts, you feel emboldened. (+10 Sanity)
-    -   Prerequisite: Complete [Suyuan](Suyuan.md)'s quest
+-   **Supernatural Sense** \[Quest Talent\] - After dealing with real actual literal ghosts, you feel emboldened. (+10 Sanity)
+    
+    -   Prerequisites: Complete [Suyuan](Suyuan.md)'s quest  
+        
+    -   Tags: \[+Sanity\]
 
 ### Raging Bull
 
--   _Bulldozer_ \[Rare Talent, Strength\] - Enemies you flourish into a wall have a chance of breaking the wall and are guard broken on impact.
-    -   This has a 50% chance to break destructible objects when you flourish people into them.
-    -   Prerequisite: 25 Strength
-    -   Mutual Exclusives: Dazing Finisher
+-   **Bulldozer** \[Rare Talent\] - Enemies you flourish into a wall have a chance of breaking the wall and are guard broken on impact.
+    -   This has a 50% chance to break destructible terrain when you flourish people into them.  
+        
+    -   Prerequisites: 25 Strength  
+        
+    -   Mutual Exclusives: [Dazing Finisher](#dazing-finisher)  
+        
+    -   Tags: \[Strength\] \[Flourish\] \[Guard Break\] \[Weapon Attack\]
 
--   Broken Ankles \[Common Talent, Strength\] - Blockbreaking an opponent puts their Mobility slot Mantras on CD for 12s.
+-   **Broken Ankles** \[Common Talent\] - Blockbreaking an opponent puts their Mobility slot Mantras on CD for 12s. \[30s CD\]
     -   30 second cooldown.
-    -   Broken Ankles' duration will be reduced by 0.15 seconds for every point in Strength below 70, capping at 8.25 seconds with 45 Strength.
-    -   Prerequisite: 70 Strength
+    -   Broken Ankles' duration will be reduced by 0.15 seconds for every point in Strength below 70, capping at 8.25 seconds with 45 Strength.  
+        
+    -   Prerequisites: 70 Strength  
+        
+    -   Tags: \[Strength\] \[Debuff\] \[Guardbreak\] \[Mantra\] \[Scale-down\]
 
--   _**Piercing Blow**_ \[Advanced Talent, Strength\] - Attacks that break an opponent's block ignore their Armor resistances.
+-   **Piercing Blow** \[Advanced Talent\] - Attacks that break an opponent's block ignore their Armor resistances.
     -   Grants +50% PEN to attacks that guardbreak.
-    -   The effect of this Talent scales down if you have less than 100 Strength.
-    -   Prerequisite: 100 Strength
+    -   The effect of this Talent scales down if you have less than 100 Strength.  
+        
+    -   Prerequisites: 100 Strength  
+        
+    -   Tags: \[Strength\] \[Guardbreak\] \[PEN\] \[Scale-down\]
 
 ### Rampaging Brute
 
--   Shield Breaker \[Common Talent, Strength\] - Blunt damage now fully ignores the posture bonus from shields. (+1 Posture)
-    -   Bypass the increased posture from your enemies shield. Effectively, your enemy is stripped from their shield.
-    -   Prerequisite: 60 Strength
+-   **Shield Breaker** \[Common Talent\] - Blunt damage now fully ignores the posture bonus from shields. (+1 Posture)
+    -   All sources of blunt damage now bypass the increased posture given from your enemy's offhanded shield. For example, if your opponent has 40 Posture, + 10 from [The Path's Defender](<The_Path's_Defender.md>), then a blunt attack that deals 10 posture damage will deal 25% of your opponent's posture, versus the 20% that it would be normally.
+    -   This Talent does not do anything if your opponent does not have a shield equipped or are two-handing with a shield.  
+        
+    -   Prerequisites: 60 Strength  
+        
+    -   Tags: \[Strength\] \[+Posture\] \[Shield\]
 
--   Unwavering Resolve \[Common Talent, Strength\] - Getting parried punishes your posture 33% less. (+2 Posture)
-    -   The posture reduction effect is reduced by 0.433% for every point in Strength below 40, having a minimum value of 22.166% posture reduction from being parried at 15 Strength.
-    -   Prerequisite: 40 Strength
-    -   The [Adjudicator's Coat](<Adjudicator's_Coat.md>) equipment has this Talent.
+-   **Unwavering Resolve** \[Common Talent\] - Getting parried punishes your posture 33% less. (+2 Posture)
+    -   The posture reduction effect is reduced by 0.433% for every point in Strength below 40, having a minimum value of 22.166% posture reduction from being parried at 15 Strength, or 20% at ≤10 Strength.  
+        
+    -   Prerequisites: 40 Strength  
+        
+    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Adjudicator's Coat](<Adjudicator's_Coat.md>)  
+        
+    -   Tags: \[Strength\] \[+Posture\] \[Parry\] \[Posture Resistance\] \[Scale-down\]
 
--   _**Million Ton Piercer**_ \[Advanced Talent, Strength\] - Gain 5% extra PEN and remove the cap on your PEN. Go beyond your limits.
+-   **Million Ton Piercer** \[Advanced Talent\] - Gain 5% extra PEN and remove the cap on your PEN. Go beyond your limits.
     -   The additional 5% PEN scales with your Strength, only granting the full +5% PEN at 90 Strength.
-    -   This removes the 50% Melee PEN cap.
-    -   Prerequisites: 90 Strength, All Rampaging Brute Talents
+    -   This removes the 50% PEN cap.  
+        
+    -   Prerequisites: [Shield Breaker](#shield-breaker), [Unwavering Resolve](#unwavering-resolve), 90 Strength  
+        
+    -   Tags: \[Strength\] \[PEN\] \[Scale-down\] \[Weapon Attack\]
 
 ### Rampant Static
 
--   Jolting Current \[Common Talent, Thundercall\] - Your lightning attacks in water strike others near them with lightning.
-    -   While you and your opponent are in the water, landing any attack that would apply Shock or a Surge Rod will strike other waterborne targets in a 20 stud AoE from the initial target, dealing 50% of the attack's damage and applying Shock or a Surge Rod.
-    -   Prerequisite: 35 Thundercall
+-   **Jolting Current** \[Common Talent\] - Your lightning attacks in water strike others near them with lightning.
+    -   While you and your opponent are in the water, landing any attack that would apply Shock or a Surge Rod will strike other waterborne targets in a 20 stud AoE from the initial target, dealing 50% of the attack's damage and applying Shock or a Surge Rod.  
+        
+    -   Prerequisites: 35 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Debuff\] \[Water\]
 
 ### Rending Needle
 
--   _Needleblade_ \[Rare Talent, Ironsing, Weapon\] - If an enemy has 5 or more rods, your Ironsing Pull will use their rods to form a powerful sword to attack with. This also makes your [Metal Armament](Ironsing.md#metal-armament) stronger while the weapon is equipped.
-    -   Equips the [Metal Greatsword](Metal_Greatsword.md) weapon on proc. Your enchantments and quality stars on your original weapon carry over.
+-   **Needleblade** \[Rare Talent\] - If an enemy has 5 or more rods, your Ironsing Pull will use their rods to form a powerful sword to attack with. This also makes your [Metal Armament](Ironsing.md#metal-armament) stronger while the weapon is equipped.
+    -   Equips the [Metal Greatsword](Metal_Greatsword.md) weapon on proc. Your enchantments and quality stars on your original weapon carry over to the Greatsword.
     -   Having Metal Greatsword equipped increases your Metal Armament damage by 50%.
     -   Metal Greatsword lasts a maximum of 30 seconds before reverting to your original weapon.
-    -   Prerequisites: 90 Ironsing, 90 Weapon (90 Medium // 90 Light // 90 Heavy)
+    -   This weapon can also be equipped by using the [Rising Plasma](Hybrid_Abilities.md#rising-plasma) Mantra if you have the [Hypoferritinemia](#hypoferritinemia) Talent.  
+        
+    -   Prerequisites: 90 Ironsing, 90 Weapon (90 Medium // 90 Light // 90 Heavy)  
+        
+    -   Tags: \[Ironsing\] \[Weapon\] \[Mantra\]
 
--   _Rending Needle: Conductor_ \[Rare Talent, Ironsing\] - 5 metal rods will combine into a conductor rod. If an enemy uses a non-Ironsing elemental mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\], they're dealt with their element back in return.
-    -   Works as default path with exception of applying a Conductor rod after 5 normal metal rods are applied.
-    -   Conductor rods last 30 seconds or until an elemental Mantra is used.
-    -   On proc, the Conductor Rod will apply the elemental effect of the Mantra your opponent is trying to use to themselves.
-    -   If your opponent uses a Mantra while being affected by a Conductor rod, 5% of their current armor durability will be **drained** and it proc have the following effect:
-        -   Flamecharm Mantra: Apply Burn (base path) / No effect with Eruption path, rod falls off.
-        -   Frostdraw Mantra: Deals a very low amount of damage (Base path) / Apply Crystal on victim (Crystallization path)
-        -   Galebreathe Mantra: Suffocate + Cancels Mantra (Base path) / Spawn Apparition (Specter Path)
-        -   Shadowcast Mantra: Doubles the Ether cost of the Mantra cast
-        -   Thundercall Mantra: Applies Shock + Cancels Mantra (Base path) / Applies Surge stack (Surge path)
-        -   Attunement-less/Ironsing/Bloodrend/Oath Mantra: The rod does not fall off, but their armor is still drained till conductor rod expires.
-    -   You can't pull out Conductor rods, nor can they be consumed with Scrapsinger.
-    -   Conductor's rod on proc doesn't apply pull immunity.
-    -   Prerequisites: Master Ironsinger, 75 Ironsing
-    -   Mutual Exclusives: Rending Needle: Impaler, Rending Needle: Jailer
+-   **Rending Needle: Conductor** \[Rare Talent\] - 5 metal rods will combine into a conductor rod. If an enemy uses a non-Ironsing elemental mantra, they're dealt with their element back in return.
+    -   Upon applying 5 [Metal Rod](Status_Effects.md#metal-rod)s, instantly combine all 5 into a Conductor Rod. Conductor Rods last 30 seconds, or until your opponent uses an eligible Mantra.
+    -   If your opponent uses a Mantra while being affected by a Conductor rod, 5% of their current armor durability will be **drained**, and the following will be applied, depending on the Mantra used:
+        -   Flamecharm Mantra: Apply Burn (base path/Twisted Puppets/Exotherm) / No effect with Eruption path, rod falls off.
+        -   Frostdraw Mantra: Deals a very low amount of damage (Base path) / Apply 1 [Crystal](Status_Effects.md#crystals) on victim (Crystallization path)
+        -   Galebreathe Mantra: Applies [Suffocation](Status_Effects.md#suffocation) + Cancels Mantra (Base path) / Spawn Apparition (Specter Path)
+        -   Shadowcast Mantra: Doubles the Ether cost of the Mantra cast (base path) / Applies [burn](Status_Effects.md#shadow-burn) (Twisted Puppets)
+        -   Thundercall Mantra: Applies [Shock](Status_Effects.md#shock) + Cancels Mantra (Base path) / Applies 1 [Surge Rod](Status_Effects.md#surge-rod) (Surge path)
+        -   Ironsing/Bloodrend/Non-Attuned (including Oath and Monster Mantras, etc.) Mantra: The rod does not fall off, but their armor is still drained.
+    -   You can't pull out Conductor rods, nor can they be consumed with Scrapsinger. However, the rods you apply prior to creating a Conductor rod are base Metal Rods, and can be pulled to perform the base Iron Pull function of pulling targets towards you.
+    -   Upon creating a Conductor Rod, reduce your Critical Attack's active cooldown by 1 second. Additionally, creating a Conductor Rod doesn't apply Pull Immunity.  
+        
+    -   Prerequisites: [Master Ironsinger](#master-ironsinger), 75 Ironsing  
+        
+    -   Mutual Exclusives: [Rending Needle: Impaler](#rending-needle-impaler), [Rending Needle: Jailer](#rending-needle-jailer)  
+        
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Debuff\] \[Mantra\]
 
--   Conductor's Cable \[Common Talent, Ironsing\] - Applying Conductor rods on opponents steals some of their armor to you.
-    -   Steals 10% of your enemy's maximum armor durability on proc.
-    -   Although it says "steals", the enemy does not lose armor. You gain armor durability equal to 10% of their armor on proc.
-    -   Prerequisite: Rending Needle: Conductor
+-   **Conductor's Cable** \[Common Talent\] - Applying Conductor rods on opponents steals some of their armor to you.
+    -   You gain 10% of your enemy's maximum armor durability on proc.
+    -   Although it says "steals", the enemy does not lose armor. You gain armor durability equal to 10% of their armor on proc.  
+        
+    -   Prerequisites: [Rending Needle: Conductor](#rending-needle-conductor)  
+        
+    -   Tags: \[Ironsing\] \[Armor Durability\]
 
--   _Rending Needle: Impaler_ \[Rare Talent, Ironsing\] - If an enemy is affected by 5 or more metal rods, your Ironsing Pull instead pulls out all of the rods for massive damage.
-    -   Increases the maximum amount of iron rods you can apply to a single target from 5 to 10. You can no longer use your Pull on targets that have less than 5 rods.
-    -   Has a base damage of 4 physical damage per rod, with 5 Ironsing scaling. (4 × (1 + 0.005 × Ironsing) × Rod count)
+-   **Rending Needle: Impaler** \[Rare Talent\] - If an enemy is affected by 5 or more metal rods, your Ironsing Pull instead pulls out all of the rods for massive damage.
+    -   Increases the maximum amount of iron rods you can apply to a single target from 5 to 10. You can no longer use your Pull on targets that have less than 5 rods. Your base Rod Pull is replaced with the Impaler Pull.
+    -   Has a base damage of 4 physical damage per rod, with 5 Ironsing scaling. (4 × (1 + 5/1000 × Ironsing) × Rod count)
         -   Deals 5.5 physical damage per rod at 75 Ironsing.
     -   Affected by most damage modifiers.
-    -   Innately has 0% PEN.
-    -   Has 6.5x PvE multiplier.
-    -   Prerequisites: Master Ironsinger, 75 Ironsing
-    -   Mutual Exclusives: Rending Needle: Conductor, Rending Needle: Jailer
+    -   Innately has 0% PEN. This ability has a PvE damage multiplier of 6x (up to 6.48x with the Mob Damage [Echo Upgrade](Echoes.md#upgrades-unlocks-and-modifiers)) at Power 20.  
+        
+    -   Prerequisites: [Master Ironsinger](#master-ironsinger), 75 Ironsing  
+        
+    -   Mutual Exclusives: [Rending Needle: Conductor](#rending-needle-conductor), [Rending Needle: Jailer](#rending-needle-jailer)  
+        
+    -   Tags: \[Ironsing\] \[Investment Scaling\] \[Scale-down\]
 
--   _Rending Needle: Jailer_ \[Rare Talent, Ironsing\] - If an enemy has 5 or more rods, your Ironsing Pull will restrain them for 1s instead of pulling them.
-    -   Increases the maximum amount of iron rods you can apply to a single target from 5 to 10. You can no longer use your Pull on targets who have less than 5 rods.
-    -   When affected by Jailer, the victim will be unable to dodge or jump for a duration, and will be stopped entirely upon being pulled.
-    -   Jailer's duration scales on your Ironsing investment, but is not affected by the quantity of rods applied.
-    -   For every rod over 5, add 3 damage to Jailer's Pull for 15 damage at 10 rods.
-    -   Prerequisites: Master Ironsinger, 75 Ironsing
-    -   Mutual Exclusives: Rending Needle: Impaler, Rending Needle: Conductor
+-   **Rending Needle: Jailer** \[Rare Talent\] - If an enemy has 5 or more rods, your Ironsing Pull will restrain them for 1s instead of pulling them.
+    -   Increases the maximum amount of iron rods you can apply to a single target from 5 to 10. You can no longer use your Pull on targets who have less than 5 rods. Your base Rod Pull is replaced with the Jailer Pull.
+    -   Pulling Jailer rods briefly stuns the target, and then applies a debuff that prevents dodging and applies **[Grounded](Status_Effects.md#grounded)** (anti-jump) for a few seconds. The duration of the debuffs applied scales solely on your Ironsing investment, and not the quantity of rods pulled.
+    -   For every rod over 5, add 3 Ironsing damage to Jailer's Pull, for up to 15 damage at 10 rods.  
+        
+    -   Prerequisites: [Master Ironsinger](#master-ironsinger), 75 Ironsing  
+        
+    -   Mutual Exclusives: [Rending Needle: Conductor](#rending-needle-conductor), [Rending Needle: Impaler](#rending-needle-impaler)  
+        
+    -   Tags: \[Ironsing\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
+
+## Temporary
 
 ### Saboteur
 
@@ -5397,16 +5468,16 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Replaces your weapon's running attack animation with the Jus Karita one, and adds 0.5 range to your running attacks.
     -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
 
--   **Marked Descent** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - When your [marked](Status_Effects.md#justicars-mark) target takes damage, they are revealed. Using your [Karita Divebomb](Attunement-less.md#karita-divebomb) will target them.
-    -   Targets the enemy who hit your [marked](Status_Effects.md#justicars-mark) ally, not the marked ally themselves.
-    -   Prerequisites: Justicar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
-
 -   **Swiftfoot** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Reduce all slows you recieve by 10%.
     -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
 
 -   **Trained legs** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Slightly increase your climb strength.
     -   Increases how high you can climb.
     -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
+
+-   **Marked Descent** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - When your [marked](Status_Effects.md#justicars-mark) target takes damage, they are revealed. Using your [Karita Divebomb](Attunement-less.md#karita-divebomb) will target them.
+    -   Targets the enemy who hit your [marked](Status_Effects.md#justicars-mark) ally, not the marked ally themselves.
+    -   Prerequisites: Justicar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
 
 ### Thief
 
@@ -5875,15 +5946,15 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Justicar's Blessing** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Allies you mark with gain 15% more healing.
     -   Prerequisites: Justcar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
 
+-   **Kindness** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Whenever you heal another player, heal 5 health yourself.
+    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
+
 -   **Mark Mastery** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Reduce the amount of extra damage you receive while your ally is marked with the [Justicar's Mark](Status_Effects.md#justicars-mark) from 20% to 5%.
     -   Reduces the additional damage you take from having a [marked](Status_Effects.md#justicars-mark) ally from 20% to 5%.
     -   Prerequisites: Justicar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
 
 -   **Righteous Violence** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Landing a Critical Attack heals your [marked](Status_Effects.md#justicars-mark) ally. Landing a [Jus Karita](Jus_Karita.md) critical or [Karita Swap](<Justicar_(Origin).md#karita-swap>) heals your [marked](Status_Effects.md#justicars-mark) ally even more.
     -   Prerequisites: Justicar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
-
--   **Kindness** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Whenever you heal another player, heal 5 health yourself. \[3 second cooldown\]
-    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
 
 ### Warrior
 
@@ -6345,7 +6416,7 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   Grants faction [reputation](Reputation.md) when selling items to their respective [Antiquarian](Antiquarian.md).
     -   Selling 100 notes worth of items gives 1 reputation, this means it would take 30000 notes worth of items to go from neutral (0) to hero (300)  
         
-    -   Tags: \[Varicosan Finery • Common Talent\] \[Outfit\] \[Economy\]
+    -   Tags: \[Varicosan Finery • Common Talent\] \[Outfit\] \[Economy\] \[Reputation\]
 
 -   **Blind Spot**: [Inquisitor's Visor](<Inquisitor's_Visor.md>) - Land Critical Attack or Hidden Blade Apply **[Blinded](Status_Effects.md#blinded)** for 5 seconds.
     -   15 second cooldown.
@@ -6833,7 +6904,8 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   Reduces the cooldown of Dancing Steps and Graceful Steps from 5 seconds to 1.
 
 -   **Resounding Strikes**: [Navaen Nomad Robes](Navaen_Nomad_Robes.md) - Double the amount of ether you gain on successful light attacks.
-    -   Doubles the Ether gained from landed M1 attacks.  
+    -   Doubles the Ether gained from landed M1 attacks.
+    -   This Talent is eligible for the [Fists](Fists.md) PvE effect despite not being a fist-related Talent. See [Fists](Fists.md#pve-mechanic) for more information.  
         
     -   Tags: \[Nomadic Way • Common Talent\] \[Outfit\] \[Weapon Attack\]
 

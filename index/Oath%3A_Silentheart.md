@@ -1,6 +1,6 @@
 ---
 title: "Oath: Silentheart"
-revid: 236262
+revid: 236506
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Silentheart
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -185,7 +185,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
 
 ## Notes
 
--   It is recommended **NOT** to get Silent Cascade due to it having auto parry frames throughout the whole move and the damage not being that good. (Only kill 5 Attunement trainers if you wish not to get this ability.)
+-   It is recommended **NOT** to get Silent Cascade due to it having auto parry frames throughout the whole move. (Only kill 5 Attunement trainers if you wish not to get this ability.)
 -   If you have 0% Tempo, your Rising Star, Relentless Hunt, and Mayhem deal reduced damage, posture damage, and will have longer windups.
     -   Heavy: -15 damage, -5 posture damage / Medium: -15 damage, -4 posture damage / Light: -7.5 damage, -1 posture damage.
 -   All Silentheart abilities count as weapon damage, proccing [Talents](Talents.md) and [Enchantments](Enchantments.md). However, Silentheart has a 30 second cooldown on a Silentheart Ability proccing an Enchantment.

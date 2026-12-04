@@ -1,6 +1,6 @@
 ---
 title: Adret
-revid: 232228
+revid: 236538
 source: https://deepwoken.fandom.com/wiki/Adret
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Aspects]
@@ -121,9 +121,9 @@ The Adret are a historically recently arrived aspect of spiritually adept indivi
 
 ## Family
 
--   Siblings - For Adret, siblings have to be the same racial variant, have the same last name, and same tattoos.
--   Cousins - For Adret, cousins have to be the same racial variant, have different last names, yet different tattoos.
--   Twins - For Adret, twins have to be the same racial variant, have the same last name, and possibly the same age. (The age part is not fully confirmed.)
+-   Siblings - For Adret, siblings have to be the same aspect variant, have the same last name, and same tattoos.
+-   Cousins - For Adret, cousins have to be the same aspect variant, have different last names, yet different tattoos.
+-   Twins - For Adret, twins have to be the same aspect variant, have the same last name, and possibly the same age. (The age part is not fully confirmed.)
 
 ## Features
 

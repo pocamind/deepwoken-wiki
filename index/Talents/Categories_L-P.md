@@ -3,7 +3,7 @@ title: "Talents/Categories L-P"
 revid: 231978
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_L-P
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
+categories: [Pages using duplicate arguments in template calls, In progress with reason, InProgressPages, Talents, Mechanics, Skills]
 notices:
   - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
@@ -350,7 +350,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Willpower\] \[+Sanity\] \[Damage Buff\]
 
--   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras require no ether to cast for 11 seconds. (+10 Sanity)
+-   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras require no ether to cast for 11 seconds. \[60s CD\] (+10 Sanity)
     -   Lasts 30 seconds with a 90 second cooldown, despite what the description states.  
         
     -   Prerequisites: 35 Willpower  
@@ -490,7 +490,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Diver's Light Plate](<../Diver's_Light_Plate.md>) and [Enforcer Boots](../Enforcer_Boots.md)  
         
-    -   Tags: \[Willpower\] \[+Sanity\] \[Sanity\]
+    -   Tags: \[Willpower\] \[+Sanity\] \[Grip\] \[Sanity\]
 
 -   **Disbelief** \[Common Talent\] - Reduces the duration of illusions cast on you by 30%. Halves the duration of the **[Charmed](../Status_Effects.md#charm)** status on you. (+5 Sanity)
     -   [Visionshaper](../Oath%253A_Visionshaper.md) clones that are targeting you have their duration reduced by 30%.
@@ -668,6 +668,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: "Ploom's Embers" Quest in [Etris](../Etris.md), 50 Charisma // 40 Flamecharm // by completing quest requirements  
         
+    -   Tags: \[Charisma\] \[Flamecharm\]
 
 -   **Polite Awakening** \[Common Talent\] - Upon recovering from being **[Unconscious](../Status_Effects.md#unconscious)**, your health is restored up to a minimum of 15% of your max health. (+1 Passive Agility)
     
@@ -683,7 +684,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Royal Pathfinder](../Royal_Pathfinder.md)  
         
-    -   Tags: \[Damage Resistance\]
+    -   Tags: \[Fortitude\] \[Damage Resistance\]
 
 -   **Replenishing Knockout** \[Common Talent\] - You gain more health and posture from downing enemies.
     -   Knocking enemies [Unconscious](../Status_Effects.md#unconscious) will replenish 1.5x more of your health and posture (50% -> 75%).
@@ -714,7 +715,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Mutual Exclusives: [Murmur: Rhythm](../Talents.md#murmur-rhythm), [Murmur: Tacet](../Talents.md#murmur-tacet) (Unless the player is a [Soulbreaker](../Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Weapon Attack\]
+    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.
@@ -912,124 +913,194 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Operator's Technique
 
--   **Absolute Force** \[Faction Talent, [Authority Ensign](../Authority_Ensign.md) Exclusive\] - Evolve the technique of your Oppressive Force, letting both hits of your flourish deal 50% more posture damage.
-    -   Because the second hit of Oppressive Force cannot receive posture damage modifiers, this Talent only benefits the initial hit of your Oppressive Force flourish.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, Shock Corps Division, Oppressive Force
+-   **Absolute Force** \[Faction Talent\] - Evolve the technique of your [Oppressive Force](../Talents.md#oppressive-force), letting both hits of your flourish deal 50% more posture damage.
+    -   Because the second hit of Oppressive Force cannot receive posture damage modifiers, this Talent only benefits the initial hit of your Oppressive Force flourish.  
+        
+    -   Prerequisites: [Oppressive Force](../Talents.md#oppressive-force), Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, [Shock Corps Division](../Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Flourish\] \[Posture Damage Buff\] \[Weapon Attack\]
 
--   **Amp Overdrive** \[Faction Talent, [Authority Ensign](../Authority_Ensign.md) Exclusive\] - Guardbreaking an opponent causes them to take extra thunder damage and applies Electrify for 7 seconds.
+-   **Amp Overdrive** \[Faction Talent\] - Guardbreaking an opponent causes them to take extra thunder damage and applies Electrify for 7 seconds.
     -   Deals 15 Thundercall damage.
-    -   The Electrify status effect changes your opponent's damage type to Thundercall and gives you 10% damage reduction to their attacks.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, Shock Corps Division
+    -   The Electrify status effect changes your opponent's damage type to Thundercall on their light attacks and gives you 10% damage reduction to their light attacks.  
+        
+    -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, [Shock Corps Division](../Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Damage Resistance\] \[Debuff\] \[Guardbreak\] \[Weapon Attack\]
 
--   **Martial Brutality** \[Faction Talent, [Authority Ensign](../Authority_Ensign.md) Exclusive\] - The less health your opponent has, the more posture damage you deal to them.
-    -   Increases your posture damage by 0.1% per 1% health missing, up to a maximum of +10% posture damage against someone at 0% health.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, Shock Corps Division
+-   **Martial Brutality** \[Faction Talent\] - The less health your opponent has, the more posture damage you deal to them.
+    -   Increases your posture damage by 0.1% per 1% health missing, up to a maximum of +10% posture damage against someone at 0% health.  
+        
+    -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, [Shock Corps Division](../Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Posture Damage Buff\]
 
--   **Shocking Reverb** \[Faction Talent, [Authority Ensign](../Authority_Ensign.md) Exclusive\] - Landing enough [lightning](../Thundercall.md) mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] without getting hit grants you a defensive lightning cloak for 15 seconds, letting you negate damage from light attacks and [ironsing](../Ironsing.md).
+-   **Shocking Reverb** \[Faction Talent\] - Landing enough [lightning](../Thundercall.md) mantras without getting hit grants you a defensive lightning cloak for 15 seconds, letting you negate damage from light attacks and [ironsing](../Ironsing.md).
     -   Goes on a 2 minute cooldown on proc.
     -   You need to reach a threshold of 150 scaled damage with [Thundercall](../Thundercall.md) Mantras without getting hit to proc this Talent.
     -   The damage buildup to reach the threshold is unaffected by resistances and damage modifiers.
-    -   Also negates damage from critical attacks and [Silentheart](../Oath%253A_Silentheart.md) abilities.
-    -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, Shock Corps Division
+    -   Also negates damage from critical attacks and [Silentheart](../Oath%253A_Silentheart.md) abilities.  
+        
+    -   Prerequisites: Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin, [Shock Corps Division](../Authority_Ensign.md#shock-corps-division)  
+        
+    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Damage Resistance\] \[Mantra\] \[Weapon Attack\]
 
 ### Outlaw
 
--   Lock n Load \[Common Talent, Light Weapon\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
-    -   Prerequisites: 60 Light Weapon, using a Pistol
+-   **Lock n Load** \[Common Talent\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
+    
+    -   Prerequisites: 60 Light Weapon, using a Pistol  
+        
+    -   Tags: \[Light Weapon\] \[Damage Buff\] \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
 
--   Rapid Fire \[Common Talent, Light Weapon\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](../Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
+-   **Rapid Fire** \[Common Talent\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](../Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
     -   The Rapid Fire status effect entirely removes your Pistol critical cooldown for its duration, allowing you to spam it.
-    -   Procs on dodge, block, and hit.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+    -   Procs on dodge, block, and hit.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
+    -   Tags: \[Light Weapon\] \[Critical Attack\] \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
 
--   Rapid Reload \[Common Talent, Light Weapon\] - 1H Guns You have 20% faster reload when reloading an empty pistol.
-    -   It takes 0.4 seconds to reload each bullet of an empty gun instead of 0.5 seconds.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+-   **Rapid Reload** \[Common Talent\] - You have 20% faster reload when reloading an empty pistol.
+    -   It takes 0.4 seconds to reload each bullet of an empty gun instead of the default 0.5 seconds.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
+    -   Tags: 1H Guns
 
--   Sleight of Hands \[Common Talent, Light Weapon\] - 1H Guns When you flourish an opponent you instantly load a bullet.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+-   **Sleight of Hands** \[Common Talent\] - When you flourish an opponent you instantly load a bullet.
+    -   Also works on dual guns, allowing you to utilize [Iron Requiem](../Iron_Requiem.md)'s running critical while using this sub-weapon type.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
+    -   Tags: 1H Guns
 
--   Ultrakill \[Common Talent, Light Weapon\] - 1H Guns When under the effects of **[Rapid Fire](../Status_Effects.md#rapid-fire)** you reload 2X as fast.
-    -   Prerequisites: Rapid Fire, 55 Light Weapon, using a Pistol
+-   **Ultrakill** \[Common Talent\] - 1H Guns When under the effects of **[Rapid Fire](../Status_Effects.md#rapid-fire)** you reload 2X as fast.
+    -   While active, each bullet will take 0.25s to load instead of the default 0.5s. This can be reduced to 0.2s if reloading from empty with [Rapid Reload](../Talents.md#rapid-reload).  
+        
+    -   Prerequisites: [Rapid Fire](../Talents.md#rapid-fire), 55 Light Weapon, using a Pistol  
+        
+    -   Tags: \[Light Weapon\] \[Pistol\] \[Single Pistol\]
 
 ### Politician
 
--   Cult of Personality \[Common Talent, Charisma\] - You gain +3% PEN for each person Charmed, capping at +15% PEN.
-    -   The PEN gain per target will be reduced if you do not meet Cult of Personality's Charisma requirement.
-    -   Prerequisite: 90 Charisma
+-   **Cult of Personality** \[Common Talent\] - You gain +3% PEN for each person Charmed, capping at +15% PEN.
+    -   The PEN gain per target will be reduced if you do not meet Cult of Personality's Charisma requirement.  
+        
+    -   Prerequisites: 90 Charisma  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[PEN\] \[Scale-down\]
 
--   Pardon Me \[Common Talent, Charisma\] - Crimes you commit in allied territories are often ignored. Who's asking?
-    -   Guards from faction which you are at or above neutral reputation will not aggro on you.
-        -   Crimes still induce reputation loss however, guards will turn hostile/react to crimes when your reputation becomes negative.
-    -   Prerequisite: 85 Charisma
+-   **Pardon Me** \[Common Talent\] - Crimes you commit in allied territories are often ignored. Who's asking?
+    -   Guards from factions which you are at or above neutral [reputation](../Reputation.md) with will not aggro on you when you commit crimes.
+        -   Crimes still induce reputation loss however, and guards will turn hostile/react to crimes when your reputation becomes negative.  
+            
+    -   Prerequisites: 85 Charisma  
+        
+    -   Tags: \[Charisma\] \[Reputation\]
 
 ### Prospector
 
--   _Excavator_ \[Quest Talent\] - Chance to receive two sets of ore when mining, mine ores a lot faster.
-    -   Prerequisite: Turn in 5 [Pure Ores](../Ores.md) at a [Blacksmith](../Blacksmith.md).
-    -   The [Miner's Hardhat](<../Miner's_Hardhat.md>) has this Talent.
+-   **Excavator** \[Quest Talent\] - Chance to receive two sets of ore when mining, mine ores a lot faster.
+    -   Stacks with [Rock Blaster](../Talents.md#rock-blaster) from the [Miner's Hardhat](<../Miner's_Hardhat.md>) to have a chance for 4 [ores](../Ores.md) per ore node mined.
+    -   On top of obtaining this Talent, you will also receive 3 Full Trainings as a quest reward.  
+        
+    -   Prerequisites: Turn in 5 [Pure Ores](../Ores.md) at a [Blacksmith](../Blacksmith.md)  
+        
+    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Miner's Hardhat](<../Miner's_Hardhat.md>)  
+        
 
--   _Harvester_ \[Quest Talent\] - Chance to receive two sets of ingredients when harvesting.
-    -   Prerequisite: Complete [Ciea](../Ciea.md)'s Quest 3 times.
+-   **Harvester** \[Quest Talent\] - Chance to receive two sets of ingredients when harvesting.
+    -   Only affects ingredients that are harvested from the game world. Does not affect [Ores](../Ores.md).  
+        
+    -   Prerequisites: Complete [Ciea](../Ciea.md)'s Quest 3 times  
+        
 
 ### Public Figure
 
--   Celebrity \[Common Talent, Charisma\] - Your base reputation with factions is higher and your reputation caps out higher. Reduces the penalty for committing crimes.
-    -   Whenever you are knocked by town guards from a faction in which you have good reputation, the town guards will scold you instead of gripping you, letting you live.
-    -   Angering a faction by attacking a player ally of their own will prevent guards from aggroing on you.
-    -   Prerequisite: 40 Charisma
+-   **Celebrity** \[Common Talent\] - Your base reputation with factions is higher and your reputation caps out higher. Reduces the penalty for committing crimes.
+    -   Whenever you are knocked Unconscious by town guards from a faction in which you have good reputation, the town guards will scold you instead of executing you, letting you live.
+    -   Angering a faction by attacking a player ally of their own will prevent guards from aggroing on you.  
+        
+    -   Prerequisites: 40 Charisma  
+        
+    -   Tags: \[Charisma\] \[Reputation\]
 
--   Under The Radar \[Common Talent, Charisma\] - The negative reputation threshold for a faction to put out posters of you is now higher. (+1 health)
-    -   If it is stacked with the "Celebrity" Talent you can immediately avoid being hunted by [Voidwalkers](../Voidwalker.md) until you lose one of the two Talents or continue to have a very bad reputation with [The Knives of Eylis](../The_Knives_of_Eylis.md) or some other [faction](../Reputation.md).
-    -   Prerequisite: 60 Charisma
+-   **Under The Radar** \[Common Talent\] - The negative reputation threshold for a faction to put out posters of you is now higher. (+1 Health)
+    -   If it is stacked with the "Celebrity" Talent you can immediately avoid being hunted by [Voidwalkers](../Voidwalker.md) until you lose one of the two Talents or continue to have a very bad reputation with [The Knives of Eylis](../The_Knives_of_Eylis.md) or some other [faction](../Reputation.md).  
+        
+    -   Prerequisites: 60 Charisma  
+        
+    -   Tags: \[Charisma\] \[+Health\] \[Reputation\]
 
--   You'll Need To Get Past Me \[Common Talent, Charisma\] - When you're attacked, one of your many allies will leap into action to protect their boss.
-    -   Spawns in an NPC to attack whoever hits you. The 3 known NPCs are [Bandits](../Bandit.md), [Bandit Leaders](../Bandit_Leader.md), or [Bounty Hunters](<../Bounty_Hunter_(NPC).md>).
+-   **You'll Need To Get Past Me** \[Common Talent\] - When you're attacked, one of your many allies will leap into action to protect their boss.
+    -   Spawns in an NPC to attack whoever hits you, with the NPCs type scaling on the level of the attacking player. The 3 known NPCs are [Bandits](../Bandit.md), [Bandit Leaders](../Bandit_Leader.md), or [Bounty Hunters](<../Bounty_Hunter_(NPC).md>).
     -   The cooldown of this Talent scales on your Charisma investment, having a base cooldown of 69.286 seconds and every investment point into Charisma decreasing this by 0.143 seconds.
         -   At requirements, this Talent will have a 58.57 second cooldown, has a maximum cooldown of 62.14 seconds at 50 Charisma, has a minimum cooldown of 55 seconds at 100 Charisma.
     -   The spawned NPC is considered your ally for proccing Talents.
     -   The spawned NPC applies a player combat tag on hit.
-    -   Note that an ally appearing with the Talent only works with players and is scaled by the level of the attacking enemy.
-        -   An ally is able to appear anywhere on the map and in any locations (aka Luminants, Depths and Dungeons).
-        -   The ally will perform just like a normal NPC
     -   You'll Need to Get Past Me can only proc when hit while outside of combat.
-    -   The NPC can drop their weapon on death.
-    -   Prerequisite: 75 Charisma
+    -   The NPC can drop items on death, like the normal version of the NPC.  
+        
+    -   Prerequisites: 75 Charisma  
+        
+    -   Tags: \[Charisma\] \[Combat Tag\] \[Investment Scaling\] \[Scale-down\]
 
 ### Pursuer
 
--   _Going Nowhere_ \[Rare Talent, Strength, Agility\] - When enemies dodge your attacks, their momentum is killed and they're briefly prevented from sprinting. (+6 Passive Agility)
-    -   When an enemy dodges your attack, halts their momentum and disables their ability to sprint for 1 second.
-    -   Prerequisites: 25 Strength, 25 Agility
+-   **Going Nowhere** \[Rare Talent\] - When enemies dodge your attacks, their momentum is killed and they're briefly prevented from sprinting. (+6 Passive Agility)
+    -   When an enemy dodges your attack, halts their momentum and disables their ability to sprint for 1 second.  
+        
+    -   Prerequisites: 25 Strength, 25 Agility  
+        
+    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Debuff\] \[Dodge\]
 
 ### Psychopath
 
--   Guilt Trip \[Common Talent, Charisma\] - Enhance your charm with the ability to affect one's emotions negatively, doubling the cooldown of their mantra feints.
+-   **Guilt Trip** \[Common Talent\] - Enhance your charm with the ability to affect one's emotions negatively, doubling the cooldown of their mantra feints.
     -   Turns your [Charm](../Status_Effects.md#charm) blue.
-    -   Also procs on allies.
-    -   Prerequisite: 100 Charisma
+    -   Also procs on allies.  
+        
+    -   Prerequisites: 100 Charisma  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[Debuff\] \[Feint\] \[Mantra\]
 
--   Rage Bait \[Common Talent, Willpower, Charisma\] - Proccing manipulator now enrages opponents, causing their mantras to deal 10% more damage. Anytime you block their enraged mantras however, laugh in their face causing extreme mental damage, dealing 1% of their max health. \[5 sec CD\]
+-   **Rage Bait** \[Common Talent\] - Proccing manipulator now enrages opponents, causing their mantras to deal 10% more damage. Anytime you block their enraged mantras however, laugh in their face causing extreme mental damage, dealing 1% of their max health. \[5 sec CD\]
     -   Rage Bait's duration is equal to: (Charisma + Willpower) × 0.12. At requirements, this has a 15.6s duration.
         -   At 90 combined investment (the minimum possible with [Shrine of Order](../Deep_Shrines/Shrine_of_Order.md)), this has a 9.6s duration, which is shorter than [Manipulator](../Talents.md#manipulator)'s cooldown and is not long enough for you to be able to properly benefit from Rage Bait more than once per proc instance. It is not recommended to use this Talent at minimum investment.
         -   Has a 22.8s duration at 190 combined investment, and a 24s duration at 200 combined investment.
     -   Goes on cooldown when the Mantra is blocked, not when the Talent initially procs.
-    -   On proc, steam will visually come out of your opponent's head, and a high-pitched angry growl sound effect will play.
-    -   Also procs on allies.
-    -   Prerequisites: [Manipulator](../Talents.md#manipulator), 40 Willpower, 90 Charisma
+    -   On proc, steam will visually come out of your opponent's head, and a sound effect will play.
+    -   Also procs on allies.  
+        
+    -   Prerequisites: [Manipulator](../Talents.md#manipulator), 40 Willpower, 90 Charisma  
+        
+    -   Tags: \[Willpower\] \[Charisma\] \[Critical Attack\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
 
--   _Depressive State_ \[Rare Talent, Willpower, Charisma\] - Activating [Rage Bait](../Talents.md#rage-bait) while your opponent has the enhanced charm from the [Guilt Trip](../Talents.md#guilt-trip) talent buffs your Rage Bait effect. Decrease your opponents damage multiplier hard cap from 50% to 5% while Rage Bait is active on them.
-    -   Also procs on allies.
+-   **Depressive State** \[Rare Talent\] - Activating [Rage Bait](../Talents.md#rage-bait) while your opponent has the enhanced charm from the [Guilt Trip](../Talents.md#guilt-trip) talent buffs your Rage Bait effect. Decrease your opponents damage multiplier hard cap from 50% to 5% while Rage Bait is active on them.
+    -   You'll ideally want high Charisma and Willpower, as Rage Bait's duration, and Depressive State's by proxy, scales on those attributes.
+    -   Also procs on allies.  
+        
     -   Prerequisites: [Guilt Trip](../Talents.md#guilt-trip), [Rage Bait](../Talents.md#rage-bait), 90 Willpower, 90 Charisma
-        -   Keep in mind that Guilt Trip requires 100 Charisma
+        -   Keep in mind that Guilt Trip requires 100 Charisma  
+            
+    -   Tags: \[Willpower\] \[Charisma\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
 
 ### Pyromancer
 
--   _**Volcanic Glass**_ \[Advanced Talent, Dual Attunement, Flamecharm, Frostdraw\] - Detonating crystals causes an eruption soon after.
-    -   Prerequisites: Eruption Path: Lava Serpent, Glass Path: Crystallization
+-   **Volcanic Glass** \[Advanced Talent\] - Detonating crystals causes an eruption soon after.
+    -   An Eruption is triggered whenever you cause a Crystal detonation.
+    -   This respects the Eruption cooldown, and will not trigger if Eruptions are on cooldown.  
+        
+    -   Prerequisites: [Eruption Path: Lava Serpent](../Talents.md#eruption-path-lava-serpent), [Glass Path: Crystallization](../Talents.md#glass-path-crystallization)  
+        
+    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Multi-Attunement\]
 
 ### Pyroclast
 
--   Hungry Flames \[Common Talent, Fortitude, Flamecharm\] - When you have no Ether, consume Stomach and Water to instantly cast your next fire mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
-    -   15 second cooldown.
-    -   Prerequisites: 30 Flamecharm, 15 Fortitude
+-   **Hungry Flames** \[Common Talent\] - When you have no Ether, consume Stomach and Water to instantly cast your next fire mantra.
+    -   15 second cooldown.  
+        
+    -   Prerequisites: 15 Fortitude, 30 Flamecharm  
+        
+    -   Tags: \[Flamecharm\] \[Fortitude\] \[Food\] \[Mantra\]

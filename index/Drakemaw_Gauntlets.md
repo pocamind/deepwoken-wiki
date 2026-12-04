@@ -1,9 +1,11 @@
 ---
 title: Drakemaw Gauntlets
-revid: 233265
+revid: 236511
 source: https://deepwoken.fandom.com/wiki/Drakemaw_Gauntlets
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Fists, Weapons with Unique Criticals, Event Item, Hallowtide, Light Weapons]
+categories: [Event Only Content, Weapons, Fists, Weapons with Unique Criticals, Event Item, Hallowtide, Light Weapons]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Drakemaw Gauntlets

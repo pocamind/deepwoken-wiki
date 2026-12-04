@@ -78,7 +78,6 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
 <tr>
   <td><b><a href="Zweihander.md">Zweihander</a></b><br>
   <div><br>
-  <a href="#bloodbane">Bloodbane</a><br>
   <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -237,23 +236,6 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodbane.md">Bloodbane</a></b><br>
-  <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#alloyed-zweihander">Alloyed Zweihander</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>23</td>
-  <td>HVY: 7</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>33.6</td>
-  <td><b>✓</b> <b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
   <td>65 HVY<br>
   55 ICE<br>
@@ -315,8 +297,7 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
 <tr>
   <td><b><a href="Zweihander.md">Alloyed Zweihander</a></b><br>
   <div><br>
-  <a href="#zweihander">Zweihander</a><br>
-  <a href="#bloodbane">Bloodbane</a></div></td>
+  <a href="#zweihander">Zweihander</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>23</td>
@@ -458,7 +439,7 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td><b><a href="Silas's_Cenotaph.md">Silas's Cenotaph</a></b></td>
   <td>100 HVY<br>
   50 MND</td>
-  <td>25</td>
+  <td>24</td>
   <td>HVY: 10<br>
   MND: 3</td>
   <td>-</td>
@@ -467,7 +448,7 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>9.5</td>
   <td>0.66x<br>
   0.1s end.</td>
-  <td>49.4</td>
+  <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>

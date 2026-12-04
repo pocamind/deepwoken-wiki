@@ -201,6 +201,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 -   Flashboil \[Common Talent, Dual Attunement, Flamecharm, Frostdraw\] - Landing Ice/fire attacks on burning/chilled enemies extinguishes the flame and generates steam.
     -   Dealing Frostdraw damage to a burning target or Flamecharm damage to a chilled target removes the burn and creates a _stationary_ steam cloud.
         -   The burn status effect doesn't count as "Flamecharm damage" for this Talent, meaning if you apply burn via Agitating Spark, Immolation, or some other non-Flamecharm damaging source to a chilled target, nothing will happen.
+        -   Certain status effect applicators deal elemental damage as hitregistry for their status effect, even if they do not visibly deal any direct damage, allowing them to immediately create a steam cloud when used on a target who is afflicted with the opposing status effect type (such as (unexhaustive list): [Hair Spray](../Talents.md#hair-spray) (Flammable), [Blazing](../Blazing.md) Enchantment, [Frozen Web](../Talents.md#frozen-web), [Frozen Anchor](../Talents.md#frozen-anchor), [Ice Fissure](../Frostdraw.md#ice-fissure), etc.). On the other hand, single-hit attacks that directly deal elemental damage (usually) will not immediately create a steam cloud, even when applying the opposing status effect simultaneously (e.g. applying Burn on a [Gran Sudaruska](../Gran_Sudaruska.md) light attack will not instantly proc this Talent).
     -   Steam clouds deal 2 typeless damage per tick in an AoE at 6 ticks per second. Has a DPS of 12.
     -   Steam clouds are unparryable, unblockable, and bypass armor resistances.
     -   Steam clouds last 5 seconds and have an internal proc cooldown **per target** of 5 seconds.
@@ -319,15 +320,15 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 -   **Justicar's Blessing** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Allies you mark with gain 15% more healing.
     -   Prerequisites: Justcar's Mark, [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)
 
+-   **Kindness** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Whenever you heal another player, heal 5 health yourself.
+    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)
+
 -   **Mark Mastery** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Reduce the amount of extra damage you receive while your ally is marked with the [Justicar's Mark](../Status_Effects.md#justicars-mark) from 20% to 5%.
     -   Reduces the additional damage you take from having a [marked](../Status_Effects.md#justicars-mark) ally from 20% to 5%.
     -   Prerequisites: Justicar's Mark, [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)
 
 -   **Righteous Violence** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Landing a Critical Attack heals your [marked](../Status_Effects.md#justicars-mark) ally. Landing a [Jus Karita](../Jus_Karita.md) critical or [Karita Swap](<../Justicar_(Origin).md#karita-swap>) heals your [marked](../Status_Effects.md#justicars-mark) ally even more.
     -   Prerequisites: Justicar's Mark, [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)
-
--   **Kindness** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Whenever you heal another player, heal 5 health yourself. \[3 second cooldown\]
-    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)
 
 ### Warrior
 

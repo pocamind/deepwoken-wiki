@@ -112,9 +112,7 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b><br>
-  <div><br>
-  <a href="#rangescraper">Rangescraper</a></div></td>
+  <td><b><a href="Gilded_Knife.md">Gilded Knife</a></b></td>
   <td>25 LHT</td>
   <td>14.5</td>
   <td>LHT: 8</td>
@@ -138,21 +136,6 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>1.2x</td>
   <td>19.6</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Rangescraper.md">Rangescraper</a></b><br>
-  <div><br>
-  <a href="#gilded-knife">Gilded Knife</a></div></td>
-  <td>35 LHT</td>
-  <td>18</td>
-  <td>LHT: 7.5</td>
-  <td>-</td>
-  <td>-</td>
-  <td>2</td>
-  <td>11</td>
-  <td>1.3x</td>
-  <td>28.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Canor_Fang.md">Canor Fang</a></b></td>

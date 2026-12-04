@@ -84,9 +84,7 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b><br>
-  <div><br>
-  <a href="#ritual-sacrifice">Ritual Sacrifice</a></div></td>
+  <td><b><a href="Ritual_Spear.md">Ritual Spear</a></b></td>
   <td>35 MED</td>
   <td>19</td>
   <td>MED: 5</td>
@@ -97,21 +95,6 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>0.9x</td>
   <td>26.1</td>
   <td><b>✓</b></td>
-</tr>
-<tr>
-  <td><b><a href="Ritual_Sacrifice.md">Ritual Sacrifice</a></b><br>
-  <div><br>
-  <a href="#ritual-spear">Ritual Spear</a></div></td>
-  <td>35 MED</td>
-  <td>25</td>
-  <td>MED: 7</td>
-  <td>25%</td>
-  <td>-</td>
-  <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
-  <td>38.1</td>
-  <td><b>✓</b> <b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>

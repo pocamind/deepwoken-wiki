@@ -1,9 +1,11 @@
 ---
 title: "Death's Reverie"
-revid: 236033
+revid: 236507
 source: https://deepwoken.fandom.com/wiki/Death's_Reverie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Criticals with M1 tag, Twinblades, Weapons with Unique Criticals, Event Item, Hallowtide, Medium Weapons]
+categories: [Event Only Content, Weapons, Criticals with M1 tag, Twinblades, Weapons with Unique Criticals, Event Item, Hallowtide, Medium Weapons]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Death's Reverie
@@ -40,7 +42,7 @@ categories: [Weapons, Criticals with M1 tag, Twinblades, Weapons with Unique Cri
 
 ## Critical
 
-The user spins the twinblade around before performing an overhead strike that lights the opponent on fire and deals high posture. Grants a speed boost during the animation.
+The user spins the twinblade around before performing an overhead strike that lights the opponent on fire and deals high posture damage.
 
 The critical has a cooldown of **7 seconds**.
 
@@ -50,6 +52,5 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
 
 -   The description is a reference to the iconic line said by [Dr. Hannibal Lector](https://en.wikipedia.org/wiki/Hannibal_Lecter) from _[The Silence of the Lambs](https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs)_.
 -   The design of the weapon was created with the help of user "iiPessimystic".
--   Using the critical while having speed boosts i.e. speed potions causes you to move at great speeds.
--   It was originally Unique tier, being unbankable and unsellable. It was changed to be the same tier as all other Hallowtide weapons in a hotfix after the weapon's release.
+-   It was originally Unique tier, being unbankable and unsellable. It was changed to Legendary in a hotfix after the weapon's release.
 -   The critical used to guardbreak, however, it was nerfed to just do high posture damage.

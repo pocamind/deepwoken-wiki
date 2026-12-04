@@ -3,7 +3,7 @@ title: Pistols
 revid: 231949
 source: https://deepwoken.fandom.com/wiki/Pistols
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Light Weapons, Pistols, Weapon Classes, Guns]
+categories: [Pages using duplicate arguments in template calls, Light Weapons, Pistols, Weapon Classes, Guns]
 ---
 
 # Pistols
@@ -153,23 +153,35 @@ _This section is transcluded from [Talents § Gunslinger](Talents.md#gunslinger)
     -   Prerequisites: [True Ether Bullets](Talents.md#true-ether-bullets), 60 Intelligence, 90 Light Weapon, Using a [Pistol](Pistols.md)  
         
 
--   Lock n Load \[Common Talent, Light Weapon\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
-    -   Prerequisites: 60 Light Weapon, using a Pistol
+-   **Lock n Load** \[Outlaw • Common Talent\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
+    
+    -   Prerequisites: 60 Light Weapon, using a Pistol  
+        
 
--   Rapid Fire \[Common Talent, Light Weapon\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
+-   **Rapid Fire** \[Outlaw • Common Talent\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
     -   The Rapid Fire status effect entirely removes your Pistol critical cooldown for its duration, allowing you to spam it.
-    -   Procs on dodge, block, and hit.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+    -   Procs on dodge, block, and hit.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
 
--   Rapid Reload \[Common Talent, Light Weapon\] - 1H Guns You have 20% faster reload when reloading an empty pistol.
-    -   It takes 0.4 seconds to reload each bullet of an empty gun instead of 0.5 seconds.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+-   **Rapid Reload** \[Outlaw • Common Talent\] - You have 20% faster reload when reloading an empty pistol.
+    -   It takes 0.4 seconds to reload each bullet of an empty gun instead of the default 0.5 seconds.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
 
--   Sleight of Hands \[Common Talent, Light Weapon\] - 1H Guns When you flourish an opponent you instantly load a bullet.
-    -   Prerequisites: 50 Light Weapon, using a Pistol
+-   **Sleight of Hands** \[Outlaw • Common Talent\] - When you flourish an opponent you instantly load a bullet.
+    -   Also works on dual guns, allowing you to utilize [Iron Requiem](Iron_Requiem.md)'s running critical while using this sub-weapon type.  
+        
+    -   Prerequisites: 50 Light Weapon, using a Pistol  
+        
 
--   Ultrakill \[Common Talent, Light Weapon\] - 1H Guns When under the effects of **[Rapid Fire](Status_Effects.md#rapid-fire)** you reload 2X as fast.
-    -   Prerequisites: Rapid Fire, 55 Light Weapon, using a Pistol
+-   **Ultrakill** \[Outlaw • Common Talent\] - 1H Guns When under the effects of **[Rapid Fire](Status_Effects.md#rapid-fire)** you reload 2X as fast.
+    -   While active, each bullet will take 0.25s to load instead of the default 0.5s. This can be reduced to 0.2s if reloading from empty with [Rapid Reload](Talents.md#rapid-reload).  
+        
+    -   Prerequisites: [Rapid Fire](Talents.md#rapid-fire), 55 Light Weapon, using a Pistol  
+        
 
 ## Default Animations
 
@@ -256,13 +268,13 @@ Pistols uses the default Pistol critical, an empowered shot. It has a scaled dam
   <td><b><a href="Repeater.md">Repeater</a></b></td>
   <td>65 LHT</td>
   <td>14.5</td>
-  <td>LHT: 8</td>
+  <td>LHT: 8.5</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
   <td>12</td>
   <td>1.25x</td>
-  <td>23.2</td>
+  <td>23.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>

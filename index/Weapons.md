@@ -13188,7 +13188,8 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -13200,7 +13201,8 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>-</td>
   <td>3</td>
   <td>12</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>29.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -13212,7 +13214,8 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>-</td>
   <td>5.5</td>
   <td>8.5</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -13224,7 +13227,8 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>-</td>
   <td>5</td>
   <td>10</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -13237,7 +13241,8 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>8</td>
   <td>10</td>
   <td>0.8x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -13250,7 +13255,8 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>

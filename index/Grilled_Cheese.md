@@ -1,6 +1,6 @@
 ---
 title: Grilled Cheese
-revid: 219902
+revid: 236496
 source: https://deepwoken.fandom.com/wiki/Grilled_Cheese
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Food]
@@ -10,7 +10,8 @@ categories: [Food]
 
 | Grilled Cheese | |
 |---|---|
-| weight | None |
+| value | N/A |
+| weight | 0 |
 | stack | x10 |
 | type | Food |
 | food type | Generic |

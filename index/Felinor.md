@@ -1,6 +1,6 @@
 ---
 title: Felinor
-revid: 234910
+revid: 236542
 source: https://deepwoken.fandom.com/wiki/Felinor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Aspects]
@@ -118,6 +118,7 @@ Felinors have 2 options for cat ears with optional ear fluff. The color of the f
 
 -   When wearing earrings, they appear on the cat ears.
 -   The color of a sphynx Felinor's ears is based on their skin color instead of their hair color. This is a reference to real-life sphynx cats being bald.
+    -   A sphynx Felinor can still dye their ears like any other variant.
 -   When wearing a helmet or hat, it will not hide the cat ears, instead they will go through the headwear.
 -   For April Fools 2022 ([Mudwoken](Mudwoken.md)), Felinors had their aspect name changed to "Abomination", which is unique compared to the other aspect names that were changed.
     -   This _may_ be because of the disdain the community shows towards them.

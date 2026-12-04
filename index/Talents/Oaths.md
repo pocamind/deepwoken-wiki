@@ -746,7 +746,7 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
         
     -   Mutual Exclusives: [Murmur: Rhythm](../Talents.md#murmur-rhythm), [Murmur: Tacet](../Talents.md#murmur-tacet) (Unless the player is a [Soulbreaker](../Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Weapon Attack\]
+    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Murmur • Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.

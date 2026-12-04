@@ -53,7 +53,6 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
 <tr>
   <td><b><a href="Steel_Maul.md">Steel Maul</a></b><br>
   <div><br>
-  <a href="#warmonger">Warmonger</a><br>
   <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
   <td>20 HVY<br>
   10 STR</td>
@@ -115,23 +114,6 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Warmonger.md">Warmonger</a></b><br>
-  <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#alloyed-steel-maul">Alloyed Steel Maul</a></div></td>
-  <td>60 HVY<br>
-  30 STR</td>
-  <td>27</td>
-  <td>HVY: 10</td>
-  <td>-</td>
-  <td>-</td>
-  <td>7</td>
-  <td>9</td>
-  <td>0.8x</td>
-  <td>47.3</td>
-  <td><b>✓</b></td>
-</tr>
-<tr>
   <td><b><a href="Great_Maul.md">Great Maul</a></b></td>
   <td>75 HVY<br>
   30 STR</td>
@@ -161,8 +143,7 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
 <tr>
   <td><b><a href="Steel_Maul.md">Alloyed Steel Maul</a></b><br>
   <div><br>
-  <a href="#steel-maul">Steel Maul</a><br>
-  <a href="#warmonger">Warmonger</a></div></td>
+  <a href="#steel-maul">Steel Maul</a></div></td>
   <td>75 HVY<br>
   10 STR</td>
   <td>24</td>

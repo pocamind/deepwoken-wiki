@@ -211,7 +211,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Time To Go** \[Common Talent\] - Taking a life grants a speed boost for 10 seconds. Taking a player's life doubles the speed boost and the duration. (+1 Passive Agility)
     -   Provides a 25% speed boost, doubling to 50% when killing a player.
-        -   Procs all speed boost related talents. (ex. [Speed Demon](../Talents.md#speed-demon))
+        -   Procs all speed boost related Talents. (ex. [Speed Demon](../Talents.md#speed-demon))
     -   Duration is visually represented by a red glow by the user's eyes.
     -   Can stack, allowing the user to build tremendous speed by executing multiple targets at once.  
         
@@ -400,8 +400,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Endurance Runner** \[Common Talent\] - Your speed is decreased less by low health. (+2 Passive Agility)
     -   Reduces the movement speed penalty tied to lost health.
-    -   Does not affect the distance lost from Mobility Mantras while at low health.
-    -   Currently does not work.  
+    -   Does not affect the distance lost from Mobility Mantras while at low health.  
         
     -   Prerequisites: 25 Fortitude, 25 Agility  
         
@@ -457,7 +456,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Chip Damage\] \[Multi-Attunement\]
 
 -   **Plasma Refresh** \[Common Talent\] - When casting an alloyblood hybrid mantra, refresh your critical attack cooldown. Your critical hits with alloyblood weaponry now add composite plasma to your opponent.
-    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldownm. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](../Alloyblood_Axe.md), [Alloyblood Daggers](../Alloyblood_Daggers.md), and [Alloyblood Spear](../Alloyblood_Spear.md)), excluding the [Metal Greatsword](../Metal_Greatsword.md), have the default critical attacks of their weapon types.
+    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldown. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](../Alloyblood_Axe.md), [Alloyblood Daggers](../Alloyblood_Daggers.md), and [Alloyblood Spear](../Alloyblood_Spear.md)), excluding the [Metal Greatsword](../Metal_Greatsword.md), have the default critical attacks of their weapon types.
     -   This Talent procs on Mantra feint, and feinting an Alloyblood Mantra prevents your weapon from being swapped. This allows you to reset the cooldown of your equipped weapon's Critical Attack at any time, as long as your opponent has enough Composite Alloy for you to cast an Alloyblood Mantra.  
         
     -   Prerequisites: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 40 Bloodrend, 40 Ironsing, 60 Weapon  
@@ -566,7 +565,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](../Power.md) 11  
         
-    -   Tags: \[+Passive Agility\] \[Debuff\] \[Slow\]
+    -   Tags: \[+Passive Agility\] \[Debuff\] \[Slow\] \[Water\]
 
 ### Arcwarder
 
@@ -778,9 +777,16 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
             -   Base: 50% PEN vs 50% physical armor; 50 × (1 - 50%) = 25% resistance after PEN.
             -   Reinforced Armor: 50% PEN vs 30% RA; 50 × (1 - 30%) = 35% PEN. 35% PEN vs 50% physical armor = 50 × (1 - 35%) = 32.5% resistance after PEN.  
                 
-    -   Prerequisites: [Battle Tendency](../Talents.md#battle-tendency), [Braced Collapse](../Talents.md#braced-collapse), [Moving Fortress](../Talents.md#moving-fortress), [Perseverance](../Talents.md#perseverance), 90 Fortitude  
+    -   Prerequisites: [Braced Collapse](../Talents.md#braced-collapse), [Moving Fortress](../Talents.md#moving-fortress), 90 Fortitude  
         
-    -   Tags: \[Fortitude\] \[Willpower\] \[PEN\] \[Scale-down\]
+    -   Tags: \[Fortitude\] \[PEN\] \[Scale-down\]
+
+-   **Rolling Boulder** \[Rare Talent\] - Your Minimum Speed now scales with your Fortitude.
+    -   The minimum movement speed you can move at, after slowing effects have been applied, scales on your Fortitude investment.  
+        
+    -   Prerequisites: [Braced Collapse](../Talents.md#braced-collapse), 25 Fortitude  
+        
+    -   Tags: \[Fortitude\] \[Investment Scaling\] \[Scale-down\] \[Status Resistance\]
 
 ### Battle Readiness
 
@@ -2296,14 +2302,14 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: None  
         
-    -   Tags: \[Knock\] \[Sustain\]
+    -   Tags: \[Knock\] \[Sustain\] \[Water\]
 
 -   **Landshark** \[Quest Talent\] - Killing a [megalodaunt](../Megalodaunt.md) will grant lifesteal on your attacks for 30 seconds.
     -   The lifesteal does not work in PvP.
     -   This procs when killing any [Megalodaunt variant](<../Megalodaunt_(disambiguation).md>)
     -   This Talent is unobtainable.  
         
-    -   Tags: \[Sustain\]
+    -   Tags: \[Grip\] \[Sustain\]
 
 ### Flamecharmer
 

@@ -25,7 +25,7 @@ _This section is transcluded from [Talents § Shieldmaster](Talents.md#shieldmas
     -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield.
 
 -   Turtle Shell \[Common Talent, Fortitude\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
-    -   Grants 25% damage reduction to attacks from the back.
+    -   Grants 12.5% damage reduction to attacks from the back.
     -   Turtle Shell is pretty inconsistent, as some attacks will bypass it entirely and deal their full damage. Ex: [Sightless Beam](Oath%253A_Blindseer.md#sightless-beam) and [Radiant Dawn](Oath%253A_Dawnwalker.md#radiant-dawn).
     -   Each time this Talent takes effect, white square particles will release from around the user.
         -   This shares a visual effect with the [Arc Module: Guard](Oath%253A_Arcwarder.md#arc-module-guard) Talent.
@@ -85,20 +85,10 @@ Please view the [related page](Attunement-less.md) for more info.
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b><br>
-  <div><br>
-  <a href="Tenacity.md">Tenacity</a></div></td>
+  <td><b><a href="Old_World_Greatshield.md">Old World Greatshield</a></b></td>
   <td>30 FTD</td>
   <td>5</td>
   <td><b>✗</b></td>
-</tr>
-<tr>
-  <td><b><a href="Tenacity.md">Tenacity</a></b><br>
-  <div><br>
-  <a href="Old_World_Greatshield.md">Old World Greatshield</a></div></td>
-  <td>30 FTD</td>
-  <td>5</td>
-  <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>

@@ -1,6 +1,6 @@
 ---
 title: "Rosen's Roscoe"
-revid: 234754
+revid: 236497
 source: https://deepwoken.fandom.com/wiki/Rosen's_Roscoe
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Pistols, Offhand, Light Weapons, Weapons of The Summer Company]

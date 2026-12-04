@@ -1,6 +1,6 @@
 ---
 title: Motifs
-revid: 233808
+revid: 236517
 source: https://deepwoken.fandom.com/wiki/Motifs
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -75,22 +75,20 @@ Weapon criticals may have their own stats, separate to the weapon they're on. Th
 
 Unique critical Motifs have an additional 0.15s windup before the attack is used. Default weapon type Motifs do not have this downside however.
 
-### Scaling Inherit
+### Scaling Inherit Mechanic
 
-To put simply, the scaling stat(s) of the weapon that is **visually shown** when using a Mltifed critical attack will **override** the scaling stat(s) of your current weapon in damage calculation, **only for the critical attack**. This is then calculated with the base damage of your current weapon to find the scaled damage, and then multiplied by the critical attack's scaled damage multiplier. Because most Motif-able weapons are early game weapons, and/or the Motif visuals use the early game variant of a weapon, most Motifs fail to compare, damage wise, to the default versions of the weapon.
+To put simply, the scaling stat(s) of the weapon that is **visually shown** when using a Motifed critical attack will **override** the scaling stat(s) of your current weapon in damage calculation, **only for the critical attack**. This is then calculated with the base damage of your current weapon to find the scaled damage, and then multiplied by the critical attack's scaled damage multiplier. Because most Motif-able weapons are early game weapons, and/or the Motif visuals use the early game variant of a weapon, most Motifs fail to compare, damage wise, to the default versions of the weapon.
 
-For example, if you placed the Shotel Motif onto the [Razor Cutlass](Razor_Cutlass.md), it'd use the (base) [Shotel](Shotel.md)'s scaling stat of 5 on the critical attack, even if you Motifed the alloyed variant. This is paired with the Razor Cutlass' base damage of 18 to find the scaled damage, which is then multiplied by the scaled damage multiplier of the Shotel critical.  
+For example, if you equip the Shotel Motif onto the [Razor Cutlass](Razor_Cutlass.md), it'd use the (base) [Shotel](Shotel.md)'s scaling stat of 5 on the critical attack, even if you Motifed the alloyed variant. This is paired with the Razor Cutlass' base damage of 18 to find the scaled damage, which is then multiplied by the scaled damage multiplier of the Shotel critical.  
 Normally, the Razor Cutlass has a scaling stat of 8, but because it is being overridden by Shotel's 5, the damage output of the critical attack _with_ the Motif is less than the one without it, even without taking into account the default Sword critical's higher scaled damage multiplier of 1.2x over the Shotel's 1.1x.
 
-This can work both for and against you; in some scenarios, the weapon that is visually shown on the Motif may have higher, or entirely different, scaling(s) than your current weapon's. For example, the [Kanabo](Kanabo.md) Motif would provide your weapon with Strength (and Heavy) scaling on its critical, which not a lot of Heavy weapons have, and the Greatsword Motif uses the [Soulwrought Greatsword](Crazy_Slots.md#weapons), a 12 Heavy scaling weapon for its visual, meaning that using it over a non-Motifed Greatsword is a direct damage increase. On the other hand, Motifs like [Halberd](Halberd.md) that can be placed onto weapons of different attributes will scale solely on their innate attribute, causing this critical to scale on Heavy, even when placed on a spear, and placing Motifs onto weapons with additional scalings may result in said scalings and your investment into those stats being rendered somewhat obsolete (e.g. [The Long Tong of the Law](The_Long_Tong_of_the_Law.md)).
+This can work both for and against you; in some scenarios, the weapon that is visually shown on the Motif may have higher, or entirely different, scaling(s) than your current weapon's. For example, the [Kanabo](Kanabo.md) Motif would provide your weapon with Strength (and Heavy) scaling on its critical, which not a lot of Heavy weapons have, and the Greatsword Motif uses the [Soulwrought Greatsword](Crazy_Slots.md#weapons), a 12 Heavy scaling weapon for its visual, meaning that using it over a non-Motifed Greatsword is a direct damage increase. On the other hand, Motifs like [Halberd](Halberd.md) that can be equipped onto weapons of different attributes will scale solely on their innate attribute, causing this critical to scale on Heavy, even when placed on a spear, and placing Motifs onto weapons with additional scalings may result in said scalings and your investment into those stats being rendered somewhat obsolete (e.g. [The Long Tong of the Law](The_Long_Tong_of_the_Law.md)).
 
 ## Trivia
 
 -   Motifs themselves cannot be banked nor dropped.
     -   However, weapons with a Motif equipped can be banked, dropped, and [passed down](Hippocampal_Pool.md) without the equipped Motif being removed/voided.
 -   Equipping a Motif onto the following weapons **disables** their [Weapon Talents](Talents.md#weapon-talents); [Ritual Spear](Ritual_Spear.md), [True Seraph Spear](True_Seraph_Spear.md), and [Withered Gale Pale](Withered_Gale_Pale.md).
--   Motifs can be applied to the '22 [Hallowtide](Hallowtide.md) weapons (excluding [Skyreap Blade](Skyreap_Blade.md)).
 -   If a weapon has a Motif equipped, but then loses their Motif slot or compatibility with its equipped Motif after an update, your Motif will stay equipped and you'll still be able to use it. This allows you to have certain weapons with normally unobtainable criticals.
 -   You can swap Motifs during combat to change up your critical for mixups.
--   [Visionshaper](Oath%253A_Visionshaper.md) clones do not use your equipped Motif, instead they'll use the base critical of your weapon.
--   [Edenbrand Hellcoil](Edenbrand_Hellcoil.md) is the only legendary weapon to have a Motif slot. Strangely though, it is not compatible with any currently existing Motif, and the other Greatcannons cannot equip Motifs.
+-   [Visionshaper](Oath%253A_Visionshaper.md) clones do not use your equipped Motif, instead they'll use the innate critical of your equipped weapon.

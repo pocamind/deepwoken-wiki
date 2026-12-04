@@ -543,7 +543,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Chip Damage\] \[Multi-Attunement\]
 
 -   **Plasma Refresh** \[Alloyblood • Common Talent\] - When casting an alloyblood hybrid mantra, refresh your critical attack cooldown. Your critical hits with alloyblood weaponry now add composite plasma to your opponent.
-    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldownm. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](Alloyblood_Axe.md), [Alloyblood Daggers](Alloyblood_Daggers.md), and [Alloyblood Spear](Alloyblood_Spear.md)), excluding the [Metal Greatsword](Metal_Greatsword.md), have the default critical attacks of their weapon types.
+    -   Essentially, this Talent allows you to use your Critical Attack immediately after swapping to an Alloyblood weapon, even if your Critical Attack was on cooldown, by proxy of resetting your Critical cooldown. Keep in mind that the Alloyblood weapons ([Alloyblood Axe](Alloyblood_Axe.md), [Alloyblood Daggers](Alloyblood_Daggers.md), and [Alloyblood Spear](Alloyblood_Spear.md)), excluding the [Metal Greatsword](Metal_Greatsword.md), have the default critical attacks of their weapon types.
     -   This Talent procs on Mantra feint, and feinting an Alloyblood Mantra prevents your weapon from being swapped. This allows you to reset the cooldown of your equipped weapon's Critical Attack at any time, as long as your opponent has enough Composite Alloy for you to cast an Alloyblood Mantra.  
         
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 40 Bloodrend, 40 Ironsing, 60 Weapon  
@@ -806,8 +806,13 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 ### Pyroclast
 
--   _**Volcanic Glass**_ \[Advanced Talent, Dual Attunement, Flamecharm, Frostdraw\] - Detonating crystals causes an eruption soon after.
-    -   Prerequisites: Eruption Path: Lava Serpent, Glass Path: Crystallization
+-   **Volcanic Glass** \[Pyroclast • Advanced Talent\] - Detonating crystals causes an eruption soon after.
+    -   An Eruption is triggered whenever you cause a Crystal detonation.
+    -   This respects the Eruption cooldown, and will not trigger if Eruptions are on cooldown.  
+        
+    -   Prerequisites: [Eruption Path: Lava Serpent](Talents.md#eruption-path-lava-serpent), [Glass Path: Crystallization](Talents.md#glass-path-crystallization)  
+        
+    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Multi-Attunement\]
 
 ### Sage of Wisps
 
@@ -931,6 +936,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 -   Flashboil \[Common Talent, Dual Attunement, Flamecharm, Frostdraw\] - Landing Ice/fire attacks on burning/chilled enemies extinguishes the flame and generates steam.
     -   Dealing Frostdraw damage to a burning target or Flamecharm damage to a chilled target removes the burn and creates a _stationary_ steam cloud.
         -   The burn status effect doesn't count as "Flamecharm damage" for this Talent, meaning if you apply burn via Agitating Spark, Immolation, or some other non-Flamecharm damaging source to a chilled target, nothing will happen.
+        -   Certain status effect applicators deal elemental damage as hitregistry for their status effect, even if they do not visibly deal any direct damage, allowing them to immediately create a steam cloud when used on a target who is afflicted with the opposing status effect type (such as (unexhaustive list): [Hair Spray](Talents.md#hair-spray) (Flammable), [Blazing](Blazing.md) Enchantment, [Frozen Web](Talents.md#frozen-web), [Frozen Anchor](Talents.md#frozen-anchor), [Ice Fissure](Frostdraw.md#ice-fissure), etc.). On the other hand, single-hit attacks that directly deal elemental damage (usually) will not immediately create a steam cloud, even when applying the opposing status effect simultaneously (e.g. applying Burn on a [Gran Sudaruska](Gran_Sudaruska.md) light attack will not instantly proc this Talent).
     -   Steam clouds deal 2 typeless damage per tick in an AoE at 6 ticks per second. Has a DPS of 12.
     -   Steam clouds are unparryable, unblockable, and bypass armor resistances.
     -   Steam clouds last 5 seconds and have an internal proc cooldown **per target** of 5 seconds.

@@ -1,6 +1,6 @@
 ---
 title: Status Effects
-revid: 235445
+revid: 236533
 source: https://deepwoken.fandom.com/wiki/Status_Effects
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -270,7 +270,7 @@ This status effect is exclusive to the [Surge Path](Talents.md#unstable-capacito
 Metallic spikes implanted into your body, inflicted by being hit by [Ironsing](Ironsing.md) Mantras and [Ignition Deepcrusher](Ignition_Deepcrusher.md) club basic attacks. Innately, rods don't do anything until Pulled (X), but various Talents can be used to grant your Rods various effects. Effect on pull varies depending on which path the Ironsinger uses:
 
 -   Normally: Press X to pull your opponent towards yourself. Pull effectiveness scales on the amount of rods applied.
--   [Rending Needle: Augmenter](Talents.md#rending-needle-augmenter): After applying 5 rods, Pulling your opponent will instead equip the [Metal Greatsword](Metal_Greatsword.md) for 10 seconds, overriding your previous weapon.
+-   [Needleblade](Talents.md#needleblade): After applying 5 rods, Pulling your opponent will instead equip the [Metal Greatsword](Metal_Greatsword.md) for 10 seconds, overriding your previous weapon.
 -   [Rending Needle: Conductor](Talents.md#rending-needle-conductor): When 5 rods are applied, automatically create a Conductor Rod. If your opponent casts a Mantra while having a Conductor Rod, they'll lose 5% of their armor and will have the elemental effect of the Mantra reversed back upon them, causing the Conductor Rod to fall off. If the Mantra is an Attunement-less, Oath, Ironsing, or Bloodrend Mantra, they will not be afflicted with any status effect, preventing the Rod from falling off; they will still take armor damage however. Pressing X will preform base Ironsing Pull, but Conductor Rods cannot be Pulled.
 -   [Rending Needle: Impaler](Talents.md#rending-needle-impaler): After applying 5 rods, Pulling your opponent will instead deal damage. The damage dealt scales on the amount of rods applied and your Ironsing investment.
 -   [Rending Needle: Jailer](Talents.md#rending-needle-jailer): After applying 5 rods, Pulling your opponent will instead briefly stun them, and disable their ability to jump and dodge for a duration, scaling on your Ironsing investment. Every rod above 5 adds 3 damage to your Pull, for 15 damage at 10 rods.

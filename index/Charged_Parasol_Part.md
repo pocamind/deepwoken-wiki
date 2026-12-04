@@ -1,6 +1,6 @@
 ---
 title: Charged Parasol Part
-revid: 236487
+revid: 236490
 source: https://deepwoken.fandom.com/wiki/Charged_Parasol_Part
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
@@ -35,5 +35,4 @@ This content is not accessible outside of this gamemode.
 ## Trivia
 
 -   This item was rumored to only drop during the charging of Greater Overcurrent but this has been disproven as either having no change or a near undetectable change.
-
 -   This item's model is identical to the [Strange Claw](Strange_Claw.md).

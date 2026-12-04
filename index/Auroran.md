@@ -1,6 +1,6 @@
 ---
 title: Auroran
-revid: 216365
+revid: 236536
 source: https://deepwoken.fandom.com/wiki/Auroran
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Aspects, Exclusive Aspects, Article stubs]
@@ -18,7 +18,7 @@ notices:
 
 ## Description
 
-Not a lot of information known about this race, though it is a unique Gremor variant. This race has long like horns, in a blue type white color. From what we know, this race doesn't have a lot of lore attached with it.
+Not a lot of information known about this aspect, though it is a unique Gremor variant. This aspect has long like horns, in a blue type white color. From what we know, this aspect doesn't have a lot of lore attached with it.
 
 ## Racial Traits
 
@@ -57,9 +57,9 @@ Unknown
 
 ## Trivia
 
--   This is a spec only race and is hard coded in.
+-   This is a spec only aspect and is hard coded in.
 -   Does not have Sclera (Auchura at least)
 -   Related to [Auroran Gremor](Auroran_Gremor.md)
 -   Based on the [Winter Queen](https://wowpedia.fandom.com/wiki/Winter_Queen) from World of Warcraft (confirmed by Auchura).
 -   Auchura also has a custom ice scythe-like weapon. It is unknown if all Aurorans have it by default. It is enchantable.
--   Is a subrace of Gremor, similar to [Primal Vesperian](Primal_Vesperian.md) and [Aberrant Capra](Aberrant_Capra.md).
+-   Is a sub-aspect of Gremor, similar to [Primal Vesperian](Primal_Vesperian.md) and [Aberrant Capra](Aberrant_Capra.md).

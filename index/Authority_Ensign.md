@@ -586,25 +586,35 @@ Complete missions with a high win to loss ratio, then speak to [Sentinel Augustu
 
 _This section is transcluded from [Talents § Operator's Technique](Talents.md#operators-technique). To change it, please edit the transcluded page._
 
--   **Absolute Force** \[Faction Talent, **Authority Ensign** Exclusive\] - Evolve the technique of your Oppressive Force, letting both hits of your flourish deal 50% more posture damage.
-    -   Because the second hit of Oppressive Force cannot receive posture damage modifiers, this Talent only benefits the initial hit of your Oppressive Force flourish.
-    -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, Shock Corps Division, Oppressive Force
+-   **Absolute Force** \[Operator's Technique • Faction Talent\] - Evolve the technique of your [Oppressive Force](Talents.md#oppressive-force), letting both hits of your flourish deal 50% more posture damage.
+    -   Because the second hit of Oppressive Force cannot receive posture damage modifiers, this Talent only benefits the initial hit of your Oppressive Force flourish.  
+        
+    -   Prerequisites: [Oppressive Force](Talents.md#oppressive-force), Promotion reward from the **Authority Ensign** Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
 
--   **Amp Overdrive** \[Faction Talent, **Authority Ensign** Exclusive\] - Guardbreaking an opponent causes them to take extra thunder damage and applies Electrify for 7 seconds.
+-   **Amp Overdrive** \[Operator's Technique • Faction Talent\] - Guardbreaking an opponent causes them to take extra thunder damage and applies Electrify for 7 seconds.
     -   Deals 15 Thundercall damage.
-    -   The Electrify status effect changes your opponent's damage type to Thundercall and gives you 10% damage reduction to their attacks.
-    -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, Shock Corps Division
+    -   The Electrify status effect changes your opponent's damage type to Thundercall on their light attacks and gives you 10% damage reduction to their light attacks.  
+        
+    -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
 
--   **Martial Brutality** \[Faction Talent, **Authority Ensign** Exclusive\] - The less health your opponent has, the more posture damage you deal to them.
-    -   Increases your posture damage by 0.1% per 1% health missing, up to a maximum of +10% posture damage against someone at 0% health.
-    -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, Shock Corps Division
+-   **Martial Brutality** \[Operator's Technique • Faction Talent\] - The less health your opponent has, the more posture damage you deal to them.
+    -   Increases your posture damage by 0.1% per 1% health missing, up to a maximum of +10% posture damage against someone at 0% health.  
+        
+    -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
 
--   **Shocking Reverb** \[Faction Talent, **Authority Ensign** Exclusive\] - Landing enough [lightning](Thundercall.md) mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] without getting hit grants you a defensive lightning cloak for 15 seconds, letting you negate damage from light attacks and [ironsing](Ironsing.md).
+-   **Shocking Reverb** \[Operator's Technique • Faction Talent\] - Landing enough [lightning](Thundercall.md) mantras without getting hit grants you a defensive lightning cloak for 15 seconds, letting you negate damage from light attacks and [ironsing](Ironsing.md).
     -   Goes on a 2 minute cooldown on proc.
     -   You need to reach a threshold of 150 scaled damage with [Thundercall](Thundercall.md) Mantras without getting hit to proc this Talent.
     -   The damage buildup to reach the threshold is unaffected by resistances and damage modifiers.
-    -   Also negates damage from critical attacks and [Silentheart](Oath%253A_Silentheart.md) abilities.
-    -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, Shock Corps Division
+    -   Also negates damage from critical attacks and [Silentheart](Oath%253A_Silentheart.md) abilities.  
+        
+    -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, [Shock Corps Division](Authority_Ensign.md#shock-corps-division)  
+        
+
+  
 
 | 
 **Name**

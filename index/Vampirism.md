@@ -1,6 +1,6 @@
 ---
 title: Vampirism
-revid: 236388
+revid: 236534
 source: https://deepwoken.fandom.com/wiki/Vampirism
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments]
@@ -22,7 +22,7 @@ Vampirism is a sustain [enchantment](Enchantments.md) that grants [Temporary Hea
 
 ## Effects
 
-On hit, Vampirism grants 20% of your weapon's scaled damage as [Temporary Health](Status_Effects.md#temporary-health) and restores a small amount of blood for the user. Vampirism cannot exceed 100 Temporary Health.
+On hit, Vampirism grants 20% of your weapon's scaled damage as [Temporary Health](Status_Effects.md#temporary-health) and restores a small amount of blood for the user. Vampirism cannot exceed 100 Temporary Health. Stops [Temporary Health](Status_Effects.md#temporary-health) decay for 1.5 seconds.
 
 ### Notes
 
