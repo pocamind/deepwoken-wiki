@@ -1,6 +1,6 @@
 ---
 title: Food
-revid: 225827
+revid: 236602
 source: https://deepwoken.fandom.com/wiki/Food
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Food, Mechanics]
@@ -68,140 +68,328 @@ Some foods fill a portion of your Hunger bar with a different color, known as Re
 
 Food and their respective buffs can have their durations buffed by the _[Tavernkeep](Talents.md#tavernkeep)_ category of Talents.
 
-## Food Recipes/Info
+## Types
 
-| **Image** | **Name** | **Ingredients** | **Hunger** | **Thirst** | **Special Buff** | **Campfire needed?** | **Carnivore?** | **Vegetarian?** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | [Bread](Bread.md) | 3 [Gathered Wheat](Gathered_Wheat.md) | 20% | 2% | N/A | ◯ | ◯ | ◯ |
-|  | [Cake](Cake.md) | 1 [Egg](Egg.md),  
-3 [Gathered Wheat](Gathered_Wheat.md),  
-1 [Sap](Sap.md) | 30% | 5% | Speed Boost  
-(20) | ◯ | ◯ | ◯ |
-|  | [Calamari](Calamari.md) | 1 [Squid](Squid.md), 1 [Gathered Wheat](Gathered_Wheat.md) | 25% | 5% | N/A | ◯ | ◯ | ✗ |
-|  | [Candied Fruit](Candied_Fruit.md) | 1 or 2 of any [Fruit](Ingredients.md#fruits),  
-1 [Sap](Sap.md) | 20% | 15% | Mantra Damage  
-(10) | ◯ | ✗ | ◯ |
-|  | [Candy](Candy.md) | [Goodie Bag](Goodie_Bag.md)\-Exclusive | 10% | 5% | Reduced Hunger Loss  
-(10) | N/A | ◯ | ◯ |
-|  | [Candy Suncorn](Candy_Suncorn.md) | [Goodie Bag](Goodie_Bag.md)\-Exclusive | 10% | 5% | Health Regeneration  
-(10) | N/A | ◯ | ◯ |
-|  | [Cheese](Cheese.md) | Food Vendor-Exclusive | 15% | 1% | N/A | N/A | ◯ | ◯ |
-|  | [Cooked Egg](Cooked_Egg.md) | 1 [Egg](Egg.md) | 20% | 5% | N/A | ◯ | ◯ | ◯ |
-|  | [Cooked Fish](Cooked_Fish.md) | 1 [Fish Meat](Fish_Meat.md) | 15% | 5% | N/A | ◯ | ◯ | ✗ |
-|  | [Cooked Squid](Cooked_Squid.md) | 1 [Squid](Squid.md) | 15% | 5% | N/A | ◯ | ◯ | ✗ |
-|  | [Crab Pizza](Crab_Pizza.md) | 1 [Crustacean Meat](Crustacean_Meat.md),  
-1 [Bread](Bread.md),  
-1 [Cheese](Cheese.md) | 20% | 2% | N/A | ✗ | ◯ | ✗ |
-|  | [Crab Stuffed Browncaps](Crab_Stuffed_Browncaps.md) | 3 [Browncaps](Browncap.md),  
-2 [Crustacean Meat](Crustacean_Meat.md),  
-1 [Cheese](Cheese.md) | 50% | 15% | Health Regeneration  
-(25) | ◯ | ◯ | ✗ |
-|  | [Dread Filet](Dread_Filet.md) | 1 [Dread Flesh](Dread_Flesh.md) | 50% | 20% | Throat  
-(15) | ◯ | ◯ | ✗ |
-|  | [Dried Seaweed](Dried_Seaweed.md) | 1 [Seaweed Bundle](Seaweed_Bundle.md) | 10% | 0% | N/A | ◯ | ✗ | ◯ |
-|  | [Fish Omelette](Fish_Omelette.md) | 2 [Eggs](Egg.md),  
-1 [Fish Meat](Fish_Meat.md) | 35% | 10% | Mantra Damage  
-(20) | ◯ | ◯ | ✗ |
-|  | [Fish Stew](Fish_Stew.md) | 1 [Squid](Squid.md),  
+| Food | Effects | Food Type | Ingredients/Source |
+| --- | --- | --- | --- |
+|   
+[Arkasid Pupa](Arkasid_Pupa.md) | +25% Stomach  
++35% Water | Meat | [Arkasid](Arkasid.md) (direct drop) |
+|   
+[Bluecap](Bluecap.md) | +8% Stomach  
++3% Water | Generic | Foraged from [Erisia](Erisia.md) |
+|   
+[Bread](Bread.md) | +20% Stomach  
++2% Water | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+3 [Gathered Wheat](Gathered_Wheat.md) |
+|   
+[Browncap](Browncap.md) | +8% Stomach  
++3% Water | Generic | Foraged from grass and along shores |
+|   
+[Cake](Cake.md) | +30% Stomach  
++5% Water  
+Speed Boost +20% | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Egg](Egg.md)  
+3 [Gathered Wheat](Gathered_Wheat.md)  
+1 [Sap](Sap.md) |
+|   
+[Calabash](Calabash.md) | +10% Stomach  
++16% Water | Plant | Foraged from bushes |
+|   
+[Calamari](Calamari.md) | +25% Stomach  
++5% Water | Meat/Fish | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Squid](Squid.md) 1 [Gathered Wheat](Gathered_Wheat.md) |
+|   
+[Candied Fruit](Candied_Fruit.md) | +20% Stomach  
++15% Water  
+Mantra Damage +10% | Plant | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 or 2 of any [Fruits](Fruits.md)  
+1 [Sap](Sap.md) |
+|   
+[Candy](Candy.md) | +10% Stomach  
++5% Water  
+Reduced Hunger Loss +10% | Generic | [Goodie Bag](Goodie_Bag.md) Exclusive |
+|   
+[Candy Suncorn](Candy_Suncorn.md) | +10% Stomach  
++5% Water  
+Health Regeneration +10% | Generic | [Goodie Bag](Goodie_Bag.md) Exclusive |
+|   
+[Century Finger](Century_Finger.md) | +15% Stomach  
+\-35% Water | Generic | Food-Vendor Exclusive |
+|   
+[Cheese](Cheese.md) | +15% Stomach  
++1% Water | Generic | Food-Vendor Exclusive |
+|   
+[Coffee](Coffee.md) | +2% Stomach  
++30% Water | Generic | Spec/Mod Exclusive |
+|   
+[Cooked Egg](Cooked_Egg.md) | +20% Stomach  
++5% Water | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Egg](Egg.md) |
+|   
+[Cooked Fish](Cooked_Fish.md) | +15% Stomach  
++5% Water | Meat/Fish | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Fish Meat](Fish_Meat.md) |
+|   
+[Cooked Squid](Cooked_Squid.md) | +15% Stomach  
++5% Water | Meat/Fish | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Squid](Squid.md) |
+|   
+[Crab Pizza](Crab_Pizza.md) | +20% Stomach  
++2% Water | Meat | 1 [Crustacean Meat](Crustacean_Meat.md)  
+1 [Bread](Bread.md)  
+1 [Cheese](Cheese.md) |
+|   
+[Crab Stuffed Browncaps](Crab_Stuffed_Browncaps.md) | +50% Stomach  
++15% Water  
+Health Regeneration +25% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+3 [Browncaps](Browncap.md)  
+2 [Crustacean Meat](Crustacean_Meat.md)  
+1 [Cheese](Cheese.md) |
+|   
+[Crustacean Meat](Crustacean_Meat.md) | +2% Stomach  
++2% Water | Meat | [Crustaceous Rex](Crustaceous_Rex.md) (direct drop) |
+|   
+[Dentifilo](Dentifilo.md) | +5% Stomach  
++2% Water | Generic | Foraged from the grass and ground |
+|   
+[Dread Filet](Dread_Filet.md) | +50% Stomach  
++20% Water  
+Throat +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Dread Flesh](Dread_Flesh.md) |
+|   
+[Dread Flesh](Dread_Flesh.md) | +50% Stomach  
++7% Water | Meat | [Dread Serpent](Dread_Serpent.md) (direct drop) |
+|   
+[Dried Seaweed](Dried_Seaweed.md) | +10% Stomach  
++0% Water | Plant | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Seaweed Bundle](Seaweed_Bundle.md) |
+|   
+[Egg](Egg.md) | +3% Stomach  
++3% Water | Generic | Foraged from nests |
+|   
+[Fish Meat](Fish_Meat.md) | +5% Stomach  
++3% Water | Meat | Any Fish by hand |
+|   
+[Fish Omelette](Fish_Omelette.md) | +35% Stomach  
++10% Water  
+Mantra Damage +20% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+2 [Eggs](Egg.md)  
+1 [Fish Meat](Fish_Meat.md) |
+|   
+[Fish Stew](Fish_Stew.md) | +18% Stomach  
++10% Water | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Squid](Squid.md)  
 1 [Fish Meat](Fish_Meat.md)  
-OR  
-1 [Seaweed Bundle](Seaweed_Bundle.md),  
-2 [Fish Meat](Fish_Meat.md) | 18% | 10% | N/A | ◯ | ◯ | ✗ |
-|  | [Fruit Salad](Fruit_Salad.md) | 3 individual [Fruits](Ingredients.md#fruits) | 20% | 10% | Health Regeneration  
-(10) | ✗ | ✗ | ◯ |
-|  | [Fruit Cake](Fruit_Cake.md) | 2 different [Fruits](Ingredients.md#fruits),  
-1 [Gathered Wheat](Gathered_Wheat.md) | 25% | 12% | N/A | ◯ | ✗ | ◯ |
-|  | [Glazed Fish](Glazed_Fish.md) | 1 [Fish Meat](Fish_Meat.md),  
-1 [Sap](Sap.md) | 30% | 5% | Weapon Damage  
-(10) | ◯ | ◯ | ✗ |
-|  | [Grilled Cheese](Grilled_Cheese.md) | 1 [Cheese](Cheese.md),  
-1 [Bread](Bread.md) | 30% | 2% | N/A | ◯ | ◯ | ◯ |
-|  | [Grilled Parasol Brain](Grilled_Parasol_Brain.md) | 1 [Raw Parasol Brain](Raw_Parasol_Brain.md) | 80% | 20% | Deep Gem Effectiveness  
-(15) | ◯ | ◯ | ✗ |
-|  | [Heavy Steak](Heavy_Steak.md) | 1 [Raw Heavy Meat](Raw_Heavy_Meat.md) | 100% | 15% | Scale  
-(15) | ◯ | ◯ | ✗ |
-|  | [Kyrsdog](Kyrsdog.md) | 1 [Bread](Bread.md),  
-1 [Frozen Membrane](Frozen_Membrane.md),  
-1 [Ongo](Ongo.md) | 50% | 20% | N/A | ✗ | ◯ | ✗ |
-|  | [Magic Bean](Magic_Bean.md) | Food Vendor-Exclusive | 1% | 1% | N/A | N/A | ◯ | ✗ |
-|  | [Megurger](Megurger.md) | Food Vendor-Exclusive | 25% | 10% | Weapon Damage  
-(12) | N/A | ◯ | ✗ |
-|  | [Mushroom Bisque](Mushroom_Bisque.md) | 1 of any [Mushroom](Ingredients.md#mushrooms),  
-1 [Crustacean Meat](Crustacean_Meat.md) | 30% | 20% | N/A | ◯ | ◯ | ✗ |
-|  | [Mushroom Omelette](Mushroom_Omelette.md) | 2 [Egg](Egg.md),  
-1 of any [Mushroom](Ingredients.md#mushrooms) | 35% | 10% | Weapon Damage  
-(20) | ◯ | ✗ | ◯ |
-|  | [Mushroom Soup](Mushroom_Soup.md) | 2 [Mushrooms](Ingredients.md#mushrooms) of different kinds | 15% | 17% | N/A | ◯ | ✗ | ◯ |
-|  | [Noodles](Noodles.md) | 1 [Egg](Egg.md),  
-2 [Gathered Wheat](Gathered_Wheat.md) | 30% | 5% | N/A | ✗ | ◯ | ◯ |
-|  | [Omelette](Omelette.md) | 2 [Eggs](Egg.md) | 25% | 10% | N/A | ◯ | ◯ | ◯ |
-|  | [Plain Boiled Brined Aged Fermented Hotdog](Plain_Boiled_Brined_Aged_Fermented_Hotdog.md) | Food Vendor-Exclusive | 10% | \-85% | N/A | N/A | ◯ | ◯ |
-|  | [Plumfruit Muffin](Plumfruit_Muffin.md) | 1 [Plumfruit](Plumfruit.md),  
-1 [Gathered Wheat](Gathered_Wheat.md) | 18% | 10% | N/A | ◯ | ◯ | ◯ |
-|  | [Pumpkin Pie](Pumpkin_Pie.md) | 1 [Egg](Egg.md) / [Thresher Egg](Thresher_Egg.md),  
-1 [Gathered Wheat](Gathered_Wheat.md),  
-2 [Pumpkins](Pumpkin.md) | 50% | 20% | Heal  
-(35) | ◯ | ✗ | ◯ |
-|  | [Primal Cutlet](Primal_Cutlet.md) | 1 [Primal Slab](Primal_Slab.md) | 50% | 20% | Strength  
-(15) | ◯ | ◯ | ✗ |
-|  | [Redd Juice](Redd_Juice.md) | 3 [Redds](Redd.md) | 3% | 25% | N/A | ✗ | ◯ | ◯ |
-|  | [Sauteed Scallops](Sauteed_Scallops.md) | 2 [Scallops](Scallop.md) | 25% | 5% | N/A | ◯ | ◯ | ✗ |
-|  | [Scholar's Brew](<Scholar's_Brew.md>) | 1 [Bluecap](Bluecap.md),  
-1 of any [Mushroom](Ingredients.md#mushrooms) | 3% | 25% | Ether Regeneration  
-(15) | ◯ | ◯ | ◯ |
-|  | [Seafood Boil](Seafood_Boil.md) | 1 [Squid](Squid.md),  
-1 [Fish Meat](Fish_Meat.md),  
-1 [Crustacean Meat](Crustacean_Meat.md) | 30% | 10% | Reduced Hunger Loss  
-(20) | ◯ | ◯ | ✗ |
-|  | [Seafood Surprise](Seafood_Surprise.md) | 1 [Squid](Squid.md),  
-1 [Fish Meat](Fish_Meat.md),  
-1 [Urchin](Urchin.md) OR 1 [Crustacean Meat](Crustacean_Meat.md) | 15% | 5% | N/A | ◯ | ◯ | ✗ |
-|  | [Sticky Bun](Sticky_Bun.md) | 1 [Sap](Sap.md),  
-3 [Gathered Wheat](Gathered_Wheat.md) | 20% | \-5% | Ether Regeneration  
-(30) | ◯ | ◯ | ◯ |
-|  | [Sushi](Sushi.md) | 1 [Seaweed Bundle](Seaweed_Bundle.md),  
-1 [Fish Meat](Fish_Meat.md) | 30% | 10% | N/A | ✗ | ◯ | ✗ |
-|  | [Tankard of Ongo Juice](Tankard_of_Ongo_Juice.md) | Food Vendor-Exclusive | 2% | 25% | N/A | N/A | ◯ | ◯ |
-|  | [Tankard of Plumfruit Juice](Tankard_of_Plumfruit_Juice.md) | Food Vendor-Exclusive | 2% | 32.5% | N/A | N/A | ◯ | ◯ |
-|  | [Toffee](Toffee.md) | [Goodie Bag](Goodie_Bag.md)\-Exclusive | 10% | 5% | Weapon Damage  
-(10) | N/A | ◯ | ◯ |
-|  | [Urchin Stew](Urchin_Stew.md) | 3 [Urchins](Urchin.md) | 20% | 25% | N/A | ◯ | ◯ | ✗ |
+or  
+1 [Seaweed Bundle](Seaweed_Bundle.md)  
+2 [Fish Meat](Fish_Meat.md) |
+|   
+[Fruit Salad](Fruit_Salad.md) | +20% Stomach  
++10% Water  
+Health Regeneration +10% | Plant | 3 individual [Fruits](Fruits.md) |
+|   
+[Fruit Cake](Fruit_Cake.md) | +25% Stomach  
++12% Water | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+2 different [Fruits](Fruits.md)  
+1 [Gathered Wheat](Gathered_Wheat.md) |
+|   
+[Glazed Fish](Glazed_Fish.md) | +30% Stomach  
++5% Water  
+Weapon Damage +10% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Fish Meat](Fish_Meat.md)  
+1 [Sap](Sap.md) |
+|   
+[Glumfig](Glumfig.md) | +20% Stomach  
+\-20% Water | Plant | Food-Vendor Exclusive |
+|   
+[Gobletto](Gobletto.md) | +5% Stomach  
++2% Water | Generic | Foraged from the ground and caves |
+|   
+[Grilled Cheese](Grilled_Cheese.md) | +30% Stomach  
++2% Water | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Cheese](Cheese.md)  
+1 [Bread](Bread.md) |
+|   
+[Grilled Parasol Brain](Grilled_Parasol_Brain.md) | +80% Stomach  
++20% Water  
+Deep Gem Effectiveness +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Raw Parasol Brain](Raw_Parasol_Brain.md) |
+|   
+[Heavy Steak](Heavy_Steak.md) | +100% Stomach  
++15% Water  
+Scale +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Raw Heavy Meat](Raw_Heavy_Meat.md) |
+|   
+[Kyrsdog](Kyrsdog.md) | +50% Stomach  
++20% Water | Meat | 1 [Bread](Bread.md)  
+1 [Frozen Membrane](Frozen_Membrane.md)  
+1 [Ongo](Ongo.md) |
+|   
+[Latchgrain](Latchgrain.md) | +2% Stomach  
++2% Water | Plant | Foraged from [Simforea](Simforea.md) |
+|   
+[Magic Bean](Magic_Bean.md) | +1% Stomach  
++1% Water | Meat | Food-Vendor Exclusive |
+|   
+[Megurger](Megurger.md) | +25% Stomach  
++10% Water  
+Weapon Damage +12% | Meat | Food-Vendor Exclusive |
+|   
+[Mushroom Bisque](Mushroom_Bisque.md) | +30% Stomach  
++20% Water | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 of any [Mushrooms](Mushrooms.md)  
+1 [Crustacean Meat](Crustacean_Meat.md) |
+|   
+[Mushroom Omelette](Mushroom_Omelette.md) | +35% Stomach  
++10% Water  
+Weapon Damage +20% | Plant | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+2 [Egg](Egg.md)  
+1 of any [Mushrooms](Mushrooms.md) |
+|   
+[Mushroom Soup](Mushroom_Soup.md) | +15% Stomach  
++17% Water | Plant/Stew | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+2 [Mushroomss](Mushrooms.md) of different kinds |
+|   
+[Noodles](Noodles.md) | +30% Stomach  
++5% Water | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Egg](Egg.md)  
+2 [Gathered Wheat](Gathered_Wheat.md) |
+|   
+[Omelette](Omelette.md) | +25% Stomach  
++10% Water | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+2 [Eggs](Egg.md) |
+|   
+[Ongo](Ongo.md) | +8% Stomach  
++6% Water | Plant | Foraged from trees and shrubs |
+|   
+[Plain Boiled Brined Aged Fermented Hotdog](Plain_Boiled_Brined_Aged_Fermented_Hotdog.md) | +10% Stomach  
+\-85% Water | Generic | Food-Vendor Exclusive |
+|   
+[Plumfruit](Plumfruit.md) | +12% Stomach  
++8% Water | Plant | Foraged from trees |
+|   
+[Plumfruit Muffin](Plumfruit_Muffin.md) | +18% Stomach  
++10% Water | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Plumfruit](Plumfruit.md)  
+1 [Gathered Wheat](Gathered_Wheat.md) |
+|   
+[Pomar](Pomar.md) | +14% Stomach  
++9% Water | Plant | Foraged from trees |
+|   
+[Pumpkin](Pumpkin.md) | +15% Stomach  
++15% Water | Plant | [Goodie Bag](Goodie_Bag.md) Exclusive |
+|   
+[Pumpkin Pie](Pumpkin_Pie.md) | +50% Stomach  
++20% Water  
+Heal +35% | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Egg](Egg.md) / [Thresher Egg](Thresher_Egg.md)  
+1 [Gathered Wheat](Gathered_Wheat.md)  
+2 [Pumpkins](Pumpkin.md) |
+|   
+[Primal Cutlet](Primal_Cutlet.md) | +50% Stomach  
++20% Water  
+Strength +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Primal Slab](Primal_Slab.md) |
+|   
+[Primal Slab](Primal_Slab.md) | +75% Stomach  
++7% Water | Meat | [Elder Primadon, The Titan Warlord](Elder_Primadon,_The_Titan_Warlord.md) (direct drop) |
+|   
+[Raw Heavy Meat](Raw_Heavy_Meat.md) | +70% Stomach  
++12% Water | Meat | [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) (direct drop) |
+|   
+[Raw Parasol Brain](Raw_Parasol_Brain.md) | +40% Stomach  
++7% Water | Meat | [Interluminary Parasol](Interluminary_Parasol.md) (direct drop) |
+|   
+[Redd](Redd.md) | +8% Stomach  
++4% Water | Plant | Foraged from trees and shrubs |
+|   
+[Redd Juice](Redd_Juice.md) | +3% Stomach  
++25% Water | Generic | 3 [Redds](Redd.md) |
+|   
+[Sap](Sap.md) | +5% Stomach  
+\-3% Water | Plant | Foraged from trees |
+|   
+[Sauteed Scallops](Sauteed_Scallops.md) | +25% Stomach  
++5% Water | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+2 [Scallops](Scallop.md) |
+|   
+[Scallop](Scallop.md) | +8% Stomach  
++0% Water | Meat | Foraged from [First Layer](First_Layer.md) |
+|   
+[Scholar's Brew](<Scholar's_Brew.md>) | +3% Stomach  
++25% Water  
+Ether Regeneration +15% | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Bluecap](Bluecap.md)  
+1 of any [Mushrooms](Mushrooms.md) |
+|   
+[Seafood Boil](Seafood_Boil.md) | +30% Stomach  
++10% Water  
+Reduced Hunger Loss +20% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Squid](Squid.md)  
+1 [Fish Meat](Fish_Meat.md)  
+1 [Crustacean Meat](Crustacean_Meat.md) |
+|   
+[Seafood Surprise](Seafood_Surprise.md) | +15% Stomach  
++5% Water | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Squid](Squid.md)  
+1 [Fish Meat](Fish_Meat.md)  
+1 [Urchin](Urchin.md) or 1 [Crustacean Meat](Crustacean_Meat.md) |
+|   
+[Squelcap](Squelcap.md) | +5% Stomach  
++5% Water | Generic | Foraged from [Simforea](Simforea.md) |
+|   
+[Squelcap Pilaf](Squelcap_Pilaf.md) | +45% Stomach  
++45% Water  
+Reduced Hunger Loss +35% | Plant | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+3 [Latchgrain](Latchgrain.md)  
+1 [Squelcap](Squelcap.md) |
+|   
+[Sticky Bun](Sticky_Bun.md) | +20% Stomach  
+\-5% Water  
+Ether Regeneration +30% | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+1 [Sap](Sap.md)  
+3 [Gathered Wheat](Gathered_Wheat.md) |
+|   
+[Sushi](Sushi.md) | +30% Stomach  
++10% Water | Meat/Fish/Raw | 1 [Seaweed Bundle](Seaweed_Bundle.md)  
+1 [Fish Meat](Fish_Meat.md) |
+|   
+[Sweetgourd](Sweetgourd.md) | +14% Stomach  
++24% Water | Plant | Food-Vendor Exclusive |
+|   
+[Tankard of Ongo Juice](Tankard_of_Ongo_Juice.md) | +2% Stomach  
++25% Water | Generic | Food-Vendor Exclusive |
+|   
+[Tankard of Plumfruit Juice](Tankard_of_Plumfruit_Juice.md) | +2% Stomach  
++32.5% Water | Generic | Food-Vendor Exclusive |
+|   
+[Thresher Egg](Thresher_Egg.md) | +5% Stomach  
++5% Water | Generic | Foraged from [Deep Thresher Nest](Deep_Thresher_Nest.md) |
+|   
+[Toffee](Toffee.md) | +10% Stomach  
++5% Water  
+Weapon Damage +10% | Generic | [Goodie Bag](Goodie_Bag.md) Exclusive |
+|   
+[Urchin](Urchin.md) | +2% Stomach  
++0% Water | Meat | Foraged from [First Layer](First_Layer.md) |
+|   
+[Urchin Stew](Urchin_Stew.md) | +20% Stomach  
++25% Water | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+3 [Urchins](Urchin.md) |
+|   
+[YUM YUM BAR](YUM_YUM_BAR.md) | +50% Stomach  
++50% Water | Generic | Spec/Mod Exclusive |
 
   
 
-## Notes
-
--   Alternatively, you can regain your Food, Thirst and Blood bars by gaining a [Power](Power.md), obtaining your [Resonance](Resonance.md), or having the [Carnivore](Talents.md#apex-predator) [Talent](Talents.md).
-
 ## Trivia
-
-### General Trivia
 
 Lifting The Meat Lord
 
--   Every fruit, more or less, has a real-life counterpart.
-    -   Redd = Orange
-    -   Ongo = Apple
-    -   Calabash = Calabash
-    -   Plumfruit = Plum
-    -   Pomar = Mango/Pineapple
-    -   Glumfig = Fig
--   Pomar is the only fruit that will damage you.
-    -   Pomar may represent a pineapple. Pineapples contain bromelain, which breaks down proteins (what most of your body is made out of) which is why they damage you.
-    -   Alternatively, may also represent a mango. Mango skin contains urushiol oil, which causes a reaction to the body near identical of that to poison ivy which may be why they damage you.
--   Mantra damage buff foods and Weapon damage buff foods provide around a 5% increase in damage.[\[1\]](#cite-note-1)
--   Before the plates were added for most foods in a (supposed) shadow-update, the Cake model had no underside.
--   According to [Destroyman III](Destroyman_III.md), the strength buff the Megurger gives you is not from the food itself, but the concept.
--   The Glazed Fish model is placed incorrectly on the hand compared to other plate dishes.
--   Where did the garnish on the Omelettes come from? The world will never know.
--   Sushi used to be unique, in that it was completely weightless. However this is no longer the case, as it has now been assigned 2 weight.
--   **Redd Juice** is based on [orange juice](https://en.wikipedia.org/wiki/Orange_juice) because a **Redd** is based on an [orange](<https://en.wikipedia.org/wiki/Orange_(fruit)>) from [real life](https://en.wikipedia.org/wiki/Real_life).
-
-## Bugs
-
--   Rejoining after eating a food that grants you a buff will make the Reinforced Hunger bar's color default to Purple. (Purely visual, the effects can still be seen by hovering over it)
-    -   This no longer happens(at least as of 3/18/25), instead, the effect disappears once you change servers.
-
-## References
-
-1.  [↑](#cite-ref-1) [https://youtu.be/Zdj637SL9TI](https://youtu.be/Zdj637SL9TI)
+-   Before plates were added to most foods in a supposed shadow update, the Cake model did not have an underside.
+-   According to [Destroyman III](Destroyman_III.md), the Strength buff granted by the [Megurger](Megurger.md) comes not from the food itself, but from the concept of eating it.
+-   The [Glazed Fish](Glazed_Fish.md) model is positioned incorrectly on the player's hand compared to other plated dishes.
+-   The garnish on the [Omelette](Omelette.md) has an unknown origin.
+-   Sushi was previously unique in that it had no weight. This was later changed, and Sushi was assigned a weight of 2.
+-   Redd Juice is based on orange juice, as Redd's are based on oranges.

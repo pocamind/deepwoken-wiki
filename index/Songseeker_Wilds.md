@@ -1,6 +1,6 @@
 ---
 title: Songseeker Wilds
-revid: 233097
+revid: 236596
 source: https://deepwoken.fandom.com/wiki/Songseeker_Wilds
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant]
@@ -36,7 +36,7 @@ It consists of 2 land masses, a smaller and larger one, separated by the ocean.
 -   Many unknown structures resembling jellyfish like construction can be found on this island.
 -   A mineshaft containing several nodes of [Gold](Ores.md#gold), [Rock](Ores.md#rock), [Iron](Ores.md#iron), and [Coal](Ores.md#coal)
 -   Inside the mineshaft, the [Mime](Mime.md) plays a trick on the player by disguising [Mineskippers](Mudskipper.md#mineskipper) as [Barrels](Barrel.md).
--   There are a lot of trees bearing fruits, ranging from [Redd](Redd.md), [Plumfruit](Plumfruit.md), [Ongo](Ongo.md), and [Pomar](Pomar.md).
+-   There are a lot of trees bearing [fruits](Fruits.md), ranging from [Redd](Redd.md), [Plumfruit](Plumfruit.md), [Ongo](Ongo.md), and [Pomar](Pomar.md).
 -   A small campsite on top of a hill with [Jeandae](Loot_Bag_Gacha.md#jeandae).
 -   Near the hill, one of the small structures with a quest NPC named [Ezra](Ezra.md), who ask you to clear out Songseekers at [Derelict Highchurch](Derelict_Highchurch.md).
 -   A ginormous structure with a single Songseeker inside.
@@ -45,7 +45,7 @@ It consists of 2 land masses, a smaller and larger one, separated by the ocean.
 
 #### Mineshaft
 
--   There are a lot of trees bearing [Fruit](Ingredients.md#fruits), ranging from [Redds](Redd.md), [Plumfruits](Plumfruit.md), and [Pomars](Pomar.md).
+-   There are a lot of trees bearing [fruits](Fruits.md), ranging from [Redds](Redd.md), [Plumfruits](Plumfruit.md), and [Pomars](Pomar.md).
 -   A larger mineshaft with [Mineskippers](Mudskipper.md#mineskipper) littering the cave.
     -   Going up the mineshaft will also lead to the [Shrine of Order](Deep_Shrines/Shrine_of_Order.md).
     -   Along with that, you will find some nodes of [Astruline](Ores.md#astruline) deeper within.

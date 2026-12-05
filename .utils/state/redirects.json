@@ -1982,10 +1982,6 @@
     "to": "Frostdraw",
     "fragment": "Frozen Servants"
   },
-  "Fruit": {
-    "to": "Ingredients",
-    "fragment": "Fruits"
-  },
   "Fugitive": {
     "to": "Boons and Flaws",
     "fragment": "Flaws"
@@ -3353,10 +3349,6 @@
   },
   "Munet Journal, XIV": {
     "to": "Munet Journal"
-  },
-  "Mushroom": {
-    "to": "Ingredients",
-    "fragment": "Mushrooms"
   },
   "Music": {
     "to": "Deepwoken OST"

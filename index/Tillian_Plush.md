@@ -1,6 +1,6 @@
 ---
 title: Tillian Plush
-revid: 231797
+revid: 236638
 source: https://deepwoken.fandom.com/wiki/Tillian_Plush
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content, Merchandise]
@@ -25,3 +25,4 @@ The siblings Arlekino seek a new domain to host their games. Will you be the com
 
 -   A total of 326 Tillian Plush were sold.
 -   The official Makeship link for the Tillian Plush can be found [here](https://www.makeship.com/products/tillian-plush).
+-   The custom art drawn on the promotional gif was done by the developers Nuttoons and Hautdesert.

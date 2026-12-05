@@ -1,6 +1,6 @@
 ---
 title: Aelita Plush
-revid: 231789
+revid: 236637
 source: https://deepwoken.fandom.com/wiki/Aelita_Plush
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content, Merchandise]
@@ -25,3 +25,4 @@ The siblings Arlekino seek a new domain to host their games. Will you be the com
 
 -   A total of 558 Aelita Plush were sold, and the campaign ended at 279% of its funding goal.
 -   The official Makeship link for the Aelita Plush can be found [here](https://www.makeship.com/products/aelita-plush).
+-   The custom art drawn on the promotional gif was done by the developers Nuttoons and Hautdesert.

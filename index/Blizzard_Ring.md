@@ -1,6 +1,6 @@
 ---
 title: Blizzard Ring
-revid: 233690
+revid: 236571
 source: https://deepwoken.fandom.com/wiki/Blizzard_Ring
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Equipment, Relics, Rings, Equipment Relics, Craftable]
@@ -29,12 +29,10 @@ This content is not accessible outside of this gamemode.
 
 ## Description
 
-The Blizzard Ring is a craftable [Relic](Relics.md) Ring that slows all enemies hit by M1s and [suffocates](Status_Effects.md#suffocate) those you flourish, scaling with [Frostdraw](Frostdraw.md) and [Galebreathe](Galebreathe.md). You also gain 15 Ether when you land [Galebreathe](Galebreathe.md) or [Frostdraw](Frostdraw.md) attacks.
+The Blizzard Ring is a craftable [Relic](Relics.md) Ring crafted at the [Lost Forge of Leiuna](Lost_Forge_of_Leiuna.md). It slows enemies hit by M1s and [suffocates](Status_Effects.md#suffocate) those you flourish, scaling with [Frostdraw](Frostdraw.md) and [Galebreathe](Galebreathe.md). You also gain 15 Ether when landing [Galebreathe](Galebreathe.md) or [Frostdraw](Frostdraw.md) attacks.
 
-The [Suffocation](Status_Effects.md#suffocate) duration scales with your current [Galebreathe](Galebreathe.md) stat with it starting at 0.1 second at 0 gale.
+The Blizzard Ring's M1 slowness reduces the target's speed by 50% on the first hit, with subsequent M1s adding ~5.3% slowness per stack. Stacks last for 1 second, with each additional stack resetting the duration. Criticals with the M1 tag can also apply slowness stacks.
 
-Its effects are the combined powers of both the [Frost Ring](Frost_Ring.md) and the [Gale Enhanced Ring](Gale_Enhanced_Ring.md). But weaker, with slowing M1s being half the duration and the [Suffocation](Status_Effects.md#suffocate) effect only being an extender to already existing suffocation.
+The [Suffocation](Status_Effects.md#suffocate) effect only extends already existing suffocation.
 
-## Crafting
-
-The Blizzard Ring can be crafted at the [Lost Forge](Lost_Forge_of_Leiuna.md) with a [Frost Ring](Frost_Ring.md), [Gale Enhanced Ring](Gale_Enhanced_Ring.md), and a [Etherbound Codex](Etherbound_Codex.md).
+Using both the [Frost Ring](Frost_Ring.md) and Blizzard Ring will only apply one slowness stack per M1, as if only one of the rings were equipped.

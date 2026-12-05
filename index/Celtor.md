@@ -1,6 +1,6 @@
 ---
 title: Celtor
-revid: 228429
+revid: 236566
 source: https://deepwoken.fandom.com/wiki/Celtor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Aspects]
@@ -68,7 +68,7 @@ Celtor are a common [aspect](Aspects.md) with a pale-ish green skin, grey hair a
   <ul>
     <li><i>"The city you once called home is now your only way out of the depths, perhaps you could use this to your advantage. Gain extra leeway when attempting to escape the depths."</i>
   <ul>
-    <li>Depth Trial enemies have 25% less HP. Does not affect the True Heart of Enmity.</li>
+    <li>Depth Trial enemies deal 10% less damage to you.</li>
   </ul></li>
   </ul></td>
 </tr>

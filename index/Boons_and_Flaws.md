@@ -1,6 +1,6 @@
 ---
 title: Boons and Flaws
-revid: 235331
+revid: 236597
 source: https://deepwoken.fandom.com/wiki/Boons_and_Flaws
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Mechanics, Character, Creation, Features absent in Vow of Iron]
@@ -428,7 +428,7 @@ Some Flaws are more worth-taking than others:
 **Glutton** increases the rate at which your Hunger meter passively decays. Additionally, this Flaw applies a 30% slow debuff to the player when they consume food items. This Flaw grants 1 Boon Point when chosen, and **can** be given through the [Shrine of Blasphemy](Deep_Shrines/Shrine_of_Blasphemy.md)'s Flaw Conversion deal.
 
 -   Notes:
-    -   The movement speed debuff applies when consuming any item that provides food and thirst gain. This includes all [Food](Food.md) items, most raw [Ingredients](Ingredients.md)/[Fruit](Ingredients.md#fruits), and even normally inedible items if consumed with [Termite](Talents.md#termite). The slow only applies for the duration of the eating animation, making it largely a non-issue, unless you are eating during combat.
+    -   The movement speed debuff applies when consuming any item that provides food and thirst gain. This includes all [Food](Food.md) items, most raw [Ingredients](Ingredients.md)/[Fruits](Fruits.md), and even normally inedible items if consumed with [Termite](Talents.md#termite). The slow only applies for the duration of the eating animation, making it largely a non-issue, unless you are eating during combat.
         -   This does not apply to consuming items that provide no sustenance, such as [Dying Embers](Dying_Embers.md) and other Elemental Ingredients. Also does not apply when drinking from a [Canteen](Canteen.md).
     -   This Flaw forces you to handle provisions more smartly, since you will likely need more food for extended sessions, but this can be somewhat worked around by using the [Carnivore](Talents.md#carnivore) and [Grand Feast](Talents.md#grand-feast) Talents or the [guild base](Guild_Bases.md) Mess Hall.
     -   The increased stomach drain effect is **entirely** negated by the [Hungerless](Regalia.md#hungerless) Regalia, as the Regalia entirely disables passive stomach/thirst drain.

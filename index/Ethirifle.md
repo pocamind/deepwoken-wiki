@@ -13,6 +13,7 @@ notices:
 | Ethirifle | |
 |---|---|
 | type | Medium Rifle |
+| attack duration | 0.6s |
 | weight | 2 |
 | bankable | Yes |
 | droppable | Yes |

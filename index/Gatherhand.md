@@ -1,6 +1,6 @@
 ---
 title: Gatherhand
-revid: 236116
+revid: 236646
 source: https://deepwoken.fandom.com/wiki/Gatherhand
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Game-adjacent articles", Society and culture]
@@ -283,17 +283,17 @@ The transcribed texts below apply Gatherhand's listed rules above.
 </tr>
 <tr>
   <td></td>
-  <td><b>Moonseye Tee</b></td>
+  <td><b><a href="Moonseye_Tee.md">Moonseye Tee</a></b></td>
   <td><i>witness the end</i></td>
 </tr>
 <tr>
   <td></td>
-  <td><b>Suncross Tee</b></td>
+  <td><b><a href="Suncross_Tee.md">Suncross Tee</a></b></td>
   <td><i>wandering star</i></td>
 </tr>
 <tr>
   <td></td>
-  <td><b>Factions Tee</b></td>
+  <td><b><a href="Factions_Tee.md">Factions Tee</a></b></td>
   <td><i>the deep calls</i></td>
 </tr>
 </tbody>

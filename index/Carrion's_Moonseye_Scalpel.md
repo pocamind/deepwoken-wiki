@@ -19,6 +19,7 @@ notices:
 | posture damage | 5 |
 | range | 9 |
 | swing speed | 0.72x |
+| attack duration | <trong cla="error">Expreion error: Unexpected < operator.</trong>s |
 | endlag | N/A |
 | penetration | 25% |
 | chip damage | N/A |

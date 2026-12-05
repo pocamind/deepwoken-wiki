@@ -1,6 +1,6 @@
 ---
 title: Deep Shrines/Shrine of Ego
-revid: 235645
+revid: 236580
 source: https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Ego
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vendors, NPCs, Mechanics, NPCs located in the Eastern Luminant, NPCs located in the First Layer]

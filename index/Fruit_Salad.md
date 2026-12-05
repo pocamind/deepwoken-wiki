@@ -1,6 +1,6 @@
 ---
 title: Fruit Salad
-revid: 219899
+revid: 236598
 source: https://deepwoken.fandom.com/wiki/Fruit_Salad
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Food]
@@ -40,4 +40,4 @@ Additionally, it grants the Heal buff, affecting 10% of the Stomach bar. The buf
 
 ### Recipe
 
--   3 different [Fruits](Ingredients.md#fruits), no [Campfire](Campfire_Pit.md) required.
+-   3 different [Fruits](Fruits.md), no [Campfire](Campfire_Pit.md) required.

@@ -19,6 +19,7 @@ notices:
 | posture damage | 9 |
 | range | 9 |
 | swing speed | 0.6x (Legacy System) |
+| attack duration | <trong cla="error">Expreion error: Unexpected < operator.</trong>s |
 | endlag | 0.1s |
 | penetration | 0% |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |

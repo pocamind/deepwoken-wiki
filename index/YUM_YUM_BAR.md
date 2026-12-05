@@ -1,6 +1,6 @@
 ---
 title: YUM YUM BAR
-revid: 215367
+revid: 236591
 source: https://deepwoken.fandom.com/wiki/YUM_YUM_BAR
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Food]

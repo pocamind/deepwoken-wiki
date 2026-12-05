@@ -19,6 +19,7 @@ notices:
 | posture damage | 9 |
 | range | 9 |
 | swing speed | 0.85x |
+| attack duration | 0.9s |
 | endlag | 0.15s |
 | special effect | Some Shadowcast Passives will be applied on hit. |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |

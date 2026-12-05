@@ -1,6 +1,6 @@
 ---
 title: Thresher Egg
-revid: 230434
+revid: 236589
 source: https://deepwoken.fandom.com/wiki/Thresher_Egg
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Ingredients, Harvestables]

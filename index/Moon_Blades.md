@@ -19,6 +19,7 @@ notices:
 | posture damage | 4 |
 | range | 6 |
 | swing speed | 1.25x |
+| attack duration | 0.5s |
 | endlag | 0.05s |
 | penetration | 30% |
 | special effect | On hit, take away small amounts of blood from your opponent. |

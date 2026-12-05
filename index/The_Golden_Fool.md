@@ -18,6 +18,7 @@ categories: [Vow of Iron Exclusive, Weapons, Criticals with M1 tag, Daggers, Lig
 | posture damage | 5 |
 | range | 5.8 Sweep |
 | swing speed | 1.24x |
+| attack duration | 0.5s |
 | m.equip | No |
 | m.extract | No |
 | stances | 1 Handed |

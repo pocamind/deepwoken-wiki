@@ -6795,12 +6795,15 @@ _Lunge and grab your foe. Their Black Blood is ignited if they have it, and infl
 
  | 
 
-[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)
+[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)  
+([Flamecharm](../Flamecharm.md) + [Bloodrend](../Bloodrend.md))
 
  |
 | 
 
-**Effect:** ?
+**Effect:** _User quickly lunges forwards and grabs their target, before applying [Black Blood](../Status_Effects.md#black-blood). If Black Blood is already applied, it will be ignited instead._
+
+-   Does not recolor if the user removes the Exotherm Path.
 
  |
 | 
@@ -6830,12 +6833,15 @@ _Send out a tide of blood that drags foes along with it, then bursts into fire a
 
  | 
 
-[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)
+[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)  
+([Flamecharm](../Flamecharm.md) + [Bloodrend](../Bloodrend.md))
 
  |
 | 
 
-**Effect:** ?
+**Effect:** _User sends forth a wave of black blood that carries foes with it. At its apex, it ignites._
+
+-   Does not recolor if the user removes the Exotherm Path.
 
  |
 | 
@@ -6865,12 +6871,15 @@ _Apply blood then quickly ignite it_
 
  | 
 
-[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)
+[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)  
+([Flamecharm](../Flamecharm.md) + [Bloodrend](../Bloodrend.md))
 
  |
 | 
 
-**Effect:** ?
+**Effect:** _User lunges forwards and strikes their opponent with [Black Blood](../Status_Effects.md#black-blood) from their left hand, before igniting them with their right._
+
+-   Does not recolor if the user removes the Exotherm Path.
 
  |
 | 
@@ -6900,12 +6909,19 @@ _Harvest the composite plasma in your opponent's blood and summon 2 daggers to s
 
  | 
 
-[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)
+[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)  
+([Ironsing](../Ironsing.md) + [Bloodrend](../Bloodrend.md))
 
  |
 | 
 
-**Effect:** ?
+**Effect:** _User siphons [Composite Alloy](../Status_Effects.md#composite-alloy) from the opponent and teleports to the target before slashing them with daggers made of blood and metal._
+
+-   Changes the user's weapon to the **[Alloyblood Daggers](../Alloyblood_Daggers.md)** for ?s on use. The duration can be increased to ?s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
+-   The teleportation has a range limit of ? studs.
+-   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Alloy cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
+-   Can be augmented with the [Ultrafiltration](../Talents.md#ultrafiltration) Talent, making this Mantra apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Medal Rods](../Status_Effects.md#medal-rods) on hit, instead of [Composite Alloy](../Status_Effects.md#composite-alloy).
 
  |
 | 
@@ -6935,12 +6951,21 @@ _Harvest the composite plasma in your opponent's blood and summon a greataxe to 
 
  | 
 
-[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)
+[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)  
+([Ironsing](../Ironsing.md) + [Bloodrend](../Bloodrend.md))
 
  |
 | 
 
-**Effect:** ?
+**Effect:** _User siphons [Composite Alloy](../Status_Effects.md#composite-alloy) from the opponent and uppercuts them with a blood alloy greataxe._
+
+-   Changes the user's weapon to the **[Alloyblood Axe](../Alloyblood_Axe.md)** for ?s on use. The duration can be increased to ?s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
+-   Counts as an uppercut for Talent and ability conditions.
+-   Can be augmented through the [Hypoferritinemia](../Talents.md#hypoferritinemia) Talent, making this Mantra change your weapon to the **[Metal Greatsword](../Metal_Greatsword.md)** on use instead. This Talent has other effects as well, but they aren't relevant to this Mantra. See [below](#alloyblood) for more info.
+-   Can be upgraded with the [Plasma Signal](../Talents.md#plasma-signal) Talent, causing the opponent to be highlighted when they reach enough Composite Alloy for this Mantra to be casted. When this happens, the amount of Composite Alloy they have is increased by 10%.
+-   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Alloy cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
+-   Can be augmented with the [Ultrafiltration](../Talents.md#ultrafiltration) Talent, making this Mantra apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Medal Rods](../Status_Effects.md#medal-rods) on hit, instead of [Composite Alloy](../Status_Effects.md#composite-alloy).
 
  |
 | 
@@ -6970,12 +6995,18 @@ _Harvest the composite plasma in your opponent's blood and summon a spear to spi
 
  | 
 
-[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)
+[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)  
+([Ironsing](../Ironsing.md) + [Bloodrend](../Bloodrend.md))
 
  |
 | 
 
-**Effect:** ?
+**Effect:** _User siphons [Composite Alloy](../Status_Effects.md#composite-alloy) from the opponent before winding up and performing a spinning attack spinning in their direction with a spear of steel and blood._
+
+-   Changes the user's weapon to the **[Alloyblood Spear](../Alloyblood_Spear.md)** for ?s on use. The duration can be increased to ?s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
+-   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Alloy cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
+-   Can be augmented with the [Ultrafiltration](../Talents.md#ultrafiltration) Talent, making this Mantra apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Medal Rods](../Status_Effects.md#medal-rods) on hit, instead of [Composite Alloy](../Status_Effects.md#composite-alloy).
 
  |
 | 

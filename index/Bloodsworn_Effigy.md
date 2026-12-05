@@ -19,6 +19,7 @@ notices:
 | posture damage | TBA |
 | range | TBA |
 | swing speed | TBA |
+| attack duration | <trong cla="error">Expreion error: Unexpected < operator.</trong>s |
 | penetration | TBA |
 | special effect | TBA |
 | stances | 2 Handed, 1 Handed |

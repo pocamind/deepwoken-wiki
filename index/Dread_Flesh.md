@@ -1,6 +1,6 @@
 ---
 title: Dread Flesh
-revid: 230016
+revid: 236575
 source: https://deepwoken.fandom.com/wiki/Dread_Flesh
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Ingredients, Items, Drops]

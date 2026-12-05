@@ -1,6 +1,6 @@
 ---
 title: The Complete Map of the Eastern Luminant
-revid: 235626
+revid: 236625
 source: https://deepwoken.fandom.com/wiki/The_Complete_Map_of_the_Eastern_Luminant
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content]
@@ -15,7 +15,7 @@ notices:
 
 ## Description
 
-**The Complete Map of the Eastern Luminant** is a fully printed cardstock poster that takes after the entire Eastern Luminant.
+**The Complete Map of the Eastern Luminant** is a fully printed cardstock poster that takes after the entire Eastern Luminant. When purchased, it would also display the map inside of your [Guild Base](Guild_Bases.md), allowing other guild members to see your relative location along the Eastern Luminant.
 
 ### Official Description
 

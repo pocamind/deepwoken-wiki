@@ -1,6 +1,6 @@
 ---
 title: Etrean
-revid: 229613
+revid: 236585
 source: https://deepwoken.fandom.com/wiki/Etrean
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Aspects]
@@ -126,4 +126,5 @@ The color of the scales are based on your skin color, though they can be [Dyed](
 -   Despite having acid rain resistance, they lack full immunity. The [Survivalist](Boons_and_Flaws.md#survivalist) Boon is still a viable option.
 -   During the [Mudwoken](Version_History/2022-2021.md#april-1st-2022), 2022 April fools update, the Etrean aspect's name was changed to 'Moltskipper'.
 -   It is possible they are based on Chinese and Japanese people due to their surnames, appearance, infrastructure, guards (notably, from [Isle of Vigils](Isle_of_Vigils.md)), and, most notably, their residents (Lance Leshi, Apprentice Kj, Suyuan etc)
+-   Japan spent a lot of time as an isolated nation that limited contact with outsiders. This is reflected in Etrea, as it distrusts outsiders.
 -   Etrean is the only aspect to actively debuff/hinder the player. It is recommended to use Attunements that Molt has no effect on, as to not decrease the duration of your self-applied status effects.

@@ -1,6 +1,6 @@
 ---
 title: Frost Ring
-revid: 225819
+revid: 236584
 source: https://deepwoken.fandom.com/wiki/Frost_Ring
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Rings, Relics, Equipment Relics, Craftable]
@@ -27,9 +27,13 @@ categories: [Equipment, Rings, Relics, Equipment Relics, Craftable]
 
 Frost Ring is a [Relic](Relics.md) Ring [Equipment](Equipment.md) that slows your opponent when you land M1s. This slow stacks with subsequent hits.
 
+The Frost Ring's M1 slowness reduces the target's speed by 50% on the first hit, with subsequent M1s adding ~5.3% slowness per stack. Stacks last for 1 second, with each additional stack resetting the duration. Criticals with the M1 tag can also apply slowness stacks.
+
 This Ring can be crafted at the [Lost Forge](Lost_Forge_of_Leiuna.md) with a [Heavy Hands Ring](Heavy_Hands_Ring.md) and 1 [Frost Essence](Frost_Essence.md).
 
 In [Vow of Iron](Vow_of_Iron.md), this Ring can be found at [Minityrsa](Minityrsa.md).
+
+Using both the Frost Ring and [Blizzard Ring](Blizzard_Ring.md) will only apply one slowness stack per M1, as if only one of the rings were equipped.
 
 ## Trivia
 

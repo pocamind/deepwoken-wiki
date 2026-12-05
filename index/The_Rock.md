@@ -19,6 +19,7 @@ notices:
 | posture damage | 30 |
 | range | 8 |
 | swing speed | 0.25x |
+| attack duration | 4.1s |
 | penetration | 25% |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |
 | selling price | N/A |

@@ -1,6 +1,6 @@
 ---
 title: Sacred Field
-revid: 227641
+revid: 236649
 source: https://deepwoken.fandom.com/wiki/Sacred_Field
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Resonances]
@@ -38,10 +38,10 @@ If Sacred Field is corrupted, the field will follow its user instead of staying 
 
 When obtained, Sacred Field will spend its points on the following stats:
 
--   **Resistance type:** Decides the type of resistance that will be used. These are mutually exclusive with one another, meaning you can only have one resistance type.
+-   **Resistance type:** Decides the type of resistance that will be used. It's possible to roll all three at once.[\[1\]](#cite-note-1)
     1.  Physical Resistance reduces Physical ResistancePhysical damage by **?%**.
     2.  Elemental Resistance reduces Elemental [ResistanceElemental](Attunements.md) damage by **?%** and Physical ResistancePhysical damage by **?%**.
-    3.  Sanity Resistance reduces [Sanity](Insanity.md) [IconSanity](Insanity.md) loss by **?%**.
+    3.  Sanity Resistance reduces Sanity [IconSanity](Insanity.md) loss by **?%**.
 -   **Range:** The more points are spent on this stat, the larger the area covered by the resonance is.
 -   **Duration:** The more points are spent on this stat, the longer the resonance lasts.
 -   **Color:** A free stat. Changes the color of the field, the color is always random, but always vibrant.
@@ -53,3 +53,7 @@ When obtained, Sacred Field will spend its points on the following stats:
 -   This resonance works with any build just like [Portal](Portals.md), [Blood Scourge](Blood_Scourge.md), and etc. It is a good support bell for you and your team party.
 -   **Sacred Field** is very useful for fighting large groups of people or bosses such as Duke.
 -   **Sacred Field** can't be used in the [Voidsea](Voidsea.md). If corrupt, the drawback still applies.
+
+## References
+
+1.  [↑](#cite-ref-1)

@@ -1,6 +1,6 @@
 ---
 title: Egg
-revid: 236443
+revid: 236608
 source: https://deepwoken.fandom.com/wiki/Egg
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Food, Harvestables, Food Ingredients]
@@ -44,7 +44,7 @@ When consumed, it replenishes 3% Stomach and 3% Water.
 -   [Cake](Cake.md) - 1 Egg, 1 [Sap](Sap.md), and 3 [Gathered Wheat](Gathered_Wheat.md) at a [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md).
 -   [Cooked Egg](Cooked_Egg.md) - 1 Egg at a [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md).
 -   [Fish Omelette](Fish_Omelette.md) - 2 Eggs and 1 [Fish Meat](Fish_Meat.md) at a [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md).
--   [Mushroom Omelette](Mushroom_Omelette.md) - 2 Eggs and 1 of any [Mushroom](Ingredients.md#mushrooms) (excluding [Bluecap](Bluecap.md)) at a [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md).
+-   [Mushroom Omelette](Mushroom_Omelette.md) - 2 Eggs and 1 of any [Mushroom](Mushrooms.md) (excluding [Bluecap](Bluecap.md)) at a [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md).
 -   [Noodles](Noodles.md) - 1 Egg and 2 [Gathered Wheat](Gathered_Wheat.md) in your inventory.
 -   [Omelette](Omelette.md) - 2 Eggs at a [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md).
 -   [Pumpkin Pie](Pumpkin_Pie.md) - 2 [Pumpkins](Pumpkin.md), 1 Egg or [Thresher Egg](Thresher_Egg.md), and 1 [Gathered Wheat](Gathered_Wheat.md).
