@@ -1,6 +1,6 @@
 ---
 title: Gatherhand
-revid: 236646
+revid: 236654
 source: https://deepwoken.fandom.com/wiki/Gatherhand
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Game-adjacent articles", Society and culture]
@@ -23,7 +23,7 @@ The system dates back to before the drowning of the [Southern Luminant](Luminant
 
 Some rules are applied to the writing system:
 
--   The letter X or Q does not exist, and is instead based off of pronunciation.[\[2\]](#cite-note-2) ("Q" is written as "K," and "X" is written as "KS")
+-   The letters X and Q do not exist, and are instead based off of pronunciation.[\[2\]](#cite-note-2) ("Q" is written as "K," and "X" is written as "KS")
 -   Gatherhand 'O' will mirror itself when used at the end of a word.
 -   Letters in Gatherhand that are underlined represent capitalization.
 

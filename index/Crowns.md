@@ -1,6 +1,6 @@
 ---
 title: Crowns
-revid: 236204
+revid: 236656
 source: https://deepwoken.fandom.com/wiki/Crowns
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Currency, Mechanics]
@@ -17,7 +17,7 @@ categories: [Currency, Mechanics]
 
 Crowns are an account-wide currency earned by completing endgame activities.
 
-You cannot obtain a total of 10 Crowns within the span of 12 hours.
+You cannot obtain more than 10 Crowns within the span of 12 hours. Crowns earned past this limit are automatically turned into Notes.
 
 ### **Obtaining**
 
@@ -155,3 +155,5 @@ Some NPCs only exchange Crowns for goods and services, these are:
     -   If you want to kill [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) faster, you can buy [Schooner](Ships_&_Sailing.md) and "alternate" between two cannons at the front of a ship by quickly taking the second cannon after shooting from the first one. This also will allow you to contribute more damage if you're not alone, rewarding you more Crowns.
 -   Crown are one of two currencies that can be interacted with by clicking their icons, the other being [Notes](Notes.md).
     -   Clicking Crowns allows you to exchange them for Notes/Knowledge, while clicking Notes allows you to drop up to 1000 Notes at a time.
+-   With the 30/12/2026 update, Crowns were made account wide. All previously owned Crowns were turned into Tarnished Crowns that could be exchanged into Note or Knowledge like normal, or into Crowns at varying ratios.
+    -   For the Tarnished Crown to Crown exchange, the first 50 Untarnished Crowns are exchanged at a 1:1 ratio. The next 450 Tarnished Crowns are exchanged at a 5:1 ratio. Beyond that, Untarnished Crowns are exchanged at a 10:1 ratio.
