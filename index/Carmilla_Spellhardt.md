@@ -1,6 +1,6 @@
 ---
 title: Carmilla Spellhardt
-revid: 235719
+revid: 236692
 source: https://deepwoken.fandom.com/wiki/Carmilla_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Lightborn NPCs, Event Only Content, NPCs, NPCs located in The Floating Keep, Vendors, Hallowtide, Members of the Spellhardt family, Individuals with unspecified pronouns]
@@ -22,8 +22,6 @@ notices:
 Carmilla Spellhardt is a [Lightborn](Lightborn.md) located at [The Floating Keep](The_Floating_Keep.md).
 
 ## Dialogue
-
-**First Encounter:**
 
 **Base Dialogue:**
 

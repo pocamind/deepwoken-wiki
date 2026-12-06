@@ -1,6 +1,6 @@
 ---
 title: Unsung Scythern
-revid: 230251
+revid: 236665
 source: https://deepwoken.fandom.com/wiki/Unsung_Scythern
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Weapons, Greataxes, Developer Spec]
@@ -19,7 +19,7 @@ notices:
 | posture damage | 8 |
 | range | 8 |
 | swing speed | 0.6x |
-| attack duration | 1.2s |
+| attack duration | 1.1s |
 | penetration | 10% |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |
 | selling price | N/A |

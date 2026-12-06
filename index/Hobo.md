@@ -1,6 +1,6 @@
 ---
 title: Hobo
-revid: 231105
+revid: 236701
 source: https://deepwoken.fandom.com/wiki/Hobo
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, NPCs, NPCs located in the Etrean Luminant, Enemies]
@@ -23,15 +23,13 @@ This content is not accessible outside of this gamemode.
 
 The Hobo is a relatively wealthy and proficient [Flamecharmer](Flamecharm.md) that you may find when roaming around [Erisia](Erisia.md).
 
-The Hobo is a neutral NPC that can be found in the wild. It guards three chests that can be obtained safely if you pass a [Charisma](Attributes.md) check, or alternatively you can kill them, granting you another chest. You may loot the chests without completing the Charisma check, but it will anger them and initiate a fight.
+The Hobo is a neutral NPC that can be found in the wild. It guards three chests that can be obtained safely if you pass a [Charisma](Attributes.md#cha) check, or alternatively you can kill them, granting you another chest. You may loot the chests without completing the Charisma check, but it will anger them and initiate a fight.
 
-Their movements are very jagged and extremely fast, almost as if they're flying. In order to parry their hits you need to predict them, and during their frenzy it's impossible to flourish them, as they will be attacking nonstop with Flamecharm Mantras. You must fight back when they stop moving, or by using AoE skills while they're moving. Killing the Hobo results in another chest spawning.
-
-A Hobo only wears a [Stranded](Stranded.md) outfit.
+Their movements are very jagged and extremely fast. You have to fight back when they stop moving, or by using AoE skills while they're moving. Killing the Hobo results in another chest spawning.
 
 ## Moveset
 
-A Hobo's arsenal consists of [Fists](Fists.md) **(Way of Navae)** and the [Flamecharm](Flamecharm.md) Attunement:
+A Hobo's arsenal consists of [Fists](Fists.md) **(Untrained Fist)** and the [Flamecharm](Flamecharm.md) Attunement:
 
 | Name/Danger | Description |
 | --- | --- |
@@ -159,8 +157,7 @@ A Hobo executes it's opponent after knocking them:
 
 ## Trivia
 
+-   A Hobo wears a [Stranded](Stranded.md) outfit.
 -   Hobos can spawn in such a way that one of their chests is inside a wall.
--   The Hobo seems to be someone who escaped from The Depths or from [The Duke](Duke_Ishamon_Erisia.md), and has lost their mind since.
-    -   This can be supported by the fact that when gripping them, they laugh like a madman.
-    -   It could be suggested that the Hobo is "wealthy" due to him stealing from The Duke.
--   All factions appear to have it out for them, as they all try to attack them.
+-   All [factions](Factions_&_Groups.md) appear to have it out for them, as they all try to attack them.
+-   [Elder Sasha](Elder_Sasha.md) provides some insight on a Hobo by saying that they are merely hoarders and obsess over the scraps they find around [Erisia](Erisia.md).

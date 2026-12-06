@@ -1,9 +1,9 @@
 ---
 title: Summer Nauticals
-revid: 225802
+revid: 236685
 source: https://deepwoken.fandom.com/wiki/Summer_Nauticals
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Equipment with Styles, Equipment, Face, Glasses]
+categories: [Equipment with Styles, Equipment, Face, Glasses, Equipment of The Summer Company]
 ---
 
 # Summer Nauticals

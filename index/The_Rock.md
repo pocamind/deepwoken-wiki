@@ -1,6 +1,6 @@
 ---
 title: The Rock
-revid: 221740
+revid: 236668
 source: https://deepwoken.fandom.com/wiki/The_Rock
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Weapons, Greathammers, Weapons with Unique Criticals, Developer Spec]
@@ -14,12 +14,12 @@ notices:
 |---|---|
 | type | Greathammer |
 | requirements | 200 HVY |
-| damage | 102 |
+| damage | 100 |
 | scaling | HVY: 12 |
 | posture damage | 30 |
 | range | 8 |
 | swing speed | 0.25x |
-| attack duration | 4.1s |
+| attack duration | ??? |
 | penetration | 25% |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |
 | selling price | N/A |

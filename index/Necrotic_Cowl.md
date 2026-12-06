@@ -1,6 +1,6 @@
 ---
 title: Necrotic Cowl
-revid: 236254
+revid: 236666
 source: https://deepwoken.fandom.com/wiki/Necrotic_Cowl
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Craftable, Equipment, Equipment with Set Bonuses, Head, Equipment with Talents, Equipment with Exclusive Talents]
@@ -41,7 +41,7 @@ The Necrotic Cowl is an **unenchantable**[\[1\]](#cite-note-unenchantable-1) [Eq
 
 The [Blood Siphon](Talents.md#blood-siphon) Talent grants 10% lifesteal to your critical attacks.
 
-**Note** **this has a healing cap of about ~10 health.**
+**If using [Moppet](Moppet.md) it gains a healing cap of about ~10 health.**
 
 ## Set Talent
 

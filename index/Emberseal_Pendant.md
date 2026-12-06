@@ -1,6 +1,6 @@
 ---
 title: Emberseal Pendant
-revid: 227748
+revid: 236669
 source: https://deepwoken.fandom.com/wiki/Emberseal_Pendant
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Equipment, Torso, Necklaces, Equipment with Talents, Equipment with Exclusive Talents]
@@ -11,8 +11,8 @@ categories: [Vow of Iron Exclusive, Equipment, Torso, Necklaces, Equipment with 
 | Emberseal Pendant | |
 |---|---|
 | type | Torso |
-| rarity | Common |
-| selling price | 7 |
+| rarity | Rare |
+| selling price | 25 |
 | requirements | N/A |
 | weight | 0.5 |
 | innate stats | N/A |

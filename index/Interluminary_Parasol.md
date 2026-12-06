@@ -1,6 +1,6 @@
 ---
 title: Interluminary Parasol
-revid: 231017
+revid: 236683
 source: https://deepwoken.fandom.com/wiki/Interluminary_Parasol
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, World Event, Monsters, Bosses]
@@ -153,11 +153,11 @@ Exhaustive Loot Table
 <tr>
   <td><b>Miscellaneous</b></td>
   <td>
-  <ol>
+  <ul>
     <li><a href="Items.md">Items</a>: <a href="Deep_Gems.md">Deep Gems</a>, <a href="Mantra_Modifiers.md">Mantra Modifiers</a> (direct drop), <a href="Parasol_Part.md">Parasol Part</a> (direct drop), <a href="Raw_Parasol_Brain.md">Raw Parasol Brain</a> (direct drop), <a href="Parasol_Membrane.md">Parasol Membrane</a> (chest drop), <a href="Charged_Parasol_Part.md">Charged Parasol Part</a> (direct drop)</li>
     <li><a href="Relics.md">Relics</a>: <a href="Armorer's_Needle.md">Armorer's Needle</a>, <a href="Idol_of_Yun'Shul.md">Idol of Yun'Shul</a>, <a href="Rain_Spire.md">Rain Spire</a>, <a href="Smith's_Alloy.md">Smith's Alloy</a>, <a href="Smith's_Alloy.md">Pluripotent Alloy</a>, <a href="Void_Spire.md">Void Spire</a>, <a href="Moonseye_Tome.md">Moonseye Tome</a>, <a href="Sinner's_Ash.md">Sinner's Ash</a></li>
-    <li>One or two <a href="Crowns.md">Crowns</a>, depending on how much damage you did to the Parasol</li>
-  </ol></td>
+    <li>1 <a href="Crowns.md">Crown</a></li>
+  </ul></td>
 </tr>
 <tr>
   <td><b><a href="Weapons.md">Weapons</a></b></td>

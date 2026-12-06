@@ -1,6 +1,6 @@
 ---
 title: Gale Stone
-revid: 236273
+revid: 236660
 source: https://deepwoken.fandom.com/wiki/Gale_Stone
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Elemental Ingredients]
@@ -18,7 +18,7 @@ categories: [Items, Elemental Ingredients]
 | droppable | Yes |
 | pass down | No |
 | desc | A faint whisper of wind can be heard from within. |
-| obtainment | Legion Soldier, Etrean Soldier, Etrean Guardsmen, Etrean Royal Guard, Enhanced Mudskipper, Songseeker Galebreather, Duke Ishamon Erisia, Titus Fulminus Destellus, Sold by Traan Zakshun in the Salvaged Stock for 100 |
+| obtainment | Legion Soldier, Etrean Soldier, Etrean Guardsmen, Etrean Royal Guard, Enhanced Mudskipper, Songseeker Galebreather, Duke Ishamon Erisia, Titus Fulminus Destellus, Golden Rat Bouncer, Sold by Traan Zakshun in the Salvaged Stock for 100 |
 
 ## Description
 
@@ -34,6 +34,7 @@ Gale Stones can be acquired by slaying [Enemies](Enemies.md) that use [Galebreat
 -   Killing [Duke Ishamon Erisia](Duke_Ishamon_Erisia.md) may directly drop Gale Stones.
 -   Defeating [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md) may award you with multiple galestones in your personal chest.
 -   Sold by [Traan Zakshun](Traan_Zakshun.md)
+-   The [Golden Rat Bouncer](Golden_Rat_Bouncer.md) may drop Gale Stones upon death.
 
 ## Trivia
 

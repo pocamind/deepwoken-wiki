@@ -1,6 +1,6 @@
 ---
 title: The Doom of Caeranthil
-revid: 233544
+revid: 236682
 source: https://deepwoken.fandom.com/wiki/The_Doom_of_Caeranthil
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Disaster, Monsters, Bosses, Events]
@@ -185,7 +185,7 @@ Exhaustive Loot Table
   <ul>
     <li><a href="Murmur%253A_Ardour.md">Murmur: Ardour</a></li>
     <li><a href="Items.md">Items</a>: <a href="Doom_of_Caeranthil's_Scale.md">Doom of Caeranthil's Scale</a> (direct drop), Non-Exclusive <a href="Deep_Gems.md">Deep Gems</a>, <a href="Raw_Heavy_Meat.md">Raw Heavy Meat</a> (direct drop)</li>
-    <li>One to two <a href="Crowns.md">Crowns</a>, depending on damage dealt</li>
+    <li>1 <a href="Crowns.md">Crown</a></li>
     <li><a href="Relics.md">Relics</a>: <a href="Armorer's_Needle.md">Armorer's Needle</a>, <a href="Pluripotent_Alloy.md">Pluripotent Alloy</a>, <a href="Rain_Spire.md">Rain Spire</a>, <a href="Smith's_Alloy.md">Smith's Alloy</a>, <a href="Void_Spire.md">Void Spire</a>, <a href="Sinner's_Ash.md">Sinner's Ash</a></li>
   </ul></td>
 </tr>
@@ -201,7 +201,7 @@ Exhaustive Loot Table
     <li><b>Medium Weapons</b>: <a href="Champion's_Sword.md">Champion's Sword</a>, <a href="Iron_Blunderbuss.md">Iron Blunderbuss</a>, <a href="Pernach.md">Pernach</a>, <a href="Wyrmtooth.md">Wyrmtooth</a>, <a href="Shattered_Katana.md">Shattered Katana</a></li>
     <li><b>Heavy Weapons</b>: <a href="Darksteel_Greatsword.md">Darksteel Greatsword</a>, <a href="Kanabo.md">Kanabo</a>, <a href="The_Barrel.md">The Barrel</a></li>
   </ol></li>
-    <li><b>Offhand Weapons</b>: <a href="The_Path's_Defender.md">The Path's Defender</a> <a href="Tenacity.md">Tenacity</a></li>
+    <li><b>Offhand Weapons</b>: <a href="The_Path's_Defender.md">The Path's Defender</a></li>
   </ul></td>
 </tr>
 <tr>

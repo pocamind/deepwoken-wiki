@@ -1,6 +1,6 @@
 ---
 title: Brainsucker Plushie
-revid: 236634
+revid: 236694
 source: https://deepwoken.fandom.com/wiki/Brainsucker_Plushie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content]
@@ -17,7 +17,7 @@ notices:
 
 The **Brainsucker Plushie** is a plushie released as part of an official Deepwoken merchandise release. Based on the [Brainsucker](Brainsucker.md) [monster](Monsters.md), it was released on December 4th, 2026, and measures approximately 10 inches (25 cm) in height.
 
-Players in the United States are able to purchase an in-game plush add-on, allowing the plushie to displayed inside the player's [Guild Base](Guild_Bases.md), where it can be squeezed by pressing E.
+Players in the United States are able to purchase an in-game plush add-on, allowing the plushie to be displayed inside the player's [Guild Base](Guild_Bases.md), where it can be squeezed by pressing E.
 
 ### Official Description
 

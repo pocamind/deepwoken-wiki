@@ -1,6 +1,6 @@
 ---
 title: Gale Enhanced Ring
-revid: 231692
+revid: 236690
 source: https://deepwoken.fandom.com/wiki/Gale_Enhanced_Ring
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Equipment, Rings, Craftable]
@@ -33,3 +33,8 @@ This content is not accessible outside of this gamemode.
 The Suffocation status effects lasts for 4.5 seconds. If you have the [Apparitions](Talents.md#apparitions) Talent from the [Specter Path](Talents.md#haunted-gale-specter), this Ring will instead spawn an Apparition that attacks the target, applying [Winded](Status_Effects.md#winded) for 5 seconds.
 
 Wearing the ring gives you a Galebreathe visual effect on your hand.
+
+## Crafting
+
+-   [Equipment](Equipment.md)
+    -   [Blizzard Ring](Blizzard_Ring.md): 1x [Frost Ring](Frost_Ring.md) + 1x Gale Enhanced Ring + 1x [Etherbound Codex](Etherbound_Codex.md) at the [Lost Forge of Leiuna](Lost_Forge_of_Leiuna.md)

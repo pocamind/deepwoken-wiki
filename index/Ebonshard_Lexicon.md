@@ -1,6 +1,6 @@
 ---
 title: Ebonshard Lexicon
-revid: 229791
+revid: 236664
 source: https://deepwoken.fandom.com/wiki/Ebonshard_Lexicon
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Weapons, Greathammers, Weapons with Unique Criticals, Developer Spec]
@@ -19,11 +19,8 @@ notices:
 | posture damage | 14 |
 | range | 11 |
 | swing speed | 1x |
-| attack duration | <trong cla="error">Expreion error: Unexpected < operator.</trong>s |
-| endlag | N/A |
-| penetration | N/A |
+| attack duration | 0.6s |
 | chip damage | 60% |
-| special effect | First Light's animation. |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |
 | selling price | N/A |
 | weight | 2 |

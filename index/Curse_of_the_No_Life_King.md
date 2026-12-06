@@ -1,6 +1,6 @@
 ---
 title: Curse of the No Life King
-revid: 233523
+revid: 236678
 source: https://deepwoken.fandom.com/wiki/Curse_of_the_No_Life_King
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments, Curse Enchantments]
@@ -41,6 +41,7 @@ The following effects have reduced effectiveness or are entirely disabled while 
 -   Healing [potions](Alchemy.md) heal you for less.
 -   The [Viscosity](Viscosity.md) Enchantment is disabled.
 -   [Iron Veins](Talents.md#iron-veins) and [Cauterized Wounds](Talents.md#cauterized-wounds) are less effective.
+-   [Bloodrend](Bloodrend.md) mantras no longer restore your blood (they still cost blood to cast, however).
 
 ### Notes
 
