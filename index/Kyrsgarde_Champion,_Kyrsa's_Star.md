@@ -1,6 +1,6 @@
 ---
 title: "Kyrsgarde Champion, Kyrsa's Star"
-revid: 234332
+revid: 236706
 source: https://deepwoken.fandom.com/wiki/Kyrsgarde_Champion%2C_Kyrsa's_Star
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Bosses, Floor 2, The Depths, Layer 2, Individuals with He/him pronouns]
@@ -110,7 +110,7 @@ Duck
 **Altitude Swipes**  
 (★★☆)
 
- | The Kyrsgarde Champion performs a quick jumpable sweep, followed by another that must be crouched.
+ | The Kyrsgarde Champion performs a quick jumpable sweep, followed by another that must be crouched. Attacks following this move come out sooner.
 
 _Uses Telegraph_
 
@@ -229,7 +229,7 @@ Dodge
 **Crossrend Cryocleave**  
 (★★★)
 
- | The Kyrsgarde Champion uses its glaive to execute two slashes, followed by a sweep that must be jumped over, and an overhead slash that must be avoided by dodging.
+ | The Kyrsgarde Champion raises its glaive up high before slashing down and up, followed by a sweep that must be jumped over, and an overhead slash that must be avoided by dodging.
 
 _Uses Telegraph_
 
@@ -342,16 +342,12 @@ Parry Block
   <td><b><a href="Equipment.md">Equipment</a></b></td>
   <td>
   <ul>
-    <li><a href="Equipment.md#head"><b>Head Equipment</b></a>: TBA</li>
-    <li><a href="Equipment.md#arms"><b>Arms Equipment</b></a>: TBA</li>
     <li><a href="Equipment.md#legs"><b>Leg Equipment</b></a>: <a href="Marrowmade_Boots.md">Marrowmade Boots</a></li>
     <li><a href="Equipment.md#torso"><b>Torso Equipment</b></a>:
   <ol>
     <li><b>Relic Torso</b>: <a href="Whistling_Periapt.md">Whistling Periapt</a></li>
     <li><b>Unique Torso</b>: <a href="Kyrsan_Necklace.md"><font>Kyrsan Necklace</font></a></li>
   </ol></li>
-    <li><a href="Equipment.md#face"><b>Face Equipment</b></a>: TBA</li>
-    <li><a href="Equipment.md#ears"><b>Ear Equipment</b></a>: TBA</li>
     <li><a href="Equipment.md#rings"><b>Rings</b></a>:
   <ol>
     <li><b>Relic Rings</b>: <a href="Bone_Ring.md">Bone Ring</a></li>

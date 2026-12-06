@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 236543
+revid: 236717
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages using duplicate arguments in template calls, In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -441,8 +441,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Alloyblood
 
 -   **Composite Path: Alloyblood** \[Common Talent\] - Fuse the Ironsing rods from Ironsing mantras and Blood Poison from Bloodrend mantras into a composite plasma that flows in your opponents blood. Your Bloodrend mantras are now silver.
-    -   Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.
-    -   The built up Composite Alloy amount is displayed in a grey number over your opponent's head.
+    -   Your Metal Rod and Blood Poison buildup is replaced with [Composite Plasma](Status_Effects.md#composite-plasma) buildup. A certain threshold of Composite Plasma must be built up to cast Alloyblood Mantras.
+    -   Composite Plasma caps at 561.
+    -   Turns your blood and Bloodrend Mantras into a blue-ish grey color.
     -   Not to be confused with [Iron Veins](#iron-veins), a Talent that used to be called "Alloyblood".  
         
     -   Prerequisites: 50 Bloodrend, 50 Ironsing  
@@ -468,7 +469,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Critical Attack\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Plasma Signal** \[Common Talent\] - Your opponent now signals a noise and are highlighted when they have enough plasma for you to cast your [Rising Plasma](Hybrid_Abilities.md#rising-plasma) mantra. Raise your opponent's plasma by 10% when this happens.
-    
+    -   Any time your opponent gains [Composite Plasma](Status_Effects.md#composite-plasma) while they have 85 or more, they will be highlighted grey, and the amount of Composite Plasma they have will be displayed in a grey number above their head.
+    -   When this procs, the amount of Composite Plasma your opponent had is increased by 10%. This takes place _before_ your attack's status application goes into effect. For example, if your opponent has 400 Composite Plasma, and you land an attack that applies 10, then your opponent will end up with 450 (400 + 10% + 10) after the attack lands.  
+        
     -   Prerequisites: [Composite Path: Alloyblood](#composite-path-alloyblood), 55 Bloodrend, 55 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Debuff\] \[Multi-Attunement\]
@@ -480,13 +483,15 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Stored Plasma** \[Common Talent\] - Feinting an alloyblood mantra increases the duration of the next weapon summoned from an alloyblood mantra by 33%.
-    
+    -   Increases Alloyblood Mantra duration from 15 seconds to 20.  
+        
     -   Prerequisites: [Composite Path: Alloyblood](#composite-path-alloyblood), 60 Bloodrend, 60 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Feint\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Ultrafiltration** \[Common Talent\] - Filter out your bloodalloy hybrid mantras' composite plasma, allowing them to apply ironsing/bloodrend elemental effects once again.
-    -   Your Alloyblood Mantras ([Infused Slash](Hybrid_Abilities.md#infused-slash), [Rising Plasma](Hybrid_Abilities.md#rising-plasma), and [Spinning Serum](Hybrid_Abilities.md#spinning-serum)) now apply Blood Poisoning and Metal Rods on hit.  
+    -   Your Alloyblood Mantras ([Infused Slash](Hybrid_Abilities.md#infused-slash), [Rising Plasma](Hybrid_Abilities.md#rising-plasma), and [Spinning Serum](Hybrid_Abilities.md#spinning-serum)) now apply Blood Poisoning and Metal Rods on hit **instead of** [Composite Plasma](Status_Effects.md#composite-plasma).
+    -   Applies 1 Metal Rod per hit.  
         
     -   Prerequisites: [Composite Path: Alloyblood](#composite-path-alloyblood), 65 Bloodrend, 65 Ironsing  
         

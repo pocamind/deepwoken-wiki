@@ -1,6 +1,6 @@
 ---
 title: Hybrid Abilities
-revid: 236544
+revid: 236714
 source: https://deepwoken.fandom.com/wiki/Hybrid_Abilities
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras, Character, Attunement, Mechanics]
@@ -179,11 +179,12 @@ _Harvest the composite plasma in your opponent's blood and summon 2 daggers to s
  |
 | 
 
-20 Ether [IconEther](Ether.md)
+20 Ether [IconEther](Ether.md)  
+\+ 75 [Composite Plasma](Status_Effects.md#composite-plasma)
 
  | 
 
-?
+Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.md) + [Bleed](Status_Effects.md#bleed)
 
  | 
 
@@ -193,13 +194,16 @@ _Harvest the composite plasma in your opponent's blood and summon 2 daggers to s
  |
 | 
 
-**Effect:** _User siphons [Composite Alloy](Status_Effects.md#composite-alloy) from the opponent and teleports to the target before slashing them with daggers made of blood and metal._
+**Effect:** _User siphons [Composite Plasma](Status_Effects.md#composite-plasma) from the opponent and teleports behind the target before slashing them with daggers made of blood and metal._
 
--   Changes the user's weapon to the **[Alloyblood Daggers](Alloyblood_Daggers.md)** for ?s on use. The duration can be increased to ?s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
+-   Has a base damage of 10/13/16/19/21 + [Bleed](Status_Effects.md#bleed) at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Cannot be blocked.
+-   Changes the user's weapon to the **[Alloyblood Daggers](Alloyblood_Daggers.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
+-   15 second cooldown.
 -   The teleportation has a range limit of ? studs.
--   Can be upgraded with the [Retained Hemoglobin](Talents.md#retained-hemoglobin) Talent, which reduces the Composite Alloy cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Applies [Composite Plasma](Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](Status_Effects.md#blood-poisoning) and [Metal Rods](Status_Effects.md#metal-rods) instead via the [Ultrafiltration](Talents.md#ultrafiltration) Talent.
+-   Can be upgraded with the [Retained Hemoglobin](Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
 -   Can be upgraded with the [Plasma Refresh](Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
--   Can be augmented with the [Ultrafiltration](Talents.md#ultrafiltration) Talent, making this Mantra apply [Blood Poisoning](Status_Effects.md#blood-poisoning) and [Medal Rods](Status_Effects.md#medal-rods) on hit, instead of [Composite Alloy](Status_Effects.md#composite-alloy).
 
  |
 | 
@@ -221,11 +225,12 @@ _Harvest the composite plasma in your opponent's blood and summon a greataxe to 
  |
 | 
 
-20 Ether [IconEther](Ether.md)
+20 Ether [IconEther](Ether.md)  
+\+ 85 [Composite Plasma](Status_Effects.md#composite-plasma)
 
  | 
 
-?
+Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.md) + [Bleed](Status_Effects.md#bleed)
 
  | 
 
@@ -235,15 +240,17 @@ _Harvest the composite plasma in your opponent's blood and summon a greataxe to 
  |
 | 
 
-**Effect:** _User siphons [Composite Alloy](Status_Effects.md#composite-alloy) from the opponent and uppercuts them with a blood alloy greataxe._
+**Effect:** _User siphons [Composite Plasma](Status_Effects.md#composite-plasma) from the opponent and uppercuts them with a blood alloy greataxe._
 
--   Changes the user's weapon to the **[Alloyblood Axe](Alloyblood_Axe.md)** for ?s on use. The duration can be increased to ?s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
+-   Has a base damage of 21/25.2/29.4/33.6/37.8 + [Bleed](Status_Effects.md#bleed) at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Deals 35 posture damage.
+-   Changes the user's weapon to the **[Alloyblood Axe](Alloyblood_Axe.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
+-   15 second cooldown.
+-   Applies [Composite Plasma](Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](Status_Effects.md#blood-poisoning) and [Metal Rods](Status_Effects.md#metal-rods) instead via the [Ultrafiltration](Talents.md#ultrafiltration) Talent.
 -   Counts as an uppercut for Talent and ability conditions.
 -   Can be augmented through the [Hypoferritinemia](Talents.md#hypoferritinemia) Talent, making this Mantra change your weapon to the **[Metal Greatsword](Metal_Greatsword.md)** on use instead. This Talent has other effects as well, but they aren't relevant to this Mantra. See [below](#alloyblood) for more info.
--   Can be upgraded with the [Plasma Signal](Talents.md#plasma-signal) Talent, causing the opponent to be highlighted when they reach enough Composite Alloy for this Mantra to be casted. When this happens, the amount of Composite Alloy they have is increased by 10%.
--   Can be upgraded with the [Retained Hemoglobin](Talents.md#retained-hemoglobin) Talent, which reduces the Composite Alloy cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Can be upgraded with the [Retained Hemoglobin](Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
 -   Can be upgraded with the [Plasma Refresh](Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
--   Can be augmented with the [Ultrafiltration](Talents.md#ultrafiltration) Talent, making this Mantra apply [Blood Poisoning](Status_Effects.md#blood-poisoning) and [Medal Rods](Status_Effects.md#medal-rods) on hit, instead of [Composite Alloy](Status_Effects.md#composite-alloy).
 
  |
 | 
@@ -265,11 +272,12 @@ _Harvest the composite plasma in your opponent's blood and summon a spear to spi
  |
 | 
 
-20 Ether [IconEther](Ether.md)
+20 Ether [IconEther](Ether.md)  
+\+ 80 [Composite Plasma](Status_Effects.md#composite-plasma)
 
  | 
 
-?
+Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.md) + [Bleed](Status_Effects.md#bleed)
 
  | 
 
@@ -279,12 +287,15 @@ _Harvest the composite plasma in your opponent's blood and summon a spear to spi
  |
 | 
 
-**Effect:** _User siphons [Composite Alloy](Status_Effects.md#composite-alloy) from the opponent before winding up and performing a spinning attack spinning in their direction with a spear of steel and blood._
+**Effect:** _User siphons [Composite Plasma](Status_Effects.md#composite-plasma) from the opponent before winding up and performing a spinning attack spinning in their direction with a spear of steel and blood._
 
--   Changes the user's weapon to the **[Alloyblood Spear](Alloyblood_Spear.md)** for ?s on use. The duration can be increased to ?s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
--   Can be upgraded with the [Retained Hemoglobin](Talents.md#retained-hemoglobin) Talent, which reduces the Composite Alloy cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Has a base damage of 6/9/12/15/18 at each level, per hit (3) with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Deals 17 posture damage per hit (3).
+-   Changes the user's weapon to the **[Alloyblood Spear](Alloyblood_Spear.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
+-   15 second cooldown.
+-   Applies [Composite Plasma](Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](Status_Effects.md#blood-poisoning) and [Metal Rods](Status_Effects.md#metal-rods) instead via the [Ultrafiltration](Talents.md#ultrafiltration) Talent.
+-   Can be upgraded with the [Retained Hemoglobin](Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
 -   Can be upgraded with the [Plasma Refresh](Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
--   Can be augmented with the [Ultrafiltration](Talents.md#ultrafiltration) Talent, making this Mantra apply [Blood Poisoning](Status_Effects.md#blood-poisoning) and [Medal Rods](Status_Effects.md#medal-rods) on hit, instead of [Composite Alloy](Status_Effects.md#composite-alloy).
 
  |
 | 
@@ -321,8 +332,8 @@ Lightning [ResistanceThundercall](Thundercall.md) + Metal [ResistanceIronsing](I
 
 **Effect:** _User creates a tripwire using their Thundercall and Ironsing._
 
--   Has a base damage of 6.08/6.65/7.22/7.79/8.36 per level, per hit (2) with 2.75 Thundercall and Ironsing scaling.
--   The damage will ramp up the longer the Tether has been on the field, having a maximum base damage of 16/17.5/19/20.5/22 per level, per hit (2) with 2.75 Thundercall and Ironsing scaling.
+-   Has a base damage of 6.08/6.65/7.22/7.79/8.36 at each level, per hit (2) with 2.75 Thundercall and 2.75 Ironsing scaling.
+-   The damage will ramp up the longer the Tether has been on the field, having a maximum base damage of 16/17.5/19/20.5/22 at each level, per hit (2) with 2.75 Thundercall and 2.75 Ironsing scaling.
 -   After being on the field for a certain duration (presumably at max damage), iron tether will become unblockable.
 -   Can apply Electrified.
 -   Compatible with Surge Path and Gilded Path.
@@ -369,10 +380,8 @@ Ice [ResistanceFrostdraw](Frostdraw.md) + Shadow [ResistanceShadowcast](Shadowca
 -   Inflicts Chill.
 -   Works with Twisted Puppets, applying Shadow Burn (it won't spawn puppets) and Crystal Path.
 -   Compatible with [Cloudstones/Stratus Stones](Mantra_Modifiers.md#regular-modifiers) to make the AoE larger.
--   Can be modified with [Aeon/Eternal Logstones](Mantra_Modifiers.md#regular-modifiers) but currently bugged and applying either it will use more ether and make it last the original amount.
+-   Can be modified with [Aeon/Eternal Logstones](Mantra_Modifiers.md#regular-modifiers), although this is bugged and it results in the attack count being reset to the base value of 2.
 -   Can be modified with [Magnet Spark](Mantra_Modifiers.md#sparks) allowing it to follow the user, also creates more spikes from 2 -> 4.
--   ↑ As stated earlier, modifiyng [Magnet Spark](Mantra_Modifiers.md#sparks) variation with [Aeon/Eternal Logstones](Mantra_Modifiers.md#regular-modifiers) will make it have original amount of spikes, which is 2.
-
 -   Cannot be cast while in water. Attempting to cast it in water will consume your ether and do nothing.
 -   Shares a cooldown with [Ice Eruption](Frostdraw.md#ice-eruption).
 
@@ -555,8 +564,9 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 ### Alloyblood
 
 -   **Composite Path: Alloyblood** \[Alloyblood • Common Talent\] - Fuse the Ironsing rods from Ironsing mantras and Blood Poison from Bloodrend mantras into a composite plasma that flows in your opponents blood. Your Bloodrend mantras are now silver.
-    -   Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.
-    -   The built up Composite Alloy amount is displayed in a grey number over your opponent's head.
+    -   Your Metal Rod and Blood Poison buildup is replaced with [Composite Plasma](Status_Effects.md#composite-plasma) buildup. A certain threshold of Composite Plasma must be built up to cast Alloyblood Mantras.
+    -   Composite Plasma caps at 561.
+    -   Turns your blood and Bloodrend Mantras into a blue-ish grey color.
     -   Not to be confused with [Iron Veins](Talents.md#iron-veins), a Talent that used to be called "Alloyblood".  
         
     -   Prerequisites: 50 Bloodrend, 50 Ironsing  
@@ -582,7 +592,9 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Critical Attack\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Plasma Signal** \[Alloyblood • Common Talent\] - Your opponent now signals a noise and are highlighted when they have enough plasma for you to cast your [Rising Plasma](Hybrid_Abilities.md#rising-plasma) mantra. Raise your opponent's plasma by 10% when this happens.
-    
+    -   Any time your opponent gins [Composite Plasma](Status_Effects.md#composite-plasma) while they have 85 or more, they will be highlighted grey, and the amount of Composite Plasma they have will be displayed in a grey number above their head.
+    -   When this procs, the amount of Composite Plasma your opponent had is increased by 10%. This takes place _before_ your attack's status application goes into effect. For example, if your opponent has 400 Composite Plasma, and you land an attack that applies 10, then your opponent will end up with 450 (400 + 10% + 10) after the attack lands.  
+        
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 55 Bloodrend, 55 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Debuff\] \[Multi-Attunement\]
@@ -594,13 +606,15 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Stored Plasma** \[Alloyblood • Common Talent\] - Feinting an alloyblood mantra increases the duration of the next weapon summoned from an alloyblood mantra by 33%.
-    
+    -   Increases Alloyblood Mantra duration from 15 seconds to 20.  
+        
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 60 Bloodrend, 60 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Feint\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Ultrafiltration** \[Alloyblood • Common Talent\] - Filter out your bloodalloy hybrid mantras' composite plasma, allowing them to apply ironsing/bloodrend elemental effects once again.
-    -   Your Alloyblood Mantras ([Infused Slash](Hybrid_Abilities.md#infused-slash), [Rising Plasma](Hybrid_Abilities.md#rising-plasma), and [Spinning Serum](Hybrid_Abilities.md#spinning-serum)) now apply Blood Poisoning and Metal Rods on hit.  
+    -   Your Alloyblood Mantras ([Infused Slash](Hybrid_Abilities.md#infused-slash), [Rising Plasma](Hybrid_Abilities.md#rising-plasma), and [Spinning Serum](Hybrid_Abilities.md#spinning-serum)) now apply Blood Poisoning and Metal Rods on hit **instead of** [Composite Plasma](Status_Effects.md#composite-plasma).
+    -   Applies 1 Metal Rod per hit.  
         
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 65 Bloodrend, 65 Ironsing  
         
