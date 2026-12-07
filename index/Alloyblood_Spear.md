@@ -1,6 +1,6 @@
 ---
 title: Alloyblood Spear
-revid: 233167
+revid: 236739
 source: https://deepwoken.fandom.com/wiki/Alloyblood_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons, "Attunement-based Weapons", Alloyblood Weapons, "Weapons with Multi-Attunement Scaling"]
@@ -41,15 +41,15 @@ Variants: [Alloyblood Axe](Alloyblood_Axe.md) · [Alloyblood Daggers](Alloyblood
 
 The Alloyblood Spear is one of three Alloyblood Weapons and is a [Spear](Iron_Spear.md) in the Medium Weapons category. Conjured from the Alloyblood itself, this weapon boasts innate [Bleed](Status_Effects.md#bleed) and increased range, with the range being further improved with its Talent's effect ([see below](#talents)).
 
-This weapon can only be obtained by using the [Spinning Serum](Hybrid_Abilities.md#spinning-serum) Alloyblood Mantra after building up enough [Composite Alloy](Status_Effects.md#composite-alloy) on the target via [Bloodrend](Bloodrend.md) and [Ironsing](Ironsing.md) attacks. This weapon has a set duration after the Mantra is used.
+This weapon can only be obtained by using the [Spinning Serum](Hybrid_Abilities.md#spinning-serum) Alloyblood Mantra after building up enough [Composite Plasma](Status_Effects.md#composite-plasma) on the target via [Bloodrend](Bloodrend.md) and [Ironsing](Ironsing.md) attacks. This weapon has a set duration after the Mantra is used.
 
 ## Alloyblood Upgrades
 
 This weapon can be further enhanced through the [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood) Talents:
 
 -   [Stored Plasma](Talents.md#stored-plasma) and [Retained Hemoglobin](Talents.md#retained-hemoglobin) increase the duration of the Alloyblood Spear, after the player feints or casts a different Alloyblood Weapon Mantra, respectively.
--   [Ultrafiltration](Talents.md#ultrafiltration) allows the weapon attacks on Alloyblood Spear to apply the [Metal Rods](Status_Effects.md#metal-rods) and [Blood Poison](Status_Effects.md#blood-poison) status effects. These status effects are normally replaced with [Composite Alloy](Status_Effects.md#composite-alloy) with this Attunement Path, so this is very impactful.
--   [Plasma Refresh](Talents.md#plasma-refresh) refreshes your critical attack cooldown upon using an Alloyblood Mantra, allowing you to use your weapon critical again immediately after swapping to the Alloyblood weapon. Additionally, it allows the Alloyblood weapons to apply [Composite Alloy](Status_Effects.md#composite-alloy) buildup on critical attacks.
+-   [Ultrafiltration](Talents.md#ultrafiltration) allows the weapon attacks on Alloyblood Spear to apply the [Metal Rods](Status_Effects.md#metal-rods) and [Blood Poison](Status_Effects.md#blood-poison) status effects. These status effects are normally replaced with [Composite Plasma](Status_Effects.md#composite-plasma) with this Attunement Path, so this is very impactful.
+-   [Plasma Refresh](Talents.md#plasma-refresh) refreshes your critical attack cooldown upon using an Alloyblood Mantra, allowing you to use your weapon critical again immediately after swapping to the Alloyblood weapon. Additionally, it allows the Alloyblood weapons to apply [Composite Plasma](Status_Effects.md#composite-plasma) buildup on critical attacks.
 
 ## Talents
 

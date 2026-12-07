@@ -1,6 +1,6 @@
 ---
 title: Alloyblood Daggers
-revid: 235396
+revid: 236738
 source: https://deepwoken.fandom.com/wiki/Alloyblood_Daggers
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, "Weapons with Multi-Hit Criticals", Daggers, Light Weapons, "Attunement-based Weapons", Alloyblood Weapons, "Weapons with Multi-Attunement Scaling", "Dual-wielded Weapons"]
@@ -40,15 +40,15 @@ Variants: [Alloyblood Axe](Alloyblood_Axe.md) · [Alloyblood Spear](Alloyblood_S
 
 The Alloyblood Daggers are one of three Alloyblood Weapons and is a [Dagger](Daggers.md) in the Light Weapons category. Conjured from the Alloyblood itself, this weapon boasts a hastened swing speed, with each attack applying a debilitating effect on hit ([see below](#talents)).
 
-This weapon can only be obtained by using the [Infused Slash](Hybrid_Abilities.md#infused-slash) Alloyblood Mantra after building up enough [Composite Alloy](Status_Effects.md#composite-alloy) on the target via [Bloodrend](Bloodrend.md) and [Ironsing](Ironsing.md) attacks. This weapon has a set duration after the Mantra is used.
+This weapon can only be obtained by using the [Infused Slash](Hybrid_Abilities.md#infused-slash) Alloyblood Mantra after building up enough [Composite Plasma](Status_Effects.md#composite-plasma) on the target via [Bloodrend](Bloodrend.md) and [Ironsing](Ironsing.md) attacks. This weapon has a set duration after the Mantra is used.
 
 ## Alloyblood Upgrades
 
 This weapon can be further enhanced through the [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood) Talents:
 
 -   [Stored Plasma](Talents.md#stored-plasma) and [Retained Hemoglobin](Talents.md#retained-hemoglobin) increase the duration of the Alloyblood Daggers, after the player feints or casts a different Alloyblood Weapon Mantra, respectively.
--   [Ultrafiltration](Talents.md#ultrafiltration) allows the weapon attacks on Alloyblood Daggers to apply the [Metal Rods](Status_Effects.md#metal-rods) and [Blood Poison](Status_Effects.md#blood-poison) status effects. These status effects are normally replaced with [Composite Alloy](Status_Effects.md#composite-alloy) with this Attunement Path, so this is very impactful.
--   [Plasma Refresh](Talents.md#plasma-refresh) refreshes your critical attack cooldown upon using an Alloyblood Mantra, allowing you to use your weapon critical again immediately after swapping to the Alloyblood weapon. Additionally, it allows the Alloyblood weapons to apply [Composite Alloy](Status_Effects.md#composite-alloy) buildup on critical attacks.
+-   [Ultrafiltration](Talents.md#ultrafiltration) allows the weapon attacks on Alloyblood Daggers to apply the [Metal Rods](Status_Effects.md#metal-rods) and [Blood Poison](Status_Effects.md#blood-poison) status effects. These status effects are normally replaced with [Composite Plasma](Status_Effects.md#composite-plasma) with this Attunement Path, so this is very impactful.
+-   [Plasma Refresh](Talents.md#plasma-refresh) refreshes your critical attack cooldown upon using an Alloyblood Mantra, allowing you to use your weapon critical again immediately after swapping to the Alloyblood weapon. Additionally, it allows the Alloyblood weapons to apply [Composite Plasma](Status_Effects.md#composite-plasma) buildup on critical attacks.
 
 ## Talents
 

@@ -1,6 +1,6 @@
 ---
 title: Authority Ensign
-revid: 235466
+revid: 236727
 source: https://deepwoken.fandom.com/wiki/Authority_Ensign
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Central Authority Enemies, The Central Authority, Character, Origins, Faction Origins]
@@ -158,7 +158,7 @@ Alternative to missions, you can also gain 80 points from [Jailing](Fort_Merit.m
     -   Objective: The player and their squad are tasked with saving a hostage from 5 [Blacksteel Pirates](Blacksteel_Pirate.md) and a [Blacksteel Pirate Captain](Blacksteel_Pirate_Captain.md). Pick up the hostage by pressing V and run far enough away from where the hostage was being kept to complete this Mission.
     -   Potential Locations:
         -   [Derelict Highchurch](Derelict_Highchurch.md) - the hostage is behind the altar in the church; 45 minute 30 second time limit
-        -   [Miner's Landing](<Miner's_Landing.md>) - the hostage is in the inn on the second floor; 21 minute 20 second time limit
+        -   [Miner's Landing](<Miner's_Landing.md>) - the hostage is next to miner's landing, in the broken apart remnants of what seem to be a part of etris; 21 minute 20 second time limit
         -   [Summer Isle](Summer_Isle.md) - the hostage is inside the abandoned building, the same location for the [Chainwarden](Oath%253A_Chainwarden.md) obtainment quest; 54 minute time limit
     -   Notes/Tips:
         -   When the Mission completes, the Blacksteel Pirates will immediately lose aggression.

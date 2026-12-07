@@ -1,6 +1,6 @@
 ---
 title: The Hall of Shattered Wills
-revid: 236592
+revid: 236732
 source: https://deepwoken.fandom.com/wiki/The_Hall_of_Shattered_Wills
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Locations]
@@ -87,7 +87,7 @@ Jeffery the Office Creature is a flying cat that ragdolls anyone hit by him.
 
 ### HorribleTM
 
-An entity resembling head moderator HorrorTM.
+An entity resembling former head moderator HorrorTM.
 
 ## Maps
 
