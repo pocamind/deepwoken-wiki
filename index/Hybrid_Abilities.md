@@ -1,6 +1,6 @@
 ---
 title: Hybrid Abilities
-revid: 236714
+revid: 236831
 source: https://deepwoken.fandom.com/wiki/Hybrid_Abilities
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras, Character, Attunement, Mechanics]
@@ -196,7 +196,7 @@ Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.
 
 **Effect:** _User siphons [Composite Plasma](Status_Effects.md#composite-plasma) from the opponent and teleports behind the target before slashing them with daggers made of blood and metal._
 
--   Has a base damage of 10/13/16/19/21 + [Bleed](Status_Effects.md#bleed) at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Has a base damage of 10/13/16/19/22 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](Status_Effects.md#bleed).
 -   Cannot be blocked.
 -   Changes the user's weapon to the **[Alloyblood Daggers](Alloyblood_Daggers.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
 -   15 second cooldown.
@@ -242,7 +242,7 @@ Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.
 
 **Effect:** _User siphons [Composite Plasma](Status_Effects.md#composite-plasma) from the opponent and uppercuts them with a blood alloy greataxe._
 
--   Has a base damage of 21/25.2/29.4/33.6/37.8 + [Bleed](Status_Effects.md#bleed) at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Has a base damage of 21/25.2/29.4/33.6/37.8 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](Status_Effects.md#bleed).
 -   Deals 35 posture damage.
 -   Changes the user's weapon to the **[Alloyblood Axe](Alloyblood_Axe.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
 -   15 second cooldown.
@@ -289,7 +289,7 @@ Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.
 
 **Effect:** _User siphons [Composite Plasma](Status_Effects.md#composite-plasma) from the opponent before winding up and performing a spinning attack spinning in their direction with a spear of steel and blood._
 
--   Has a base damage of 6/9/12/15/18 at each level, per hit (3) with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Has a base damage of 6/9/12/15/18 at each level, per hit (3) with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](Status_Effects.md#bleed).
 -   Deals 17 posture damage per hit (3).
 -   Changes the user's weapon to the **[Alloyblood Spear](Alloyblood_Spear.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
 -   15 second cooldown.
@@ -623,7 +623,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 ### Arcwarder
 
 -   **Oath: Arcwarder** \[Arcwarder • Oath Talent\] - You [vow](Glossary.md#vows) to be a shield for your comrades, to wear your regalia with pride and serve the greater collective. From each according to their ability, to each according to their needs. (+1 Wildcard Mantra Slot, +2 Combat Mantra Slots, +5% PEN)
-    -   For more information, see [Oath: Arcwarder](Oath%253A_Arcwarder.md).  
+    -   For more information, view [Oath: Arcwarder](Oath%253A_Arcwarder.md).  
         
     -   Prerequisites: 20 Fortitude, 20 Flamecharm, 20 Thundercall, complete [Alpha](Alpha.md)'s quest  
         
@@ -878,40 +878,42 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 ### Saintsworn
 
 -   [**Oath: Saintsworn**](Oath%253A_Saintsworn.md) - A vow to the fallen heroes. Press L to swap to Saintsblade. (+2 Combat Mantra Slots, +2 Support Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
+    -   For more information, view [Oath: Saintsworn](Oath%253A_Saintsworn.md).
     -   Prerequisites: 15 Flamecharm, 15 Galebreathe, 15 Shadowcast, 15 Frostdraw, 15 Thundercall, resonate with all of the Attunement obelisks in any order.
+        -   Note: The Attunement requirement only needs to be met when speaking to that Attunements respective obelisk. See [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more details.
         -   The Flamecharm obelisk is at [Saramaed Summit](Saramaed_Summit.md), the Galebreathe obelisk is at [The Garden Reservoir](The_Garden_Reservoir.md), the Shadowcast obelisk is at [Moon's Eyrie](<Moon's_Eyrie.md>), the Frostdraw obelisk is atop the [Crypt of the Unbroken](Crypt_of_the_Unbroken.md), and the Thundercall obelisk is at [Boatman's Watch](<Boatman's_Watch.md>). See the [Saintsworn](Oath%253A_Saintsworn.md) page for more info.
 
 -   Ether Proselyte \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - All of your Elemental Mantras below Lv. 5 are now 1 level higher. Your Mantras are now converted to the element of your current stance.
     -   Increases the level of all Attuned Mantras by 1 unless they are already level 5.
     -   Allows your Attuned Mantras to proc the Attunement Talents of your current Saint Stance. (E.g. Clutching Shadow in the Flamecharm Stance can proc Scorched Peak, creating a lightning strike if you guard break with this Mantra.)
-        -   Not all Attuned Talents are eligible to proc Ether Proselyte and does not work on Ironsing or Bloodrend Mantras (might be an oversight / bug since Ironsing & Bloodrend Mantras are Elemental Mantras). More info as to what does and doesn't work is on the [Saintsworn](Oath%253A_Saintsworn.md) page.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) or [Interluminary Parasol](Interluminary_Parasol.md) OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+        -   Not all Attuned Talents are eligible to proc Ether Proselyte and does not work on Ironsing or Bloodrend Mantras (might be an oversight / bug since Ironsing & Bloodrend Mantras are Elemental Mantras). More info as to what does and doesn't work is on the [Saintsworn](Oath%253A_Saintsworn.md) page, or can be found on the Talents page by searching for Talents with the \[Ether Proselyte\] tag.
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
 
 -   Hero's Assist \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - Heroes come to your aid based on your current stance.
     -   Hero's Assist summons the past heroes of the attunements themselves to aid you in battle. You can spawn heroes independent of your current Saint Stance.
     -   This passive ability works **once** per Saint Stance, requiring you to cycle to the next one to reactivate.
-    -   **Flamecharm**: Upon flourishing an enemy, set down 3 deadly eruptions in the direction of the flourish, each of which **innately** proc the talent **The Floor is Lava**.
+    -   **Flamecharm**: Upon flourishing an enemy, set down 3 deadly eruptions in the direction of the flourish, each of which **innately** proc the talent **[The Floor is Lava](Talents.md#the-floor-is-lava)**.
     -   **Galebreathe**: Upon uppercutting, block-breaking an enemy with a Mantra, or taking damage while casting a Mantra (can be from any source), shoot a miniscule version of the Galebreathe Mantra _Tornado_ at the enemy, while also suffocating and knocking them away.
-    -   **Shadowcast**: Upon parrying an attack, summon the Hero of Shadow to do minor damage in an AoE, proccing the talent _Sightless Still_ on anyone hit.
+    -   **Shadowcast**: Upon parrying an attack, summon the Hero of Shadow to do minor damage in an AoE, proccing the [Sightless Still](Talents.md#sightless-still) Talent on anyone hit.
     -   **Frostdraw**: Upon landing a Frostdraw Mantra, any attuned Mantra while in the Frostdraw Saint Stance, or the Frostdraw-specific Blade of Saints version, summon a stationary turret that fires ice projectiles in a straight line. Applies chill/crystals on hit.
     -   **Thundercall**: Upon casting a Mantra for the first time, your Mantra cast will have much higher windup and damage.
         -   The damage buff is currently bugged and does not work, meaning this does nothing but nerf your Mantra.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) or [Interluminary Parasol](Interluminary_Parasol.md) OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
 
 -   Saint's Negation \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - Once per stance cycle you can fully block an attack that matches your Saint Stance.
     -   Allows you to fully negate the damage of one attack that has a damage type that corresponds with your current Saint Stance.
     -   Can only proc once per **full cycle**, meaning you'll have to fully cycle through all of the Stances before you can proc it again.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) or [Interluminary Parasol](Interluminary_Parasol.md) OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
 
 -   Saint's Overload \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - After a full rotation of stances your elemental scaling is increased by 15% and Mantra Modifiers increased by 10%.
     -   Increases your Attunement investment scaling by 15% and the effects of your Mantra modifiers by 10% for a few seconds after preforming a **full rotation** of Saint stances. You'll need to fully cycle through all of the Stances before you can proc this effect again.
     -   Acts similarly to [Songchant](Traits.md#songchant) in the sense that it increases the effectiveness of your investment.
     -   Turns your Saintsblade and the Saintsworn Oath cosmetic (the swords on your back) white on proc.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) or [Interluminary Parasol](Interluminary_Parasol.md) twice OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
 
 -   Saint's Synergy \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - 15% of your highest element scaling is applied to other elemental damage.
     -   15% of the investment scaling from your highest Attuned stat is added to your other Attuned Mantras, granting them slight dual scaling.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) or [Interluminary Parasol](Interluminary_Parasol.md) twice OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
 
 ### Sapper
 

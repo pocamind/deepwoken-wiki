@@ -1,9 +1,9 @@
 ---
 title: Sap
-revid: 234081
+revid: 236814
 source: https://deepwoken.fandom.com/wiki/Sap
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages using duplicate arguments in template calls, Consumables, Ingredients, Harvestables, Alchemy]
+categories: [Consumables, Ingredients, Harvestables, Alchemy]
 ---
 
 # Sap

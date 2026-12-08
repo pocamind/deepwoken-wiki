@@ -1,6 +1,6 @@
 ---
 title: Scalesplitter
-revid: 236379
+revid: 236806
 source: https://deepwoken.fandom.com/wiki/Scalesplitter
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Twinblades, Alloyable Weapons, Medium Weapons, Weapons of Etrea]
@@ -18,7 +18,7 @@ categories: [Weapons, Criticals with M1 tag, Twinblades, Alloyable Weapons, Medi
 | scaling | MED: 5 / MED: 6 |
 | posture damage | 5 / 6 |
 | range | 8 Sweep |
-| swing speed | 0.9x / 1.0x |
+| swing speed | 0.9x / 1x |
 | attack duration | 0.7s / 0.6s |
 | penetration | 10% / 15% |
 | m.equip | Yes |

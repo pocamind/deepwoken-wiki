@@ -1,9 +1,9 @@
 ---
 title: Pistols
-revid: 231949
+revid: 236812
 source: https://deepwoken.fandom.com/wiki/Pistols
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages using duplicate arguments in template calls, Light Weapons, Pistols, Weapon Classes, Guns]
+categories: [Light Weapons, Pistols, Weapon Classes, Guns]
 ---
 
 # Pistols
@@ -165,13 +165,13 @@ _This section is transcluded from [Talents § Gunslinger](Talents.md#gunslinger)
     -   Prerequisites: 50 Light Weapon, using a Pistol  
         
 
--   **Rapid Reload** \[Outlaw • Common Talent\] - You have 20% faster reload when reloading an empty pistol.
+-   **Rapid Reload** \[Outlaw • Common Talent\] - 1H Guns You have 20% faster reload when reloading an empty pistol.
     -   It takes 0.4 seconds to reload each bullet of an empty gun instead of the default 0.5 seconds.  
         
     -   Prerequisites: 50 Light Weapon, using a Pistol  
         
 
--   **Sleight of Hands** \[Outlaw • Common Talent\] - When you flourish an opponent you instantly load a bullet.
+-   **Sleight of Hands** \[Outlaw • Common Talent\] - 1H Guns When you flourish an opponent you instantly load a bullet.
     -   Also works on dual guns, allowing you to utilize [Iron Requiem](Iron_Requiem.md)'s running critical while using this sub-weapon type.  
         
     -   Prerequisites: 50 Light Weapon, using a Pistol  

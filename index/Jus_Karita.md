@@ -1,6 +1,6 @@
 ---
 title: Jus Karita
-revid: 232991
+revid: 236852
 source: https://deepwoken.fandom.com/wiki/Jus_Karita
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Fists, Fighting Styles, Light Weapons, Justicars, Jus Karita Weapons]
@@ -37,6 +37,8 @@ Variants: [Fang and Coil](Fang_and_Coil.md) · [Imperium Kata](Imperium_Kata.md)
 ## Description
 
 Jus Karita is a taekwondo-like fighting style obtained from [Polis](Polis.md) in [Etris](Etris.md) or as a [Starting Weapon](Character_Creation.md) if previously unlocked. Compared to the other base fighting styles, it has higher scaling, swing speed, range, and a 20% penetration stat.
+
+Jus Karita's base damage is **reduced** to 10 if you have less than 40 Light Weapon investment. This downside can be avoided by simply equipping the [Anklets of Alsin](Anklets_of_Alsin.md) at 25 Light Weapon.
 
 Jus Karita is unpopular due to it having worse damage compared to the other fighting styles, which also surpass it in swing speed. To make up for it, it has [unique Talents](Talents.md#justicar), slightly more range, and synergizes with its unique Mantras [Karita Leap](Attunement-less.md#karita-leap), [Karita Divebomb](Attunement-less.md#karita-divebomb), and [Tacet Drop Kick](Attunement-less.md#tacet-drop-kick). In addition, the [Justicar](<Justicar_(Origin).md>) Outfit Talent [The Path, Unveiled](Talents.md#the-path-unveiled) gives it a 10% damage boost, surpassing the other fist style Outfit Talents in strength.
 
@@ -77,9 +79,6 @@ For more information on these Mantras, such as their requirements and other in-d
 
 -   The Justicar armor's damage boost was buffed after developer Ragoozer challenged himself to fight a corrupted [Bone Keeper](Bone_Keeper.md).[\[1\]](#cite-note-1)
     -   Furthermore, [Bone Keeper](Bone_Keeper.md)'s health regeneration was disabled and LHT & MED scaling in PVE was increased.
--   Spawning with Jus Karita at character creation will allow you to use the fist style without the criterion of 40 LHT, though its base damage will scale down accordingly due to LHT investment below the usual requirements.
-    -   You're still able to get [Jus Karita's Mantras](Attunement-less.md) as long as you have the requirements for them.
-    -   You will also not be able to obtain a [Gold Ring](Gold_Ring.md) from [Polis](Polis.md) until reaching 40 LHT.
 -   Jus Karita was made by Dexerius.[\[2\]](#cite-note-2)
 -   Currently, there is a bug in game that allows you to use Jus Karita with any Cestus weapon by equipping Jus Karita first.
 

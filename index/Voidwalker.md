@@ -1,6 +1,6 @@
 ---
 title: Voidwalker
-revid: 236095
+revid: 236844
 source: https://deepwoken.fandom.com/wiki/Voidwalker
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Origins, Character, The Knives of Eylis]
@@ -28,14 +28,14 @@ Voidwalkers are those who are under [Eylis](Eylis,_the_Punished_Dreamer.md)'s co
 
 To obtain the Voidwalker [Origin](Origins.md), the player must do all of the following:
 
-1.  Have 5 player executions on a single character. (Kills from the [Chime of Conflict](Chime_of_Conflict.md) only count as 0.5 of an execution, which equates to 10 victories. Additionally, the grips need to come from non-allies, No holds barred does not work.)
+1.  Have 5 player executions on a single character (Kills from the [Chime of Conflict](Chime_of_Conflict.md) only count as 0.5 of an execution, which equates to 10 victories. Additionally, the grips need to come from non-allies, No holds barred does not work.).
 2.  Talk to [Eiris](Eiris.md) on the [Knives of Eylis vs Etrea sea event](Random_Encounters.md#fights-between-factions).
 3.  Entering a [Subtle Knife of Eylis'](Subtle_Knife_of_Eylis.md) [Time-Slowing Bubble](Subtle_Knife_of_Eylis.md#moveset) will teleport you to the [Voidheart](Voidheart.md).
 4.  Talk to [Eylis, the Punished Dreamer](Eylis,_the_Punished_Dreamer.md) and obtain the Origin, after which the player is teleported back to their last location (Similar to the Voideye).
 
 ## Spawn
 
-Voidwalkers spawn anywhere within the Etrean Luminant, with the [Whaler Initiate](Whaler_Initiate.md) Outfit and 25. To teleport into the [Voidheart](Voidheart.md), players must use the "Voideye" tool. In order to exit the [Voidheart](Voidheart.md), the player will have to speak to [The Voidmother](The_Voidmother.md) and choose the dialogue option "I wish to depart.
+Voidwalkers spawn anywhere within the Etrean Luminant, with the [Whaler Initiate](Whaler_Initiate.md) Outfit and 25. To teleport into the [Voidheart](Voidheart.md), players must use the "Voideye" tool. In order to exit the [Voidheart](Voidheart.md), the player will have to speak to [The Voidmother](The_Voidmother.md) and choose the dialogue option "I wish to depart.".
 
 ## Effects
 
@@ -51,7 +51,7 @@ Successfully completing a bounty grants EXP and Full Training points based on th
 
 -   _In-game description_: Voidmother's blessing, the method to travel back to the [Voidheart](Voidheart.md).
 -   An ability that allows Voidwalkers to access the [Voidheart](Voidheart.md) by teleporting them.
--   Upon using the ability the user will start floating in the air with black swirls appearing around them, after a ~7 seconds delay.
+-   Upon using the ability the user will start floating in the air with black swirls appearing around them, after a ~7 seconds delay, they will be teleported back to the Voidheart. This also sets your location for where you will be teleported when using the "I wish to depart." dialogue option when talking with [The Voidmother](The_Voidmother.md).
 -   This takes 1 minute to recharge. Completing a bounty will fully clear the Voideye's cooldown.
 -   If the user attempts to access the [Voidheart](Voidheart.md) whilst having below Neutral Knives reputation you will be denied access, followed by the prompt "You call out, but there's no response..."
 

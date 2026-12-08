@@ -1,9 +1,9 @@
 ---
 title: Pomar
-revid: 229990
+revid: 236815
 source: https://deepwoken.fandom.com/wiki/Pomar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages using duplicate arguments in template calls, Harvestables, Food Ingredients, Food, Ingredients]
+categories: [Harvestables, Food Ingredients, Food, Ingredients]
 ---
 
 # Pomar

@@ -1,6 +1,6 @@
 ---
 title: Barber
-revid: 231225
+revid: 236796
 source: https://deepwoken.fandom.com/wiki/Barber
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vendors, NPCs]
@@ -32,13 +32,6 @@ Style Pro Bono
   <td><div>Edit Appearance</div><div><i>Enter the Appearance Editor and customise</i><br>
   (Opens customization UI)</div></td>
 </tr>
-</tbody>
-</table>
-
-The Top Shelf
-
-<table>
-<tbody>
 <tr>
   <td><center><figure><figcaption></figcaption></figure>100 <a href="Notes.md">NotesLargeNew</a><div>Notes</div></center></td>
   <td><div>Name Change</div><div><i>Change your first and last name.<br>

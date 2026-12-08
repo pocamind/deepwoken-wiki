@@ -1,6 +1,6 @@
 ---
 title: "Familiar Heretic's Armor"
-revid: 235702
+revid: 236850
 source: https://deepwoken.fandom.com/wiki/Familiar_Heretic's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Outfits with Talents, Outfits with Exclusive Talents]
@@ -44,7 +44,7 @@ This Outfit has 4000 durability and grants +35% Physical resistance ResistancePh
 
 The [Soul Rip](Talents.md#soul-rip) Talent grants 2 _Runes_ every time you kill a player, then upon using its Talent tool it will consume a Rune to grant a 50% melee damage buff, a 20% defense buff, and infinite Ether for 25 seconds. Once Soul Rip ends, one of your legs will break, removing your ability to sprint for 30 seconds.
 
-## Trivia/Notes
+## Trivia
 
 -   This outfit is based on Rogue Lineage's [Wraith Knight's](https://rogue-lineage.fandom.com/wiki/Wraith_Knight) armor, the Wraith Knight armor.
     -   The Wraith Knight armor is notoriously very tanky, which is why this armor has very high Physical and Elemental Armor
