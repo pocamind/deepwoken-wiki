@@ -248,22 +248,24 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>

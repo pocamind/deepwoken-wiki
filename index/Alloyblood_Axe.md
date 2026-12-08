@@ -1,6 +1,6 @@
 ---
 title: Alloyblood Axe
-revid: 236737
+revid: 236773
 source: https://deepwoken.fandom.com/wiki/Alloyblood_Axe
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Greataxes, Heavy Weapons, "Attunement-based Weapons", Alloyblood Weapons, "Weapons with Multi-Attunement Scaling"]
@@ -57,7 +57,7 @@ This weapon can be further enhanced through the [Composite Path: Alloyblood](Tal
 
 Equipping the Alloyblood Axe grants its unique [weapon Talent](Talents.md#weapon-talents)(s). Weapon Talents will be lost upon equipping any other weapon, including ability-bound weapons, like from the [Crazy Slots](Crazy_Slots.md) Resonance.
 
-[**Composite Crusher**](Talents.md#composite-crusher) increases the Alloyblood Axe's base damage damage, scaling on how much [Composite Plasma](Status_Effects.md#composite-plasma) your opponent has. This provides +0.06 base damage per Composite Plasma, capping at 100 Composite Plasma for +6 base damage.
+[**Composite Crusher**](Talents.md#composite-crusher) increases the Alloyblood Axe's base damage damage, scaling on how much [Composite Plasma](Status_Effects.md#composite-plasma) your opponent has. This provides +0.06 base damage per Composite Plasma, capping at 100 Composite Plasma for +6 base damage. This is applied before damage stars.
 
 ## Critical
 

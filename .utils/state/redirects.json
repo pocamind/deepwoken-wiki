@@ -1999,6 +1999,10 @@
     "to": "Spear Dancer",
     "fragment": "Ga Bolg"
   },
+  "Gae Bolg": {
+    "to": "Spear Dancer",
+    "fragment": "Gae Bolg"
+  },
   "Gale Bullet": {
     "to": "Bullet Casings",
     "fragment": "Gale"

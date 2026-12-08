@@ -62,7 +62,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -78,7 +79,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -92,24 +94,26 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
-  <td>80 LTN<br>
-  55 HVY<br>
+  <td>55 HVY<br>
+  80 LTN<br>
   20 STR</td>
   <td>23</td>
-  <td>LTN: 7<br>
-  HVY: 4.2</td>
+  <td>HVY: 4.2<br>
+  LTN: 7</td>
   <td>20%</td>
   <td>5%</td>
   <td>8</td>
   <td>8.5</td>
   <td>0.82x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -123,7 +127,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>10%</td>
   <td>10</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -136,7 +141,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -152,7 +158,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -168,7 +175,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>9.5</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -183,7 +191,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -198,7 +207,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -214,7 +224,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>13</td>
   <td>9</td>
   <td>0.73x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -229,8 +240,9 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
-  <td>49.4</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -242,7 +254,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -256,7 +269,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>10%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -270,7 +284,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>20%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -285,7 +300,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -300,7 +316,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>9</td>
   <td>10</td>
   <td>0.62x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>49</td>
   <td><b>✗</b></td>
 </tr>
@@ -314,7 +331,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>30.5</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>

@@ -71,7 +71,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -87,15 +88,16 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Ysley's_Pyre_Keeper.md"><font>Ysley's Pyre Keeper</font></a></b></td>
-  <td>25 HVY<br>
-  75 FIR<br>
-  10 LHT</td>
+  <td>10 LHT<br>
+  25 HVY<br>
+  75 FIR</td>
   <td>21</td>
   <td><abbr>HVY/LHT: 5</abbr><br>
   FIR: 4</td>
@@ -103,7 +105,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -120,7 +123,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -136,7 +140,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -150,7 +155,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -166,28 +172,31 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Crypt_Blade.md"><font>Crypt Blade</font></a></b></td>
-  <td>75 SDW<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 SDW<br>
   LVL 10</td>
   <td>22</td>
-  <td>SDW: 9<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  SDW: 9</td>
   <td>-</td>
   <td>-</td>
   <td>8.5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
+  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
   <div><br>
   <a href="#alloyed-crescent-cleaver">Alloyed Crescent Cleaver</a></div></td>
   <td>45 HVY<br>
@@ -198,9 +207,10 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35.2<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -214,7 +224,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -230,9 +241,10 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -241,18 +253,20 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   55 ICE<br>
   LVL 10</td>
   <td>22</td>
-  <td>ICE: 4<br>
-  HVY: 7</td>
+  <td>HVY: 7<br>
+  ICE: 4</td>
   <td>15%</td>
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY<br>
   30 MND</td>
   <td>20</td>
@@ -262,9 +276,10 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>40%</td>
   <td>8</td>
   <td>10</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -276,7 +291,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>15%</td>
   <td>8</td>
   <td>8</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>43.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -290,7 +306,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -306,7 +323,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -322,9 +340,9 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>20%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
-  <td>39.2<br>
-  (<a href="Status_Effects.md#bleed">+5.9 BLD</a>)</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>39.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -339,7 +357,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -355,12 +374,14 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrscleave.md">Kyrscleave</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrscleave.md">Kyrscleave</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 HVY</td>
   <td>23</td>
   <td>HVY: 9</td>
@@ -368,9 +389,10 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.5<br>
-  (<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -383,12 +405,14 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Fractine.md"><font>Fractine</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
+  <td><b><a href="Fractine.md"><font>Fractine</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
   <td>80 HVY<br>
   40 INT<br>
   LVL 10</td>
@@ -400,7 +424,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>6</td>
   <td>9(FULL)<br>
   7(BRKN)</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2(FULL)<br>
   <abbr>28.1</abbr>(BRKN)<br>
   (<a href="Status_Effects.md#bleed">+4.2 BLD</a>)(BRKN)</td>
@@ -416,12 +441,14 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>5%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.79x</td>
+  <td>0.79x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>100 HVY<br>
   40 STR</td>
   <td>24</td>
@@ -430,9 +457,10 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2<br>
-  (<a href="Status_Effects.md#bleed">+6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -447,7 +475,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>12</td>
   <td>9.5</td>
   <td>0.66x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -460,7 +489,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -474,7 +504,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -487,7 +518,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -502,7 +534,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>12</td>
   <td>13</td>
   <td>0.75x<br>
-  0.15s end.</td>
+  <div>0.15s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>45.6</td>
   <td><b>✓</b></td>
 </tr>

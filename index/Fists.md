@@ -327,7 +327,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -340,7 +341,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -353,7 +355,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -367,7 +370,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>9</td>
   <td>6</td>
-  <td>1.3x</td>
+  <td>1.3x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>10</td>
   <td><b>✗</b></td>
 </tr>
@@ -380,7 +384,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -393,8 +398,9 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
-  <td>18.3 (9.2)</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>18.3 <abbr>(9.2)</abbr></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -406,7 +412,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -422,7 +429,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>1</td>
   <td>3</td>
-  <td>0.6x</td>
+  <td>0.6x<br>
+  <div>1.1s Attack Duration</div></td>
   <td>1</td>
   <td><b>✗</b></td>
 </tr>
@@ -435,7 +443,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -449,7 +458,8 @@ This attack has a **5 second cooldown**.
   <td>10%</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -462,22 +472,24 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Light's_Final_Toll.md"><font>Light's Final Toll</font></a></b></td>
-  <td>60 WLL<br>
-  35 LHT</td>
+  <td>35 LHT<br>
+  60 WLL</td>
   <td>12</td>
-  <td>WLL: 11<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WLL: 11</td>
   <td>10%</td>
   <td>-</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -486,13 +498,14 @@ This attack has a **5 second cooldown**.
   <td>40 LHT<br>
   75 WND</td>
   <td>15.5</td>
-  <td>WND: 5.5<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WND: 5.5</td>
   <td>10%</td>
   <td>15%</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -507,24 +520,26 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Rimebreakers.md"><font>Rimebreakers</font></a></b></td>
-  <td>50 ICE<br>
-  50 LHT<br>
+  <td>50 LHT<br>
+  50 ICE<br>
   50 WND</td>
   <td>16.5</td>
-  <td>WND: 3.5<br>
-  LHT: 5<br>
-  ICE: 3.5</td>
+  <td>LHT: 5<br>
+  ICE: 3.5<br>
+  WND: 3.5</td>
   <td>5%</td>
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -537,7 +552,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>4.5</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -550,14 +566,15 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Vortex_Echo.md">Vortex Echo</a></b></td>
-  <td>65 CHA<br>
-  65 LHT</td>
+  <td>65 LHT<br>
+  65 CHA</td>
   <td>13.5</td>
   <td>LHT: 8<br>
   CHA: 3.5</td>
@@ -565,7 +582,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -580,12 +598,14 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 LHT</td>
   <td>15</td>
   <td>LHT: 8</td>
@@ -593,9 +613,10 @@ This attack has a **5 second cooldown**.
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24<br>
-  (<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -608,7 +629,8 @@ This attack has a **5 second cooldown**.
   <td>20%</td>
   <td>6</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -624,7 +646,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -638,7 +661,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -653,7 +677,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>5.5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26</td>
   <td><b>✓</b></td>
 </tr>
@@ -667,7 +692,8 @@ This attack has a **5 second cooldown**.
   <td>5%</td>
   <td>8</td>
   <td>6</td>
-  <td>1.04x</td>
+  <td>1.04x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30</td>
   <td><b>✗</b></td>
 </tr>
@@ -680,7 +706,8 @@ This attack has a **5 second cooldown**.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✓</b></td>
 </tr>

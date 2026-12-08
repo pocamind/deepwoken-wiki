@@ -226,6 +226,8 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   Landing weapon attacks while your health is at or below 30% will heal you for 1% of your maximum health.
 
 -   Composite Crusher: [Alloyblood Axe](../Alloyblood_Axe.md) - Your axe deals more damage based on how much composite plasma your opponent has.
+    -   Your Alloyblood Axe's **base damage** is increased by 0.06 for every 1 [Composite Plasma](../Status_Effects.md#composite-plasma) your opponent has. This caps at 100 Composite Plasma for +6 base damage, or 30 total.
+    -   This is applied before damage stars and all other scaled damage calculations.
 
 -   Concussive Strike: [Worldpiercer Gauntlets](../Worldpiercer_Gauntlets.md) - Anytime you ragdoll your opponent, disable your opponents ability to cancel that ragdol for half a second. Deal 5 extra blunt damage when this occurs.
 
@@ -435,7 +437,7 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   Applies [Bottom Freeze](../Status_Effects.md#bottom-freeze) on proc.
 
 -   Subzero Strike: [Kyrswynter](../Kyrswynter.md) - After landing 3 Basic Attacks, your Flourish will cause an ice explosion, dealing extra damage and exploding any Crystals.
-    -   Basic attack flourishes perform a Frostdraw attack that deals additional damage and ragdoll the target.
+    -   Basic attack flourishes, after three landed basic attacks, perform a Frostdraw attack that deals additional damage and ragdoll the target.
 
 -   Sudaruska's Fury: [Gran Sudaruska](../Gran_Sudaruska.md) - Landing 3 Basic Attacks will rain down Ice Shards, with a 15s CD.
     -   On proc, large shards of ice will spawn in the sky and rain down, creating ice patches and dealing damage where they land.

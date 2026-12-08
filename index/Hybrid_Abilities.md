@@ -592,7 +592,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Critical Attack\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Plasma Signal** \[Alloyblood • Common Talent\] - Your opponent now signals a noise and are highlighted when they have enough plasma for you to cast your [Rising Plasma](Hybrid_Abilities.md#rising-plasma) mantra. Raise your opponent's plasma by 10% when this happens.
-    -   Any time your opponent gins [Composite Plasma](Status_Effects.md#composite-plasma) while they have 85 or more, they will be highlighted grey, and the amount of Composite Plasma they have will be displayed in a grey number above their head.
+    -   Any time your opponent gains [Composite Plasma](Status_Effects.md#composite-plasma) while they have 85 or more, they will be highlighted grey, and the amount of Composite Plasma they have will be displayed in a grey number above their head.
     -   When this procs, the amount of Composite Plasma your opponent had is increased by 10%. This takes place _before_ your attack's status application goes into effect. For example, if your opponent has 400 Composite Plasma, and you land an attack that applies 10, then your opponent will end up with 450 (400 + 10% + 10) after the attack lands.  
         
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 55 Bloodrend, 55 Ironsing  
@@ -623,7 +623,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 ### Arcwarder
 
 -   **Oath: Arcwarder** \[Arcwarder • Oath Talent\] - You [vow](Glossary.md#vows) to be a shield for your comrades, to wear your regalia with pride and serve the greater collective. From each according to their ability, to each according to their needs. (+1 Wildcard Mantra Slot, +2 Combat Mantra Slots, +5% PEN)
-    -   See [Oath: Arcwarder](Oath%253A_Arcwarder.md).  
+    -   For more information, see [Oath: Arcwarder](Oath%253A_Arcwarder.md).  
         
     -   Prerequisites: 20 Fortitude, 20 Flamecharm, 20 Thundercall, complete [Alpha](Alpha.md)'s quest  
         
@@ -641,7 +641,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   If your posture would reach 100% while in the [Arc Suit](Oath%253A_Arcwarder.md#arc-suit), you instantly eject from it instead of being guard broken, launching yourself backwards and preventing stun.
     -   Upon ejecting from the Arc Suit, your posture will be set to 50%.  
         
-    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) 1 time // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Guardbreak\] \[Mantra\]
 
@@ -650,13 +650,13 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Increases [Arc Beam](Oath%253A_Arcwarder.md#arc-beam)'s base damage by 50%.
     -   Because Enhance increases your Mantra's base damage, it bypasses the damage modifier cap and increases the efficiency of your more conventional modifiers by giving them a higher base damage to work off of.  
         
-    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) X times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Arc Module: Guard** \[Arcwarder • Oath Talent\] - In Arc Suit You can block attacks from any direction and cannot be backstabbed.
     
-    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) 2 times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
 
@@ -664,7 +664,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Allows you to double jump while in [Arc Suit](Oath%253A_Arcwarder.md#arc-suit).
     -   This has a 10 second cooldown. This cooldown is increased to 15 seconds if used while in combat.  
         
-    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) X times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Mantra\] \[Mobility\]
 
@@ -674,7 +674,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   There is no way to tell if it is active or not until you attempt to use or get hit by an [Enchantment](Enchantments.md).
     -   Only affects weapon Enchantments.  
         
-    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), defeat [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](Scion_of_Ethiron.md) X times // pay [Delta](Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Mantra\]
 

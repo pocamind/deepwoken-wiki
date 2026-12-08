@@ -88,8 +88,7 @@ These weapons are unique to the **Crazy Slots** [Resonance](Resonance.md). Notab
   <td>-</td>
   <td>3</td>
   <td>12</td>
-  <td>1.25x<br>
-  <div>0.5s Attack Duration</div></td>
+  <td>1.25x</td>
   <td>29.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -129,7 +128,7 @@ These weapons are unique to the **Crazy Slots** [Resonance](Resonance.md). Notab
   <td>10</td>
   <td>0.8x<br>
   <div>0.05s Endlag<br>
-  0.8s Attack Duration</div></td>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -143,7 +142,7 @@ These weapons are unique to the **Crazy Slots** [Resonance](Resonance.md). Notab
   <td>9.2</td>
   <td>0.84x<br>
   <div>0.1s Endlag<br>
-  0.8s Attack Duration</div></td>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>

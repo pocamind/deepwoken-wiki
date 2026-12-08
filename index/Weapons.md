@@ -3,7 +3,7 @@ title: Weapons
 revid: 236206
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Character, Mechanics]
+categories: [Pages where template include size is exceeded, Weapons, Character, Mechanics]
 ---
 
 # Weapons
@@ -66,7 +66,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>2</td>
   <td>8</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>5</td>
   <td><b>✗</b></td>
 </tr>
@@ -79,7 +80,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>14.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -92,7 +94,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -105,7 +108,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>19.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -118,7 +122,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21</td>
   <td><b>✓</b></td>
 </tr>
@@ -131,7 +136,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>5.8</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -146,7 +152,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -159,7 +166,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -173,14 +181,15 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Tanto.md">Tanto</a></b><br>
   <div><br>
-  <small><a href="#alloyed-tanto">Alloyed Tanto</a></small></div></td>
+  <a href="#alloyed-tanto">Alloyed Tanto</a></div></td>
   <td>50 LHT</td>
   <td>17</td>
   <td>LHT: 5</td>
@@ -188,7 +197,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -203,7 +213,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -219,9 +230,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>7</td>
-  <td>1.1x</td>
-  <td>23.5<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>23.6<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -233,7 +245,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -250,9 +263,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -266,7 +280,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -279,7 +294,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -292,7 +308,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -305,7 +322,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -318,7 +336,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>15%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -333,8 +352,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
-  <td>26.4</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>25.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -348,7 +368,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.15x</td>
+  <td>1.15x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -361,7 +382,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -375,7 +397,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -389,7 +412,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -404,7 +428,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -417,7 +442,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -430,7 +456,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>5.8</td>
-  <td>1.24x</td>
+  <td>1.24x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -449,7 +476,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -462,7 +490,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -475,7 +504,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -489,7 +519,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>6</td>
-  <td>1.3x</td>
+  <td>1.3x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>10</td>
   <td><b>✗</b></td>
 </tr>
@@ -502,7 +533,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -515,8 +547,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
-  <td>18.3 (9.2)</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>18.3 <abbr>(9.2)</abbr></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -528,7 +561,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -544,7 +578,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>1</td>
   <td>3</td>
-  <td>0.6x</td>
+  <td>0.6x<br>
+  <div>1.1s Attack Duration</div></td>
   <td>1</td>
   <td><b>✗</b></td>
 </tr>
@@ -557,7 +592,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -571,7 +607,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -584,22 +621,24 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Light's_Final_Toll.md"><font>Light's Final Toll</font></a></b></td>
-  <td>60 WLL<br>
-  35 LHT</td>
+  <td>35 LHT<br>
+  60 WLL</td>
   <td>12</td>
-  <td>WLL: 11<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WLL: 11</td>
   <td>10%</td>
   <td>-</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -608,13 +647,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>40 LHT<br>
   75 WND</td>
   <td>15.5</td>
-  <td>WND: 5.5<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WND: 5.5</td>
   <td>10%</td>
   <td>15%</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -629,24 +669,26 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Rimebreakers.md"><font>Rimebreakers</font></a></b></td>
-  <td>50 ICE<br>
-  50 LHT<br>
+  <td>50 LHT<br>
+  50 ICE<br>
   50 WND</td>
   <td>16.5</td>
-  <td>WND: 3.5<br>
-  LHT: 5<br>
-  ICE: 3.5</td>
+  <td>LHT: 5<br>
+  ICE: 3.5<br>
+  WND: 3.5</td>
   <td>5%</td>
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -659,7 +701,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -672,14 +715,15 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Vortex_Echo.md">Vortex Echo</a></b></td>
-  <td>65 CHA<br>
-  65 LHT</td>
+  <td>65 LHT<br>
+  65 CHA</td>
   <td>13.5</td>
   <td>LHT: 8<br>
   CHA: 3.5</td>
@@ -687,7 +731,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -702,12 +747,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 LHT</td>
   <td>15</td>
   <td>LHT: 8</td>
@@ -715,9 +762,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24<br>
-  (<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -730,7 +778,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>6</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -746,7 +795,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -760,7 +810,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -775,7 +826,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5.5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26</td>
   <td><b>✓</b></td>
 </tr>
@@ -789,7 +841,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>5%</td>
   <td>8</td>
   <td>6</td>
-  <td>1.04x</td>
+  <td>1.04x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30</td>
   <td><b>✗</b></td>
 </tr>
@@ -802,7 +855,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -818,7 +872,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -831,7 +886,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -845,7 +901,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -854,28 +911,30 @@ All weapons within the game have the chance of being found with or without diffe
   <td>50 LHT<br>
   75 SDW</td>
   <td>14</td>
-  <td>SDW: 9<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  SDW: 9</td>
   <td>20%</td>
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Coldpoint.md"><font>Coldpoint</font></a></b></td>
-  <td>25 ICE<br>
-  70 LHT</td>
+  <td>70 LHT<br>
+  25 ICE</td>
   <td>15</td>
-  <td>ICE: 4<br>
-  LHT: 7</td>
+  <td>LHT: 7<br>
+  ICE: 4</td>
   <td>10%</td>
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -888,7 +947,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -901,7 +961,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8.1</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✗</b></td>
 </tr>
@@ -914,7 +975,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.05x</td>
+  <td>1.05x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27</td>
   <td><b>✗</b></td>
 </tr>
@@ -928,9 +990,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.4<br>
-  (<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -942,7 +1005,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -955,7 +1019,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -1005,11 +1070,11 @@ All weapons within the game have the chance of being found with or without diffe
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
@@ -1294,22 +1359,24 @@ All weapons within the game have the chance of being found with or without diffe
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -1873,22 +1940,24 @@ All weapons within the game have the chance of being found with or without diffe
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -2582,7 +2651,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>12.5</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -2595,7 +2665,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -2610,7 +2681,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28</td>
   <td><b>✗</b></td>
 </tr>
@@ -2625,7 +2697,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -2641,7 +2714,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -2657,7 +2731,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -2673,7 +2748,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -2688,23 +2764,25 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Gran_Sudaruska.md"><font>Gran Sudaruska</font></a></b></td>
-  <td>75 ICE<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 ICE<br>
   LVL 10</td>
   <td>24</td>
-  <td>ICE: 6<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  ICE: 6</td>
   <td>5%</td>
   <td>-</td>
   <td>6</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -2717,12 +2795,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY</td>
   <td>24</td>
   <td>HVY: 9.5</td>
@@ -2730,9 +2810,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.73x</td>
+  <td>0.73x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>41.1<br>
-  (<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -2744,7 +2825,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>25%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -2757,7 +2839,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -2770,7 +2853,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7</td>
   <td>8</td>
-  <td>0.94x</td>
+  <td>0.94x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -2783,7 +2867,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.91x</td>
+  <td>0.91x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -2796,7 +2881,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.76x</td>
+  <td>0.76x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -2811,7 +2897,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -2826,7 +2913,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -2842,7 +2930,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -2857,7 +2946,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -2870,7 +2960,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>80%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.77x</td>
+  <td>0.77x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -2885,7 +2976,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>7</td>
   <td>10</td>
   <td>0.81x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>35.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -2901,7 +2993,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10</td>
   <td>10</td>
   <td>0.7x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>49.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -2916,8 +3009,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -2930,7 +3024,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>8</td>
   <td>10</td>
   <td>0.8x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -2943,7 +3038,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>32.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -2959,7 +3055,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -2975,15 +3072,16 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Ysley's_Pyre_Keeper.md"><font>Ysley's Pyre Keeper</font></a></b></td>
-  <td>25 HVY<br>
-  75 FIR<br>
-  10 LHT</td>
+  <td>10 LHT<br>
+  25 HVY<br>
+  75 FIR</td>
   <td>21</td>
   <td><abbr>HVY/LHT: 5</abbr><br>
   FIR: 4</td>
@@ -2991,7 +3089,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -3008,7 +3107,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -3024,7 +3124,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -3038,7 +3139,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -3054,28 +3156,31 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Crypt_Blade.md"><font>Crypt Blade</font></a></b></td>
-  <td>75 SDW<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 SDW<br>
   LVL 10</td>
   <td>22</td>
-  <td>SDW: 9<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  SDW: 9</td>
   <td>-</td>
   <td>-</td>
   <td>8.5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
+  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
   <div><br>
   <a href="#alloyed-crescent-cleaver">Alloyed Crescent Cleaver</a></div></td>
   <td>45 HVY<br>
@@ -3086,9 +3191,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35.2<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -3102,7 +3208,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -3118,9 +3225,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -3129,18 +3237,20 @@ All weapons within the game have the chance of being found with or without diffe
   55 ICE<br>
   LVL 10</td>
   <td>22</td>
-  <td>ICE: 4<br>
-  HVY: 7</td>
+  <td>HVY: 7<br>
+  ICE: 4</td>
   <td>15%</td>
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY<br>
   30 MND</td>
   <td>20</td>
@@ -3150,9 +3260,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>40%</td>
   <td>8</td>
   <td>10</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -3164,7 +3275,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>15%</td>
   <td>8</td>
   <td>8</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>43.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -3178,7 +3290,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -3194,7 +3307,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -3210,9 +3324,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
-  <td>39.2<br>
-  (<a href="Status_Effects.md#bleed">+5.9 BLD</a>)</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>39.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -3227,7 +3341,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -3243,12 +3358,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrscleave.md">Kyrscleave</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrscleave.md">Kyrscleave</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 HVY</td>
   <td>23</td>
   <td>HVY: 9</td>
@@ -3256,9 +3373,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.5<br>
-  (<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -3271,12 +3389,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Fractine.md"><font>Fractine</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
+  <td><b><a href="Fractine.md"><font>Fractine</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
   <td>80 HVY<br>
   40 INT<br>
   LVL 10</td>
@@ -3288,7 +3408,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>6</td>
   <td>9(FULL)<br>
   7(BRKN)</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2(FULL)<br>
   <abbr>28.1</abbr>(BRKN)<br>
   (<a href="Status_Effects.md#bleed">+4.2 BLD</a>)(BRKN)</td>
@@ -3304,12 +3425,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>5%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.79x</td>
+  <td>0.79x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>100 HVY<br>
   40 STR</td>
   <td>24</td>
@@ -3318,9 +3441,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2<br>
-  (<a href="Status_Effects.md#bleed">+6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -3335,7 +3459,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>12</td>
   <td>9.5</td>
   <td>0.66x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -3348,7 +3473,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -3362,7 +3488,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -3375,7 +3502,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -3390,7 +3518,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>12</td>
   <td>13</td>
   <td>0.75x<br>
-  0.15s end.</td>
+  <div>0.15s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>45.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -3409,7 +3538,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -3425,7 +3555,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -3439,24 +3570,26 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
-  <td>80 LTN<br>
-  55 HVY<br>
+  <td>55 HVY<br>
+  80 LTN<br>
   20 STR</td>
   <td>23</td>
-  <td>LTN: 7<br>
-  HVY: 4.2</td>
+  <td>HVY: 4.2<br>
+  LTN: 7</td>
   <td>20%</td>
   <td>5%</td>
   <td>8</td>
   <td>8.5</td>
   <td>0.82x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -3470,7 +3603,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>10</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -3483,7 +3617,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -3499,7 +3634,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -3515,7 +3651,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9.5</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -3530,7 +3667,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -3545,7 +3683,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -3561,7 +3700,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>13</td>
   <td>9</td>
   <td>0.73x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -3576,8 +3716,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
-  <td>49.4</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -3589,7 +3730,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -3603,7 +3745,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -3617,7 +3760,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -3632,7 +3776,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -3647,7 +3792,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>9</td>
   <td>10</td>
   <td>0.62x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>49</td>
   <td><b>✗</b></td>
 </tr>
@@ -3661,7 +3807,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>30.5</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -3678,7 +3825,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>5%</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -3692,7 +3840,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>15%</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -3706,7 +3855,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>7.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -3720,7 +3870,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -4329,36 +4480,39 @@ All weapons within the game have the chance of being found with or without diffe
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
   <td>10</td>
-  <td>1.17x</td>
+  <td>1.17x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -4373,8 +4527,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -4388,7 +4543,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -4404,9 +4560,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -4418,7 +4575,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -4431,7 +4589,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>6</td>
   <td>8</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -4449,8 +4608,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.22x</td>
-  <td>23.2</td>
+  <td>1.22x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>24.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -4466,13 +4626,15 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -4483,9 +4645,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -4499,29 +4662,32 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
-  <td>26.8</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Red_Death.md"><font>Red Death</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Red_Death.md"><font>Red Death</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>30 MED<br>
   25 MND<br>
-  45 SDW<br>
   35 BLD<br>
+  45 SDW<br>
   LVL 8</td>
   <td>16</td>
   <td>MED: 2.5<br>
   MND: 2<br>
-  SDW: 3<br>
-  BLD: 3</td>
+  BLD: 3<br>
+  SDW: 3</td>
   <td>25%</td>
   <td>-</td>
   <td>6</td>
   <td>9.5</td>
-  <td>0.92x</td>
+  <td>0.92x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.9<br>
-  (<a href="Status_Effects.md#bleed">+4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -4535,8 +4701,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -4550,7 +4717,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -4566,9 +4734,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 </tbody>
@@ -4603,7 +4772,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>2</td>
   <td>8</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>5</td>
   <td><b>✗</b></td>
 </tr>
@@ -4616,7 +4786,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>14.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -4629,7 +4800,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -4642,7 +4814,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>19.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -4655,7 +4828,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21</td>
   <td><b>✓</b></td>
 </tr>
@@ -4668,7 +4842,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>5.8</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -4683,7 +4858,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -4696,7 +4872,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -4710,14 +4887,15 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Tanto.md">Tanto</a></b><br>
   <div><br>
-  <small><a href="#alloyed-tanto">Alloyed Tanto</a></small></div></td>
+  <a href="#alloyed-tanto">Alloyed Tanto</a></div></td>
   <td>50 LHT</td>
   <td>17</td>
   <td>LHT: 5</td>
@@ -4725,7 +4903,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -4740,7 +4919,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -4756,9 +4936,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>7</td>
-  <td>1.1x</td>
-  <td>23.5<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>23.6<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -4770,7 +4951,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -4787,9 +4969,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -4803,7 +4986,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -4816,7 +5000,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -4829,7 +5014,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -4842,7 +5028,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -4855,7 +5042,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>15%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -4870,8 +5058,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
-  <td>26.4</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>25.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -4885,7 +5074,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.15x</td>
+  <td>1.15x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -4898,7 +5088,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -4912,7 +5103,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -4926,7 +5118,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -4941,7 +5134,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -4954,7 +5148,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -4967,7 +5162,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>5.8</td>
-  <td>1.24x</td>
+  <td>1.24x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -4986,7 +5182,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -4999,7 +5196,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -5012,7 +5210,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -5026,7 +5225,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>9</td>
   <td>6</td>
-  <td>1.3x</td>
+  <td>1.3x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>10</td>
   <td><b>✗</b></td>
 </tr>
@@ -5039,7 +5239,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -5052,8 +5253,9 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
-  <td>18.3 (9.2)</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>18.3 <abbr>(9.2)</abbr></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -5065,7 +5267,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -5081,7 +5284,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>1</td>
   <td>3</td>
-  <td>0.6x</td>
+  <td>0.6x<br>
+  <div>1.1s Attack Duration</div></td>
   <td>1</td>
   <td><b>✗</b></td>
 </tr>
@@ -5094,7 +5298,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -5108,7 +5313,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -5121,22 +5327,24 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Light's_Final_Toll.md"><font>Light's Final Toll</font></a></b></td>
-  <td>60 WLL<br>
-  35 LHT</td>
+  <td>35 LHT<br>
+  60 WLL</td>
   <td>12</td>
-  <td>WLL: 11<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WLL: 11</td>
   <td>10%</td>
   <td>-</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -5145,13 +5353,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>40 LHT<br>
   75 WND</td>
   <td>15.5</td>
-  <td>WND: 5.5<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WND: 5.5</td>
   <td>10%</td>
   <td>15%</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -5166,24 +5375,26 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Rimebreakers.md"><font>Rimebreakers</font></a></b></td>
-  <td>50 ICE<br>
-  50 LHT<br>
+  <td>50 LHT<br>
+  50 ICE<br>
   50 WND</td>
   <td>16.5</td>
-  <td>WND: 3.5<br>
-  LHT: 5<br>
-  ICE: 3.5</td>
+  <td>LHT: 5<br>
+  ICE: 3.5<br>
+  WND: 3.5</td>
   <td>5%</td>
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -5196,7 +5407,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4.5</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -5209,14 +5421,15 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Vortex_Echo.md">Vortex Echo</a></b></td>
-  <td>65 CHA<br>
-  65 LHT</td>
+  <td>65 LHT<br>
+  65 CHA</td>
   <td>13.5</td>
   <td>LHT: 8<br>
   CHA: 3.5</td>
@@ -5224,7 +5437,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -5239,12 +5453,14 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 LHT</td>
   <td>15</td>
   <td>LHT: 8</td>
@@ -5252,9 +5468,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24<br>
-  (<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -5267,7 +5484,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>20%</td>
   <td>6</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -5283,7 +5501,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -5297,7 +5516,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -5312,7 +5532,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5.5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26</td>
   <td><b>✓</b></td>
 </tr>
@@ -5326,7 +5547,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>5%</td>
   <td>8</td>
   <td>6</td>
-  <td>1.04x</td>
+  <td>1.04x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30</td>
   <td><b>✗</b></td>
 </tr>
@@ -5339,7 +5561,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -5355,7 +5578,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -5368,7 +5592,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -5382,7 +5607,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -5391,28 +5617,30 @@ All weapons within the game have the chance of being found with or without diffe
   <td>50 LHT<br>
   75 SDW</td>
   <td>14</td>
-  <td>SDW: 9<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  SDW: 9</td>
   <td>20%</td>
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Coldpoint.md"><font>Coldpoint</font></a></b></td>
-  <td>25 ICE<br>
-  70 LHT</td>
+  <td>70 LHT<br>
+  25 ICE</td>
   <td>15</td>
-  <td>ICE: 4<br>
-  LHT: 7</td>
+  <td>LHT: 7<br>
+  ICE: 4</td>
   <td>10%</td>
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -5425,7 +5653,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -5438,7 +5667,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8.1</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✗</b></td>
 </tr>
@@ -5451,7 +5681,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.05x</td>
+  <td>1.05x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27</td>
   <td><b>✗</b></td>
 </tr>
@@ -5465,9 +5696,10 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.4<br>
-  (<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -5479,7 +5711,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -5492,7 +5725,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -5542,11 +5776,11 @@ All weapons within the game have the chance of being found with or without diffe
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
@@ -5664,7 +5898,8 @@ Daggers
   <td>-</td>
   <td>2</td>
   <td>8</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>5</td>
   <td><b>✗</b></td>
 </tr>
@@ -5677,7 +5912,8 @@ Daggers
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>14.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -5690,7 +5926,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -5703,7 +5940,8 @@ Daggers
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>19.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -5716,7 +5954,8 @@ Daggers
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21</td>
   <td><b>✓</b></td>
 </tr>
@@ -5729,7 +5968,8 @@ Daggers
   <td>-</td>
   <td>4.5</td>
   <td>5.8</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -5744,7 +5984,8 @@ Daggers
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -5757,7 +5998,8 @@ Daggers
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -5771,14 +6013,15 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Tanto.md">Tanto</a></b><br>
   <div><br>
-  <small><a href="#alloyed-tanto">Alloyed Tanto</a></small></div></td>
+  <a href="#alloyed-tanto">Alloyed Tanto</a></div></td>
   <td>50 LHT</td>
   <td>17</td>
   <td>LHT: 5</td>
@@ -5786,7 +6029,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -5801,7 +6045,8 @@ Daggers
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -5817,9 +6062,10 @@ Daggers
   <td>-</td>
   <td>5</td>
   <td>7</td>
-  <td>1.1x</td>
-  <td>23.5<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>23.6<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -5831,7 +6077,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -5848,9 +6095,10 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -5864,7 +6112,8 @@ Daggers
   <td>-</td>
   <td>3.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -5877,7 +6126,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -5890,7 +6140,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -5903,7 +6154,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -5916,7 +6168,8 @@ Daggers
   <td>15%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -5931,8 +6184,9 @@ Daggers
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
-  <td>26.4</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>25.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -5946,7 +6200,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.15x</td>
+  <td>1.15x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -5959,7 +6214,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -5973,7 +6229,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -5987,7 +6244,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -6002,7 +6260,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -6015,7 +6274,8 @@ Daggers
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -6028,7 +6288,8 @@ Daggers
   <td>-</td>
   <td>5</td>
   <td>5.8</td>
-  <td>1.24x</td>
+  <td>1.24x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -6064,7 +6325,8 @@ Cestus
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -6077,7 +6339,8 @@ Cestus
   <td>-</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -6090,7 +6353,8 @@ Cestus
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -6104,7 +6368,8 @@ Cestus
   <td>-</td>
   <td>9</td>
   <td>6</td>
-  <td>1.3x</td>
+  <td>1.3x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>10</td>
   <td><b>✗</b></td>
 </tr>
@@ -6117,7 +6382,8 @@ Cestus
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -6130,8 +6396,9 @@ Cestus
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
-  <td>18.3 (9.2)</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>18.3 <abbr>(9.2)</abbr></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -6143,7 +6410,8 @@ Cestus
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -6159,7 +6427,8 @@ Cestus
   <td>-</td>
   <td>1</td>
   <td>3</td>
-  <td>0.6x</td>
+  <td>0.6x<br>
+  <div>1.1s Attack Duration</div></td>
   <td>1</td>
   <td><b>✗</b></td>
 </tr>
@@ -6172,7 +6441,8 @@ Cestus
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -6186,7 +6456,8 @@ Cestus
   <td>10%</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -6199,22 +6470,24 @@ Cestus
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Light's_Final_Toll.md"><font>Light's Final Toll</font></a></b></td>
-  <td>60 WLL<br>
-  35 LHT</td>
+  <td>35 LHT<br>
+  60 WLL</td>
   <td>12</td>
-  <td>WLL: 11<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WLL: 11</td>
   <td>10%</td>
   <td>-</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -6223,13 +6496,14 @@ Cestus
   <td>40 LHT<br>
   75 WND</td>
   <td>15.5</td>
-  <td>WND: 5.5<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WND: 5.5</td>
   <td>10%</td>
   <td>15%</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -6244,24 +6518,26 @@ Cestus
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Rimebreakers.md"><font>Rimebreakers</font></a></b></td>
-  <td>50 ICE<br>
-  50 LHT<br>
+  <td>50 LHT<br>
+  50 ICE<br>
   50 WND</td>
   <td>16.5</td>
-  <td>WND: 3.5<br>
-  LHT: 5<br>
-  ICE: 3.5</td>
+  <td>LHT: 5<br>
+  ICE: 3.5<br>
+  WND: 3.5</td>
   <td>5%</td>
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -6274,7 +6550,8 @@ Cestus
   <td>-</td>
   <td>4.5</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -6287,14 +6564,15 @@ Cestus
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Vortex_Echo.md">Vortex Echo</a></b></td>
-  <td>65 CHA<br>
-  65 LHT</td>
+  <td>65 LHT<br>
+  65 CHA</td>
   <td>13.5</td>
   <td>LHT: 8<br>
   CHA: 3.5</td>
@@ -6302,7 +6580,8 @@ Cestus
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -6317,12 +6596,14 @@ Cestus
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 LHT</td>
   <td>15</td>
   <td>LHT: 8</td>
@@ -6330,9 +6611,10 @@ Cestus
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24<br>
-  (<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -6345,7 +6627,8 @@ Cestus
   <td>20%</td>
   <td>6</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -6361,7 +6644,8 @@ Cestus
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -6375,7 +6659,8 @@ Cestus
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -6390,7 +6675,8 @@ Cestus
   <td>-</td>
   <td>5.5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26</td>
   <td><b>✓</b></td>
 </tr>
@@ -6404,7 +6690,8 @@ Cestus
   <td>5%</td>
   <td>8</td>
   <td>6</td>
-  <td>1.04x</td>
+  <td>1.04x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30</td>
   <td><b>✗</b></td>
 </tr>
@@ -6417,7 +6704,8 @@ Cestus
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -6450,7 +6738,8 @@ Rapiers
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -6463,7 +6752,8 @@ Rapiers
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -6477,7 +6767,8 @@ Rapiers
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -6486,28 +6777,30 @@ Rapiers
   <td>50 LHT<br>
   75 SDW</td>
   <td>14</td>
-  <td>SDW: 9<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  SDW: 9</td>
   <td>20%</td>
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Coldpoint.md"><font>Coldpoint</font></a></b></td>
-  <td>25 ICE<br>
-  70 LHT</td>
+  <td>70 LHT<br>
+  25 ICE</td>
   <td>15</td>
-  <td>ICE: 4<br>
-  LHT: 7</td>
+  <td>LHT: 7<br>
+  ICE: 4</td>
   <td>10%</td>
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -6520,7 +6813,8 @@ Rapiers
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -6533,7 +6827,8 @@ Rapiers
   <td>-</td>
   <td>5</td>
   <td>8.1</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✗</b></td>
 </tr>
@@ -6546,7 +6841,8 @@ Rapiers
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.05x</td>
+  <td>1.05x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27</td>
   <td><b>✗</b></td>
 </tr>
@@ -6560,9 +6856,10 @@ Rapiers
   <td>-</td>
   <td>4</td>
   <td>8.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.4<br>
-  (<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -6574,7 +6871,8 @@ Rapiers
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -6587,7 +6885,8 @@ Rapiers
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -6654,11 +6953,11 @@ Pistols
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
@@ -6963,22 +7262,24 @@ Pistols
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -7542,22 +7843,24 @@ Pistols
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -8251,7 +8554,8 @@ Pistols
   <td>-</td>
   <td>4</td>
   <td>12.5</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -8264,7 +8568,8 @@ Pistols
   <td>-</td>
   <td>4</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -8279,7 +8584,8 @@ Pistols
   <td>-</td>
   <td>4.5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28</td>
   <td><b>✗</b></td>
 </tr>
@@ -8294,7 +8600,8 @@ Pistols
   <td>-</td>
   <td>5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -8511,22 +8818,24 @@ Swords
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -9107,22 +9416,24 @@ Clubs
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -9901,7 +10212,8 @@ Bows
   <td>-</td>
   <td>4</td>
   <td>12.5</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -9914,7 +10226,8 @@ Bows
   <td>-</td>
   <td>4</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -9929,7 +10242,8 @@ Bows
   <td>-</td>
   <td>4.5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28</td>
   <td><b>✗</b></td>
 </tr>
@@ -9944,7 +10258,8 @@ Bows
   <td>-</td>
   <td>5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -9980,7 +10295,8 @@ Bows
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -9996,7 +10312,8 @@ Bows
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -10012,7 +10329,8 @@ Bows
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -10027,23 +10345,25 @@ Bows
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Gran_Sudaruska.md"><font>Gran Sudaruska</font></a></b></td>
-  <td>75 ICE<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 ICE<br>
   LVL 10</td>
   <td>24</td>
-  <td>ICE: 6<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  ICE: 6</td>
   <td>5%</td>
   <td>-</td>
   <td>6</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -10056,12 +10376,14 @@ Bows
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY</td>
   <td>24</td>
   <td>HVY: 9.5</td>
@@ -10069,9 +10391,10 @@ Bows
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.73x</td>
+  <td>0.73x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>41.1<br>
-  (<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -10083,7 +10406,8 @@ Bows
   <td>25%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -10096,7 +10420,8 @@ Bows
   <td>10%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -10109,7 +10434,8 @@ Bows
   <td>-</td>
   <td>7</td>
   <td>8</td>
-  <td>0.94x</td>
+  <td>0.94x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -10122,7 +10448,8 @@ Bows
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.91x</td>
+  <td>0.91x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -10135,7 +10462,8 @@ Bows
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.76x</td>
+  <td>0.76x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -10150,7 +10478,8 @@ Bows
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -10165,7 +10494,8 @@ Bows
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -10181,7 +10511,8 @@ Bows
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -10196,7 +10527,8 @@ Bows
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -10209,7 +10541,8 @@ Bows
   <td>80%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.77x</td>
+  <td>0.77x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -10224,7 +10557,8 @@ Bows
   <td>7</td>
   <td>10</td>
   <td>0.81x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>35.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -10240,7 +10574,8 @@ Bows
   <td>10</td>
   <td>10</td>
   <td>0.7x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>49.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -10255,8 +10590,9 @@ Bows
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -10269,7 +10605,8 @@ Bows
   <td>8</td>
   <td>10</td>
   <td>0.8x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -10282,7 +10619,8 @@ Bows
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>32.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -10298,7 +10636,8 @@ Bows
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -10314,15 +10653,16 @@ Bows
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Ysley's_Pyre_Keeper.md"><font>Ysley's Pyre Keeper</font></a></b></td>
-  <td>25 HVY<br>
-  75 FIR<br>
-  10 LHT</td>
+  <td>10 LHT<br>
+  25 HVY<br>
+  75 FIR</td>
   <td>21</td>
   <td><abbr>HVY/LHT: 5</abbr><br>
   FIR: 4</td>
@@ -10330,7 +10670,8 @@ Bows
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -10347,7 +10688,8 @@ Bows
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -10363,7 +10705,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -10377,7 +10720,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -10393,28 +10737,31 @@ Bows
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Crypt_Blade.md"><font>Crypt Blade</font></a></b></td>
-  <td>75 SDW<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 SDW<br>
   LVL 10</td>
   <td>22</td>
-  <td>SDW: 9<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  SDW: 9</td>
   <td>-</td>
   <td>-</td>
   <td>8.5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
+  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
   <div><br>
   <a href="#alloyed-crescent-cleaver">Alloyed Crescent Cleaver</a></div></td>
   <td>45 HVY<br>
@@ -10425,9 +10772,10 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35.2<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -10441,7 +10789,8 @@ Bows
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -10457,9 +10806,10 @@ Bows
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -10468,18 +10818,20 @@ Bows
   55 ICE<br>
   LVL 10</td>
   <td>22</td>
-  <td>ICE: 4<br>
-  HVY: 7</td>
+  <td>HVY: 7<br>
+  ICE: 4</td>
   <td>15%</td>
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY<br>
   30 MND</td>
   <td>20</td>
@@ -10489,9 +10841,10 @@ Bows
   <td>40%</td>
   <td>8</td>
   <td>10</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -10503,7 +10856,8 @@ Bows
   <td>15%</td>
   <td>8</td>
   <td>8</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>43.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -10517,7 +10871,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -10533,7 +10888,8 @@ Bows
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -10549,9 +10905,9 @@ Bows
   <td>20%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
-  <td>39.2<br>
-  (<a href="Status_Effects.md#bleed">+5.9 BLD</a>)</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>39.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -10566,7 +10922,8 @@ Bows
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -10582,12 +10939,14 @@ Bows
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrscleave.md">Kyrscleave</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrscleave.md">Kyrscleave</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 HVY</td>
   <td>23</td>
   <td>HVY: 9</td>
@@ -10595,9 +10954,10 @@ Bows
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.5<br>
-  (<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -10610,12 +10970,14 @@ Bows
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Fractine.md"><font>Fractine</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
+  <td><b><a href="Fractine.md"><font>Fractine</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
   <td>80 HVY<br>
   40 INT<br>
   LVL 10</td>
@@ -10627,7 +10989,8 @@ Bows
   <td>6</td>
   <td>9(FULL)<br>
   7(BRKN)</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2(FULL)<br>
   <abbr>28.1</abbr>(BRKN)<br>
   (<a href="Status_Effects.md#bleed">+4.2 BLD</a>)(BRKN)</td>
@@ -10643,12 +11006,14 @@ Bows
   <td>5%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.79x</td>
+  <td>0.79x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>100 HVY<br>
   40 STR</td>
   <td>24</td>
@@ -10657,9 +11022,10 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2<br>
-  (<a href="Status_Effects.md#bleed">+6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -10674,7 +11040,8 @@ Bows
   <td>12</td>
   <td>9.5</td>
   <td>0.66x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -10687,7 +11054,8 @@ Bows
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -10701,7 +11069,8 @@ Bows
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -10714,7 +11083,8 @@ Bows
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -10729,7 +11099,8 @@ Bows
   <td>12</td>
   <td>13</td>
   <td>0.75x<br>
-  0.15s end.</td>
+  <div>0.15s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>45.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -10748,7 +11119,8 @@ Bows
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -10764,7 +11136,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -10778,24 +11151,26 @@ Bows
   <td>-</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
-  <td>80 LTN<br>
-  55 HVY<br>
+  <td>55 HVY<br>
+  80 LTN<br>
   20 STR</td>
   <td>23</td>
-  <td>LTN: 7<br>
-  HVY: 4.2</td>
+  <td>HVY: 4.2<br>
+  LTN: 7</td>
   <td>20%</td>
   <td>5%</td>
   <td>8</td>
   <td>8.5</td>
   <td>0.82x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -10809,7 +11184,8 @@ Bows
   <td>10%</td>
   <td>10</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -10822,7 +11198,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -10838,7 +11215,8 @@ Bows
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -10854,7 +11232,8 @@ Bows
   <td>-</td>
   <td>9.5</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -10869,7 +11248,8 @@ Bows
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -10884,7 +11264,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -10900,7 +11281,8 @@ Bows
   <td>13</td>
   <td>9</td>
   <td>0.73x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -10915,8 +11297,9 @@ Bows
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
-  <td>49.4</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -10928,7 +11311,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -10942,7 +11326,8 @@ Bows
   <td>10%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -10956,7 +11341,8 @@ Bows
   <td>20%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -10971,7 +11357,8 @@ Bows
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -10986,7 +11373,8 @@ Bows
   <td>9</td>
   <td>10</td>
   <td>0.62x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>49</td>
   <td><b>✗</b></td>
 </tr>
@@ -11000,7 +11388,8 @@ Bows
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>30.5</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -11017,7 +11406,8 @@ Bows
   <td>5%</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -11031,7 +11421,8 @@ Bows
   <td>15%</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -11045,7 +11436,8 @@ Bows
   <td>-</td>
   <td>9</td>
   <td>7.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -11059,7 +11451,8 @@ Bows
   <td>20%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -11092,7 +11485,8 @@ Greataxes
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -11108,7 +11502,8 @@ Greataxes
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -11124,7 +11519,8 @@ Greataxes
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -11139,23 +11535,25 @@ Greataxes
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Gran_Sudaruska.md"><font>Gran Sudaruska</font></a></b></td>
-  <td>75 ICE<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 ICE<br>
   LVL 10</td>
   <td>24</td>
-  <td>ICE: 6<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  ICE: 6</td>
   <td>5%</td>
   <td>-</td>
   <td>6</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -11168,12 +11566,14 @@ Greataxes
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY</td>
   <td>24</td>
   <td>HVY: 9.5</td>
@@ -11181,9 +11581,10 @@ Greataxes
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.73x</td>
+  <td>0.73x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>41.1<br>
-  (<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -11195,7 +11596,8 @@ Greataxes
   <td>25%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -11208,7 +11610,8 @@ Greataxes
   <td>10%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -11221,7 +11624,8 @@ Greataxes
   <td>-</td>
   <td>7</td>
   <td>8</td>
-  <td>0.94x</td>
+  <td>0.94x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -11234,7 +11638,8 @@ Greataxes
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.91x</td>
+  <td>0.91x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -11247,7 +11652,8 @@ Greataxes
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.76x</td>
+  <td>0.76x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -11262,7 +11668,8 @@ Greataxes
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -11277,7 +11684,8 @@ Greataxes
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -11293,7 +11701,8 @@ Greataxes
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -11308,7 +11717,8 @@ Greataxes
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -11321,7 +11731,8 @@ Greataxes
   <td>80%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.77x</td>
+  <td>0.77x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -11336,7 +11747,8 @@ Greataxes
   <td>7</td>
   <td>10</td>
   <td>0.81x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>35.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -11352,7 +11764,8 @@ Greataxes
   <td>10</td>
   <td>10</td>
   <td>0.7x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>49.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -11367,8 +11780,9 @@ Greataxes
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -11381,7 +11795,8 @@ Greataxes
   <td>8</td>
   <td>10</td>
   <td>0.8x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -11394,7 +11809,8 @@ Greataxes
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>32.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -11427,7 +11843,8 @@ Greatswords
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -11443,15 +11860,16 @@ Greatswords
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Ysley's_Pyre_Keeper.md"><font>Ysley's Pyre Keeper</font></a></b></td>
-  <td>25 HVY<br>
-  75 FIR<br>
-  10 LHT</td>
+  <td>10 LHT<br>
+  25 HVY<br>
+  75 FIR</td>
   <td>21</td>
   <td><abbr>HVY/LHT: 5</abbr><br>
   FIR: 4</td>
@@ -11459,7 +11877,8 @@ Greatswords
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -11476,7 +11895,8 @@ Greatswords
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -11492,7 +11912,8 @@ Greatswords
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -11506,7 +11927,8 @@ Greatswords
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -11522,28 +11944,31 @@ Greatswords
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Crypt_Blade.md"><font>Crypt Blade</font></a></b></td>
-  <td>75 SDW<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 SDW<br>
   LVL 10</td>
   <td>22</td>
-  <td>SDW: 9<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  SDW: 9</td>
   <td>-</td>
   <td>-</td>
   <td>8.5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
+  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
   <div><br>
   <a href="#alloyed-crescent-cleaver">Alloyed Crescent Cleaver</a></div></td>
   <td>45 HVY<br>
@@ -11554,9 +11979,10 @@ Greatswords
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35.2<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -11570,7 +11996,8 @@ Greatswords
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -11586,9 +12013,10 @@ Greatswords
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -11597,18 +12025,20 @@ Greatswords
   55 ICE<br>
   LVL 10</td>
   <td>22</td>
-  <td>ICE: 4<br>
-  HVY: 7</td>
+  <td>HVY: 7<br>
+  ICE: 4</td>
   <td>15%</td>
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY<br>
   30 MND</td>
   <td>20</td>
@@ -11618,9 +12048,10 @@ Greatswords
   <td>40%</td>
   <td>8</td>
   <td>10</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -11632,7 +12063,8 @@ Greatswords
   <td>15%</td>
   <td>8</td>
   <td>8</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>43.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -11646,7 +12078,8 @@ Greatswords
   <td>-</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -11662,7 +12095,8 @@ Greatswords
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -11678,9 +12112,9 @@ Greatswords
   <td>20%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
-  <td>39.2<br>
-  (<a href="Status_Effects.md#bleed">+5.9 BLD</a>)</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>39.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -11695,7 +12129,8 @@ Greatswords
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -11711,12 +12146,14 @@ Greatswords
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrscleave.md">Kyrscleave</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrscleave.md">Kyrscleave</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 HVY</td>
   <td>23</td>
   <td>HVY: 9</td>
@@ -11724,9 +12161,10 @@ Greatswords
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.5<br>
-  (<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -11739,12 +12177,14 @@ Greatswords
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Fractine.md"><font>Fractine</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
+  <td><b><a href="Fractine.md"><font>Fractine</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
   <td>80 HVY<br>
   40 INT<br>
   LVL 10</td>
@@ -11756,7 +12196,8 @@ Greatswords
   <td>6</td>
   <td>9(FULL)<br>
   7(BRKN)</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2(FULL)<br>
   <abbr>28.1</abbr>(BRKN)<br>
   (<a href="Status_Effects.md#bleed">+4.2 BLD</a>)(BRKN)</td>
@@ -11772,12 +12213,14 @@ Greatswords
   <td>5%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.79x</td>
+  <td>0.79x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>100 HVY<br>
   40 STR</td>
   <td>24</td>
@@ -11786,9 +12229,10 @@ Greatswords
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2<br>
-  (<a href="Status_Effects.md#bleed">+6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -11803,7 +12247,8 @@ Greatswords
   <td>12</td>
   <td>9.5</td>
   <td>0.66x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -11816,7 +12261,8 @@ Greatswords
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -11830,7 +12276,8 @@ Greatswords
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -11843,7 +12290,8 @@ Greatswords
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -11858,7 +12306,8 @@ Greatswords
   <td>12</td>
   <td>13</td>
   <td>0.75x<br>
-  0.15s end.</td>
+  <div>0.15s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>45.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -11894,7 +12343,8 @@ Greathammers
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -11910,7 +12360,8 @@ Greathammers
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -11924,24 +12375,26 @@ Greathammers
   <td>-</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
-  <td>80 LTN<br>
-  55 HVY<br>
+  <td>55 HVY<br>
+  80 LTN<br>
   20 STR</td>
   <td>23</td>
-  <td>LTN: 7<br>
-  HVY: 4.2</td>
+  <td>HVY: 4.2<br>
+  LTN: 7</td>
   <td>20%</td>
   <td>5%</td>
   <td>8</td>
   <td>8.5</td>
   <td>0.82x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -11955,7 +12408,8 @@ Greathammers
   <td>10%</td>
   <td>10</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -11968,7 +12422,8 @@ Greathammers
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -11984,7 +12439,8 @@ Greathammers
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -12000,7 +12456,8 @@ Greathammers
   <td>-</td>
   <td>9.5</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -12015,7 +12472,8 @@ Greathammers
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -12030,7 +12488,8 @@ Greathammers
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -12046,7 +12505,8 @@ Greathammers
   <td>13</td>
   <td>9</td>
   <td>0.73x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -12061,8 +12521,9 @@ Greathammers
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
-  <td>49.4</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -12074,7 +12535,8 @@ Greathammers
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -12088,7 +12550,8 @@ Greathammers
   <td>10%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -12102,7 +12565,8 @@ Greathammers
   <td>20%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -12117,7 +12581,8 @@ Greathammers
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -12132,7 +12597,8 @@ Greathammers
   <td>9</td>
   <td>10</td>
   <td>0.62x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>49</td>
   <td><b>✗</b></td>
 </tr>
@@ -12146,7 +12612,8 @@ Greathammers
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>30.5</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -12180,7 +12647,8 @@ Greatcannons
   <td>5%</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -12194,7 +12662,8 @@ Greatcannons
   <td>15%</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -12208,7 +12677,8 @@ Greatcannons
   <td>-</td>
   <td>9</td>
   <td>7.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -12222,7 +12692,8 @@ Greatcannons
   <td>20%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -12240,62 +12711,122 @@ Hybrid Weapons
 | **[Wyrmtooth](Wyrmtooth.md)** | Sword & Greatsword | 60 MED  
 40 HVY  
 LVL 10 | 20 | MED: 6.5  
-HVY: 4.5 | 25% | \- | 7 | 9 | 0.93x | 36.5 | **✓** |
-| **[Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>)** | Light & Heavy | 25 HVY  
-75 FIR  
-10 LHT | 21 | HVY/LHT: 5  
-FIR: 4 | 15% | \- | 5 | 8 | 0.89x | 35.2 | **✓** |
+HVY: 4.5 | 25% | \- | 7 | 9 | 0.93x  
+
+0.7s Attack Duration
+
+ | 36.5 | **✓** |
+| **[Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>)** | Light & Heavy | 10 LHT  
+25 HVY  
+75 FIR | 21 | HVY/LHT: 5  
+FIR: 4 | 15% | \- | 5 | 8 | 0.89x  
+
+0.7s Attack Duration
+
+ | 35.2 | **✓** |
 | **[Red Death](Red_Death.md)  
 ([Bleed](Status_Effects.md#bleed))** | Shadowcast & Bloodrend | 30 MED  
 25 MND  
-45 SDW  
 35 BLD  
+45 SDW  
 LVL 8 | 16 | MED: 2.5  
 MND: 2  
-SDW: 3  
-BLD: 3 | 25% | \- | 6 | 9.5 | 0.92x | 26.9  
-([+4 BLD](Status_Effects.md#bleed)) | **✓** |
+BLD: 3  
+SDW: 3 | 25% | \- | 6 | 9.5 | 0.92x  
+
+0.7s Attack Duration
+
+ | 26.9  
+
+([+4 BLD](Status_Effects.md#bleed))
+
+ | **✓** |
 | **[Eyes of Ethiron](Eyes_of_Ethiron.md)** | Shadowcast & Galebreathe | 40 MED  
-40 SDW  
 40 WND  
+40 SDW  
 LVL 10 | 16.5 | MED: 4  
-SDW: 4.5  
-WND: 4.5 | 15% | 5% | 5 | 8 | 1.04x | 32.6 | **✓** |
-| **[Ignition Deepcrusher](Ignition_Deepcrusher.md) ([1H Bleed](Status_Effects.md#bleed))** | Sword & Club | 75 MTL  
-40 MED | 20 (2H)  
-18 (1H) | MTL: 4  
-MED: 3 | 20% | \- | 8 (2H)  
+WND: 4.5  
+SDW: 4.5 | 15% | 5% | 5 | 8 | 1.04x  
+
+0.6s Attack Duration
+
+ | 32.6 | **✓** |
+| **[Ignition Deepcrusher](Ignition_Deepcrusher.md) ([1H Bleed](Status_Effects.md#bleed))** | Sword & Club | 40 MED  
+75 MTL | 20 (2H)  
+18 (1H) | MED: 3  
+MTL: 4 | 20% | \- | 8 (2H)  
 4 (1H) | 8 | 1x (2H)  
-1.05x (1H) | 30.5 (2H)  
+1.05x (1H)  
+
+0.6s Attack Duration
+
+ | 30.5 (2H)  
 27.5 (1H)  
-([+4.1 BLD](Status_Effects.md#bleed)) (1H) | **✓** |
-| **[Rimebreakers](Rimebreakers.md)** | Frostdraw & Galebreathe | 50 ICE  
-50 LHT  
-50 WND | 16.5 | WND: 3.5  
-LHT: 5  
-ICE: 3.5 | 5% | \- | 5 | 6 | 1.1x | 31.4 | **✓** |
+
+([+4.1 BLD](Status_Effects.md#bleed))
+
+(1H) | **✓** |
+| **[Rimebreakers](Rimebreakers.md)** | Frostdraw & Galebreathe | 50 LHT  
+50 ICE  
+50 WND | 16.5 | LHT: 5  
+ICE: 3.5  
+WND: 3.5 | 5% | \- | 5 | 6 | 1.1x  
+
+0.5s Attack Duration
+
+ | 31.4 | **✓** |
 | **[Corvidirge Severants](Corvidirge_Severants.md)  
 ([Bleed](Status_Effects.md#bleed))** | Dagger & Twinblade | LHT: 55  
 MED: 55 | 13.5 | LHT: 5  
-MED: 5 | 15% | \- | 5 | 7 | 1.1x | 23.5  
-([+3.5 BLD](Status_Effects.md#bleed)) | **✗** |
+MED: 5 | 15% | \- | 5 | 7 | 1.1x  
+
+0.5s Attack Duration
+
+ | 23.6  
+
+([+3.5 BLD](Status_Effects.md#bleed))
+
+ | **✗** |
 | **[Alloyblood Axe](Alloyblood_Axe.md)** | Bloodrend & Ironsing | [Rising Plasma](Hybrid_Abilities.md#rising-plasma) (Mantra) | 24 | HVY: 3  
 BLD: 5  
-MTL: 5 | 20% | 20% | 7 | 8 | 0.87x | 47.4 | **✓** |
+MTL: 5 | 20% | 20% | 7 | 8 | 0.87x  
+
+0.7s Attack Duration
+
+ | 47.4 (59.3) | **✓** |
 | **[Alloyblood Daggers](Alloyblood_Daggers.md)** | Bloodrend & Ironsing | [Infused Slash](Hybrid_Abilities.md#infused-slash) (Mantra) | 14.5 | LHT: 3  
 BLD: 5  
-MTL: 5 | 15% | \- | 4 | 6 | 1.2x | 28.6 | **✓** |
+MTL: 5 | 15% | \- | 4 | 6 | 1.2x  
+
+0.5s Attack Duration
+
+ | 28.6 | **✓** |
 | **[Alloyblood Spear](Alloyblood_Spear.md)  
 ([Bleed](Status_Effects.md#bleed))** | Bloodrend & Ironsing | [Spinning Serum](Hybrid_Abilities.md#spinning-serum) (Mantra) | 18 | MED: 3  
 BLD: 5  
-MTL: 5 | 25% | 10% | 5 | 9 | 0.95x | 35.6  
-([+5.3](Status_Effects.md#bleed)) | **✓** |
-| **[Saintsblade](Oath%253A_Saintsworn.md#saintsblade)** | Flamecharm, Frostdraw, Galebreathe, Shadowcast & Thundercall | [Oath: Saintsworn](Oath%253A_Saintsworn.md) | 28 | \- | 10% | \- | 7 | 8.5 | 1.04x | 28 | **✗** |
+MTL: 5 | 25% | 10% | 5 | 9 | 0.95x  
+
+0.6s Attack Duration
+
+ | 35.6  
+
+([+5.3 BLD](Status_Effects.md#bleed))
+
+ | **✓** |
+| **[Saintsblade](Oath%253A_Saintsworn.md#saintsblade)** | Flamecharm, Frostdraw, Galebreathe, Shadowcast & Thundercall | [Oath: Saintsworn](Oath%253A_Saintsworn.md) | 28 | N/A | 10% | \- | 7 | 8.5 | 1.04x  
+
+0.6s Attack Duration
+
+ | 28 | **✗** |
 | **[Vapormaw Carbine](Vapormaw_Carbine.md)** | Flamecharm & Frostdraw | 50 MED  
 30 FIR  
 30 ICE | 17 | MED: 4  
 FIR: 3  
-ICE: 3 | \- | \- | 4 | 8 | 1x | 29.8 | **✗** |
+ICE: 3 | \- | \- | 4 | 8 | 1x  
+
+0.6s Attack Duration
+
+ | 29.8 | **✗** |
 
 Elemental
 
@@ -12919,36 +13450,39 @@ Elemental
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
   <td>10</td>
-  <td>1.17x</td>
+  <td>1.17x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -12963,8 +13497,9 @@ Elemental
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -12978,7 +13513,8 @@ Elemental
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -12994,9 +13530,10 @@ Elemental
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -13008,7 +13545,8 @@ Elemental
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -13021,7 +13559,8 @@ Elemental
   <td>10%</td>
   <td>6</td>
   <td>8</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -13039,8 +13578,9 @@ Elemental
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.22x</td>
-  <td>23.2</td>
+  <td>1.22x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>24.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -13056,13 +13596,15 @@ Elemental
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -13073,9 +13615,10 @@ Elemental
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -13089,29 +13632,32 @@ Elemental
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
-  <td>26.8</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Red_Death.md"><font>Red Death</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Red_Death.md"><font>Red Death</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>30 MED<br>
   25 MND<br>
-  45 SDW<br>
   35 BLD<br>
+  45 SDW<br>
   LVL 8</td>
   <td>16</td>
   <td>MED: 2.5<br>
   MND: 2<br>
-  SDW: 3<br>
-  BLD: 3</td>
+  BLD: 3<br>
+  SDW: 3</td>
   <td>25%</td>
   <td>-</td>
   <td>6</td>
   <td>9.5</td>
-  <td>0.92x</td>
+  <td>0.92x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.9<br>
-  (<a href="Status_Effects.md#bleed">+4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -13125,8 +13671,9 @@ Elemental
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -13140,7 +13687,8 @@ Elemental
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -13156,9 +13704,10 @@ Elemental
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 </tbody>
@@ -13201,8 +13750,7 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>-</td>
   <td>3</td>
   <td>12</td>
-  <td>1.25x<br>
-  <div>0.5s Attack Duration</div></td>
+  <td>1.25x</td>
   <td>29.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -13242,7 +13790,7 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>10</td>
   <td>0.8x<br>
   <div>0.05s Endlag<br>
-  0.8s Attack Duration</div></td>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -13256,7 +13804,7 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td>9.2</td>
   <td>0.84x<br>
   <div>0.1s Endlag<br>
-  0.8s Attack Duration</div></td>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -13755,24 +14303,59 @@ Exclusive Weapons
 40 HVY  
 LVL 10 | 22 | SDW: 9  
 HVY: 4 | \- | \- | 9 | 9 | 0.85x  
-0.15s end. | 43.5 | ??? |
+
+0.15s Endlag  
+0.9s Attack Duration
+
+ | 43.5 | ??? |
 | **[Keyblade](Keyblade.md)** | ??? | ??? | ??? | ??? | ??? | ??? | ??? | ??? | ??? | ??? |
-| **[Moonseye Scalpel](<Carrion's_Moonseye_Scalpel.md>)** | 80 MED | 18.5 | INT: 13 | 25% | ??? | 5 | 9 | 0.96x | 36.5 | ??? |
+| **[Moonseye Scalpel](<Carrion's_Moonseye_Scalpel.md>)** | 80 MED | 18.5 | INT: 13 | 25% | ??? | 5 | 9 | 0.96x  
+
+0.6s Attack Duration
+
+ | 36.5 | ??? |
 | **[Moon Blades](Moon_Blades.md) ([Bleed](Status_Effects.md#bleed))** | 60 LHT  
 30 INT | 13 | LHT: 8  
-INT: 2 | 30% | \- | 4 | 6 | 1.25x | 22.8  
-([+3.4 BLD](Status_Effects.md#bleed)) | ??? |
+INT: 2 | 30% | \- | 4 | 6 | 1.25x  
+
+0.5s Attack Duration
+
+ | 22.8  
+
+([+3.4 BLD](Status_Effects.md#bleed))
+
+ | ??? |
 | **[Soulshot](Soulshot.md)** | 150 LHT | 30 | LHT: 12 | 50% | 10% | 7 | 12.5 | 1.3x | 57 | ??? |
-| **[The Rock](The_Rock.md)** | 200 HVY | 102 | HVY: 12 | 25% | \- | 30 | 8 | 0.25x | 193.8 | **✓** |
+| **[The Rock](The_Rock.md)** | 200 HVY | 100 | HVY: 12 | 25% | \- | 30 | 8 | 0.25x  
+
+???s Attack Duration
+
+ | 190 | **✓** |
 | **[Unsung Scythern](Unsung_Scythern.md)** | 75 HVY  
-LVL 10 | 26 | HVY: 9 | 10% | 8 | 8 | 0.8x | \- | 43.6 | ??? |
-| **[Worldpainter Brush](Worldpainter_Brush.md)** | ??? | 23 | HVY: 7 | 20% | \- | 7 | 8.5 | 0.91x | 35.1 | ??? |
+LVL 10 | 26 | HVY: 9 | 10% | 8 | 8 | 0.8x | 0.6x  
+
+1.1s Attack Duration
+
+ | 43.6 | ??? |
+| **[Worldpainter Brush](Worldpainter_Brush.md)** | ??? | 23 | HVY: 7 | 20% | \- | 7 | 8.5 | 0.91x  
+
+0.7s Attack Duration
+
+ | 35.1 | ??? |
 | **[The Endless Wave](The_Endless_Wave.md)** | 60 HVY  
 50 STR | 25 | HVY: 8  
-STR: 1 | 50% | 10 | 15 | 0.92x | \- | 41.9 | ??? |
+STR: 1 | \- | 50% | 10 | 15 | 0.92x  
+
+0.7s Attack Duration
+
+ | 41.9 | ??? |
 | **[Ebonshard Lexicon](Ebonshard_Lexicon.md)** | 200 HVY  
 150 STR | 30 | HVY: 6  
-STR: 10 | 60% | 14 | 11 | 1x | \- | 66 | ??? |
+STR: 10 | \- | 60% | 14 | 11 | 1x  
+
+0.6s Attack Duration
+
+ | 66 | ??? |
 
 ## Stances
 
@@ -13864,7 +14447,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>2</td>
   <td>8</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>5</td>
   <td><b>✗</b></td>
 </tr>
@@ -13877,7 +14461,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>14.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -13890,7 +14475,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -13903,7 +14489,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>19.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -13916,7 +14503,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21</td>
   <td><b>✓</b></td>
 </tr>
@@ -13929,7 +14517,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4.5</td>
   <td>5.8</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -13944,7 +14533,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -13957,7 +14547,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -13971,14 +14562,15 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Tanto.md">Tanto</a></b><br>
   <div><br>
-  <small><a href="#alloyed-tanto">Alloyed Tanto</a></small></div></td>
+  <a href="#alloyed-tanto">Alloyed Tanto</a></div></td>
   <td>50 LHT</td>
   <td>17</td>
   <td>LHT: 5</td>
@@ -13986,7 +14578,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -14001,7 +14594,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -14017,9 +14611,10 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>5</td>
   <td>7</td>
-  <td>1.1x</td>
-  <td>23.5<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>23.6<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -14031,7 +14626,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -14048,9 +14644,10 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -14064,7 +14661,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>3.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -14077,7 +14675,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -14090,7 +14689,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -14103,7 +14703,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -14116,7 +14717,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>15%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -14131,8 +14733,9 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
-  <td>26.4</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>25.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -14146,7 +14749,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.15x</td>
+  <td>1.15x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -14159,7 +14763,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -14173,7 +14778,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -14187,7 +14793,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -14202,7 +14809,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -14215,7 +14823,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -14228,7 +14837,8 @@ For more in-depth info about the weapon class, see [Daggers](Daggers.md).
   <td>-</td>
   <td>5</td>
   <td>5.8</td>
-  <td>1.24x</td>
+  <td>1.24x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -14268,7 +14878,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -14281,7 +14892,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -14294,7 +14906,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -14308,7 +14921,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>9</td>
   <td>6</td>
-  <td>1.3x</td>
+  <td>1.3x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>10</td>
   <td><b>✗</b></td>
 </tr>
@@ -14321,7 +14935,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -14334,8 +14949,9 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
-  <td>18.3 (9.2)</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>18.3 <abbr>(9.2)</abbr></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -14347,7 +14963,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -14363,7 +14980,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>1</td>
   <td>3</td>
-  <td>0.6x</td>
+  <td>0.6x<br>
+  <div>1.1s Attack Duration</div></td>
   <td>1</td>
   <td><b>✗</b></td>
 </tr>
@@ -14376,7 +14994,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -14390,7 +15009,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>10%</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -14403,22 +15023,24 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Light's_Final_Toll.md"><font>Light's Final Toll</font></a></b></td>
-  <td>60 WLL<br>
-  35 LHT</td>
+  <td>35 LHT<br>
+  60 WLL</td>
   <td>12</td>
-  <td>WLL: 11<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WLL: 11</td>
   <td>10%</td>
   <td>-</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -14427,13 +15049,14 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>40 LHT<br>
   75 WND</td>
   <td>15.5</td>
-  <td>WND: 5.5<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WND: 5.5</td>
   <td>10%</td>
   <td>15%</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -14448,24 +15071,26 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Rimebreakers.md"><font>Rimebreakers</font></a></b></td>
-  <td>50 ICE<br>
-  50 LHT<br>
+  <td>50 LHT<br>
+  50 ICE<br>
   50 WND</td>
   <td>16.5</td>
-  <td>WND: 3.5<br>
-  LHT: 5<br>
-  ICE: 3.5</td>
+  <td>LHT: 5<br>
+  ICE: 3.5<br>
+  WND: 3.5</td>
   <td>5%</td>
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -14478,7 +15103,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>4.5</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -14491,14 +15117,15 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Vortex_Echo.md">Vortex Echo</a></b></td>
-  <td>65 CHA<br>
-  65 LHT</td>
+  <td>65 LHT<br>
+  65 CHA</td>
   <td>13.5</td>
   <td>LHT: 8<br>
   CHA: 3.5</td>
@@ -14506,7 +15133,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -14521,12 +15149,14 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 LHT</td>
   <td>15</td>
   <td>LHT: 8</td>
@@ -14534,9 +15164,10 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24<br>
-  (<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -14549,7 +15180,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>20%</td>
   <td>6</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -14565,7 +15197,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -14579,7 +15212,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -14594,7 +15228,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>5.5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26</td>
   <td><b>✓</b></td>
 </tr>
@@ -14608,7 +15243,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>5%</td>
   <td>8</td>
   <td>6</td>
-  <td>1.04x</td>
+  <td>1.04x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30</td>
   <td><b>✗</b></td>
 </tr>
@@ -14621,7 +15257,8 @@ For more in-depth info about the weapon class, see [Fists](Fists.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -14692,11 +15329,11 @@ For more in-depth info about the weapon class, see [Pistols](Pistols.md).
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
@@ -14818,7 +15455,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -14831,7 +15469,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -14845,7 +15484,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -14854,28 +15494,30 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>50 LHT<br>
   75 SDW</td>
   <td>14</td>
-  <td>SDW: 9<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  SDW: 9</td>
   <td>20%</td>
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Coldpoint.md"><font>Coldpoint</font></a></b></td>
-  <td>25 ICE<br>
-  70 LHT</td>
+  <td>70 LHT<br>
+  25 ICE</td>
   <td>15</td>
-  <td>ICE: 4<br>
-  LHT: 7</td>
+  <td>LHT: 7<br>
+  ICE: 4</td>
   <td>10%</td>
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -14888,7 +15530,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -14901,7 +15544,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>8.1</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✗</b></td>
 </tr>
@@ -14914,7 +15558,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.05x</td>
+  <td>1.05x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27</td>
   <td><b>✗</b></td>
 </tr>
@@ -14928,9 +15573,10 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.4<br>
-  (<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -14942,7 +15588,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -14955,7 +15602,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -14991,7 +15639,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>2</td>
   <td>8</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>5</td>
   <td><b>✗</b></td>
 </tr>
@@ -15004,7 +15653,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>14.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -15017,7 +15667,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -15030,7 +15681,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>19.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -15043,7 +15695,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21</td>
   <td><b>✓</b></td>
 </tr>
@@ -15056,7 +15709,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4.5</td>
   <td>5.8</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -15071,7 +15725,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -15084,7 +15739,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -15098,14 +15754,15 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Tanto.md">Tanto</a></b><br>
   <div><br>
-  <small><a href="#alloyed-tanto">Alloyed Tanto</a></small></div></td>
+  <a href="#alloyed-tanto">Alloyed Tanto</a></div></td>
   <td>50 LHT</td>
   <td>17</td>
   <td>LHT: 5</td>
@@ -15113,7 +15770,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -15128,7 +15786,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -15144,9 +15803,10 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>7</td>
-  <td>1.1x</td>
-  <td>23.5<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>23.6<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -15158,7 +15818,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -15175,9 +15836,10 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -15191,7 +15853,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -15204,7 +15867,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -15217,7 +15881,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -15230,7 +15895,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -15243,7 +15909,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>15%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -15258,8 +15925,9 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
-  <td>26.4</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>25.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -15273,7 +15941,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.15x</td>
+  <td>1.15x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -15286,7 +15955,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -15300,7 +15970,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -15314,7 +15985,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -15329,7 +16001,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -15342,7 +16015,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -15355,7 +16029,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>5.8</td>
-  <td>1.24x</td>
+  <td>1.24x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -15374,7 +16049,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -15387,7 +16063,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -15400,7 +16077,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -15414,7 +16092,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>9</td>
   <td>6</td>
-  <td>1.3x</td>
+  <td>1.3x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>10</td>
   <td><b>✗</b></td>
 </tr>
@@ -15427,7 +16106,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -15440,8 +16120,9 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
-  <td>18.3 (9.2)</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>18.3 <abbr>(9.2)</abbr></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -15453,7 +16134,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -15469,7 +16151,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>1</td>
   <td>3</td>
-  <td>0.6x</td>
+  <td>0.6x<br>
+  <div>1.1s Attack Duration</div></td>
   <td>1</td>
   <td><b>✗</b></td>
 </tr>
@@ -15482,7 +16165,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -15496,7 +16180,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>10%</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -15509,22 +16194,24 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Light's_Final_Toll.md"><font>Light's Final Toll</font></a></b></td>
-  <td>60 WLL<br>
-  35 LHT</td>
+  <td>35 LHT<br>
+  60 WLL</td>
   <td>12</td>
-  <td>WLL: 11<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WLL: 11</td>
   <td>10%</td>
   <td>-</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -15533,13 +16220,14 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>40 LHT<br>
   75 WND</td>
   <td>15.5</td>
-  <td>WND: 5.5<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WND: 5.5</td>
   <td>10%</td>
   <td>15%</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -15554,24 +16242,26 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Rimebreakers.md"><font>Rimebreakers</font></a></b></td>
-  <td>50 ICE<br>
-  50 LHT<br>
+  <td>50 LHT<br>
+  50 ICE<br>
   50 WND</td>
   <td>16.5</td>
-  <td>WND: 3.5<br>
-  LHT: 5<br>
-  ICE: 3.5</td>
+  <td>LHT: 5<br>
+  ICE: 3.5<br>
+  WND: 3.5</td>
   <td>5%</td>
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -15584,7 +16274,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4.5</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -15597,14 +16288,15 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Vortex_Echo.md">Vortex Echo</a></b></td>
-  <td>65 CHA<br>
-  65 LHT</td>
+  <td>65 LHT<br>
+  65 CHA</td>
   <td>13.5</td>
   <td>LHT: 8<br>
   CHA: 3.5</td>
@@ -15612,7 +16304,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -15627,12 +16320,14 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 LHT</td>
   <td>15</td>
   <td>LHT: 8</td>
@@ -15640,9 +16335,10 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24<br>
-  (<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -15655,7 +16351,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>20%</td>
   <td>6</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -15671,7 +16368,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -15685,7 +16383,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -15700,7 +16399,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5.5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26</td>
   <td><b>✓</b></td>
 </tr>
@@ -15714,7 +16414,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>5%</td>
   <td>8</td>
   <td>6</td>
-  <td>1.04x</td>
+  <td>1.04x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30</td>
   <td><b>✗</b></td>
 </tr>
@@ -15727,7 +16428,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -15743,7 +16445,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -15756,7 +16459,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -15770,7 +16474,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -15779,28 +16484,30 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>50 LHT<br>
   75 SDW</td>
   <td>14</td>
-  <td>SDW: 9<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  SDW: 9</td>
   <td>20%</td>
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Coldpoint.md"><font>Coldpoint</font></a></b></td>
-  <td>25 ICE<br>
-  70 LHT</td>
+  <td>70 LHT<br>
+  25 ICE</td>
   <td>15</td>
-  <td>ICE: 4<br>
-  LHT: 7</td>
+  <td>LHT: 7<br>
+  ICE: 4</td>
   <td>10%</td>
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -15813,7 +16520,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -15826,7 +16534,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>8.1</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✗</b></td>
 </tr>
@@ -15839,7 +16548,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.05x</td>
+  <td>1.05x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27</td>
   <td><b>✗</b></td>
 </tr>
@@ -15853,9 +16563,10 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.4<br>
-  (<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -15867,7 +16578,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -15880,7 +16592,8 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -15930,11 +16643,11 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
@@ -16244,22 +16957,24 @@ For more in-depth info about the weapon class, see [Swords](Swords.md).
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -17261,22 +17976,24 @@ For more in-depth info about the weapon class, see [Clubs](Clubs.md).
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -17658,7 +18375,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>4</td>
   <td>12.5</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -17671,7 +18389,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>4</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -17686,7 +18405,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>4.5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28</td>
   <td><b>✗</b></td>
 </tr>
@@ -17701,7 +18421,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -17921,22 +18642,24 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -18500,22 +19223,24 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -19209,7 +19934,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>4</td>
   <td>12.5</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -19222,7 +19948,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>4</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -19237,7 +19964,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>4.5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28</td>
   <td><b>✗</b></td>
 </tr>
@@ -19252,7 +19980,8 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>-</td>
   <td>5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -19293,7 +20022,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -19309,7 +20039,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -19325,7 +20056,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -19340,23 +20072,25 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Gran_Sudaruska.md"><font>Gran Sudaruska</font></a></b></td>
-  <td>75 ICE<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 ICE<br>
   LVL 10</td>
   <td>24</td>
-  <td>ICE: 6<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  ICE: 6</td>
   <td>5%</td>
   <td>-</td>
   <td>6</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -19369,12 +20103,14 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY</td>
   <td>24</td>
   <td>HVY: 9.5</td>
@@ -19382,9 +20118,10 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.73x</td>
+  <td>0.73x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>41.1<br>
-  (<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -19396,7 +20133,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>25%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -19409,7 +20147,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>10%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -19422,7 +20161,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>7</td>
   <td>8</td>
-  <td>0.94x</td>
+  <td>0.94x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -19435,7 +20175,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.91x</td>
+  <td>0.91x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -19448,7 +20189,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.76x</td>
+  <td>0.76x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -19463,7 +20205,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -19478,7 +20221,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -19494,7 +20238,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -19509,7 +20254,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -19522,7 +20268,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>80%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.77x</td>
+  <td>0.77x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -19537,7 +20284,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>7</td>
   <td>10</td>
   <td>0.81x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>35.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -19553,7 +20301,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>10</td>
   <td>10</td>
   <td>0.7x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>49.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -19568,8 +20317,9 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -19582,7 +20332,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>8</td>
   <td>10</td>
   <td>0.8x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -19595,7 +20346,8 @@ Greataxes are large axe weapons, bearing an oversized axe head upon a long handl
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>32.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -19630,7 +20382,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -19646,15 +20399,16 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Ysley's_Pyre_Keeper.md"><font>Ysley's Pyre Keeper</font></a></b></td>
-  <td>25 HVY<br>
-  75 FIR<br>
-  10 LHT</td>
+  <td>10 LHT<br>
+  25 HVY<br>
+  75 FIR</td>
   <td>21</td>
   <td><abbr>HVY/LHT: 5</abbr><br>
   FIR: 4</td>
@@ -19662,7 +20416,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -19679,7 +20434,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -19695,7 +20451,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -19709,7 +20466,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -19725,28 +20483,31 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Crypt_Blade.md"><font>Crypt Blade</font></a></b></td>
-  <td>75 SDW<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 SDW<br>
   LVL 10</td>
   <td>22</td>
-  <td>SDW: 9<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  SDW: 9</td>
   <td>-</td>
   <td>-</td>
   <td>8.5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
+  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
   <div><br>
   <a href="#alloyed-crescent-cleaver">Alloyed Crescent Cleaver</a></div></td>
   <td>45 HVY<br>
@@ -19757,9 +20518,10 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35.2<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -19773,7 +20535,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -19789,9 +20552,10 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -19800,18 +20564,20 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   55 ICE<br>
   LVL 10</td>
   <td>22</td>
-  <td>ICE: 4<br>
-  HVY: 7</td>
+  <td>HVY: 7<br>
+  ICE: 4</td>
   <td>15%</td>
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY<br>
   30 MND</td>
   <td>20</td>
@@ -19821,9 +20587,10 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>40%</td>
   <td>8</td>
   <td>10</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -19835,7 +20602,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>15%</td>
   <td>8</td>
   <td>8</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>43.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -19849,7 +20617,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -19865,7 +20634,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -19881,9 +20651,9 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>20%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
-  <td>39.2<br>
-  (<a href="Status_Effects.md#bleed">+5.9 BLD</a>)</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>39.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -19898,7 +20668,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -19914,12 +20685,14 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrscleave.md">Kyrscleave</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrscleave.md">Kyrscleave</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 HVY</td>
   <td>23</td>
   <td>HVY: 9</td>
@@ -19927,9 +20700,10 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.5<br>
-  (<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -19942,12 +20716,14 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Fractine.md"><font>Fractine</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
+  <td><b><a href="Fractine.md"><font>Fractine</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
   <td>80 HVY<br>
   40 INT<br>
   LVL 10</td>
@@ -19959,7 +20735,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>6</td>
   <td>9(FULL)<br>
   7(BRKN)</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2(FULL)<br>
   <abbr>28.1</abbr>(BRKN)<br>
   (<a href="Status_Effects.md#bleed">+4.2 BLD</a>)(BRKN)</td>
@@ -19975,12 +20752,14 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>5%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.79x</td>
+  <td>0.79x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>100 HVY<br>
   40 STR</td>
   <td>24</td>
@@ -19989,9 +20768,10 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2<br>
-  (<a href="Status_Effects.md#bleed">+6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -20006,7 +20786,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>12</td>
   <td>9.5</td>
   <td>0.66x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -20019,7 +20800,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -20033,7 +20815,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -20046,7 +20829,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -20061,7 +20845,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>12</td>
   <td>13</td>
   <td>0.75x<br>
-  0.15s end.</td>
+  <div>0.15s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>45.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -20099,7 +20884,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -20115,7 +20901,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -20129,24 +20916,26 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
-  <td>80 LTN<br>
-  55 HVY<br>
+  <td>55 HVY<br>
+  80 LTN<br>
   20 STR</td>
   <td>23</td>
-  <td>LTN: 7<br>
-  HVY: 4.2</td>
+  <td>HVY: 4.2<br>
+  LTN: 7</td>
   <td>20%</td>
   <td>5%</td>
   <td>8</td>
   <td>8.5</td>
   <td>0.82x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -20160,7 +20949,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>10%</td>
   <td>10</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -20173,7 +20963,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -20189,7 +20980,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -20205,7 +20997,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>9.5</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -20220,7 +21013,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -20235,7 +21029,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -20251,7 +21046,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>13</td>
   <td>9</td>
   <td>0.73x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -20266,8 +21062,9 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
-  <td>49.4</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -20279,7 +21076,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -20293,7 +21091,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>10%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -20307,7 +21106,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>20%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -20322,7 +21122,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -20337,7 +21138,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>9</td>
   <td>10</td>
   <td>0.62x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>49</td>
   <td><b>✗</b></td>
 </tr>
@@ -20351,7 +21153,8 @@ Greathammers are weapons with a heavy metal head mounted at right angles at the 
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>30.5</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -20387,7 +21190,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>5%</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -20401,7 +21205,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>15%</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -20415,7 +21220,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>7.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -20429,7 +21235,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>20%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -20465,7 +21272,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -20481,7 +21289,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -20497,7 +21306,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -20512,23 +21322,25 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Gran_Sudaruska.md"><font>Gran Sudaruska</font></a></b></td>
-  <td>75 ICE<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 ICE<br>
   LVL 10</td>
   <td>24</td>
-  <td>ICE: 6<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  ICE: 6</td>
   <td>5%</td>
   <td>-</td>
   <td>6</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -20541,12 +21353,14 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY</td>
   <td>24</td>
   <td>HVY: 9.5</td>
@@ -20554,9 +21368,10 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.73x</td>
+  <td>0.73x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>41.1<br>
-  (<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -20568,7 +21383,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>25%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -20581,7 +21397,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -20594,7 +21411,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7</td>
   <td>8</td>
-  <td>0.94x</td>
+  <td>0.94x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -20607,7 +21425,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.91x</td>
+  <td>0.91x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -20620,7 +21439,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.76x</td>
+  <td>0.76x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -20635,7 +21455,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -20650,7 +21471,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -20666,7 +21488,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -20681,7 +21504,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -20694,7 +21518,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>80%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.77x</td>
+  <td>0.77x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -20709,7 +21534,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>7</td>
   <td>10</td>
   <td>0.81x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>35.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -20725,7 +21551,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10</td>
   <td>10</td>
   <td>0.7x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>49.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -20740,8 +21567,9 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -20754,7 +21582,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>8</td>
   <td>10</td>
   <td>0.8x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -20767,7 +21596,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>32.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -20783,7 +21613,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -20799,15 +21630,16 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Ysley's_Pyre_Keeper.md"><font>Ysley's Pyre Keeper</font></a></b></td>
-  <td>25 HVY<br>
-  75 FIR<br>
-  10 LHT</td>
+  <td>10 LHT<br>
+  25 HVY<br>
+  75 FIR</td>
   <td>21</td>
   <td><abbr>HVY/LHT: 5</abbr><br>
   FIR: 4</td>
@@ -20815,7 +21647,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -20832,7 +21665,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -20848,7 +21682,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -20862,7 +21697,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -20878,28 +21714,31 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Crypt_Blade.md"><font>Crypt Blade</font></a></b></td>
-  <td>75 SDW<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 SDW<br>
   LVL 10</td>
   <td>22</td>
-  <td>SDW: 9<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  SDW: 9</td>
   <td>-</td>
   <td>-</td>
   <td>8.5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
+  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
   <div><br>
   <a href="#alloyed-crescent-cleaver">Alloyed Crescent Cleaver</a></div></td>
   <td>45 HVY<br>
@@ -20910,9 +21749,10 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35.2<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -20926,7 +21766,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -20942,9 +21783,10 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -20953,18 +21795,20 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   55 ICE<br>
   LVL 10</td>
   <td>22</td>
-  <td>ICE: 4<br>
-  HVY: 7</td>
+  <td>HVY: 7<br>
+  ICE: 4</td>
   <td>15%</td>
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY<br>
   30 MND</td>
   <td>20</td>
@@ -20974,9 +21818,10 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>40%</td>
   <td>8</td>
   <td>10</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -20988,7 +21833,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>15%</td>
   <td>8</td>
   <td>8</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>43.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -21002,7 +21848,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -21018,7 +21865,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -21034,9 +21882,9 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>20%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
-  <td>39.2<br>
-  (<a href="Status_Effects.md#bleed">+5.9 BLD</a>)</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>39.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -21051,7 +21899,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -21067,12 +21916,14 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrscleave.md">Kyrscleave</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrscleave.md">Kyrscleave</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 HVY</td>
   <td>23</td>
   <td>HVY: 9</td>
@@ -21080,9 +21931,10 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.5<br>
-  (<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -21095,12 +21947,14 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Fractine.md"><font>Fractine</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
+  <td><b><a href="Fractine.md"><font>Fractine</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
   <td>80 HVY<br>
   40 INT<br>
   LVL 10</td>
@@ -21112,7 +21966,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>6</td>
   <td>9(FULL)<br>
   7(BRKN)</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2(FULL)<br>
   <abbr>28.1</abbr>(BRKN)<br>
   (<a href="Status_Effects.md#bleed">+4.2 BLD</a>)(BRKN)</td>
@@ -21128,12 +21983,14 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>5%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.79x</td>
+  <td>0.79x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>100 HVY<br>
   40 STR</td>
   <td>24</td>
@@ -21142,9 +21999,10 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2<br>
-  (<a href="Status_Effects.md#bleed">+6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -21159,7 +22017,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>12</td>
   <td>9.5</td>
   <td>0.66x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -21172,7 +22031,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -21186,7 +22046,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -21199,7 +22060,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -21214,7 +22076,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>12</td>
   <td>13</td>
   <td>0.75x<br>
-  0.15s end.</td>
+  <div>0.15s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>45.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -21233,7 +22096,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -21249,7 +22113,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -21263,24 +22128,26 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
-  <td>80 LTN<br>
-  55 HVY<br>
+  <td>55 HVY<br>
+  80 LTN<br>
   20 STR</td>
   <td>23</td>
-  <td>LTN: 7<br>
-  HVY: 4.2</td>
+  <td>HVY: 4.2<br>
+  LTN: 7</td>
   <td>20%</td>
   <td>5%</td>
   <td>8</td>
   <td>8.5</td>
   <td>0.82x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -21294,7 +22161,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>10</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -21307,7 +22175,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -21323,7 +22192,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -21339,7 +22209,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9.5</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -21354,7 +22225,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -21369,7 +22241,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -21385,7 +22258,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>13</td>
   <td>9</td>
   <td>0.73x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -21400,8 +22274,9 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
-  <td>49.4</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -21413,7 +22288,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -21427,7 +22303,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -21441,7 +22318,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>20%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -21456,7 +22334,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -21471,7 +22350,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>9</td>
   <td>10</td>
   <td>0.62x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>49</td>
   <td><b>✗</b></td>
 </tr>
@@ -21485,7 +22365,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>30.5</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -21502,7 +22383,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>5%</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -21516,7 +22398,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>15%</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -21530,7 +22413,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>-</td>
   <td>9</td>
   <td>7.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -21544,7 +22428,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>20%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -21562,62 +22447,122 @@ Hybrid Weapons
 | **[Wyrmtooth](Wyrmtooth.md)** | Sword & Greatsword | 60 MED  
 40 HVY  
 LVL 10 | 20 | MED: 6.5  
-HVY: 4.5 | 25% | \- | 7 | 9 | 0.93x | 36.5 | **✓** |
-| **[Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>)** | Light & Heavy | 25 HVY  
-75 FIR  
-10 LHT | 21 | HVY/LHT: 5  
-FIR: 4 | 15% | \- | 5 | 8 | 0.89x | 35.2 | **✓** |
+HVY: 4.5 | 25% | \- | 7 | 9 | 0.93x  
+
+0.7s Attack Duration
+
+ | 36.5 | **✓** |
+| **[Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>)** | Light & Heavy | 10 LHT  
+25 HVY  
+75 FIR | 21 | HVY/LHT: 5  
+FIR: 4 | 15% | \- | 5 | 8 | 0.89x  
+
+0.7s Attack Duration
+
+ | 35.2 | **✓** |
 | **[Red Death](Red_Death.md)  
 ([Bleed](Status_Effects.md#bleed))** | Shadowcast & Bloodrend | 30 MED  
 25 MND  
-45 SDW  
 35 BLD  
+45 SDW  
 LVL 8 | 16 | MED: 2.5  
 MND: 2  
-SDW: 3  
-BLD: 3 | 25% | \- | 6 | 9.5 | 0.92x | 26.9  
-([+4 BLD](Status_Effects.md#bleed)) | **✓** |
+BLD: 3  
+SDW: 3 | 25% | \- | 6 | 9.5 | 0.92x  
+
+0.7s Attack Duration
+
+ | 26.9  
+
+([+4 BLD](Status_Effects.md#bleed))
+
+ | **✓** |
 | **[Eyes of Ethiron](Eyes_of_Ethiron.md)** | Shadowcast & Galebreathe | 40 MED  
-40 SDW  
 40 WND  
+40 SDW  
 LVL 10 | 16.5 | MED: 4  
-SDW: 4.5  
-WND: 4.5 | 15% | 5% | 5 | 8 | 1.04x | 32.6 | **✓** |
-| **[Ignition Deepcrusher](Ignition_Deepcrusher.md) ([1H Bleed](Status_Effects.md#bleed))** | Sword & Club | 75 MTL  
-40 MED | 20 (2H)  
-18 (1H) | MTL: 4  
-MED: 3 | 20% | \- | 8 (2H)  
+WND: 4.5  
+SDW: 4.5 | 15% | 5% | 5 | 8 | 1.04x  
+
+0.6s Attack Duration
+
+ | 32.6 | **✓** |
+| **[Ignition Deepcrusher](Ignition_Deepcrusher.md) ([1H Bleed](Status_Effects.md#bleed))** | Sword & Club | 40 MED  
+75 MTL | 20 (2H)  
+18 (1H) | MED: 3  
+MTL: 4 | 20% | \- | 8 (2H)  
 4 (1H) | 8 | 1x (2H)  
-1.05x (1H) | 30.5 (2H)  
+1.05x (1H)  
+
+0.6s Attack Duration
+
+ | 30.5 (2H)  
 27.5 (1H)  
-([+4.1 BLD](Status_Effects.md#bleed)) (1H) | **✓** |
-| **[Rimebreakers](Rimebreakers.md)** | Frostdraw & Galebreathe | 50 ICE  
-50 LHT  
-50 WND | 16.5 | WND: 3.5  
-LHT: 5  
-ICE: 3.5 | 5% | \- | 5 | 6 | 1.1x | 31.4 | **✓** |
+
+([+4.1 BLD](Status_Effects.md#bleed))
+
+(1H) | **✓** |
+| **[Rimebreakers](Rimebreakers.md)** | Frostdraw & Galebreathe | 50 LHT  
+50 ICE  
+50 WND | 16.5 | LHT: 5  
+ICE: 3.5  
+WND: 3.5 | 5% | \- | 5 | 6 | 1.1x  
+
+0.5s Attack Duration
+
+ | 31.4 | **✓** |
 | **[Corvidirge Severants](Corvidirge_Severants.md)  
 ([Bleed](Status_Effects.md#bleed))** | Dagger & Twinblade | LHT: 55  
 MED: 55 | 13.5 | LHT: 5  
-MED: 5 | 15% | \- | 5 | 7 | 1.1x | 23.5  
-([+3.5 BLD](Status_Effects.md#bleed)) | **✗** |
+MED: 5 | 15% | \- | 5 | 7 | 1.1x  
+
+0.5s Attack Duration
+
+ | 23.6  
+
+([+3.5 BLD](Status_Effects.md#bleed))
+
+ | **✗** |
 | **[Alloyblood Axe](Alloyblood_Axe.md)** | Bloodrend & Ironsing | [Rising Plasma](Hybrid_Abilities.md#rising-plasma) (Mantra) | 24 | HVY: 3  
 BLD: 5  
-MTL: 5 | 20% | 20% | 7 | 8 | 0.87x | 47.4 | **✓** |
+MTL: 5 | 20% | 20% | 7 | 8 | 0.87x  
+
+0.7s Attack Duration
+
+ | 47.4 (59.3) | **✓** |
 | **[Alloyblood Daggers](Alloyblood_Daggers.md)** | Bloodrend & Ironsing | [Infused Slash](Hybrid_Abilities.md#infused-slash) (Mantra) | 14.5 | LHT: 3  
 BLD: 5  
-MTL: 5 | 15% | \- | 4 | 6 | 1.2x | 28.6 | **✓** |
+MTL: 5 | 15% | \- | 4 | 6 | 1.2x  
+
+0.5s Attack Duration
+
+ | 28.6 | **✓** |
 | **[Alloyblood Spear](Alloyblood_Spear.md)  
 ([Bleed](Status_Effects.md#bleed))** | Bloodrend & Ironsing | [Spinning Serum](Hybrid_Abilities.md#spinning-serum) (Mantra) | 18 | MED: 3  
 BLD: 5  
-MTL: 5 | 25% | 10% | 5 | 9 | 0.95x | 35.6  
-([+5.3](Status_Effects.md#bleed)) | **✓** |
-| **[Saintsblade](Oath%253A_Saintsworn.md#saintsblade)** | Flamecharm, Frostdraw, Galebreathe, Shadowcast & Thundercall | [Oath: Saintsworn](Oath%253A_Saintsworn.md) | 28 | \- | 10% | \- | 7 | 8.5 | 1.04x | 28 | **✗** |
+MTL: 5 | 25% | 10% | 5 | 9 | 0.95x  
+
+0.6s Attack Duration
+
+ | 35.6  
+
+([+5.3 BLD](Status_Effects.md#bleed))
+
+ | **✓** |
+| **[Saintsblade](Oath%253A_Saintsworn.md#saintsblade)** | Flamecharm, Frostdraw, Galebreathe, Shadowcast & Thundercall | [Oath: Saintsworn](Oath%253A_Saintsworn.md) | 28 | N/A | 10% | \- | 7 | 8.5 | 1.04x  
+
+0.6s Attack Duration
+
+ | 28 | **✗** |
 | **[Vapormaw Carbine](Vapormaw_Carbine.md)** | Flamecharm & Frostdraw | 50 MED  
 30 FIR  
 30 ICE | 17 | MED: 4  
 FIR: 3  
-ICE: 3 | \- | \- | 4 | 8 | 1x | 29.8 | **✗** |
+ICE: 3 | \- | \- | 4 | 8 | 1x  
+
+0.6s Attack Duration
+
+ | 29.8 | **✗** |
 
 **Elemental:**
 
@@ -22243,36 +23188,39 @@ Elemental weapons scale off a certain element, but that does not mean that all o
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
   <td>10</td>
-  <td>1.17x</td>
+  <td>1.17x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -22287,8 +23235,9 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -22302,7 +23251,8 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -22318,9 +23268,10 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -22332,7 +23283,8 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -22345,7 +23297,8 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>10%</td>
   <td>6</td>
   <td>8</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -22363,8 +23316,9 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.22x</td>
-  <td>23.2</td>
+  <td>1.22x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>24.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -22380,13 +23334,15 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -22397,9 +23353,10 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -22413,29 +23370,32 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
-  <td>26.8</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Red_Death.md"><font>Red Death</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Red_Death.md"><font>Red Death</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>30 MED<br>
   25 MND<br>
-  45 SDW<br>
   35 BLD<br>
+  45 SDW<br>
   LVL 8</td>
   <td>16</td>
   <td>MED: 2.5<br>
   MND: 2<br>
-  SDW: 3<br>
-  BLD: 3</td>
+  BLD: 3<br>
+  SDW: 3</td>
   <td>25%</td>
   <td>-</td>
   <td>6</td>
   <td>9.5</td>
-  <td>0.92x</td>
+  <td>0.92x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.9<br>
-  (<a href="Status_Effects.md#bleed">+4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -22449,8 +23409,9 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -22464,7 +23425,8 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -22480,9 +23442,10 @@ Elemental weapons scale off a certain element, but that does not mean that all o
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 </tbody>
@@ -22996,24 +23959,59 @@ Exclusive Weapons
 40 HVY  
 LVL 10 | 22 | SDW: 9  
 HVY: 4 | \- | \- | 9 | 9 | 0.85x  
-0.15s end. | 43.5 | ??? |
+
+0.15s Endlag  
+0.9s Attack Duration
+
+ | 43.5 | ??? |
 | **[Keyblade](Keyblade.md)** | ??? | ??? | ??? | ??? | ??? | ??? | ??? | ??? | ??? | ??? |
-| **[Moonseye Scalpel](<Carrion's_Moonseye_Scalpel.md>)** | 80 MED | 18.5 | INT: 13 | 25% | ??? | 5 | 9 | 0.96x | 36.5 | ??? |
+| **[Moonseye Scalpel](<Carrion's_Moonseye_Scalpel.md>)** | 80 MED | 18.5 | INT: 13 | 25% | ??? | 5 | 9 | 0.96x  
+
+0.6s Attack Duration
+
+ | 36.5 | ??? |
 | **[Moon Blades](Moon_Blades.md) ([Bleed](Status_Effects.md#bleed))** | 60 LHT  
 30 INT | 13 | LHT: 8  
-INT: 2 | 30% | \- | 4 | 6 | 1.25x | 22.8  
-([+3.4 BLD](Status_Effects.md#bleed)) | ??? |
+INT: 2 | 30% | \- | 4 | 6 | 1.25x  
+
+0.5s Attack Duration
+
+ | 22.8  
+
+([+3.4 BLD](Status_Effects.md#bleed))
+
+ | ??? |
 | **[Soulshot](Soulshot.md)** | 150 LHT | 30 | LHT: 12 | 50% | 10% | 7 | 12.5 | 1.3x | 57 | ??? |
-| **[The Rock](The_Rock.md)** | 200 HVY | 102 | HVY: 12 | 25% | \- | 30 | 8 | 0.25x | 193.8 | **✓** |
+| **[The Rock](The_Rock.md)** | 200 HVY | 100 | HVY: 12 | 25% | \- | 30 | 8 | 0.25x  
+
+???s Attack Duration
+
+ | 190 | **✓** |
 | **[Unsung Scythern](Unsung_Scythern.md)** | 75 HVY  
-LVL 10 | 26 | HVY: 9 | 10% | 8 | 8 | 0.8x | \- | 43.6 | ??? |
-| **[Worldpainter Brush](Worldpainter_Brush.md)** | ??? | 23 | HVY: 7 | 20% | \- | 7 | 8.5 | 0.91x | 35.1 | ??? |
+LVL 10 | 26 | HVY: 9 | 10% | 8 | 8 | 0.8x | 0.6x  
+
+1.1s Attack Duration
+
+ | 43.6 | ??? |
+| **[Worldpainter Brush](Worldpainter_Brush.md)** | ??? | 23 | HVY: 7 | 20% | \- | 7 | 8.5 | 0.91x  
+
+0.7s Attack Duration
+
+ | 35.1 | ??? |
 | **[The Endless Wave](The_Endless_Wave.md)** | 60 HVY  
 50 STR | 25 | HVY: 8  
-STR: 1 | 50% | 10 | 15 | 0.92x | \- | 41.9 | ??? |
+STR: 1 | \- | 50% | 10 | 15 | 0.92x  
+
+0.7s Attack Duration
+
+ | 41.9 | ??? |
 | **[Ebonshard Lexicon](Ebonshard_Lexicon.md)** | 200 HVY  
 150 STR | 30 | HVY: 6  
-STR: 10 | 60% | 14 | 11 | 1x | \- | 66 | ??? |
+STR: 10 | \- | 60% | 14 | 11 | 1x  
+
+0.6s Attack Duration
+
+ | 66 | ??? |
 
 **All:**
 
@@ -23046,7 +24044,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>2</td>
   <td>8</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>5</td>
   <td><b>✗</b></td>
 </tr>
@@ -23059,7 +24058,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>14.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -23072,7 +24072,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -23085,7 +24086,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>19.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -23098,7 +24100,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21</td>
   <td><b>✓</b></td>
 </tr>
@@ -23111,7 +24114,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4.5</td>
   <td>5.8</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -23126,7 +24130,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -23139,7 +24144,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -23153,14 +24159,15 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Tanto.md">Tanto</a></b><br>
   <div><br>
-  <small><a href="#alloyed-tanto">Alloyed Tanto</a></small></div></td>
+  <a href="#alloyed-tanto">Alloyed Tanto</a></div></td>
   <td>50 LHT</td>
   <td>17</td>
   <td>LHT: 5</td>
@@ -23168,7 +24175,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -23183,7 +24191,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -23199,9 +24208,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>7</td>
-  <td>1.1x</td>
-  <td>23.5<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>23.6<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -23213,7 +24223,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -23230,9 +24241,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -23246,7 +24258,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -23259,7 +24272,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -23272,7 +24286,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -23285,7 +24300,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -23298,7 +24314,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>15%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -23313,8 +24330,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
-  <td>26.4</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>25.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -23328,7 +24346,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.15x</td>
+  <td>1.15x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -23341,7 +24360,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -23355,7 +24375,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -23369,7 +24390,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -23384,7 +24406,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -23397,7 +24420,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -23410,7 +24434,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>5.8</td>
-  <td>1.24x</td>
+  <td>1.24x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -23429,7 +24454,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -23442,7 +24468,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -23455,7 +24482,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -23469,7 +24497,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>6</td>
-  <td>1.3x</td>
+  <td>1.3x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>10</td>
   <td><b>✗</b></td>
 </tr>
@@ -23482,7 +24511,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -23495,8 +24525,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
-  <td>18.3 (9.2)</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>18.3 <abbr>(9.2)</abbr></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -23508,7 +24539,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -23524,7 +24556,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>1</td>
   <td>3</td>
-  <td>0.6x</td>
+  <td>0.6x<br>
+  <div>1.1s Attack Duration</div></td>
   <td>1</td>
   <td><b>✗</b></td>
 </tr>
@@ -23537,7 +24570,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -23551,7 +24585,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>3</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -23564,22 +24599,24 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Light's_Final_Toll.md"><font>Light's Final Toll</font></a></b></td>
-  <td>60 WLL<br>
-  35 LHT</td>
+  <td>35 LHT<br>
+  60 WLL</td>
   <td>12</td>
-  <td>WLL: 11<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WLL: 11</td>
   <td>10%</td>
   <td>-</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -23588,13 +24625,14 @@ Every player-obtainable weapon, excluding offhands.
   <td>40 LHT<br>
   75 WND</td>
   <td>15.5</td>
-  <td>WND: 5.5<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  WND: 5.5</td>
   <td>10%</td>
   <td>15%</td>
   <td>5</td>
   <td>6.5</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -23609,24 +24647,26 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Rimebreakers.md"><font>Rimebreakers</font></a></b></td>
-  <td>50 ICE<br>
-  50 LHT<br>
+  <td>50 LHT<br>
+  50 ICE<br>
   50 WND</td>
   <td>16.5</td>
-  <td>WND: 3.5<br>
-  LHT: 5<br>
-  ICE: 3.5</td>
+  <td>LHT: 5<br>
+  ICE: 3.5<br>
+  WND: 3.5</td>
   <td>5%</td>
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -23639,7 +24679,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4.5</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -23652,14 +24693,15 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Vortex_Echo.md">Vortex Echo</a></b></td>
-  <td>65 CHA<br>
-  65 LHT</td>
+  <td>65 LHT<br>
+  65 CHA</td>
   <td>13.5</td>
   <td>LHT: 8<br>
   CHA: 3.5</td>
@@ -23667,7 +24709,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.12x</td>
+  <td>1.12x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -23682,12 +24725,14 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Drakemaw_Gauntlets.md">Drakemaw Gauntlets</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 LHT</td>
   <td>15</td>
   <td>LHT: 8</td>
@@ -23695,9 +24740,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24<br>
-  (<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -23710,7 +24756,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>6</td>
   <td>6</td>
-  <td>1.11x</td>
+  <td>1.11x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -23726,7 +24773,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.13x</td>
+  <td>1.13x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -23740,7 +24788,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -23755,7 +24804,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5.5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26</td>
   <td><b>✓</b></td>
 </tr>
@@ -23769,7 +24819,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>5%</td>
   <td>8</td>
   <td>6</td>
-  <td>1.04x</td>
+  <td>1.04x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30</td>
   <td><b>✗</b></td>
 </tr>
@@ -23782,7 +24833,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -23798,7 +24850,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>18.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -23811,7 +24864,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -23825,7 +24879,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -23834,28 +24889,30 @@ Every player-obtainable weapon, excluding offhands.
   <td>50 LHT<br>
   75 SDW</td>
   <td>14</td>
-  <td>SDW: 9<br>
-  LHT: 4</td>
+  <td>LHT: 4<br>
+  SDW: 9</td>
   <td>20%</td>
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Coldpoint.md"><font>Coldpoint</font></a></b></td>
-  <td>25 ICE<br>
-  70 LHT</td>
+  <td>70 LHT<br>
+  25 ICE</td>
   <td>15</td>
-  <td>ICE: 4<br>
-  LHT: 7</td>
+  <td>LHT: 7<br>
+  ICE: 4</td>
   <td>10%</td>
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -23868,7 +24925,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -23881,7 +24939,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>8.1</td>
-  <td>1.1x</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✗</b></td>
 </tr>
@@ -23894,7 +24953,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>1.05x</td>
+  <td>1.05x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27</td>
   <td><b>✗</b></td>
 </tr>
@@ -23908,9 +24968,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>8.5</td>
-  <td>1.08x</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.4<br>
-  (<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -23922,7 +24983,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.09x</td>
+  <td>1.09x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -23935,7 +24997,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>1.06x</td>
+  <td>1.06x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>19.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -23985,11 +25048,11 @@ Every player-obtainable weapon, excluding offhands.
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
@@ -24274,22 +25337,24 @@ Every player-obtainable weapon, excluding offhands.
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -24853,22 +25918,24 @@ Every player-obtainable weapon, excluding offhands.
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -25562,7 +26629,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>12.5</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -25575,7 +26643,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>21.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -25590,7 +26659,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4.5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28</td>
   <td><b>✗</b></td>
 </tr>
@@ -25605,7 +26675,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>12</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -25621,7 +26692,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -25637,7 +26709,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -25653,7 +26726,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -25668,23 +26742,25 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>6</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Gran_Sudaruska.md"><font>Gran Sudaruska</font></a></b></td>
-  <td>75 ICE<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 ICE<br>
   LVL 10</td>
   <td>24</td>
-  <td>ICE: 6<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  ICE: 6</td>
   <td>5%</td>
   <td>-</td>
   <td>6</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -25697,12 +26773,14 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>8</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Evanspear_Greataxe.md">Evanspear Greataxe</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY</td>
   <td>24</td>
   <td>HVY: 9.5</td>
@@ -25710,9 +26788,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.73x</td>
+  <td>0.73x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>41.1<br>
-  (<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -25724,7 +26803,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>25%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✓</b></td>
 </tr>
@@ -25737,7 +26817,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -25750,7 +26831,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7</td>
   <td>8</td>
-  <td>0.94x</td>
+  <td>0.94x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -25763,7 +26845,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.91x</td>
+  <td>0.91x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -25776,7 +26859,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.76x</td>
+  <td>0.76x<br>
+  <div>0.9s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -25791,7 +26875,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -25806,7 +26891,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -25822,7 +26908,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -25837,7 +26924,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -25850,7 +26938,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>80%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.77x</td>
+  <td>0.77x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>36.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -25865,7 +26954,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>7</td>
   <td>10</td>
   <td>0.81x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>35.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -25881,7 +26971,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10</td>
   <td>10</td>
   <td>0.7x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>49.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -25896,8 +26987,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -25910,7 +27002,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>8</td>
   <td>10</td>
   <td>0.8x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>51.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -25923,7 +27016,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>32.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -25939,7 +27033,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -25955,15 +27050,16 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Ysley's_Pyre_Keeper.md"><font>Ysley's Pyre Keeper</font></a></b></td>
-  <td>25 HVY<br>
-  75 FIR<br>
-  10 LHT</td>
+  <td>10 LHT<br>
+  25 HVY<br>
+  75 FIR</td>
   <td>21</td>
   <td><abbr>HVY/LHT: 5</abbr><br>
   FIR: 4</td>
@@ -25971,7 +27067,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -25988,7 +27085,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -26004,7 +27102,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -26018,7 +27117,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -26034,28 +27134,31 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>36.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Crypt_Blade.md"><font>Crypt Blade</font></a></b></td>
-  <td>75 SDW<br>
-  40 HVY<br>
+  <td>40 HVY<br>
+  75 SDW<br>
   LVL 10</td>
   <td>22</td>
-  <td>SDW: 9<br>
-  HVY: 4</td>
+  <td>HVY: 4<br>
+  SDW: 9</td>
   <td>-</td>
   <td>-</td>
   <td>8.5</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
+  <td><b><a href="Crescent_Cleaver.md">Crescent Cleaver</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b><br>
   <div><br>
   <a href="#alloyed-crescent-cleaver">Alloyed Crescent Cleaver</a></div></td>
   <td>45 HVY<br>
@@ -26066,9 +27169,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35.2<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -26082,7 +27186,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -26098,9 +27203,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -26109,18 +27215,20 @@ Every player-obtainable weapon, excluding offhands.
   55 ICE<br>
   LVL 10</td>
   <td>22</td>
-  <td>ICE: 4<br>
-  HVY: 7</td>
+  <td>HVY: 7<br>
+  ICE: 4</td>
   <td>15%</td>
   <td>-</td>
   <td>7.5</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="The_Long_Tong_of_the_Law.md">The Long Tong of the Law</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>70 HVY<br>
   30 MND</td>
   <td>20</td>
@@ -26130,9 +27238,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>40%</td>
   <td>8</td>
   <td>10</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>35<br>
-  (<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -26144,7 +27253,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>15%</td>
   <td>8</td>
   <td>8</td>
-  <td>0.84x</td>
+  <td>0.84x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>43.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -26158,7 +27268,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -26174,7 +27285,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -26190,9 +27302,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
-  <td>39.2<br>
-  (<a href="Status_Effects.md#bleed">+5.9 BLD</a>)</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>39.2</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -26207,7 +27319,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -26223,12 +27336,14 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrscleave.md">Kyrscleave</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrscleave.md">Kyrscleave</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 HVY</td>
   <td>23</td>
   <td>HVY: 9</td>
@@ -26236,9 +27351,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.5<br>
-  (<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -26251,12 +27367,14 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Fractine.md"><font>Fractine</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
+  <td><b><a href="Fractine.md"><font>Fractine</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b>(BRKN)</td>
   <td>80 HVY<br>
   40 INT<br>
   LVL 10</td>
@@ -26268,7 +27386,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>6</td>
   <td>9(FULL)<br>
   7(BRKN)</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2(FULL)<br>
   <abbr>28.1</abbr>(BRKN)<br>
   (<a href="Status_Effects.md#bleed">+4.2 BLD</a>)(BRKN)</td>
@@ -26284,12 +27403,14 @@ Every player-obtainable weapon, excluding offhands.
   <td>5%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.79x</td>
+  <td>0.79x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Lumensplitter.md"><font>Lumensplitter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>100 HVY<br>
   40 STR</td>
   <td>24</td>
@@ -26298,9 +27419,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.2<br>
-  (<a href="Status_Effects.md#bleed">+6 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+6 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -26315,7 +27437,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>12</td>
   <td>9.5</td>
   <td>0.66x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>47.4</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -26328,7 +27451,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -26342,7 +27466,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>8.5</td>
   <td>9.2</td>
   <td>0.84x<br>
-  0.1s end.</td>
+  <div>0.1s Endlag<br>
+  0.9s Attack Duration</div></td>
   <td>57</td>
   <td><b>✗</b></td>
 </tr>
@@ -26355,7 +27480,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8</td>
   <td>8.5</td>
-  <td>0.88x</td>
+  <td>0.88x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>35.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -26370,7 +27496,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>12</td>
   <td>13</td>
   <td>0.75x<br>
-  0.15s end.</td>
+  <div>0.15s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>45.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -26389,7 +27516,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -26405,7 +27533,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -26419,24 +27548,26 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
-  <td>80 LTN<br>
-  55 HVY<br>
+  <td>55 HVY<br>
+  80 LTN<br>
   20 STR</td>
   <td>23</td>
-  <td>LTN: 7<br>
-  HVY: 4.2</td>
+  <td>HVY: 4.2<br>
+  LTN: 7</td>
   <td>20%</td>
   <td>5%</td>
   <td>8</td>
   <td>8.5</td>
   <td>0.82x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  0.8s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>
@@ -26450,7 +27581,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>10</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>40.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -26463,7 +27595,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -26479,7 +27612,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.85x</td>
+  <td>0.85x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>38.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -26495,7 +27629,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9.5</td>
   <td>9</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>40.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -26510,7 +27645,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -26525,7 +27661,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -26541,7 +27678,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>13</td>
   <td>9</td>
   <td>0.73x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1s Attack Duration</div></td>
   <td>43.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -26556,8 +27694,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.83x</td>
-  <td>49.4</td>
+  <td>0.83x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>43.5</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -26569,7 +27708,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>9</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42.4</td>
   <td><b>✓</b></td>
 </tr>
@@ -26583,7 +27723,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>42</td>
   <td><b>✗</b></td>
 </tr>
@@ -26597,7 +27738,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>12</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -26612,7 +27754,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>9</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -26627,7 +27770,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>9</td>
   <td>10</td>
   <td>0.62x<br>
-  0.05s end.</td>
+  <div>0.05s Endlag<br>
+  1.1s Attack Duration</div></td>
   <td>49</td>
   <td><b>✗</b></td>
 </tr>
@@ -26641,7 +27785,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>7</td>
   <td>9</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>30.5</td>
   <td><b>✓</b> <b>✓</b></td>
 </tr>
@@ -26658,7 +27803,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>5%</td>
   <td>9</td>
   <td>8.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>39.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -26672,7 +27818,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>15%</td>
   <td>9.5</td>
   <td>8</td>
-  <td>0.82x</td>
+  <td>0.82x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.8</td>
   <td><b>✓</b></td>
 </tr>
@@ -26686,7 +27833,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>9</td>
   <td>7.5</td>
-  <td>0.81x</td>
+  <td>0.81x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>41.9</td>
   <td><b>✗</b></td>
 </tr>
@@ -26700,7 +27848,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>10</td>
   <td>8.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>43.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -27309,36 +28458,39 @@ Every player-obtainable weapon, excluding offhands.
 </tr>
 <tr>
   <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>75 MTL<br>
-  40 MED</td>
+  <td>Sword &amp; Club</td>
+  <td>40 MED<br>
+  75 MTL</td>
   <td>20 (2H)<br>
   18 (1H)</td>
-  <td>MTL: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  MTL: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>8 (2H)<br>
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)</td>
+  1.05x (1H)<br>
+  <div>0.6s Attack Duration</div></td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>) (1H)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>
   <td>10</td>
-  <td>1.17x</td>
+  <td>1.17x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -27353,8 +28505,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -27368,7 +28521,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -27384,9 +28538,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -27398,7 +28553,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>8</td>
   <td>12.5</td>
-  <td>0.8x</td>
+  <td>0.8x<br>
+  <div>0.8s Attack Duration</div></td>
   <td>45</td>
   <td><b>✓</b></td>
 </tr>
@@ -27411,7 +28567,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>6</td>
   <td>8</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -27429,8 +28586,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.22x</td>
-  <td>23.2</td>
+  <td>1.22x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>24.7</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -27446,13 +28604,15 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -27463,9 +28623,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>8.5</td>
   <td>9.5</td>
-  <td>0.86x</td>
+  <td>0.86x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>31.8<br>
-  (<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -27479,29 +28640,32 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>5.5</td>
   <td>6.5</td>
-  <td>1.08x</td>
-  <td>26.8</td>
+  <td>1.08x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>26.3</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Red_Death.md"><font>Red Death</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Red_Death.md"><font>Red Death</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>30 MED<br>
   25 MND<br>
-  45 SDW<br>
   35 BLD<br>
+  45 SDW<br>
   LVL 8</td>
   <td>16</td>
   <td>MED: 2.5<br>
   MND: 2<br>
-  SDW: 3<br>
-  BLD: 3</td>
+  BLD: 3<br>
+  SDW: 3</td>
   <td>25%</td>
   <td>-</td>
   <td>6</td>
   <td>9.5</td>
-  <td>0.92x</td>
+  <td>0.92x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.9<br>
-  (<a href="Status_Effects.md#bleed">+4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -27515,8 +28679,9 @@ Every player-obtainable weapon, excluding offhands.
   <td>20%</td>
   <td>7</td>
   <td>8</td>
-  <td>0.87x</td>
-  <td>47.4</td>
+  <td>0.87x<br>
+  <div>0.7s Attack Duration</div></td>
+  <td>47.4 <abbr>(59.3)</abbr></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -27530,7 +28695,8 @@ Every player-obtainable weapon, excluding offhands.
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -27546,9 +28712,10 @@ Every player-obtainable weapon, excluding offhands.
   <td>10%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 </tbody>
@@ -27630,3 +28797,5 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
 -   The [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), [Metal Greatsword](Metal_Greatsword.md), [Handcuffs](Handcuffs.md), and [Formless Shard](Formless_Shard.md) are the only weapons to lack a scaling stat. To make up for this, Saintsblade, Metal Greatsword, and Sovereign Bangle have very high base damage; Formless Shard and Handcuffs on the other hand...
     -   The above weapons are also the only weapons in the game that do not naturally benefit from [Proficiency](Traits.md#proficiency)'s weapon scaling increase buff. Scaling Rings will still benefit from your Proficiency even on these weapons, however.
 -   Medium has both the highest individual weapon count, as well as the highest amount of weapon categories, out of all three weapon stats.
+
+Template:Nav

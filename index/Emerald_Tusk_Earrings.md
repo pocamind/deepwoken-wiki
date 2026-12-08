@@ -1,6 +1,6 @@
 ---
 title: Emerald Tusk Earrings
-revid: 223093
+revid: 236782
 source: https://deepwoken.fandom.com/wiki/Emerald_Tusk_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Ears, Earrings]
@@ -21,7 +21,7 @@ categories: [Equipment, Ears, Earrings]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Chests from:, Duke Ishamon Erisia, Fishing, Kujae, The Understrand, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs |
+| obtainment | Chests from:, Duke Ishamon Erisia, Fishing, The Understrand, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs |
 | description | ... |
 
 ## Description

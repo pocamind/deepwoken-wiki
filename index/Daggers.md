@@ -94,7 +94,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>2</td>
   <td>8</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>5</td>
   <td><b>✗</b></td>
 </tr>
@@ -107,7 +108,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>14.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -120,7 +122,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -133,7 +136,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>2</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>19.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -146,7 +150,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>5</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21</td>
   <td><b>✓</b></td>
 </tr>
@@ -159,7 +164,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4.5</td>
   <td>5.8</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -174,7 +180,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>21.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -187,7 +194,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>10%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>25.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -201,14 +209,15 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Tanto.md">Tanto</a></b><br>
   <div><br>
-  <small><a href="#alloyed-tanto">Alloyed Tanto</a></small></div></td>
+  <a href="#alloyed-tanto">Alloyed Tanto</a></div></td>
   <td>50 LHT</td>
   <td>17</td>
   <td>LHT: 5</td>
@@ -216,7 +225,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.14x</td>
+  <td>1.14x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -231,7 +241,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✗</b></td>
 </tr>
@@ -247,9 +258,10 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>5</td>
   <td>7</td>
-  <td>1.1x</td>
-  <td>23.5<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <td>1.1x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>23.6<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -261,7 +273,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -278,9 +291,10 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>27.1<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -294,7 +308,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>3.5</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -307,7 +322,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.1</td>
   <td><b>✓</b></td>
 </tr>
@@ -320,7 +336,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -333,7 +350,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -346,7 +364,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>15%</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.6</td>
   <td><b>✗</b></td>
 </tr>
@@ -361,8 +380,9 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>3</td>
   <td>6</td>
-  <td>1.2x</td>
-  <td>26.4</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
+  <td>25.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -376,7 +396,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6.5</td>
-  <td>1.15x</td>
+  <td>1.15x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>26.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -389,7 +410,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24</td>
   <td><b>✓</b></td>
 </tr>
@@ -403,7 +425,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>22.7</td>
   <td><b>✗</b></td>
 </tr>
@@ -417,7 +440,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>24.3</td>
   <td><b>✗</b></td>
 </tr>
@@ -432,7 +456,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.2x</td>
+  <td>1.2x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>28.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -445,7 +470,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>4</td>
   <td>6</td>
-  <td>1.25x</td>
+  <td>1.25x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>31.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -458,7 +484,8 @@ Daggers uses the default Dagger critical, a series of 3 quick slashes. The first
   <td>-</td>
   <td>5</td>
   <td>5.8</td>
-  <td>1.24x</td>
+  <td>1.24x<br>
+  <div>0.5s Attack Duration</div></td>
   <td>23.8</td>
   <td><b>✗</b></td>
 </tr>

@@ -110,11 +110,11 @@ Despite having the highest range of all the weapons, utilizing the range can oft
 </tr>
 <tr>
   <td><b><a href="Iron_Requiem.md"><font>Iron Requiem</font></a></b></td>
-  <td>75 MTL<br>
-  40 LHT</td>
+  <td>40 LHT<br>
+  75 MTL</td>
   <td>18</td>
-  <td>MTL: 4<br>
-  LHT: 3</td>
+  <td>LHT: 3<br>
+  MTL: 4</td>
   <td>-</td>
   <td>-</td>
   <td>1</td>

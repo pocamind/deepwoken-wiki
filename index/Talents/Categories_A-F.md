@@ -437,8 +437,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Alloyblood
 
 -   **Composite Path: Alloyblood** \[Common Talent\] - Fuse the Ironsing rods from Ironsing mantras and Blood Poison from Bloodrend mantras into a composite plasma that flows in your opponents blood. Your Bloodrend mantras are now silver.
-    -   Your Metal Rod and Blood Poison buildup is replaced with Composite Alloy buildup. A certain threshold of Composite Alloy must be built up to cast Alloyblood Mantras.
-    -   The built up Composite Alloy amount is displayed in a grey number over your opponent's head.
+    -   Your Metal Rod and Blood Poison buildup is replaced with [Composite Plasma](../Status_Effects.md#composite-plasma) buildup. A certain threshold of Composite Plasma must be built up to cast Alloyblood Mantras.
+    -   Composite Plasma caps at 561.
+    -   Turns your blood and Bloodrend Mantras into a blue-ish grey color.
     -   Not to be confused with [Iron Veins](../Talents.md#iron-veins), a Talent that used to be called "Alloyblood".  
         
     -   Prerequisites: 50 Bloodrend, 50 Ironsing  
@@ -464,7 +465,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Weapon\] \[Critical Attack\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Plasma Signal** \[Common Talent\] - Your opponent now signals a noise and are highlighted when they have enough plasma for you to cast your [Rising Plasma](../Hybrid_Abilities.md#rising-plasma) mantra. Raise your opponent's plasma by 10% when this happens.
-    
+    -   Any time your opponent gains [Composite Plasma](../Status_Effects.md#composite-plasma) while they have 85 or more, they will be highlighted grey, and the amount of Composite Plasma they have will be displayed in a grey number above their head.
+    -   When this procs, the amount of Composite Plasma your opponent had is increased by 10%. This takes place _before_ your attack's status application goes into effect. For example, if your opponent has 400 Composite Plasma, and you land an attack that applies 10, then your opponent will end up with 450 (400 + 10% + 10) after the attack lands.  
+        
     -   Prerequisites: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 55 Bloodrend, 55 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Debuff\] \[Multi-Attunement\]
@@ -476,13 +479,15 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Stored Plasma** \[Common Talent\] - Feinting an alloyblood mantra increases the duration of the next weapon summoned from an alloyblood mantra by 33%.
-    
+    -   Increases Alloyblood Mantra duration from 15 seconds to 20.  
+        
     -   Prerequisites: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 60 Bloodrend, 60 Ironsing  
         
     -   Tags: \[Bloodrend\] \[Ironsing\] \[Feint\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Ultrafiltration** \[Common Talent\] - Filter out your bloodalloy hybrid mantras' composite plasma, allowing them to apply ironsing/bloodrend elemental effects once again.
-    -   Your Alloyblood Mantras ([Infused Slash](../Hybrid_Abilities.md#infused-slash), [Rising Plasma](../Hybrid_Abilities.md#rising-plasma), and [Spinning Serum](../Hybrid_Abilities.md#spinning-serum)) now apply Blood Poisoning and Metal Rods on hit.  
+    -   Your Alloyblood Mantras ([Infused Slash](../Hybrid_Abilities.md#infused-slash), [Rising Plasma](../Hybrid_Abilities.md#rising-plasma), and [Spinning Serum](../Hybrid_Abilities.md#spinning-serum)) now apply Blood Poisoning and Metal Rods on hit **instead of** [Composite Plasma](../Status_Effects.md#composite-plasma).
+    -   Applies 1 Metal Rod per hit.  
         
     -   Prerequisites: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 65 Bloodrend, 65 Ironsing  
         
@@ -570,7 +575,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Arcwarder
 
 -   **Oath: Arcwarder** \[Oath Talent\] - You [vow](../Glossary.md#vows) to be a shield for your comrades, to wear your regalia with pride and serve the greater collective. From each according to their ability, to each according to their needs. (+1 Wildcard Mantra Slot, +2 Combat Mantra Slots, +5% PEN)
-    -   See [Oath: Arcwarder](../Oath%253A_Arcwarder.md).  
+    -   For more information, see [Oath: Arcwarder](../Oath%253A_Arcwarder.md).  
         
     -   Prerequisites: 20 Fortitude, 20 Flamecharm, 20 Thundercall, complete [Alpha](../Alpha.md)'s quest  
         
@@ -588,7 +593,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   If your posture would reach 100% while in the [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit), you instantly eject from it instead of being guard broken, launching yourself backwards and preventing stun.
     -   Upon ejecting from the Arc Suit, your posture will be set to 50%.  
         
-    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) 1 time // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Guardbreak\] \[Mantra\]
 
@@ -597,13 +602,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Increases [Arc Beam](../Oath%253A_Arcwarder.md#arc-beam)'s base damage by 50%.
     -   Because Enhance increases your Mantra's base damage, it bypasses the damage modifier cap and increases the efficiency of your more conventional modifiers by giving them a higher base damage to work off of.  
         
-    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Arc Module: Guard** \[Oath Talent\] - In Arc Suit You can block attacks from any direction and cannot be backstabbed.
     
-    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) 2 times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
 
@@ -611,7 +616,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Allows you to double jump while in [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit).
     -   This has a 10 second cooldown. This cooldown is increased to 15 seconds if used while in combat.  
         
-    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mantra\] \[Mobility\]
 
@@ -621,7 +626,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   There is no way to tell if it is active or not until you attempt to use or get hit by an [Enchantment](../Enchantments.md).
     -   Only affects weapon Enchantments.  
         
-    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), defeat [Chaser](../Chaser,_Scholar_of_the_Crimson_Contract.md) or [Scion of Ethiron](../Scion_of_Ethiron.md) X times // pay [Delta](../Delta.md) 10 to skip Arcwarder's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Mantra\]
 
@@ -873,7 +878,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Bladeharper
 
 -   **Oath: Bladeharper** \[Oath Talent\] - You [vow](../Glossary.md#vows) to carry your blades as an instrument, to lend yourself to any cause it guides you to. Collapse the infinite number of possibilities ahead of you into just one. The blade keeps you as much as you keep it. (+3 Combat Mantra Slots, +5% PEN)
-    -   See [Oath: Bladeharper](../Oath%253A_Bladeharper.md)  
+    -   For more information, see [Oath: Bladeharper](../Oath%253A_Bladeharper.md).  
         
     -   Prerequisites: 25 Agility // 25 Strength, 75 MED // a combined total of 90 in any weapon stat (75 MED // LHT + MED + HVY ≥ 90), defeat yourself after interacting with a [Sky Statue](../Sky_Statue.md)  
         
@@ -882,7 +887,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 -   **Float Like a Butterfly** \[Oath Talent\] - While having [True Strength](../Status_Effects.md#true-strength) active, cancel your air dash to enter a frenzy of slashes.
     -   It has a cooldown of 5 seconds.  
         
-    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), Defeat Mind Reflection for the third time  
+    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), progress the Bladeharper Oath; see [Oath: Bladeharper](../Oath%253A_Bladeharper.md) for more information  
         
     -   Tags: \[[Bladeharper](../Oath%253A_Bladeharper.md)\] \[Dodge\]
 
@@ -901,7 +906,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   If you go below 10% HP, Reveal will automatically turn itself off, and it cannot be turned back on again until you have over 10% health.
     -   Oddly enough, Reveal procs things that require you to take damage like [Prediction](../Attunement-less.md#prediction) despite Reveal not actually dealing damage. Your current HP does not need to get replaced with Wither for this to take affect, and other sources of Wither application/True Strength do not do this.  
         
-    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), Defeat Mind Reflection for the third time  
+    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), progress the Bladeharper Oath; see [Oath: Bladeharper](../Oath%253A_Bladeharper.md) for more information  
         
     -   Tags: \[[Bladeharper](../Oath%253A_Bladeharper.md)\] \[Speed Boost\] \[Tool\] \[Wither\]
 
@@ -909,7 +914,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Proc condition is removed and damage is increased if in [True Strength](../Status_Effects.md#true-strength).
     -   Applies to all forms of uppercuts, including Mantras such as [Rising Flame](../Flamecharm.md#rising-flame), Round Spark [Skyshatter Kick](../Attunement-less.md#skyshatter-kick), or certain weapon criticals such as the [Wraithclaw](../Wraithclaw.md).  
         
-    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), Defeat Mind Reflection for the second time  
+    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), progress the Bladeharper Oath; see [Oath: Bladeharper](../Oath%253A_Bladeharper.md) for more information  
         
     -   Tags: \[[Bladeharper](../Oath%253A_Bladeharper.md)\] \[Uppercut\]
 
@@ -919,14 +924,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         -   Landing weapon attacks will build up 2 stacks each.
         -   Landing non weapon attacks (like [Burn](../Status_Effects.md#burn), Mantras, Eruptions, etc.) build up 1 stack each. [Bleed](../Status_Effects.md#bleed) does not build up stacks however.  
             
-    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), Defeat Mind Reflection for the second time  
+    -   Prerequisites: [Oath: Bladeharper](../Oath%253A_Bladeharper.md), progress the Bladeharper Oath; see [Oath: Bladeharper](../Oath%253A_Bladeharper.md) for more information  
         
     -   Tags: \[[Bladeharper](../Oath%253A_Bladeharper.md)\] \[Speed Boost\]
 
 ### Blightsurger
 
 -   **Oath: Blightsurger** \[Oath Talent\] - Fists and storm. Wield sacred lightning, tear through foes and leave them withered. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Blightsurger](../Oath%253A_Blightsurger.md)  
+    -   For more information, see [Oath: Blightsurger](../Oath%253A_Blightsurger.md).  
         
     -   Prerequisites: Combined total of 80 in Strength/Fortitude/Agility (STR + FTD + AGL ≥ 80), combined total of 40 in Galebreathe/Thundercall (WND + LTN ≥ 40), high ally [The Hundred Legions](../The_Hundred_Legions.md) reputation, defeat [Titus](../Titus_Fulminus_Destellus.md), speak to [Brutus](../Brutus.md)  
         
@@ -936,7 +941,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   This puts your opponent's mobility slot Mantras on a 3 second cooldown whenever Blightshock is applied from a Blightsurger Mantra.
     -   This does **not** proc on the Blightshock from the Sovereign Bangle weapon.  
         
-    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), use [Sovereign State](../Talents.md#sovereign-state) while in combat 50 times  
+    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), progress the Blightsurger Oath; see [Oath: Blightsurger](../Oath%253A_Blightsurger.md) for more information  
         
     -   Tags: \[[Blightsurger](../Oath%253A_Blightsurger.md)\] \[Debuff\]
 
@@ -945,21 +950,21 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   [Sovereign Bangle](../Oath%253A_Blightsurger.md#sovereign-bangle), the Blightsurger exclusive weapon, and Blightsurge Mantras gain +15% more PEN.
     -   Because Blightsurger Mantras deal pure Oath damage, the PEN given to your Mantras only matter in specific scenarios, such as fighting an [Oathless](../Oath%253A_Oathless.md) player, or someone who is using [Reinforce](../Attunement-less.md#reinforce).  
         
-    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), use [Sovereign State](../Talents.md#sovereign-state) while in combat 30 times  
+    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), progress the Blightsurger Oath; see [Oath: Blightsurger](../Oath%253A_Blightsurger.md) for more information  
         
     -   Tags: \[[Blightsurger](../Oath%253A_Blightsurger.md)\] \[PEN\]
 
 -   **Blighted Touch** \[Oath Talent\] - Landing Basic Attacks during [Sovereign State](../Talents.md#sovereign-state) now applies [Blightshock](../Status_Effects.md#blightshock).
     -   This allows your [Sovereign Bangle](../Oath%253A_Blightsurger.md#sovereign-bangle) to apply [Wither](../Status_Effects.md#wither) on hit.  
         
-    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), use [Sovereign State](../Talents.md#sovereign-state) while in combat 20 times  
+    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), progress the Blightsurger Oath; see [Oath: Blightsurger](../Oath%253A_Blightsurger.md) for more information  
         
     -   Tags: \[[Blightsurger](../Oath%253A_Blightsurger.md)\] \[Debuff\] \[Weapon Attack\] \[Wither\]
 
 -   **Blightlash** \[Oath Talent\] - Your swing range is enhanced during Sovereign State.
     -   Increases the range of the Sovereign Bangle from 6 to 7.  
         
-    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), use [Sovereign State](../Talents.md#sovereign-state) while in combat 60 times  
+    -   Prerequisites: [Oath: Blightsurger](../Oath%253A_Blightsurger.md), progress the Blightsurger Oath; see [Oath: Blightsurger](../Oath%253A_Blightsurger.md) for more information  
         
     -   Tags: \[[Blightsurger](../Oath%253A_Blightsurger.md)\] \[Range\] \[Weapon Attack\]
 
@@ -979,7 +984,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Blindseer
 
 -   **Oath: Blindseer** \[Oath Talent\] - You [vow](../Glossary.md#vows) to not let the horrors of the world pierce your tightly fastened blindfold. Everything is simply as we choose to perceive it. (+1 Combat Mantra Slot, +1 Support Mantra Slot, +1 Wildcard Mantra Slot, +5% PEN, +10 Sanity)
-    -   See [Oath: Blindseer](../Oath%253A_Blindseer.md).
+    -   For more information, see [Oath: Blindseer](../Oath%253A_Blindseer.md).
     -   Note: you can remove the prerequisite Talents after obtaining this Oath.  
         
     -   Prerequisites: [Breathing Exercise](../Talents.md#breathing-exercise), [Conquer Your Fears](../Talents.md#conquer-your-fears), [Disbelief](../Talents.md#disbelief), [Blinded](../Talents.md#blinded) Talent // [Blind](../Boons_and_Flaws.md#flaws) Flaw, 40 Willpower, and read the inscriptions in The [Temple of the Forgotten Flame](../The_Temple_of_the_Forgotten_Flame.md)  
@@ -993,7 +998,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   This works on anyone who is invisible, yourself and monsters included.
     -   Because your body is rendered out while in first person, All-Seeing Eye triggers on yourself. You can see the swirling effect if you look downwards.  
         
-    -   Prerequisites: [Oath: Blindseer](../Oath%253A_Blindseer.md), help 4 Pathfinders without [Oaths](../Oaths.md) escape their [Depths Trials](../Cathedral_of_the_Interstice.md) OR pay 10 to the wall text you obtained the Oath from to skip Blindseer's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Blindseer](../Oath%253A_Blindseer.md), progress the Blindseer Oath; see [Oath: Blindseer](../Oath%253A_Blindseer.md) for more information  
         
     -   Tags: \[[Blindseer](../Oath%253A_Blindseer.md)\]
 
@@ -1007,7 +1012,8 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Debuff\] \[Mantra\]
 
 -   **Smell of Blood** \[Rare Talent\] - Enemies that touch your blood pools or are blockbroken by you are afflicted with **[Bloodscent](../Status_Effects.md#bloodscent)** for 6s.
-    -   Bloodscent shows your opponent's blood percentage or blood hemorrhage percentage in PvE as a red number, and their [Blood Poisoning](../Status_Effects.md#blood-poisoning) percentage as a pink number.  
+    -   Bloodscent shows your opponent's blood percentage or blood hemorrhage percentage in PvE as a red number, and their [Blood Poisoning](../Status_Effects.md#blood-poisoning) percentage as a pink number.
+    -   Does not display the amount of [Composite Plasma](../Status_Effects.md#composite-plasma) (from [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)) your opponent has.  
         
     -   Prerequisites: 65 Bloodrend  
         

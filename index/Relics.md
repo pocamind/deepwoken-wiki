@@ -1,6 +1,6 @@
 ---
 title: Relics
-revid: 236741
+revid: 236758
 source: https://deepwoken.fandom.com/wiki/Relics
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Relics]

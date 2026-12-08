@@ -1,6 +1,6 @@
 ---
 title: The Hundred Legions
-revid: 234730
+revid: 236780
 source: https://deepwoken.fandom.com/wiki/The_Hundred_Legions
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Factions, The Hundred Legions]
@@ -28,28 +28,26 @@ The Legion has several war heroes that are depicted by either their ornaments or
 
 ### Legions
 
-The Hundred Legions consists of one hundred legions:
+Only 7 named Legions have been revealed ingame out of the Hundred. This consists of:
 
--   The 11th Legion.
-    -   consists of [Amara](Amara.md), [Atra](Atra.md), [Caitus](Caitus.md), [Gaius](Gaius.md), and [Lars](Lars.md).
-    -   Has associated outfit, [11th Legion Plate](11th_Legion_Plate.md).
--   The 21st Legion.
-    -   Has an associated [Specialist set](Specialist_Plate.md) style.
--   The 49th Legion.
-    -   consists of [Polymarch Legion Soldiers](<Legion_Soldier_(The_Polymarch).md>) and [General Titus Juventius](General_Titus_Juventius.md), now known as [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md).
-    -   Has an associated [Specialist set](Specialist_Plate.md) style.
--   The 77th Legion.
-    -   Implied to be the inventers of the [Imperator's Fury](<Imperator's_Fury.md>)
--   The 84th Legion.
-    -   Has an associated [Specialist set](Specialist_Plate.md) style.
+-   **The 11th Legion**. This legion consists of scouts who are tasked with observing the Eastern Conflict.
+    -   Named members: [Amara](Amara.md), [Atra](Atra.md), [Caitus](Caitus.md), [Gaius](Gaius.md), and [Lars](Lars.md).
+    -   Gear: [11th Legion Plate](11th_Legion_Plate.md).
 
-Other notable members and unnumbered legions:
+-   **The 21st Legion**. Only mentioned by name though the [Shock Trooper](Shock_Trooper_Plate.md) Set and [Specialist Set](Specialist_Plate.md), they are a primarily black and gold legion.
 
--   The Evanspear Centurion.
-    -   Has associated equipment, [Evanspear War set](Evanspear_War_Helmet.md) and [Reinforced War set](Reinforced_War_Helmet.md).
-    -   Has an associated weapon, the [Evanspear Greataxe](Evanspear_Greataxe.md)
--   The Immortals
-    -   Has an associated [Specialist set](Specialist_Plate.md) style.
+-   **The 49th Legion**. A Red and Gold Legion lead by [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md). The legion had presided over Aratel since the events of [Vow of Iron](Vow_of_Iron.md) on [the Polymarch](The_Polymarch.md) until Titus surrendered to [The Central Authority](The_Central_Authority.md) by “high command.” It’s unknown who leads the 49th legion in Titus’ absence or if they are waiting for his return.
+    
+    -   Members: [Legion Soldier (The Polymarch)](<Legion_Soldier_(The_Polymarch).md>), and [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md).
+    -   Gear: [Shock Trooper](Shock_Trooper_Plate.md) Set, [Specialist Set](Specialist_Plate.md) and [Icarus Sun Shield](Icarus_Sun_Shield.md)
+
+-   **Imperators of the 77th**. Only named though the [Imperator's Fury](<Imperator's_Fury.md>) they are one of the select Legions to implant stakes into their bodies to enhance their physical abilities.
+
+-   **The 84th Legion**. Only mentioned by name though the [Shock Trooper](Shock_Trooper_Plate.md) Set and [Specialist Set](Specialist_Plate.md), they are a primarily rose gold and purple legion.
+
+-   **The Evanspear Centurion**. Mentioned by name though the [Evanspear War Set](Evanspear_War_Plate.md) and [Reinforced War Set](Reinforced_War_Plate.md) they are known for their brutal offense. One of their weaponry, the [Evanspear Greataxe](Evanspear_Greataxe.md) can be seen wielded by a [Khan](Khan.md) within a painting in the [Corvus Manor](Corvus_Manor.md). It remains unknown if this means that the Evanspear Centurion has existed since the time of [Lost Celtor](Lost_Celtor.md) or that the weapon was adopted by them.
+
+-   **The Immortals**. Only mentioned by name though the [Shock Trooper](Shock_Trooper_Plate.md) Set and [Specialist Set](Specialist_Plate.md), they are a primarily orange and gold legion.
 
 ## Relationships
 
