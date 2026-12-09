@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 236848
+revid: 236870
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -5754,13 +5754,11 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 ### Unstable Capacitor
 
 -   Surge Path: Unstable Capacitor \[Common Talent, Thundercall\] - Your lightning no longer applies Shock, instead apply Surge. At maximum stacks of Surge, your opponents will Overload, sending arcs of lightning in every direction.
-    -   Turns all Thundercall Mantras, Jumpstart, [Stormseye](Stormseye.md), [Hero Blade of Lightning](Hero_Blades.md) and [Boltcrusher](Boltcrusher.md) blurple. May affect Arcwarder and Saintsworn in the future.
-    -   Each Surge stack lasts 30 seconds.
-    -   You need to apply 5 Surge stacks and then land another attack that would apply a Surge stack to cause an Overload.
-        -   This is reduced to 4 Surge stacks with the [Charged Ring](Charged_Ring.md).
-    -   Surge Overload deals 2.5 Thundercall damage per Surge stack with 5 Thundercall scaling to Overloaded target.
-    -   Surge Overload AoE deals 2 Thundercall damage per Surge stack.
-    -   Surge stacks are a global status effect, meaning anyone with Surge path can utilize them, with the effects changing based on who caused the Overload.
+    -   Turns all Thundercall Mantras, [Electrify](#electrify), the [Storm](Storm.md) enchantment, and most Thundercall-attuned weapons blurple.
+    -   Each Surge Rod has an independant 30 second duration.
+    -   You need to apply 5 Surge Rod and then land another attack that would apply a Surge Rod to cause an Overload. This can be reduced to 4 Rods with the [Charged Ring](Charged_Ring.md), although the Overload damage scales on the amount of Rods applied.
+    -   Surge Overload deals 2.5 Thundercall damage per Surge Rod with 5 Thundercall scaling to Overloaded target, as direct damage to the target who was Overloaded. This additionally has a small AoE that deals 2 Thundercall damage per Surge Rod Overloaded, with no investment scaling. The AoE does not hit the target who was Overloaded.
+    -   Surge Rods are a global status effect, meaning anyone with Surge path can utilize them, with the effects changing based on who caused the Overload.
     -   Prerequisite: 40 Thundercall
 
 -   Battery Sapper \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - If your Human Battery targets have Ether, it will drain their Ether to help pay for your Mantras.

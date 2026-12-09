@@ -1,6 +1,6 @@
 ---
 title: Ministry IOU
-revid: 204759
+revid: 236884
 source: https://deepwoken.fandom.com/wiki/Ministry_IOU
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive]

@@ -1,6 +1,6 @@
 ---
 title: Anklets of Alsin
-revid: 223079
+revid: 236875
 source: https://deepwoken.fandom.com/wiki/Anklets_of_Alsin
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Fists, Light Weapons, Justicars, Jus Karita Weapons]
@@ -37,6 +37,8 @@ categories: [Weapons, Fists, Light Weapons, Justicars, Jus Karita Weapons]
 ## Description
 
 The Anklets of Alsin are a pair of light weapon anklets, used with the [Jus Karita](Jus_Karita.md) fighting style.
+
+Like the bare hands variant of [Jus Karita](Jus_Karita.md), Anklets of Alsin's base damage will be **reduced to 10** if you have less than 40 Light Weapon investment. This is not showcased on the weapon's tooltip.
 
 While functionally similar in all shapes and form to Jus Karita, the Anklet of Alsin grant access to stars and weapon enchantments, along with +10% Chip Damage, making it valuable to acquire for any user of Jus Karitas.
 

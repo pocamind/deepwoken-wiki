@@ -1,6 +1,6 @@
 ---
 title: Storm
-revid: 230732
+revid: 236869
 source: https://deepwoken.fandom.com/wiki/Storm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments]
@@ -20,7 +20,7 @@ categories: [Enchantments, Weapon Enchantments]
 
 Storm is a damage dealing [enchantment](Enchantments.md) that applies [Shock](Status_Effects.md#shock) to your opponent.
 
-Having the [Adept Thundercaller](Talents.md#adept-thundercaller) Talent turns this enchantment yellow. Having the [Surge Path](Talents.md#unstable-capacitor) gives this enchantment a blue hue, overriding the previous yellow recolor.
+Having the [Adept Thundercaller](Talents.md#adept-thundercaller) Talent (automatically unlocked at 20 Thundercall) turns this enchantment yellow. Having the [Surge Path: Unstable Capacitor](Talents.md#surge-path-unstable-capacitor) Talent gives this enchantment a blue hue, overriding the previous yellow recolor.
 
 ## Effect
 

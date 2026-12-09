@@ -1,6 +1,6 @@
 ---
 title: Mantra Modifiers
-revid: 234441
+revid: 236883
 source: https://deepwoken.fandom.com/wiki/Mantra_Modifiers
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Mantras, Materials]
@@ -30,8 +30,6 @@ Most regular modifiers come in a basic version (ex. Cloudstones) and an upgraded
 A maximum of 18 mods total can be added to a Mantra. Each mods can also only be added 3 (4 if using [Neural Overload](Talents.md#neural-overload)) times. Adding mods increase the ether cost of mantras by 10 and 20 Ether for T1 and T2 mods. The Talent [Neuroplasticity](Talents.md#neuroplasticity) reduce this increased cost by 20%, down to 8 and 16 Ether.
 
 Upgrading an already upgraded Mantra will stack onto the previous upgrades.
-
-**Note**: On the February 8th, 2022 update, T2 modifiers (Stratus Stone, Perfect Lens, Eternal Logstones, Rush Shards) were given downsides, similar to their T1 counterparts.
 
 | Modifier | Effects | Notes | Drops |
 | --- | --- | --- | --- |
@@ -303,8 +301,12 @@ Elemental intensity affects the ability of mantras to interact/break terrain.
 -   Duke Erisia
 
  |
-| 
 
+### Removed Modifiers
+
+| Modifier | Effects | Notes | Drops |
+| --- | --- | --- | --- |
+| 
 Amnesic Driftwood
 
  | 

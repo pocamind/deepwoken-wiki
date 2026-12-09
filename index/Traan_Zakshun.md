@@ -1,6 +1,6 @@
 ---
 title: Traan Zakshun
-revid: 236856
+revid: 236868
 source: https://deepwoken.fandom.com/wiki/Traan_Zakshun
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Pathfinder Exclusive, Vendors, Individuals with He/him pronouns, NPCs, NPCs located in the Etrean Luminant]
@@ -420,8 +420,7 @@ Sold Items
     <li><a href="Enchant_Stone.md"><b>Enchant Stones</b></a> &amp; <a href="Enchant_Grease.md"><b>Enchant Grease</b></a>: <a href="Allure.md">Allure</a>, <a href="Astral.md">Astral</a>, <a href="Bluster.md">Bluster</a>, <a href="Curse_of_Ysley's_Ember.md">Curse of Ysley's Ember</a>, <a href="Drowned.md">Drowned</a>, <a href="Stench.md">Stench</a>, <a href="Stone.md">Stone</a>, <a href="Vampirism.md">Vampirism</a></li>
   </ul></li>
     <li><b>For 7 </b>: <a href="Etherbound_Codex.md">Etherbound Codex</a>, <a href="Nautilodaunt_Beak.md">Nautilodaunt Beak</a></li>
-    <li><b>For 10 </b>: <a href="Parasol_Membrane.md">Parasol Membrane</a></li>
-    <li><b>For 12 </b>: <a href="Ethereal_Bone_Dust.md">Ethereal Bone Dust</a></li>
+    <li><b>For 10 </b>: <a href="Ethereal_Bone_Dust.md">Ethereal Bone Dust</a>, <a href="Parasol_Membrane.md">Parasol Membrane</a></li>
     <li><b>For 15 </b>: <a href="Doom_of_Caeranthil's_Scale.md">Doom of Caeranthil's Scale</a>, <a href="Frost_Essence.md">Frost Essence</a>, <a href="Gale_Essence.md">Gale Essence</a></li>
     <li><b>For 20 </b>: <a href="Ethereal_Osseous_Plate.md">Ethereal Osseous Plate</a></li>
     <li><b>For 30 </b>: <a href="Champion's_Alloy.md">Champion's Alloy</a>, <a href="Charged_Parasol_Part.md">Charged Parasol Part</a></li>
