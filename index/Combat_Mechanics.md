@@ -1,6 +1,6 @@
 ---
 title: Combat Mechanics
-revid: 234307
+revid: 236931
 source: https://deepwoken.fandom.com/wiki/Combat_Mechanics
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -260,7 +260,7 @@ _When fighting, while dealing damage is important, reducing their posture can al
   <th>Blocking</th>
   <td><figure><figcaption></figcaption></figure><p>By holding the <kbd><abbr>F</abbr></kbd> key after this stance of deflection has worn off, your character will hold their defensive stance and brace for incoming attacks, increasing your posture rather than lowering your health if you were hit during the block. The blocker can act slightly before the attacker, but not as much as if they parried. <i><b>Remember, letting your posture exceed its maximum hold will result in you being block-broken.</b></i></p>
   <p>If you are hit, your block will be disabled and you will instead be forced to parry. You may also Vent by pressing <kbd><abbr>G</abbr></kbd> if you have enough Tempo.</p>
-  <p>If you attempt to parry immediately after getting hit, you will be put in <b>shaky block</b>. Shaky block is a form of hitstun that prevents blocking. The duration of your shaky block is based on your weapon's swing speed. If your weapon has above 1x swingspeed, your shaky block duration will be reduced proportionately to your swingspeed amount over 1x, capping at -20% with 1.2x swingspeed. Shaky block is indicated by your arms shaking and you covering your head and your posture bar having a red highlight.</p>
+  <p>If you attempt to parry immediately after getting hit, you will be put in <b>shaky block</b>. Shaky block is a form of hitstun that prevents blocking. The duration of your shaky block is based on the duration of the hitstun (0.9s at base, but this can be increased in a few ways) and your weapon's swing speed. If your weapon has above 1x swingspeed, your shaky block duration will be reduced proportionately to your swingspeed amount over 1x, capping at -20% with 1.2x swingspeed. Shaky block is indicated by your arms shaking and you covering your head and your posture bar having a red highlight.</p>
   <p><i>Against most attacks, blocking only prevents attacks in front of your character. Some attacks have the 360° block property however, allowing them to be blocked from all angles.</i></p></td>
 </tr>
 <tr>

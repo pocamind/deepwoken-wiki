@@ -1,6 +1,6 @@
 ---
 title: Infected
-revid: 235187
+revid: 236912
 source: https://deepwoken.fandom.com/wiki/Infected
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Fists, Light Weapons, Fighting Styles, Hallowtide]

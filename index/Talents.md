@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 236870
+revid: 236904
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -4637,7 +4637,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 -   **Million Ton Piercer** \[Advanced Talent\] - Gain 5% extra PEN and remove the cap on your PEN. Go beyond your limits.
     -   The additional 5% PEN scales with your Strength, only granting the full +5% PEN at 90 Strength.
-    -   This removes the 50% PEN cap.  
+    -   This removes the 50% Melee PEN cap.  
         
     -   Prerequisites: [Shield Breaker](#shield-breaker), [Unwavering Resolve](#unwavering-resolve), 90 Strength  
         

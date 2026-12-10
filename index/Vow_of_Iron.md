@@ -1,6 +1,6 @@
 ---
 title: Vow of Iron
-revid: 228339
+revid: 236933
 source: https://deepwoken.fandom.com/wiki/Vow_of_Iron
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Game Modes, Paths, Character]
@@ -91,7 +91,7 @@ Vow of Iron feature many differences from Pathfinder, aimed at providing a new, 
 -   Chests cannot be opened. Instead, they must be carried and brought to certain NPCs or The Cerebral Spire to be opened. Chests yield random loot and large amount of Notes, which is necessary for progression.
     -   Interacting with a chest will have you carry it in a sack on your shoulder. You can't carry multiple chests at once, however, getting put in hitstun or ragdolled will have you drop the sack.
 -   There are static items around the map that can be picked up. For example, the [Pleeksty's Inferno](<Pleeksty's_Inferno.md>) can be found at [Saramaed Summit](Saramaed_Summit.md).
--   Black loot boxes can be found around the map, where you spend Notes to obtain a random item.
+-   [Mystery Boxes](Mystery_Boxes.md) can be found around the map, where you spend Notes to obtain a random item.
 
 #### Static Spawn Items
 

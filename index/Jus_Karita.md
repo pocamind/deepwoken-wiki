@@ -1,6 +1,6 @@
 ---
 title: Jus Karita
-revid: 236874
+revid: 236913
 source: https://deepwoken.fandom.com/wiki/Jus_Karita
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Fists, Fighting Styles, Light Weapons, Justicars, Jus Karita Weapons]
@@ -57,6 +57,8 @@ Alternatively, the [Justicar](<Justicar_(Origin).md>) Origins starts with Jus Ka
 Dash forward while performing a kick. This critical has a scaled damage multiplier of **2x**.
 
 This critical has a **3 second cooldown**.
+
+If this critical attack is used on a non-Jus Karita weapon, it will deal 20 flat damage with no investment scaling. For [Markor's Inheritor](<Markor's_Inheritor.md>) in particular, it will use this value of 20 as its base damage for the critical, but it will retain its Heavy Weapons investment scaling.
 
 ## Mantras
 

@@ -13,7 +13,7 @@
   },
   "522": {
     "title": "Combat Mechanics",
-    "lastrevid": 234307
+    "lastrevid": 236931
   },
   "682": {
     "title": "Aspects",
@@ -597,7 +597,7 @@
   },
   "1875": {
     "title": "Talents",
-    "lastrevid": 236870
+    "lastrevid": 236904
   },
   "1880": {
     "title": "Razor Cutlass",
@@ -1417,7 +1417,7 @@
   },
   "3640": {
     "title": "Halberd",
-    "lastrevid": 234818
+    "lastrevid": 236923
   },
   "3670": {
     "title": "Iron Birch",
@@ -2309,7 +2309,7 @@
   },
   "5704": {
     "title": "Markor's Inheritor",
-    "lastrevid": 234856
+    "lastrevid": 236916
   },
   "5707": {
     "title": "Iron Blunderbuss",
@@ -2681,7 +2681,7 @@
   },
   "6544": {
     "title": "Regek",
-    "lastrevid": 224216
+    "lastrevid": 236927
   },
   "6547": {
     "title": "Ghost Bounder",
@@ -2737,7 +2737,7 @@
   },
   "6915": {
     "title": "Jus Karita",
-    "lastrevid": 236874
+    "lastrevid": 236913
   },
   "7018": {
     "title": "Nerin",
@@ -4437,7 +4437,7 @@
   },
   "13534": {
     "title": "Nocturne",
-    "lastrevid": 235154
+    "lastrevid": 236932
   },
   "13541": {
     "title": "Kyrsgarde Brute",
@@ -4853,7 +4853,7 @@
   },
   "14616": {
     "title": "Crescendo",
-    "lastrevid": 236378
+    "lastrevid": 236903
   },
   "14617": {
     "title": "Scalesplitter",
@@ -5033,7 +5033,7 @@
   },
   "15046": {
     "title": "Familiar Heretic's Armor",
-    "lastrevid": 236850
+    "lastrevid": 236920
   },
   "15061": {
     "title": "Mudskipper (disambiguation)",
@@ -5293,7 +5293,7 @@
   },
   "15861": {
     "title": "Deep Shrines/Shrine of Division",
-    "lastrevid": 236881
+    "lastrevid": 236921
   },
   "15862": {
     "title": "Deep Shrines/Shrine of Unification",
@@ -5389,7 +5389,7 @@
   },
   "16182": {
     "title": "Fang and Coil",
-    "lastrevid": 234129
+    "lastrevid": 236910
   },
   "16183": {
     "title": "Jade Vigil's Weave",
@@ -6381,7 +6381,7 @@
   },
   "18597": {
     "title": "Imperium Kata",
-    "lastrevid": 233000
+    "lastrevid": 236911
   },
   "18601": {
     "title": "Hector",
@@ -7077,7 +7077,7 @@
   },
   "20426": {
     "title": "Vow of Iron",
-    "lastrevid": 228339
+    "lastrevid": 236933
   },
   "20431": {
     "title": "Mementos",
@@ -8005,7 +8005,7 @@
   },
   "21615": {
     "title": "Untrained Fist",
-    "lastrevid": 233019
+    "lastrevid": 236915
   },
   "21617": {
     "title": "Deepwoken (game)",
@@ -8729,7 +8729,7 @@
   },
   "23082": {
     "title": "Ms Stick",
-    "lastrevid": 224877
+    "lastrevid": 236930
   },
   "23086": {
     "title": "Charged Bonecharm",
@@ -10041,7 +10041,7 @@
   },
   "27086": {
     "title": "Infected",
-    "lastrevid": 235187
+    "lastrevid": 236912
   },
   "27168": {
     "title": "Experience Tier",
@@ -10182,5 +10182,9 @@
   "27574": {
     "title": "Moonseye Tee",
     "lastrevid": 236642
+  },
+  "27593": {
+    "title": "Achievements",
+    "lastrevid": 236935
   }
 }

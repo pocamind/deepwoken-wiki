@@ -1,6 +1,6 @@
 ---
 title: "Familiar Heretic's Armor"
-revid: 236850
+revid: 236920
 source: https://deepwoken.fandom.com/wiki/Familiar_Heretic's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Outfits with Talents, Outfits with Exclusive Talents]
@@ -46,14 +46,14 @@ The [Soul Rip](Talents.md#soul-rip) Talent grants 2 _Runes_ every time you kill 
 
 ## Trivia
 
--   This outfit is based on Rogue Lineage's [Wraith Knight's](https://rogue-lineage.fandom.com/wiki/Wraith_Knight) armor, the Wraith Knight armor.
+-   This outfit is based on Rogue Lineage's [Wraith Knight](https://rogue-lineage.fandom.com/wiki/Wraith_Knight).
     -   The Wraith Knight armor is notoriously very tanky, which is why this armor has very high Physical and Elemental Armor
--   The Soul Rip talent is based on the skill of the same name from the Wraith Knight class and Dinakeri race in Rogue Lineage.
+-   The Soul Rip talent is based on the skill of the same name from the Wraith Knight class and Dinakeri race in _Rogue Lineage_.
     -   Soul Rip was an alternate method to grip players, which granted runes to be used for the Berserk Rune effect (granting the same set of buffs as the talent form) or to be used for Rune Casting spells, allowing instant and sucessful usage of spells.
     -   The Leg Injury following the effect would happen if a player had the Wraith Knight's Soul Rip but not the Rune Mastery passive. In practice however, this was very unlikely to be the case.
 -   Soul Rip's rune count persists even after you switch outfits.
 -   This outfit, along with its sister variant, [Familiar Knight's Armor](<Familiar_Knight's_Armor.md>), can be banked without spending any Knowledge. These are the only Hallowtide items to have this property.
 -   This outfit was bugged on release, voiding itself if you attempted to learn the schematic. This was fixed shortly after the item's addition.
 -   The Fire and Shadow resistance granted by this armor is in reference to Wraith Knights using Dark Flames as part of their skillset. Wraith Knight's Dark Flames are also the inspiration for Wraith Path: Twisted Puppets.
--   The description for this outfit, "Fit only for a traitor" is in reference to how in order to obtain the Wraith Knight class in Rogue Lineage, you have to start out as a Sigil Knight and then betray the order, becoming Chaotic rather than Orderly.
+-   The description for this outfit, "Fit only for a traitor" is in reference to how in order to obtain the Wraith Knight class in _Rogue Lineage_, you have to start out as a Sigil Knight and then betray the order, becoming Chaotic rather than Orderly.
 -   Familiar Heretic's Armor has a unique interaction with [Dye Packets](Dye_Packet.md), where instead of getting tinted, it dyes different parts of the outfit individually.
