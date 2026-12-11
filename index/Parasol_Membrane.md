@@ -1,6 +1,6 @@
 ---
 title: Parasol Membrane
-revid: 236344
+revid: 236959
 source: https://deepwoken.fandom.com/wiki/Parasol_Membrane
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Ingredients, Drops]
@@ -27,7 +27,7 @@ This content is not accessible outside of this gamemode.
 
 ## Description
 
-The **Parasol Membrane** is a chest drop from the [Interluminary Parasol](Interluminary_Parasol.md), though it can also be sold in [Traan Zakshun](Traan_Zakshun.md)'s black market for 12. It is a vital part of the Parasol used to bring horrors of [the Depths](The_Depths.md) into the overworld.
+The **Parasol Membrane** is a chest drop from the [Interluminary Parasol](Interluminary_Parasol.md), though it can also be sold in [Traan Zakshun](Traan_Zakshun.md)'s black market for 10. It is a vital part of the Parasol used to bring horrors of [the Depths](The_Depths.md) into the overworld.
 
 ## Crafting
 

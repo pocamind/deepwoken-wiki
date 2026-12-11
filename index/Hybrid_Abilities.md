@@ -1,6 +1,6 @@
 ---
 title: Hybrid Abilities
-revid: 236831
+revid: 236958
 source: https://deepwoken.fandom.com/wiki/Hybrid_Abilities
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras, Character, Attunement, Mechanics]
@@ -12,7 +12,7 @@ _**FOREWORD**: **A table visualizing the requirements of every hybrid ability ca
 
 ## Overview
 
-**Hybrid Abilities** are a special category of [Mantras](Mantras.md) and [Talents](Talents.md) that require investment in multiple [Attunements](Attunements.md) to use. Hybrid Mantras typically use elemental effects and Talents from both attunements and can even inherit path abilities such as Surge Path or Wraith Path. These mantras can be upgraded at either one of their respective [attunement trainers](Attunement_Trainers.md). **Hybrid Mantras scale off of both of their attunement stats, but only require one to be invested to level up.** For example, you can have level 5 Permafrost Prison with 80 Shadowcast OR 80 Frostdraw.
+**Hybrid Abilities** are a special category of [Mantras](Mantras.md) and [Talents](Talents.md) that require investment in multiple [Attunements](Attunements.md) to use. Hybrid Mantras typically use elemental effects and Talents from both attunements and can even inherit Attunement path exclusive effects such as Surge Path's rods or Wraith Path's burn types. These Mantras can be upgraded at either one of their respective [attunement trainers](Attunement_Trainers.md), and only require investment in one of the attributes for Mantra levels. For example, you can have level 5 Permafrost Prison with 80 Shadowcast OR 80 Frostdraw.
 
 ## Mantras
 
@@ -197,7 +197,6 @@ Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.
 **Effect:** _User siphons [Composite Plasma](Status_Effects.md#composite-plasma) from the opponent and teleports behind the target before slashing them with daggers made of blood and metal._
 
 -   Has a base damage of 10/13/16/19/22 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](Status_Effects.md#bleed).
--   Cannot be blocked.
 -   Changes the user's weapon to the **[Alloyblood Daggers](Alloyblood_Daggers.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](Status_Effects.md#stored-plasma) Talent.
 -   15 second cooldown.
 -   The teleportation has a range limit of ? studs.

@@ -1,6 +1,6 @@
 ---
 title: Emerald Tusk Earrings
-revid: 236782
+revid: 236961
 source: https://deepwoken.fandom.com/wiki/Emerald_Tusk_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Ears, Earrings]
@@ -27,3 +27,8 @@ categories: [Equipment, Ears, Earrings]
 ## Description
 
 Emerald Tusk Earrings are an [Equipment](Equipment.md) item under the "Ears" category.
+
+## Crafting
+
+-   [Equipment](Equipment.md)
+    -   Crafting 1 **Emerald Tusk Earrings** + 5 [Gale Stone](Gale_Stone.md) + 1 [Gale Essence](Gale_Essence.md) in the [Lost Forge](Lost_Forge_of_Leiuna.md)

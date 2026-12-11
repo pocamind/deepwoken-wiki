@@ -1,6 +1,6 @@
 ---
 title: Moonseye
-revid: 218071
+revid: 236947
 source: https://deepwoken.fandom.com/wiki/Moonseye
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, In progress without reason, InProgressPages, Natural phenomena]
@@ -56,7 +56,7 @@ The Starkindred Faith see the Moonseye as a gate to a promised land that they wi
 -   The Suncross and Moonseye are comparable to the [Yin and Yang](https://en.wikipedia.org/wiki/Yin_and_yang), with one representing the darkness and another representing the light. Additionally, the Moonseye is circular, the Suncross is spiked, furthering the Yin and Yang analogy.
 -   The player's cursor whilst in shift-lock can actually be seen as a tiny Moonseye.
 
-The orbit of the Suncross, maybe the Moonseye orbits the same? Confirmation needed.
+  
 
 ## References
 

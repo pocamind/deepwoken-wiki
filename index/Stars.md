@@ -1,6 +1,6 @@
 ---
 title: Stars
-revid: 212069
+revid: 236949
 source: https://deepwoken.fandom.com/wiki/Stars
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Game-adjacent articles", The Heavens, Natural phenomena]
