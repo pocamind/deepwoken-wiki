@@ -1,9 +1,9 @@
 ---
 title: Cloak of Phantoms
-revid: 235502
+revid: 237001
 source: https://deepwoken.fandom.com/wiki/Cloak_of_Phantoms
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Equipment with Styles, Event Only Content, Equipment, Torso, Hallowtide, Event Item]
+categories: [Equipment with Styles, Event Only Content, Equipment, Torso, Hallowtide, Event Item, Cloaks]
 notices:
   - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
@@ -37,4 +37,4 @@ The Cloak of Phantoms is an [Equipment](Equipment.md) item under the "Torso" cat
 
 ## Trivia
 
--   This cloak, along with the [Mask of Phantoms](Mask_of_Phantoms.md), are a reference to [The Phantom of the Opera](https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera).
+-   This cloak, along with the [Mask of Phantoms](Mask_of_Phantoms.md), are a reference to _[The Phantom of the Opera](https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera)_.

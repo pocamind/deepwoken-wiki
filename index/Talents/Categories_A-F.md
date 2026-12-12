@@ -1,6 +1,6 @@
 ---
 title: "Talents/Categories A-F"
-revid: 232322
+revid: 237017
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_A-F
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Talents, Skills, Mechanics]
@@ -575,7 +575,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Arcwarder
 
 -   **Oath: Arcwarder** \[Oath Talent\] - You [vow](../Glossary.md#vows) to be a shield for your comrades, to wear your regalia with pride and serve the greater collective. From each according to their ability, to each according to their needs. (+1 Wildcard Mantra Slot, +2 Combat Mantra Slots, +5% PEN)
-    -   For more information, see [Oath: Arcwarder](../Oath%253A_Arcwarder.md).  
+    -   For more information, view [Oath: Arcwarder](../Oath%253A_Arcwarder.md).  
         
     -   Prerequisites: 20 Fortitude, 20 Flamecharm, 20 Thundercall, complete [Alpha](../Alpha.md)'s quest  
         
@@ -878,7 +878,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Bladeharper
 
 -   **Oath: Bladeharper** \[Oath Talent\] - You [vow](../Glossary.md#vows) to carry your blades as an instrument, to lend yourself to any cause it guides you to. Collapse the infinite number of possibilities ahead of you into just one. The blade keeps you as much as you keep it. (+3 Combat Mantra Slots, +5% PEN)
-    -   For more information, see [Oath: Bladeharper](../Oath%253A_Bladeharper.md).  
+    -   For more information, view [Oath: Bladeharper](../Oath%253A_Bladeharper.md).  
         
     -   Prerequisites: 25 Agility // 25 Strength, 75 MED // a combined total of 90 in any weapon stat (75 MED // LHT + MED + HVY ≥ 90), defeat yourself after interacting with a [Sky Statue](../Sky_Statue.md)  
         
@@ -931,7 +931,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Blightsurger
 
 -   **Oath: Blightsurger** \[Oath Talent\] - Fists and storm. Wield sacred lightning, tear through foes and leave them withered. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   For more information, see [Oath: Blightsurger](../Oath%253A_Blightsurger.md).  
+    -   For more information, view [Oath: Blightsurger](../Oath%253A_Blightsurger.md).  
         
     -   Prerequisites: Combined total of 80 in Strength/Fortitude/Agility (STR + FTD + AGL ≥ 80), combined total of 40 in Galebreathe/Thundercall (WND + LTN ≥ 40), high ally [The Hundred Legions](../The_Hundred_Legions.md) reputation, defeat [Titus](../Titus_Fulminus_Destellus.md), speak to [Brutus](../Brutus.md)  
         
@@ -984,7 +984,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Blindseer
 
 -   **Oath: Blindseer** \[Oath Talent\] - You [vow](../Glossary.md#vows) to not let the horrors of the world pierce your tightly fastened blindfold. Everything is simply as we choose to perceive it. (+1 Combat Mantra Slot, +1 Support Mantra Slot, +1 Wildcard Mantra Slot, +5% PEN, +10 Sanity)
-    -   For more information, see [Oath: Blindseer](../Oath%253A_Blindseer.md).
+    -   For more information, view [Oath: Blindseer](../Oath%253A_Blindseer.md).
     -   Note: you can remove the prerequisite Talents after obtaining this Oath.  
         
     -   Prerequisites: [Breathing Exercise](../Talents.md#breathing-exercise), [Conquer Your Fears](../Talents.md#conquer-your-fears), [Disbelief](../Talents.md#disbelief), [Blinded](../Talents.md#blinded) Talent // [Blind](../Boons_and_Flaws.md#flaws) Flaw, 40 Willpower, and read the inscriptions in The [Temple of the Forgotten Flame](../The_Temple_of_the_Forgotten_Flame.md)  
@@ -1399,10 +1399,21 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Tags: \[Agility\] \[+Passive Agility\] \[Dodge\] \[Scale-down\]
 
+### Castaway
+
+-   **Justicar Whistle** \[Origin Talent\] - Request aid from a [Justicar](<../Justicar_(Origin).md>).
+    -   On use, this opens a menu, allowing to to call for aid. Once used, [Justicar](<../Justicar_(Origin).md>) players will be able to use the [Justicar's Call](../Talents.md#justicars-call) tool to answer your call, teleporting into your server.
+    -   Justicar players will be heavily enouraged to assist you with Events and fending off [Voidwalker](../Voidwalker.md) players.
+    -   The Whistle will not work for [Lone Warrior](../Lone_Warrior.md) or [Deepbound](../Deepbound.md) players if they are over level 16.  
+        
+    -   Prerequisites: [Castaway](../Castaway.md), [Lone Warrior](../Lone_Warrior.md), or [Deepbound](../Deepbound.md) Origins  
+        
+    -   Tags: \[[Castaway](../Castaway.md)\] \[[Deepbound](../Deepbound.md)\] \[[Lone Warrior](../Lone_Warrior.md)\]
+
 ### Chainwarden
 
 -   **Oath: Chainwarden** \[Oath Talent\] - You [vow](../Glossary.md#vows) to be the chain that binds the wicked and drags them back where they belong. There are those in this world who should not be free. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Chainwarden](../Oath%253A_Chainwarden.md)  
+    -   For more information, view [Oath: Chainwarden](../Oath%253A_Chainwarden.md).  
         
     -   Prerequisites: Combined total of 40 in Strength/Fortitude/Willpower (STR + FTD + WLL ≥ 40), Authority reputation, defeat [Emar Vend](../Emar_Vend.md) and return to [Vice Warden Morredh](../Vice_Warden_Morredh.md)  
         
@@ -1413,7 +1424,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     -   Each stack of Perpetual Wrath increases [Restrain](../Oath%253A_Chainwarden.md#restrain)'s (Mantra) damage by 8, capping out at 4 stacks for +32 damage. At max stacks, Restrain additionally gains a new visual and sound effect.
     -   **All** stacks of Perpetual Wrath will be cleared if the chain breaks.  
         
-    -   Prerequisites: [Oath: Chainwarden](../Oath%253A_Chainwarden.md), Defeat one humanoid [boss](../Bosses.md) or player with Hunted Authority [reputation](../Reputation.md) and **grip them while they're Chained** // give [Vice Warden Morredh](../Vice_Warden_Morredh.md) 10 instantly skipping Chainwarden's progression (this can only be done if you've fully progressed the Oath at least once).  
+    -   Prerequisites: [Oath: Chainwarden](../Oath%253A_Chainwarden.md), progress the Chainwarden Oath; see [Oath: Chainwarden](../Oath%253A_Chainwarden.md) for more information  
         
     -   Tags: \[[Chainwarden](../Oath%253A_Chainwarden.md)\] \[Damage Buff\] \[Mantra\]
 
@@ -1425,7 +1436,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     -   The kick [ragdolls](../Status_Effects.md#ragdoll) and flings targets in the direction you are looking, but cannot wallbang.
     -   This does not proc on non-humanoid targets.  
         
-    -   Prerequisites: [Oath: Chainwarden](../Oath%253A_Chainwarden.md), Defeat two humanoid [bosses](../Bosses.md) or players with Hunted Authority [reputation](../Reputation.md) and **grip them while they're Chained** // give [Vice Warden Morredh](../Vice_Warden_Morredh.md) 10 instantly skipping Chainwarden's progression (this can only be done if you've fully progressed the Oath at least once).  
+    -   Prerequisites: [Oath: Chainwarden](../Oath%253A_Chainwarden.md), progress the Chainwarden Oath; see [Oath: Chainwarden](../Oath%253A_Chainwarden.md) for more information  
         
 
 ### Champion
@@ -1530,6 +1541,14 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Tags: \[Charisma\] \[Charm\] \[Debuff\] \[Flourish\] \[Scale-down\] \[Weapon Attack\]
 
+### Christmas Miracle
+
+-   **Christmas Miracle** \[Common Talent\] - Christmas Mod Shop reward. Regens hunger and thirst. "Thank you so much K1!" Heh, no problem guys. All in a day's work.
+    
+    -   Prerequisites: MODSHOPREWARD  
+        
+    -   Tags: \[[Spec](../Developer_Specs.md)\] \[Tool\]
+
 ### Cold Phantom
 
 -   **Freezing Wight** \[Common Talent\] - Your [Haunted Gale](../Talents.md#haunted-gale) now procs [Chillled](../Status_Effects.md#chill).
@@ -1588,7 +1607,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 ### Contractor
 
 -   **Oath: Contractor** \[Oath Talent\] - Your heart is forever now eternally tied to [Zi'eer, the 4th Prophet](../The_Lord_Regent.md) of the Ministry. You [swear](../Glossary.md#vows) to serve under his will, no matter the cost. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Contractor](../Oath%253A_Contractor.md) for more info.  
+    -   For more information, view [Oath: Contractor](../Oath%253A_Contractor.md).  
         
     -   Prerequisites: High [Etrea](../Etrea.md) [Reputation](../Reputation.md), neutral or higher [Ministry](../The_Ministry.md) [Reputation](../Reputation.md), learn what happened from [Yun'Shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) then return to [Lord Regent](../The_Lord_Regent.md)  
         
@@ -1598,7 +1617,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     -   Physical critical attacks, uppercuts, flourishes, and most [attunement-less](../Attunement-less.md) Mantras will apply a Hidden Tendril.
     -   Hidden Tendrils are thin black strings connecting the afflicted entity and the Contractor. These can only be seen by the caster.  
         
-    -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), execute any player with an [Oath](../Oaths.md) in the [First Layer](../First_Layer.md), this will send them to the [Second Layer](../Second_Layer.md) // give 10 to [Lord Regent](../The_Lord_Regent.md), instantly skipping Contractor's progression (this can only be done if you've fully progressed Contractor at least once)  
+    -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), progress the Contractor Oath; see [Oath: Contractor](../Oath%253A_Contractor.md) for more information  
         
     -   Tags: \[[Contractor](../Oath%253A_Contractor.md)\] \[+Ether\]
 
@@ -1606,7 +1625,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     -   Does not proc on non-humanoids.
     -   Deals a small amount of damage on proc.  
         
-    -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), execute 3 players with [Oaths](../Oaths.md) in the [First Layer](../First_Layer.md), this will send them to the [Second Layer](../Second_Layer.md) // give 10 to [Lord Regent](../The_Lord_Regent.md), instantly skipping Contractor's progression (this can only be done if you've fully progressed Contractor at least once)  
+    -   Prerequisites: [Oath: Contractor](../Oath%253A_Contractor.md), progress the Contractor Oath; see [Oath: Contractor](../Oath%253A_Contractor.md) for more information  
         
     -   Tags: [Contractor](../Oath%253A_Contractor.md)
 
@@ -1823,17 +1842,17 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 ### Dawnwalker
 
 -   **Oath: Dawnwalker** \[Oath Talent\] - You [vow](../Glossary.md#vows) to forever reach towards the brilliant Light. There is no shadow that your [radiance](../Glossary.md#lightkeeping) cannot expunge. (+3 Combat Mantra Slots, +5% PEN)
-    -   See [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more info.  
+    -   For more information, view [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md).  
         
     -   Prerequisites: [Power](../Power.md) 10, Have 30 [Kyrsan Medallions](../Kyrsan_Medallions.md) and speak to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md)  
         
     -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[+Mantra Slots\] \[+PEN\]
 
 -   **Absolute Radiance** \[Oath Talent\] - Dealing damage with Dawnwalker mantras briefly makes you immune to all elemental effects for a short period.
-    -   All _elemental_ [Status Effects](../Status_Effects.md) cannot be applied to you during Absolute Radiance.
+    -   All if the base _elemental_ [Status Effects](../Status_Effects.md) cannot be applied to you during Absolute Radiance.
         -   This includes: [Burn](../Status_Effects.md#burn), [Chill](../Status_Effects.md#chill), [Shock](../Status_Effects.md#shock), [Winded](../Status_Effects.md#winded), [Suffocation](../Status_Effects.md#suffocation), [Metal Rods](../Status_Effects.md#metal-rods), and [Fear the Dark](../Status_Effects.md#fear-the-dark) (Fear the Dark, when procced via [Night Terror](../Talents.md#night-terror) bypasses this effect however).  
             
-    -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 60 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), progress the Dawnwalker Oath; see [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more information  
         
     -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Mantra\] \[Status Resistance\]
 
@@ -1841,14 +1860,14 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
     -   Increases your Dawnwalker Mantra damage by 30% after being hit by Shadowcast damage.
     -   [Shade Devour](../Shadowcast.md#shade-devour)'s self damage is typeless, so it will not proc this effect.  
         
-    -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 75 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), progress the Dawnwalker Oath; see [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more information  
         
     -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Luminous Flash** \[Oath Talent\] - After dealing a certain amount of damage in Absolute Radiance, gain a chance to empower your strikes with pure light.
     -   During Absolute Radiance, your M1 attacks have a small chance to proc Luminous Flash, increasing their damage by 50% in PvP or 75% in PvE (the damage modifier hardcap).  
         
-    -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), pay a total of 75 to [Klaris](../Klaris_Llfiend,_Mother_of_Lights.md) // pay 10 to Klaris to skip Dawnwalker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), progress the Dawnwalker Oath; see [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more information  
         
     -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\] \[Weapon Attack\]
 
@@ -2223,7 +2242,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 ### Fadetrimmer
 
 -   **Oath: Fadetrimmer** \[Oath Talent\] - You [vow](../Glossary.md#vows) to forever hone your precision with the scissors. There will never be another fringe incident again. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   See [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md) for more info.  
+    -   For more information, view [Oath: Fadetrimmer](../Oath%253A_Fadetrimmer.md).  
         
     -   Prerequisites: [Power](../Power.md) 12, change your appearance 12 times at any [Barber](../Barber.md). (Can click accept without changing anything 12 times.)  
         

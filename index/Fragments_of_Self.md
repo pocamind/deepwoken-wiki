@@ -1,6 +1,6 @@
 ---
 title: Fragments of Self
-revid: 231479
+revid: 237010
 source: https://deepwoken.fandom.com/wiki/Fragments_of_Self
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Layer, Death, The Depths]
@@ -60,17 +60,13 @@ The Echoes section shows how much echoes you earned, and the Rank Based on it. R
 
 The Captain, otherwise known as Captain Orlandeau, was previously located on the stone arch to the right of the player. He's a dark-skinned, translucent [Felinor](Felinor.md) wearing a [Brigand's Bicorn](<Brigand's_Bicorn.md>). Talking to him would have allowed you to replay the [Tutorial](Tutorial.md) and forces you to start with the [Castaway](Castaway.md) Origin.
 
-## Gallery
-
-Trying to get to Fragments of Self
-
 ## Trivia
 
 -   The music for this area is [The End.](Deepwoken_OST.md#the-end) by Naktigonis
     -   This track also plays while under the effects of a Void Spire.
 -   If you fall off one of the islands, you will be teleported back to spawn, falling down from above.
 -   You cannot M1 or use Mantras here, but you can use your weapon's critical or side-hand pistol (if you have one equipped), though it can't interact with the environment.
--   There is currently no known way to die here, as fall damage is disabled and so is any form of PVP damage, starving also only drains the player's health down to 50%. It is unclear if bleeding out is possible, using Boulder does not execute you here, and dying here would most definitely be a bug and would send you here again.
+-   You aren't supposed to die here, as fall damage and any form of PVP damage is disabled, starving also only drains the player's health down to 50%, and Boulder does not execute you, but it is possible to bleed out from starvation and loss of thirst, most easily achieved by food poisoning. Dying here will simply respawn you in the same server.
 -   Owls and Lesser Angels can seemingly spawn here, but they are unable to actually damage you.
 -   Chests can also spawn here, but they cannot be opened.
 -   Fragments of Self is virtually located above The Depths, which could potentially (but unlikely) be the reason why Deep Owls are seen up there. If you were to somehow bypass the automatic teleportation barrier below, you may land back in Layer 1. Nothing comes of this other than the ability to distract mobs and roam around.

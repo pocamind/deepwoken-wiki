@@ -1,9 +1,9 @@
 ---
 title: "Talents/Categories Q-U"
-revid: 234455
+revid: 237015
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_Q-U
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages transcluding nonexistent sections, In progress with reason, InProgressPages, Talents, Mechanics, Skills]
+categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
 notices:
   - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
@@ -244,7 +244,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Million Ton Piercer** \[Advanced Talent\] - Gain 5% extra PEN and remove the cap on your PEN. Go beyond your limits.
     -   The additional 5% PEN scales with your Strength, only granting the full +5% PEN at 90 Strength.
-    -   This removes the 50% PEN cap.  
+    -   This removes the 50% Melee PEN cap.  
         
     -   Prerequisites: [Shield Breaker](../Talents.md#shield-breaker), [Unwavering Resolve](../Talents.md#unwavering-resolve), 90 Strength  
         
@@ -371,44 +371,47 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Saintsworn
 
 -   [**Oath: Saintsworn**](../Oath%253A_Saintsworn.md) - A vow to the fallen heroes. Press L to swap to Saintsblade. (+2 Combat Mantra Slots, +2 Support Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
+    -   For more information, view [Oath: Saintsworn](../Oath%253A_Saintsworn.md).
     -   Prerequisites: 15 Flamecharm, 15 Galebreathe, 15 Shadowcast, 15 Frostdraw, 15 Thundercall, resonate with all of the Attunement obelisks in any order.
+        -   Note: The Attunement requirement only needs to be met when speaking to that Attunements respective obelisk. See [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more details.
         -   The Flamecharm obelisk is at [Saramaed Summit](../Saramaed_Summit.md), the Galebreathe obelisk is at [The Garden Reservoir](../The_Garden_Reservoir.md), the Shadowcast obelisk is at [Moon's Eyrie](<../Moon's_Eyrie.md>), the Frostdraw obelisk is atop the [Crypt of the Unbroken](../Crypt_of_the_Unbroken.md), and the Thundercall obelisk is at [Boatman's Watch](<../Boatman's_Watch.md>). See the [Saintsworn](../Oath%253A_Saintsworn.md) page for more info.
 
 -   Ether Proselyte \[Oath Talent, [Saintsworn](../Oath%253A_Saintsworn.md)\] - All of your Elemental Mantras below Lv. 5 are now 1 level higher. Your Mantras are now converted to the element of your current stance.
     -   Increases the level of all Attuned Mantras by 1 unless they are already level 5.
     -   Allows your Attuned Mantras to proc the Attunement Talents of your current Saint Stance. (E.g. Clutching Shadow in the Flamecharm Stance can proc Scorched Peak, creating a lightning strike if you guard break with this Mantra.)
-        -   Not all Attuned Talents are eligible to proc Ether Proselyte and does not work on Ironsing or Bloodrend Mantras (might be an oversight / bug since Ironsing & Bloodrend Mantras are Elemental Mantras). More info as to what does and doesn't work is on the [Saintsworn](../Oath%253A_Saintsworn.md) page.
-    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](../The_Doom_of_Caeranthil.md) or [Interluminary Parasol](../Interluminary_Parasol.md) OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+        -   Not all Attuned Talents are eligible to proc Ether Proselyte and does not work on Ironsing or Bloodrend Mantras (might be an oversight / bug since Ironsing & Bloodrend Mantras are Elemental Mantras). More info as to what does and doesn't work is on the [Saintsworn](../Oath%253A_Saintsworn.md) page, or can be found on the Talents page by searching for Talents with the \[Ether Proselyte\] tag.
+    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more information
 
 -   Hero's Assist \[Oath Talent, [Saintsworn](../Oath%253A_Saintsworn.md)\] - Heroes come to your aid based on your current stance.
     -   Hero's Assist summons the past heroes of the attunements themselves to aid you in battle. You can spawn heroes independent of your current Saint Stance.
     -   This passive ability works **once** per Saint Stance, requiring you to cycle to the next one to reactivate.
-    -   **Flamecharm**: Upon flourishing an enemy, set down 3 deadly eruptions in the direction of the flourish, each of which **innately** proc the talent **The Floor is Lava**.
+    -   **Flamecharm**: Upon flourishing an enemy, set down 3 deadly eruptions in the direction of the flourish, each of which **innately** proc the talent **[The Floor is Lava](../Talents.md#the-floor-is-lava)**.
     -   **Galebreathe**: Upon uppercutting, block-breaking an enemy with a Mantra, or taking damage while casting a Mantra (can be from any source), shoot a miniscule version of the Galebreathe Mantra _Tornado_ at the enemy, while also suffocating and knocking them away.
-    -   **Shadowcast**: Upon parrying an attack, summon the Hero of Shadow to do minor damage in an AoE, proccing the talent _Sightless Still_ on anyone hit.
+    -   **Shadowcast**: Upon parrying an attack, summon the Hero of Shadow to do minor damage in an AoE, proccing the [Sightless Still](../Talents.md#sightless-still) Talent on anyone hit.
     -   **Frostdraw**: Upon landing a Frostdraw Mantra, any attuned Mantra while in the Frostdraw Saint Stance, or the Frostdraw-specific Blade of Saints version, summon a stationary turret that fires ice projectiles in a straight line. Applies chill/crystals on hit.
     -   **Thundercall**: Upon casting a Mantra for the first time, your Mantra cast will have much higher windup and damage.
         -   The damage buff is currently bugged and does not work, meaning this does nothing but nerf your Mantra.
-    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](../The_Doom_of_Caeranthil.md) or [Interluminary Parasol](../Interluminary_Parasol.md) OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more information
 
 -   Saint's Negation \[Oath Talent, [Saintsworn](../Oath%253A_Saintsworn.md)\] - Once per stance cycle you can fully block an attack that matches your Saint Stance.
     -   Allows you to fully negate the damage of one attack that has a damage type that corresponds with your current Saint Stance.
     -   Can only proc once per **full cycle**, meaning you'll have to fully cycle through all of the Stances before you can proc it again.
-    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](../The_Doom_of_Caeranthil.md) or [Interluminary Parasol](../Interluminary_Parasol.md) OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more information
 
 -   Saint's Overload \[Oath Talent, [Saintsworn](../Oath%253A_Saintsworn.md)\] - After a full rotation of stances your elemental scaling is increased by 15% and Mantra Modifiers increased by 10%.
     -   Increases your Attunement investment scaling by 15% and the effects of your Mantra modifiers by 10% for a few seconds after preforming a **full rotation** of Saint stances. You'll need to fully cycle through all of the Stances before you can proc this effect again.
     -   Acts similarly to [Songchant](../Traits.md#songchant) in the sense that it increases the effectiveness of your investment.
     -   Turns your Saintsblade and the Saintsworn Oath cosmetic (the swords on your back) white on proc.
-    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](../The_Doom_of_Caeranthil.md) or [Interluminary Parasol](../Interluminary_Parasol.md) twice OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more information
 
 -   Saint's Synergy \[Oath Talent, [Saintsworn](../Oath%253A_Saintsworn.md)\] - 15% of your highest element scaling is applied to other elemental damage.
     -   15% of the investment scaling from your highest Attuned stat is added to your other Attuned Mantras, granting them slight dual scaling.
-    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), Defeat [The Doom of Caeranthil](../The_Doom_of_Caeranthil.md) or [Interluminary Parasol](../Interluminary_Parasol.md) twice OR speak to any Attunement Obelisk while having at least 10, the Obelisk will consume 10 Knowledge and instantly fully progress your Oath (can only be done if you've previously fully progressed Saintsworn).
+    -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more information
 
 ### Saltchemist
 
 -   [**Oath: Saltchemist**](../Oath%253A_Saltchemist.md) - You vow to dedicate body and mind to the furthering of the Material Arts. Your body is a conduit through which true knowledge shall be siphoned. Knowledge is power, and you shall be its vessel. (+1 Wildcard Mantra Slot, +1 Support Mantra Slot, +20 Carry Load, +5% PEN)
+    -   For more information, view [Oath: Saltchemist](../Oath%253A_Saltchemist.md).
     -   Prerequisites: 75 Intelligence, complete [Ciea](../Ciea.md)'s quest once.
 
 -   Perpetual Distillery \[Oath Talent, [Saltchemist](../Oath%253A_Saltchemist.md)\] - Your very body has become a distillery for your alchemy. Gain 3 Autobrew slots that will automatically produce 3 concoctions of your choice.
@@ -424,16 +427,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Gives you a Talent tool-like ability that acts as a potion ingredient on use.
     -   When applied to your potions, it inverts the effects of the ingredients in the potion. For example, 3 Urchins and 2 Goblettos would restore sanity, lower health regen, and slightly increase speed.
     -   The name of the potion will change to fit its new effect. The color can change, but this is inconsistent.
-    -   Prerequisites: [Oath: Saltchemist](../Oath%253A_Saltchemist.md), [craft](../Crafting_Recipes.md) 1 [Vibrant Gem](../Mantra_Modifiers.md#regular-modifiers), [Pluripotent Alloy](../Pluripotent_Alloy.md), and [Stardust](../Stardust.md) together OR speak to [Adrofalis](../Adrofalis.md) and spend 10 to instantly skip the Oath's progression (this can only be done if you've fully progressed Saltchemist before).
-        -   Oath Skipping Saltchemist is generally not recommended due to how easy it is to get the materials needed for the craft.
+    -   Prerequisites: [Oath: Saltchemist](../Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](../Oath%253A_Saltchemist.md) for more information
 
 -   Aromatic Salts \[Oath Talent, [Saltchemist](../Oath%253A_Saltchemist.md)\] - Alter your brews to create lingering clouds of mist on shattering. Does not count towards the ingredient limit.
     -   Gives you a Talent tool-like ability that acts as a potion ingredient on use.
     -   Each "hit" of the mist count as a potion application, triggering the enhanced potion effects from Chain Reaction.
     -   Lasts for roughly 10 seconds.
         -   Ingredients that alter a potion's duration such as Redds and Spider Eggs do not affect the lingering clouds.
-    -   Prerequisites: [Oath: Saltchemist](../Oath%253A_Saltchemist.md), [craft](../Crafting_Recipes.md) 1 [Vibrant Gem](../Mantra_Modifiers.md#regular-modifiers), [Pluripotent Alloy](../Pluripotent_Alloy.md), and [Stardust](../Stardust.md) together OR speak to [Adrofalis](../Adrofalis.md) and spend 10 to instantly skip the Oath's progression (this can only be done if you've fully progressed Saltchemist before).
-        -   Oath Skipping Saltchemist is generally not recommended due to how easy it is to get the materials needed for the craft.
+    -   Prerequisites: [Oath: Saltchemist](../Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](../Oath%253A_Saltchemist.md) for more informationTemplate:Ulud
 
 -   Biotic Salts \[Oath Talent, [Saltchemist](../Oath%253A_Saltchemist.md)\] - Alter your brews to not provide their positive effects to your enemies. Does not count towards the ingredient limit.
     -   Gives you a Talent tool-like ability that acts as a potion ingredient on use.
@@ -441,8 +442,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   This should be used in every potion possible, as it has no downsides whatsoever.
     -   Due to how potions work, even your negative potions may have some positive effects and vice versa; this Talent is very good for diminishing those unwanted effects to basically nothing without any downsides.
     -   Biotic Salts count yourself as an ally.
-    -   Prerequisites: [Oath: Saltchemist](../Oath%253A_Saltchemist.md), [craft](../Crafting_Recipes.md) 1 [Vibrant Gem](../Mantra_Modifiers.md#regular-modifiers), [Pluripotent Alloy](../Pluripotent_Alloy.md), and [Stardust](../Stardust.md) together OR speak to [Adrofalis](../Adrofalis.md) and spend 10 to instantly skip the Oath's progression (this can only be done if you've fully progressed Saltchemist before).
-        -   Oath Skipping Saltchemist is generally not recommended due to how easy it is to get the materials needed for the craft.
+    -   Prerequisites: [Oath: Saltchemist](../Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](../Oath%253A_Saltchemist.md) for more information
 
 ### Sanguine Wager
 
@@ -665,21 +665,22 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Silentheart
 
--   [**Oath: Silentheart**](../Oath%253A_Silentheart.md) - You vow to reject the Words of the Song, denying yourself of mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] in pursuit of your own path to true strength, no matter the cost. You can wield weapons with 25 points below their usual requirements. (+2 Posture, +10 Health, +5% PEN)
+-   [**Oath: Silentheart**](../Oath%253A_Silentheart.md) - You vow to reject the Words of the Song, denying yourself of mantras in pursuit of your own path to true strength, no matter the cost. You can wield weapons with 25 points below their usual requirements. (+2 Posture, +10 Health, +5% PEN)
     -   Reduces the **weapon (LHT, MED, HVY)** requirement of all weapons by 25 points. This stacks with [Khan](../Khan.md)'s [Versatile](../Talents.md#versatile) Talent, individually affecting every eligible requirement (e.g. [Wyrmtooth](../Wyrmtooth.md)'s requirements are reduced to 35 MED 15 HVY).
     -   You can no longer cast Mantras nor gain Attunements. However, you can still obtain Mantras in the case that you want to use them for deals with [Deep Shrines](../Deep_Shrines.md) (primarily [Shrine of Division](../Deep_Shrines/Shrine_of_Division.md)).
     -   You can no longer equip "elemental weapons."
+    -   For more information, view [Oath: Silentheart](../Oath%253A_Silentheart.md).
     -   Prerequisites: 25 Strength, 25 Agility // 25 Charisma, combined 75 weapon invest (HVY + MED + LHT ≥ 75), be attunement-less, get gripped by any attunement user, go to the [Beloved Zofia](../Beloved_Zofia.md) and talk to [The Dreadstar](../The_Dreadstar.md).
 
 -   Ankle Cutter \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - You can now do a special ground slash while sliding, applying a temporary speed debuff to those hit, and applying **[Grounded](../Status_Effects.md#grounded)**.
     -   The Grounded status prevents jumping.
     -   Deals fixed damage with innate bleed.
     -   Attack speed scales on your weapon's swingspeed stat.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Dread Fighter \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Parrying and getting hit by mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now give you stacks of **[Dread](../Status_Effects.md#dread)**. Each stack lasts for 15 seconds.
     -   Stacks of dread are represented as a halo that grows from your chest. Each stack makes the halo larger and adds 5% Mantra resistance. Stacks up to 5 times for 25% Mantra resistance.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Flow State \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Enter a moment of extreme focus in which you can change the windup of your special attacks with the correct timing.
     -   Grants a Talent tool that when used just before using a Silentheart move, it will modify the base behavior of the move.
@@ -687,14 +688,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Mayhem variants autogrip when buffed with Flow State.
     -   Often lowers the windup of your Silentheart abilities.
     -   Active for 2 seconds. 15s CD, landing a Flow State-enhanced Silentheart ability refreshes Flow State's cooldown.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Mayhem \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Initiate a special dash attack by pressing M1 during the start of your dodge.
     -   Movesets and damage differ depending on the weapon type; Light, Medium, or Heavy.
     -   11s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
     -   Capable of auto-gripping with Flow State active.
     -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Merciless Blade \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Increases your Execution speed by 40%.
     -   Reduces the animation duration for Executing down to 1.8 seconds (from 3).
@@ -706,35 +707,35 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Has faster windup with Flow State active. Useful for mixups.
     -   Movesets and damage differ depending on weapon type; Light, Medium, or Heavy.
     -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Rising Star \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Press Ctrl + M2 to activate a special uppercut attack.
     -   Procs all "on uppercut" Talents.
     -   Movesets and damage differ depending on the weapon type; Light, Medium, or Heavy.
     -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
     -   12s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Silent Cascade \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Landing physical attacks on an opponent charges up your Silent Cascade, a devastating barrage that can be released with Ctrl + M2.
     -   Landing 8 weapon attacks or Silentheart abilities will grant the Silent Cascade status effect for 30 seconds.
     -   Your next uppercut while you have the Silent Cascade status effect will perform the Silent Cascade attack.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   True Vantage \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - [Venting](../Combat_Mechanics.md#tempo) makes you invisible briefly, as well as boosting your speed.
     -   Changes your Vent color to align with your Oath Cosmetic color. Can be [dyed](../Dye_Packet.md).
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Unmatched Dexterity \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Press X to Quick Swap between weapons within your toolbar.
     -   Selects a random weapon on your hotbar to equip.
     -   Works on offhand weapons.
     -   This Talent passively allows Silenthearts to manually swap equipment and weapons while in danger as well.
     -   Notably, the [Curse of the No Life King](../Curse_of_the_No_Life_King.md) and [Curse of Void](../Curse_of_Void.md) curse effects of having a **[Cursed](../Status_Effects.md#cursed)** (stained) healthbar have their durations extended for 60 seconds upon taking damage. This means you cannot avoid being sent to [the Depths](../The_Depths.md) by swapping swapping to a non-cursed weapon just before being knocked Unconscious.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once).
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 -   Vengeful Pursuit \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Your running attacks that don't hit send out a special mid-range crescent projectile that slows on hit. Tracks onto those with their backs turned to you.
     -   8 second cooldown.
     -   Base damage and scaling depend on your current weapon's type; Light, Medium, or Heavy.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), kill X of the [Attunement Trainers](../Attunement_Trainers.md) OR give 10 to [The Dreadstar](../The_Dreadstar.md), skipping the Oath's progression entirely (this can only be performed if you've fully progressed Silentheart at least once)
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
 
 ### Silvertongue
 
@@ -764,10 +765,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   [**Oath: Soulbreaker**](../Oath%253A_Soulbreaker.md) - The sum of your fragments is greater than the whole. Though your very being is splintered and threatening to drift apart, every shard of you Vows to remain One. Your Oath is a solvent that joins all of your distinct selves into the gestalt you (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
     -   Gives your [Murmur: Ardour](../Murmur%253A_Ardour.md) a new visual effect; a crackling purple lightning visual on your weapon. Additionally your Ardour will provide a 5% damage buff to light attacks and criticals with the M1 tag instead of the base 2.5%.
+    -   Upon obtaining this Oath, you will additionally gain the other two Murmurs you did not have, [Ardour Scream](../Talents.md#ardour-scream), and [Spotter](../Talents.md#spotter) for free. Keep in mind that Spotter cannot be used without its prerequisite Talent, [Callout](../Talents.md#callout).
+    -   For more information, view [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md).
     -   Prerequisites: Combined 50 Charisma/Willpower total (CHA + WLL ≥ 50), and any [Murmur](../Murmur.md). The rest of the requirements depends on the obtainment method.
-        -   **Yunshul method**: Additional requirements: Hero/very high Ally reputation with [Etris](../Etris.md), a [Resonance](../Resonance.md), and have a Yun'shul Wish. **Obtainment method**: Step 1: Talk to [Theadre](../Theadre.md) about The King being a God. Step 2: Talk to [Bookkeeper Andros](../Bookkeeper_Andros.md) about The King's Ardour. Step 3: Go to [Yun'shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and unlock it "For now I am one, but I wish to be three."
+        -   **Yunshul method**: Additional requirements: very high Ally reputation with [Etris](../Etris.md), a [Resonance](../Resonance.md), and have a Yun'shul Wish. **Obtainment method**: Step 1: Talk to [Theadre](../Theadre.md) about The King being a God. Step 2: Talk to [Bookkeeper Andros](../Bookkeeper_Andros.md) about The King's Ardour. Step 3: Go to [Yun'shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and unlock it "For now I am one, but I wish to be three."
         -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<../Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](../Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<../Sinner's_Ash.md>) in [Duke Erisia's Manor](<../Duke_Erisia's_Manor.md>) before you get teleported out.
-    -   To progress the Oath, make a deal with any with any [deep shrine](../Deep_Shrines.md) that costs Knowledge.
 
 -   Soul Infusion \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
     -   Reduces Ardour Scream's minimum Ether to cast from 100% ether to 40%. It will still drain all of your Ether however.
@@ -775,7 +777,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Grants a unique visual and sound effect to your Ardour Scream and massively increases its range.
     -   Purple lightning particles are left on knocked players after the secondary effect of this Talent procs.
     -   You perform grips much faster and have a unique grip animation. The grip animation approximately takes 1.8 seconds to complete, which is even faster than using [Reaper](../Blood_Scourge.md).
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), make X deals with [Deep Shrines](../Deep_Shrines.md)
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
 
 -   Formless \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Teleport to a location within your Tacet bubble. Receive a slight speed boost when activating Tacet.
     -   Grants a Talent tool that activates Formless on cast. After an animation and a fairly long delay, you will teleport to your cursor's location. Cannot teleport yourself outside of the range of your Tacet bubble.
@@ -784,14 +786,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Because Formless' maximum teleportation distance is determined by the size of your Tacet bubble, having low or even negative [stealth](../Stealth.md) is a viable option.
     -   The speed boost granted upon activating Tacet lasts 2.5 seconds and is retained upon exiting Tacet.
     -   Outside of Tacet's innate cooldown, the speed boost for activating it has no cooldown.
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), make X deals with [Deep Shrines](../Deep_Shrines.md)
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
 
 -   Heart Reverb \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Those picked up by your Rhythm are marked for 8 seconds. Whenever an opponent dodges your attack, detect their rhythm and vigor. You can use Rhythm while standing.
     -   After activating Rhythm, it won't deactivate unless manually toggled or if you get hit.
     -   If your Rhythm detects a player who's performing an action, it will put a red highlight on them for 8 seconds. 3 second cooldown. This highlight can be seen through walls and can detect players from very far away, even further than your Rhythm range.
     -   When someone would dodge through one of your attacks, their health and posture will be shown in text as a percentage.
     -   Unlike base Rhythm, the visual HP and posture percentages works on players with the Not a Scratch Talent.
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), make X deals with [Deep Shrines](../Deep_Shrines.md)
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
 
 ### Soul Converter
 
@@ -836,18 +838,19 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Starkindred
 
 -   [**Oath: Starkindred**](../Oath%253A_Starkindred.md) - You vow to feel the knowledge of all that is, all at once. Your heart beats with the world itself, as the Stars above watch over you. (+8 Health, +2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
+    -   For more information, view [Oath: Starkindred](../Oath%253A_Starkindred.md).
     -   Prerequisites: 40 Strength, talk to Samael in the [Derelict Highchurch](../Derelict_Highchurch.md) (Songseeker Wilds) and kill [Iblis, The Fallen Angel](../Iblis,_The_Fallen_Angel.md), then return to [Samael](../Samael.md).
 
 -   Death From Above \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
     -   Deals moderate Slash damage and posture damage per hit.
-    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), kill all three sinners ([Abaddon](../Abaddon,_Sinner_of_Ice.md), [Minos](../Minos,_Sinner_of_Flame.md), and [Astaroth](../Astaroth,_Sinner_of_Wind.md)) OR give [Samael](../Samael.md) 10, instantly skipping Starkindred's progression (this can only be done if you've fully progressed the Oath at least once).
+    -   Prerequisites: \[\[Oath: Starkindred\], progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
 
 -   Ichor Imbuement \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Using a Starkindred mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.
     -   This Talent is extremely situational, as your wings will be equipped upon casting a Starkindred Mantra or using Death From Above, regardless of it hits or not, and there is no way to deactivate your wings once they are out.
-    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), kill two sinners (any combination of [Abaddon](../Abaddon,_Sinner_of_Ice.md), [Minos](../Minos,_Sinner_of_Flame.md), and [Astaroth](../Astaroth,_Sinner_of_Wind.md)) OR give [Samael](../Samael.md) 10, instantly skipping Starkindred's progression (this can only be done if you've fully progressed the Oath at least once).
+    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
 
 ### Static Weaver
 
@@ -1347,13 +1350,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Unstable Capacitor
 
 -   Surge Path: Unstable Capacitor \[Common Talent, Thundercall\] - Your lightning no longer applies Shock, instead apply Surge. At maximum stacks of Surge, your opponents will Overload, sending arcs of lightning in every direction.
-    -   Turns all Thundercall Mantras, Jumpstart, [Stormseye](../Stormseye.md), [Hero Blade of Lightning](../Hero_Blades.md) and [Boltcrusher](../Boltcrusher.md) blurple. May affect Arcwarder and Saintsworn in the future.
-    -   Each Surge stack lasts 30 seconds.
-    -   You need to apply 5 Surge stacks and then land another attack that would apply a Surge stack to cause an Overload.
-        -   This is reduced to 4 Surge stacks with the [Charged Ring](../Charged_Ring.md).
-    -   Surge Overload deals 2.5 Thundercall damage per Surge stack with 5 Thundercall scaling to Overloaded target.
-    -   Surge Overload AoE deals 2 Thundercall damage per Surge stack.
-    -   Surge stacks are a global status effect, meaning anyone with Surge path can utilize them, with the effects changing based on who caused the Overload.
+    -   Turns all Thundercall Mantras, [Electrify](../Talents.md#electrify), the [Storm](../Storm.md) enchantment, and most Thundercall-attuned weapons blurple.
+    -   Each Surge Rod has an independant 30 second duration.
+    -   You need to apply 5 Surge Rod and then land another attack that would apply a Surge Rod to cause an Overload. This can be reduced to 4 Rods with the [Charged Ring](../Charged_Ring.md), although the Overload damage scales on the amount of Rods applied.
+    -   Surge Overload deals 2.5 Thundercall damage per Surge Rod with 5 Thundercall scaling to Overloaded target, as direct damage to the target who was Overloaded. This additionally has a small AoE that deals 2 Thundercall damage per Surge Rod Overloaded, with no investment scaling. The AoE does not hit the target who was Overloaded.
+    -   Surge Rods are a global status effect, meaning anyone with Surge path can utilize them, with the effects changing based on who caused the Overload.
     -   Prerequisite: 40 Thundercall
 
 -   Battery Sapper \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - If your Human Battery targets have Ether, it will drain their Ether to help pay for your Mantras.

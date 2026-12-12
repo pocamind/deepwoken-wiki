@@ -1,6 +1,6 @@
 ---
 title: Shadowcast
-revid: 233176
+revid: 236993
 source: https://deepwoken.fandom.com/wiki/Shadowcast
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -252,7 +252,7 @@ Shadow [ResistanceShadowcast](Shadowcast.md)
 
 -   Has a base damage of 10.5/11.48/12.46/13.44/14.42 per level, per hit (3, 4 at level 5) with 2.75 Shadowcast scaling.
 -   Drains 2.12/2.32/2.52/2.72/2.92 Ether per level, per hit (3, 4 at level 5) with 2.75 Shadowcast scaling.
--   Deals no posture damage.
+-   Deals ? posture damage.
 -   Has a 15 second cooldown.
 -   Has 9.178x PvE scaling (multiply damage dealt by 9.178 to get PvE damage).
 -   The chains slow your opponent on hit.

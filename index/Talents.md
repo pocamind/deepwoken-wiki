@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 236965
+revid: 237014
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -3568,11 +3568,20 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 ### Justicar
 
 -   **Jus Karita** \[Quest Talent\] - Adopt the kick-based fighting style of [the Justicars](The_Justicar.md).
-    -   Allows you to use the [Jus Karita](Jus_Karita.md) [fist style](Fists.md).  
+    -   Allows you to use the [Jus Karita](Jus_Karita.md) [fist style](Fists.md).
+    -   Jus Karita's base damage will be reduced if you have less than 40 Light Weapon.  
         
     -   Prerequisites: Achieve a [Power](Power.md) level of 5 and a Light Weapons attribute of 40, talk with [Polis](Polis.md) OR [Justicar](<Justicar_(Origin).md>) Origin OR chosen in [Character Creation](Character_Creation.md)  
         
-    -   Tags: \[Light Weapon\] \[Fist\] \[[Fist Style](Fists.md#styles)\]
+    -   Tags: \[Light Weapon\] \[Fist\] \[[Fist Style](Fists.md#styles)\] \[Scale-down\]
+
+-   **Justicar's Call** \[Origin Talent\] - Lend your aid to those in need.
+    -   Grants a Talent tool that pulls up a roster of all players who have put out a [Justicar's Whistle](#justicars-whistle), showcasing their username, general location, and server region. Upon clicking their name, you will be teleported into their server, and you will be tasked with protecting then and helping them with events for Rank Points.
+    -   For more information, view [Justicar](<Justicar_(Origin).md>).  
+        
+    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin  
+        
+    -   Tags: \[[Justicar](<Justicar_(Origin).md>)\] \[Tool\]
 
 -   **Justicar's Prowess** \[Common Talent\] - [Jus Karita](Jus_Karita.md) gains +30% posture damage against other [fist styles](Fists.md#styles).
     -   Gain +30% posture damage on weapon attacks against opponents using [Way of Navae](Way_of_Navae.md), [Fang and Coil](Fang_and_Coil.md), [Imperium Kata](Imperium_Kata.md), [Untrained Fist](Untrained_Fist.md), or [Legion Kata](Legion_Kata.md).  

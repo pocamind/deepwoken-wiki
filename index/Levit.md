@@ -1,6 +1,6 @@
 ---
 title: Levit
-revid: 231026
+revid: 236988
 source: https://deepwoken.fandom.com/wiki/Levit
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Aspects]
@@ -86,3 +86,4 @@ Levit has three ear variants. The color of the ears are based on your skin color
     -   All rivers lead to the Western Luminant,
 -   One of the Surnames is named after youtuber Mikepike's bunny. Despite this, he has not stated which one it is.
 -   The 'Jack' variant is obviously referencing jackrabbits.
+-   Despite the existence of the 'Lop' variant, Levits cannot have lopped ears.

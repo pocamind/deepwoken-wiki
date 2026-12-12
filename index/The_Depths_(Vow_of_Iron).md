@@ -1,6 +1,6 @@
 ---
 title: The Depths (Vow of Iron)
-revid: 235337
+revid: 237004
 source: https://deepwoken.fandom.com/wiki/The_Depths_(Vow_of_Iron)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Locations, Locations in the First Layer]
@@ -36,7 +36,7 @@ Many of these differences make exploration and navigation almost if not outright
 
 Completing the trial sends you back to the overworld, much like Pathfinder's [Depths Trial](Cathedral_of_the_Interstice.md#difficulty-calculation).
 
--   At 45 drowns, your trial has a chance to be corrupted.
+-   At 45-49 drowns, your trial has a chance to be corrupted and at 50+ drowns it is guaranteed.
 
 <table><caption><b>Vow of Iron Depths Trial</b></caption>
 <tbody>
@@ -67,7 +67,7 @@ Completing the trial sends you back to the overworld, much like Pathfinder's [De
 
 Afflictions are **permanent** character debuffs that are procured by spending time in the Depths. These debuffs are often very impactful, and can even be grounds for wiping your character in some cases. Your current Afflictions can be seen on the top right of your Journal.
 
-Scaling off of your [Insanity](Insanity.md), a countdown will begin on the center left of your screen when you spend time in the Depths. When this timer, starting from an invisible 9, reaches zero, you will be afflicted from a random Affliction. Multiple Afflictions can trigger at once if your Sanity is low enough. Your character will shiver and scratch more often scaling with the amount of Afflictions you have. After reaching 100 Afflictions your character's head will explode, killing you instantly.
+Scaling off of your [Insanity](Insanity.md), a countdown will begin on the center left of your screen when you spend time in the Depths. When this timer, starting from an invisible 9, reaches zero, you will be afflicted from a random Affliction. Multiple Afflictions can trigger at once if your Sanity is low enough. Your character will shiver and scratch more often scaling with the amount of Afflictions you have.
 
 The Afflictions countdown does not reset when you escape the Depths. Some Afflictions can be applied multiple times, harshening the effects.
 
