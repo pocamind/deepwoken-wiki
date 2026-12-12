@@ -1,6 +1,6 @@
 ---
 title: "Familiar Knight's Armor"
-revid: 234123
+revid: 236964
 source: https://deepwoken.fandom.com/wiki/Familiar_Knight's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Outfits, Hallowtide, Outfits with Talents, Outfits with Exclusive Talents]
@@ -48,7 +48,7 @@ Using the [Hyperbody](Talents.md#hyperbody) Talent tool applies a buff to yourse
     -   For example at one ally, this will grant +42.6% damage reduction, at two allies this will grant 51.12% damage reduction, and so on.
 -   Hyperbody can stack if one of your allies uses it, though the total effectiveness will only be 90% of the base effectiveness.
 
-## Trivia/Notes
+## Trivia
 
 -   This outfit is based on Rogue Lineage's [Sigil Knight Commander's](https://rogue-lineage.fandom.com/wiki/Sigil_Knight_Commander) armor, the [Errant armor](https://rogue-lineage.fandom.com/wiki/Armor).
 -   This outfit, along with its sister variant, [Familiar Heretic's Armor](<Familiar_Heretic's_Armor.md>), can be banked without spending any Knowledge. These are the only Hallowtide items to have this property.

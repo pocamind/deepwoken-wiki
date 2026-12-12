@@ -1,6 +1,6 @@
 ---
 title: Toothed Club
-revid: 229482
+revid: 236978
 source: https://deepwoken.fandom.com/wiki/Toothed_Club
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Clubs, Medium Weapons]
@@ -39,7 +39,7 @@ categories: [Weapons, Weapons with Talents, Clubs, Medium Weapons]
 
 ## Description
 
-The **Toothed Club** is a medium blunt club type weapon. It is not recommended to use this weapon over the [Mace](Mace.md) due to it's low damage output and higher requirement.
+The **Toothed Club** is a medium blunt club type weapon.
 
 ## Talent
 

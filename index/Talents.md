@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 236904
+revid: 236965
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]

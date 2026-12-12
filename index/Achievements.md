@@ -1,19 +1,18 @@
 ---
 title: Achievements
-revid: 236942
+revid: 236987
 source: https://deepwoken.fandom.com/wiki/Achievements
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Upcoming content, Stub pages without reason, StubPages]
+categories: [Upcoming content, Encyclopedia]
 notices:
   - "This page contains upcoming content. This page contains information that was revealed by official sources, such as the Deepwoken Twitter. Information may be subject to change and is not representative of the final product. Information sourced from datamines and leaked game versions are strictly banned on the Wiki. Prohibited content will be deleted and will result in a block."
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Achievements
 
 ## Description
 
-Achievements are a part of Deepwoken's Encyclopedia system along with the [Glossary](Glossary.md) and [Bestiary](Bestiary.md). The Achievements tab can be accessed by clicking the book icon labeled "Encyclopedia" at the top left of the screen. Achievements grant account wide unlocks such as [Character Slots](Character_Slots.md) or [Name Accents](Names.md#name-accents) upon completing challenges.
+Achievements are a part of _Deepwoken'_s Encyclopedia system along with the [Glossary](Glossary.md) and [Bestiary](Bestiary.md). The Achievements tab can be accessed by clicking the book icon labeled "Encyclopedia" at the top left of the screen. Achievements grant account wide unlocks such as [Character Slots](Character_Slots.md) or [Name Accents](Names.md#name-accents) upon completing challenges.
 
 ## Achievements
 
@@ -48,4 +47,4 @@ No shadows can dim your light. | Legacy | [Name Accent](Names.md) |
 
 ## Trivia
 
--   Seemingly, all Achievements are based off of current badges.
+-   Seemingly, all Achievements are based on Deepwoken's current badges.

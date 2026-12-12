@@ -1,9 +1,9 @@
 ---
 title: Bestiary
-revid: 226567
+revid: 236973
 source: https://deepwoken.fandom.com/wiki/Bestiary
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Mechanics]
+categories: [Encyclopedia, Mechanics]
 ---
 
 # Bestiary
@@ -14,7 +14,7 @@ Megalodaunt's Bestiary entry with all challenges completed
 
 ## Description
 
-The Bestiary is a part of Deepwoken's Encyclopedia system along with the [Glossary](Glossary.md). The Bestiary can be accessed by clicking the book icon labeled "Encyclopedia" at the top left of the screen. The Bestiary grants a damage and defense bonus against monsters and bosses upon completing challenges.
+The Bestiary is a part of Deepwoken's Encyclopedia system along with the [Glossary](Glossary.md) and [Achievements](Achievements.md). The Bestiary can be accessed by clicking the book icon labeled "Encyclopedia" at the top left of the screen. The Bestiary grants a damage and defense bonus against monsters and bosses upon completing challenges.
 
 Upon defeating eligible [Monsters](Monsters.md) or [Bosses](Bosses.md), they will be added to the Bestiary, which tracks progress by showing how many times each has been slain. Defeating the same monster type 10, 25, and 100 times grants increasing damage and defense bonuses against that monster, as well as unlocking bits of lore about it. Defeating the same boss 10 times grants damage and defense buffs against the boss, as well as lore entries. Currently, the Bestiary contains entries for 19 monsters and 10 bosses.
 

@@ -1,9 +1,9 @@
 ---
 title: Glossary
-revid: 236865
+revid: 236974
 source: https://deepwoken.fandom.com/wiki/Glossary
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Mechanics]
+categories: [Encyclopedia, Mechanics]
 ---
 
 # Glossary

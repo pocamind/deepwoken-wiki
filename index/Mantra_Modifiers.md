@@ -1,6 +1,6 @@
 ---
 title: Mantra Modifiers
-revid: 236883
+revid: 236968
 source: https://deepwoken.fandom.com/wiki/Mantra_Modifiers
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Mantras, Materials]
@@ -431,6 +431,7 @@ Multiplying Spark
 -   Bloodcurdle
 -   Iron Skin
 -   Metal Turrets
+-   Neural Pathway
 
  | 
 

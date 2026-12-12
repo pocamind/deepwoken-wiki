@@ -1,6 +1,6 @@
 ---
 title: Moonseye
-revid: 236947
+revid: 236984
 source: https://deepwoken.fandom.com/wiki/Moonseye
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, In progress without reason, InProgressPages, Natural phenomena]
@@ -53,7 +53,6 @@ The Starkindred Faith see the Moonseye as a gate to a promised land that they wi
 
 -   A majority of the relation to the Moonseye involves Celestials, which is reasonable, considering they live among the stars.
 -   The Moonseye at [Moon's Eyrie](<Moon's_Eyrie.md>) is a beacon calling out to "the Last Dead," which, as the [Crypt](Crypt_Blade.md) [Blade](Crypt_Blade.md) description states, are "the last fortunate souls at the end of the Canticlysm to be spared the Drowning."
--   The Suncross and Moonseye are comparable to the [Yin and Yang](https://en.wikipedia.org/wiki/Yin_and_yang), with one representing the darkness and another representing the light. Additionally, the Moonseye is circular, the Suncross is spiked, furthering the Yin and Yang analogy.
 -   The player's cursor whilst in shift-lock can actually be seen as a tiny Moonseye.
 
   
@@ -61,4 +60,4 @@ The Starkindred Faith see the Moonseye as a gate to a promised land that they wi
 ## References
 
 1.  [↑](#cite-ref-1) [Moonseye Gauntlets](Moonseye_Gauntlets.md)
-2.  [↑](#cite-ref-2) [Soulthorn](Soulthorn.md)
+2.  [↑](#cite-ref-2) [Soulthorn](Soulthorn.md) description

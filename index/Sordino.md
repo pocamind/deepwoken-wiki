@@ -1,6 +1,6 @@
 ---
 title: Sordino
-revid: 236855
+revid: 236969
 source: https://deepwoken.fandom.com/wiki/Sordino
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Pathfinder Exclusive, Vendors, NPCs located in the Eastern Luminant, NPCs, Quests]
@@ -36,7 +36,7 @@ The quest requires you to go to the [Monastery of Mur](Monastery_of_Mur.md)/[Dee
 
 ## Shop
 
-Sordino sells a [Thresher](Thresher.md) [mount](Mounts.md) for ? Notes. If the player bought the Felwind Broom Mount from [Carmilla Spellhardt](Carmilla_Spellhardt.md), it will be available in future slots for 5000 Notes.
+Sordino sells a [Thresher](Thresher.md) [mount](Mounts.md) for 2500 Notes. If the player bought the Felwind Broom Mount from [Carmilla Spellhardt](Carmilla_Spellhardt.md), it will be available in future slots for 5000 Notes.
 
 Sordino's Marvellous Menagerie
 
