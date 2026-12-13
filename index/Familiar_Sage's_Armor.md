@@ -1,6 +1,6 @@
 ---
 title: "Familiar Sage's Armor"
-revid: 237002
+revid: 237031
 source: https://deepwoken.fandom.com/wiki/Familiar_Sage's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Event Item, Outfits with Talents, Outfits with Exclusive Talents]
@@ -55,8 +55,8 @@ Some abilities can give you enough altitude required for [Lightning Drop](Talent
 
 ## Trivia
 
--   This outfit is based on Rogue's Lineage's [Dragon Sage's](https://rogue-lineage.fandom.com/wiki/Dragon_Sage) armor, the Dragon Sage Armor.
-    -   Unlike the Rogue Lineage's variant which is orange, the one used in Deepwoken is blue.
+-   This outfit is based on _Rogue's Lineage'_s [Dragon Sage's](https://rogue-lineage.fandom.com/wiki/Dragon_Sage) armor, the Dragon Sage Armor.
+    -   Unlike the _Rogue Lineage'_s variant which is orange, the one used in Deepwoken is blue.
 -   Lightning Drop is an ability of Dragon Sage in Rogue Lineage, similarly allowing them to strike down when high enough in the air, dealing damage around them and cancelling fall damage.
     -   It also can be used while grounded or not high enough in the air. This variant does not perform the attack and doesn't do anything, this will make the ability go on a 10 seconds cooldown.
     -   You sometimes take fall damage during cast

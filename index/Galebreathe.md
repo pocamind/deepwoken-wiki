@@ -1,6 +1,6 @@
 ---
 title: Galebreathe
-revid: 236192
+revid: 237032
 source: https://deepwoken.fandom.com/wiki/Galebreathe
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -423,14 +423,14 @@ Wind [ResistanceGalebreathe](Galebreathe.md)
 
 **Twister Kicks** (★☆☆)
 
-_Go forth with spinning kicks infused with the wind. hit em w a bit of dis n a lil bit of dat_
+_Go forth with spinning kicks infused with the wind, hitting opponents with a little bit of this, and that._
 
  | 
 
 ## Twister Kicks (★☆☆)
 
   
-_Go forth with spinning kicks infused with the wind. hit em w a bit of dis n a lil bit of dat_
+_Go forth with spinning kicks infused with the wind, hitting opponents with a little bit of this, and that._
 
  |
 | 
@@ -730,7 +730,7 @@ Wind [ResistanceGalebreathe](Galebreathe.md) + Slash ResistanceSlash
  |
 | 
 
-**Effect:** _Cast several fast, wind-enhanced slashes that form a star._
+**Effect:** _Cast several fast, wind-enhanced slashes that form a pentagram._
 
 -   Has a base damage of 4.25/5.35/6.45/7.55/8.65 per level, per hit (5) with 2.75 Galebreathe scaling.
 -   Deals 1.7 posture damage per hit (5) for a total of 8.5 Posture.

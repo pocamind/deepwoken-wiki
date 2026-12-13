@@ -1,9 +1,11 @@
 ---
 title: "Familiar Occultist's Armor"
-revid: 233287
+revid: 237036
 source: https://deepwoken.fandom.com/wiki/Familiar_Occultist's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Unique Outfits, Outfits, Hallowtide, Outfits with Talents, Outfits with Exclusive Talents]
+categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Outfits with Talents, Outfits with Exclusive Talents]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Familiar Occultist's Armor

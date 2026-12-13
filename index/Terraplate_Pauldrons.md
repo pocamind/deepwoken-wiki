@@ -1,6 +1,6 @@
 ---
 title: Terraplate Pauldrons
-revid: 233614
+revid: 237030
 source: https://deepwoken.fandom.com/wiki/Terraplate_Pauldrons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Pauldrons, Equipment, Arms, Craftable, Equipment with Talents, Equipment with Exclusive Talents]
@@ -17,10 +17,10 @@ categories: [Pathfinder Exclusive, Pauldrons, Equipment, Arms, Craftable, Equipm
 | weight | 2 |
 | innate stats | +2 Rare Pips , +1 Legendary Pip |
 | innate talent | Terrapod Tracer |
-| bankable | Yes |
+| bankable | No |
 | droppable | Yes |
 | enchantable | Only on craft[1] |
-| pass down | Yes |
+| pass down | No |
 | obtainment | Crafting : 6 Strange Claw + 1 Terrapod Shell + 1 Warden Pauldrons |
 | description | ... |
 

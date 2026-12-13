@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237014
+revid: 237029
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -2380,7 +2380,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
     -   Does not proc on [Unconscious](Status_Effects.md#unconscious) entities.
     -   Can proc with [Mecha Gatling](Monster_Mantras.md#mecha-gatling).  
         
-    -   Prerequisites: 60 Flamecharm, [Power](Power.md) 12  
+    -   Prerequisites: 60 Flamecharm, [Power](Power.md) 13  
         
     -   Mutual Exclusives: [Eruption Path: Lava Serpent](#eruption-path-lava-serpent)  
         
