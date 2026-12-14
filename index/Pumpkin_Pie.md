@@ -1,6 +1,6 @@
 ---
 title: Pumpkin Pie
-revid: 235533
+revid: 237060
 source: https://deepwoken.fandom.com/wiki/Pumpkin_Pie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Food, Event Item, Hallowtide]

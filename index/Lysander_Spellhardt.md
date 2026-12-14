@@ -1,6 +1,6 @@
 ---
 title: Lysander Spellhardt
-revid: 236056
+revid: 237038
 source: https://deepwoken.fandom.com/wiki/Lysander_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Lightborn NPCs, Individuals with He/him pronouns, Event Only Content, NPCs, NPCs located in The Floating Keep, Vendors, Hallowtide, Members of the Spellhardt family, Humanoids with Unobtainable Outfits]
@@ -47,6 +47,7 @@ With 2026 Hallowtide, came with the '26 medal on top of the [equipments](Equipme
 14.  [Hallowtide '23 Medal](Seasonal_Medals.md) \[200 Joy\] - Read Below
 15.  [Hallowtide '22 Medal](Seasonal_Medals.md) \[200 Joy\] - Read Below
     -   Can be used to trade in your [Knowledge](Knowledge.md) in exchange for Hallowtide-exclusive items released during its respective year at a [Blacksmith](Blacksmith.md). Read more on [Seasonal Medals](Seasonal_Medals.md)
+    -   Purchasing the Hallowtide '26 Medal will additionally unlock the Harvestman Medal, assuming the player has beaten [the related boss](The_Harvestman.md) at any point on their account, either before, or after purchasing the Medal. This Medal has exclusive items that only drop from [the Harvestman](The_Harvestman.md), which are sold for [Crowns](Crowns.md) instead of [Knowledge](Knowledge.md). Read more on [Seasonal Medals](Seasonal_Medals.md)
         
 
 **2025:**
@@ -125,52 +126,40 @@ With 2022 Hallowtide, came with 3 Hallowtide-exclusive head [equipments](Equipme
 <table>
 <tbody>
 <tr>
-  <td colspan="12">Begin</td>
+  <td colspan="24">Begin</td>
 </tr>
 <tr>
-  <td colspan="12">Off to spread the holiday cheer I hope! How many new people have you scared since we last spoke?</td>
+  <td colspan="24">Off to spread the holiday cheer I hope! How many new people have you scared since we last spoke?</td>
 </tr>
 <tr>
-  <td colspan="12">Well I'd say around... [number], maybe?</td>
+  <td colspan="24">Well I'd say around... [number], maybe?</td>
 </tr>
 <tr>
-  <td colspan="12">Hmm.. <b>[number] people</b>, you say? A good start! Now, what would you like to spend that Hallowtide Joy on?</td>
+  <td colspan="24">Hmm.. <b>[number] people</b>, you say? A good start! Now, what would you like to spend that Hallowtide Joy on?</td>
 </tr>
 <tr>
-  <td colspan="6">1. Relic [100 Joy]<br>
-  2. Familiar Priest's Helm [35 Joy]<br>
-  3. Familiar Heretic's Helm [35 Joy]<br>
-  4. Familiar Knight's Helm [35 Joy]<br>
-  5. Familiar Heretic's Armor [35 Joy]<br>
-  6. Familiar Knight's Armor [35 Joy]<br>
-  8. Pumpkin Head [50 Joy]<br>
-  9. Mushroom Costume [100 Joy]</td>
+  <td colspan="6">Purchased item; see shop <a href="#description">above</a></td>
+  <td colspan="3">Player has not purchased the Hallowtide Variant unlock</td>
+  <td colspan="3">Player has purchased the Hallowtide Variant unlock</td>
+  <td colspan="6">Purchased <a href="Seasonal_Medals.md">Hallowtide Medal</a>; see prices <a href="#description">above</a></td>
+  <td colspan="6">Player does not have enough <a href="Joy.md">Joy</a> to afford their chosen item or unlock</td>
+</tr>
+<tr>
   <td colspan="6">Here you are, your own personal Joy!</td>
-</tr>
-<tr>
-  <td colspan="6">7. Hallowtide Variant [70 Joy]</td>
-  <td colspan="6"><i><b>You've unlocked new Racial Variants.</b></i><br>
-  Here you are... a very, very special Joy! Since I'm feeling generous today, I can induce the transformation now if you wish. Just pay me another visit.</td>
-</tr>
-<tr>
-  <td colspan="6">10. Hallowtide '26 Medal [300 Joy]<br>
-  11. Hallowtide '25 Medal [200 Joy]<br>
-  12. Hallowtide '24 Medal [200 Joy]<br>
-  13. Hallowtide '23 Medal [200 Joy]<br>
-  14. Hallowtide '22 Medal [200 Joy]</td>
+  <td colspan="3">Hallowtide Variant [70 Joy]</td>
+  <td colspan="3">Alright, could you induce the Variant transformation now?</td>
   <td colspan="6">Here you are... a very, very special Joy! With this medal, seek out a Blacksmith and they should be able to assist you in recreating the joys of Hallowtide at any time.</td>
-</tr>
-<tr>
-  <td colspan="6"><i><b>Only available after you bought Hallowtide Variant</b></i><br>
-  15. Alright, could you induce the Variant transformation now?</td>
-  <td colspan="6">*<i>He hands you a vial of crimson liquid. It smells rancid. You reluctantly down it.</i>* Think happy thoughts of Hallowtide as you drink this. Just maybe don't tell the <a href="Glossary.md#the-central-authority">Authority</a> about this little exchange...</td>
-</tr>
-<tr>
-  <td colspan="6">Not enough Joy for any purchase</td>
   <td colspan="6">Not quite enough for that yet, friend.</td>
 </tr>
 <tr>
-  <td colspan="12">End</td>
+  <td colspan="6">[End Dialogue]</td>
+  <td colspan="3">Here you are... a very, very special Joy! Since I'm feeling generous today, I can induce the transformation now if you wish. Just pay me another visit.</td>
+  <td colspan="3">*<i>He hands you a vial of crimson liquid. It smells rancid. You reluctantly down it.</i>* Think happy thoughts of Hallowtide as you drink this. Just maybe don't tell the <a href="Glossary.md#the-central-authority">Authority</a> about this little exchange...</td>
+  <td colspan="12">[End Dialogue]</td>
+</tr>
+<tr>
+  <td colspan="6"></td>
+  <td colspan="6">[End Dialogue]</td>
 </tr>
 </tbody>
 </table>
@@ -194,7 +183,7 @@ This Dialogue appears when you have exactly Zero [Joy](Joy.md) and you try to bu
   <td colspan="12">No one? Really? Come on, get out there and scare some people!</td>
 </tr>
 <tr>
-  <td colspan="12">End</td>
+  <td colspan="12">[End Dialogue]</td>
 </tr>
 </tbody>
 </table>
@@ -229,7 +218,7 @@ He will say this when this is the first time you're meeting him.
   <td colspan="12">How do I do that?</td>
 </tr>
 <tr>
-  <td colspan="12">Quite simple, first you will need a mask. Preferably inspired by one of the horrible creatures that roam the surface. I can make you a mask if you can bring me <b>Shell Stock</b>, <b>Paperette</b>, and <b>Fine Ink</b>.</td>
+  <td colspan="12">Quite simple, first you will need a mask. Preferably inspired by one of the horrible creatures that roam the surface. I can make you a mask if you can bring me <b><a href="Hallowtide_Mask_Ingredients.md">Shell Stock</a></b>, <b><a href="Hallowtide_Mask_Ingredients.md">Paperette</a></b>, and <b><a href="Hallowtide_Mask_Ingredients.md">Fine Ink</a></b>.</td>
 </tr>
 <tr>
   <td colspan="12">How do I find that?</td>
@@ -259,7 +248,7 @@ If you haven't collected all the [ingredients](Hallowtide_Mask_Ingredients.md) y
   <td colspan="12">Begin</td>
 </tr>
 <tr>
-  <td colspan="12">I can't make you a mask if you don't have the materials! I need <b>Shell Stock</b>, <b>Paperette</b>, and <b>Fine Ink</b>.</td>
+  <td colspan="12">I can't make you a mask if you don't have the materials! I need <b><a href="Hallowtide_Mask_Ingredients.md">Shell Stock</a></b>, <b><a href="Hallowtide_Mask_Ingredients.md">Paperette</a></b>, and <b><a href="Hallowtide_Mask_Ingredients.md">Fine Ink</a></b>.</td>
 </tr>
 <tr>
   <td colspan="12">End</td>

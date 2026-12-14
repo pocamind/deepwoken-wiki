@@ -1,9 +1,11 @@
 ---
 title: Pumpkin Head
-revid: 233282
+revid: 237054
 source: https://deepwoken.fandom.com/wiki/Pumpkin_Head
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Head, Helmets, Equipment, Event Item, Hallowtide]
+categories: [Event Only Content, Head, Helmets, Equipment, Event Item, Hallowtide]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Pumpkin Head

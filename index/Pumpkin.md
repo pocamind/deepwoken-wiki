@@ -1,6 +1,6 @@
 ---
 title: Pumpkin
-revid: 236569
+revid: 237059
 source: https://deepwoken.fandom.com/wiki/Pumpkin
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Consumables, Harvestables, Food Ingredients, Hallowtide, Event Item]

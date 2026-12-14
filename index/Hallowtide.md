@@ -1,9 +1,11 @@
 ---
 title: Hallowtide
-revid: 235496
+revid: 237061
 source: https://deepwoken.fandom.com/wiki/Hallowtide
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Events, Hallowtide]
+categories: [Event Only Content, Events, Hallowtide]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Hallowtide

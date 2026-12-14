@@ -1,9 +1,11 @@
 ---
 title: A Light In The Sky
-revid: 206807
+revid: 237063
 source: https://deepwoken.fandom.com/wiki/A_Light_In_The_Sky
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Books]
+categories: [Event Only Content, Books]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # A Light In The Sky

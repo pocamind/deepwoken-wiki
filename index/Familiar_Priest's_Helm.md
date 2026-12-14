@@ -1,9 +1,11 @@
 ---
 title: "Familiar Priest's Helm"
-revid: 233280
+revid: 237052
 source: https://deepwoken.fandom.com/wiki/Familiar_Priest's_Helm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Equipment, Head, Helmets, Event Item, Hallowtide]
+categories: [Event Only Content, Equipment, Head, Helmets, Event Item, Hallowtide]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Familiar Priest's Helm

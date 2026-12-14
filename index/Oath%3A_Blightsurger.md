@@ -1,6 +1,6 @@
 ---
 title: "Oath: Blightsurger"
-revid: 231604
+revid: 237082
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Blightsurger
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Oaths, The Hundred Legions]
@@ -98,7 +98,7 @@ You _**cannot**_ oath skip Blightsurger. Attempting to do will have Brutus beat 
     -   Sovereign Bangle can be enhanced with Blightsurger Talents.
         -   Blightlash grants Sovereign Bangle 1 additional range, going from 6 to 7.
         -   Blighted Touch allows Sovereign Bangle to apply Blightshock (80% of its damage as Wither).
-        -   The Sovereign Bangle has the full effectiveness of the [Darkened Bastion](Darkened_Bastion.md) outfit, allowing it to deal 105% of its damage as Wither when combined with Blighted Touch.
+        -   The Sovereign Bangle has the full effectiveness of the [Darkened Bastion](Darkened_Bastion.md) outfit, allowing it to deal 92.5% of its damage as Wither when combined with Blighted Touch.
         -   Blighted Pierce grants Sovereign Bangle +15% PEN and hyperarmor nullification on hit.
 
 ### Talents

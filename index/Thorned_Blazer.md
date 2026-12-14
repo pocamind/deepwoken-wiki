@@ -1,6 +1,6 @@
 ---
 title: Thorned Blazer
-revid: 235521
+revid: 237079
 source: https://deepwoken.fandom.com/wiki/Thorned_Blazer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Event Only Content, Equipment, Arms, Hallowtide, Equipment with Exclusive Talents, Equipment with Talents, Event Item]

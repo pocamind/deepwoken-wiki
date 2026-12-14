@@ -1,6 +1,6 @@
 ---
 title: Seasonal Medals
-revid: 235569
+revid: 237068
 source: https://deepwoken.fandom.com/wiki/Seasonal_Medals
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Mechanics, Hallowtide, Events]
@@ -67,13 +67,16 @@ All Hallowtide medals allow you to craft [**Hallowtide**](Hallowtide.md)\-exclus
     -   [The Weaving Web](The_Weaving_Web.md) \[7 Knowledge\]
     -   [Smouldering Hallow](Smouldering_Hallow.md) \[7 Knowledge\]
     -   [Moppet](Moppet.md) \[7 Knowledge\]
+    -   [Crawling Necktie](Crawling_Necktie.md) \[7 Knowledge\]
+    -   [Death's-Head Necktie](<Death's-Head_Necktie.md>) \[7 Knowledge\]
+    -   [Pumpkin](Pumpkin.md) \[1 Knowledge\]
     -   [Familiar Assassin's Armor](<Familiar_Assassin's_Armor.md>) \[3 Knowledge\]
     -   [Familiar Demon's Armor](<Familiar_Demon's_Armor.md>) \[3 Knowledge\]
     -   [Familiar Occultist's Armor](<Familiar_Occultist's_Armor.md>) \[3 Knowledge\]
 
 -   **Hallowtide '26 Medal**: Allows you to craft _most_ [Hallowtide](Hallowtide.md)\-exclusive items released during 2026.
-    -   [Corvidirge Severants](Corvidirge_Severants.md) \[1 Crowns\]
-    -   [Silas's Cenotaph](<Silas's_Cenotaph.md>) \[1 Crowns\]
+    -   [Corvidirge Severants](Corvidirge_Severants.md) \[7 Knowledge\]
+    -   [Silas's Cenotaph](<Silas's_Cenotaph.md>) \[7 Knowledge\]
     -   [Wreath of the Ardenstar](Wreath_of_the_Ardenstar.md) \[15 Knowledge\]
     -   [Familiar Prosthetic Arm](Familiar_Prosthetic_Arm.md) \[15 Knowledge\]
     -   [Hunter's Chapeau](<Hunter's_Chapeau.md>) \[15 Knowledge\]
@@ -86,13 +89,13 @@ All Hallowtide medals allow you to craft [**Hallowtide**](Hallowtide.md)\-exclus
     -   [Crooked Witch Hat](Crooked_Witch_Hat.md) \[15 Knowledge\]
     -   [Mask of Phantoms](Mask_of_Phantoms.md) \[15 Knowledge\]
     -   [Cloak of Phantoms](Cloak_of_Phantoms.md) \[15 Knowledge\]
-    -   [Familiar Vagrant's Armor](<Familiar_Vagrant's_Armor.md>) \[1 Crowns\]
-    -   [Familiar Sage's Armor](<Familiar_Sage's_Armor.md>) \[1 Crowns\]
-    -   [Familiar Prince's Armor](<Familiar_Prince's_Armor.md>) \[1 Crowns\]
-    -   [Familiar Arachnid's Cloak](<Familiar_Arachnid's_Cloak.md>) \[2 Crowns\]
+    -   [Familiar Vagrant's Armor](<Familiar_Vagrant's_Armor.md>) \[3 Knowledge\]
+    -   [Familiar Sage's Armor](<Familiar_Sage's_Armor.md>) \[3 Knowledge\]
+    -   [Familiar Prince's Armor](<Familiar_Prince's_Armor.md>) \[3 Knowledge\]
+    -   [Familiar Arachnid's Cloak](<Familiar_Arachnid's_Cloak.md>) \[5 Knowledge\]
     -   [Arachnid Instrument Set](Instruments.md#arachnid-instruments) \[10 Knowledge\]
 
--   **The Harvestman**: Allows you to craft [Hallowtide](Hallowtide.md)\-exclusive items obtained exclusively from [The Harvestman](The_Harvestman.md).
+-   **The Harvestman**: Allows you to craft [Hallowtide](Hallowtide.md)\-exclusive items obtained exclusively from [The Harvestman](The_Harvestman.md). This Medal is automatically unlocked by purchasing the '26 Hallowtide Medal and beating [The Harvestman](The_Harvestman.md) at least once on your account. This can be done in any order.
     -   [Cursed Flames](Cursed_Flames.md) \[5 Crowns\]
     -   [Harvestman's Cloak](<Harvestman's_Cloak.md>) \[5 Crowns\]
     -   [Harvestman's Halo](<Harvestman's_Halo.md>) \[10 Crowns\]
@@ -113,4 +116,4 @@ To celebrate Shrine of Order no longer granting an additional flaw, the [Orderge
 ## Trivia
 
 -   During 2022's [Hallowtide](Hallowtide.md), there were no medals to purchase. The Hallowtide '22 Medal was only purchasable during 2023's [Hallowtide](Hallowtide.md) and all future Hallowtides after that.
--   Notably, the [Goodie Bag](Goodie_Bag.md) and all exclusive items it contains ([Candy](Candy.md), [Candy Suncorn](Candy_Suncorn.md), [Toffee](Toffee.md), [Crawling Necktie](Crawling_Necktie.md), [Death's-Head Necktie](<Death's-Head_Necktie.md>), and the [Nocturnal Gem](Nocturnal_Gem.md)) were not included in the 2025 Hallowtide Medal despite releasing with that year's Hallowtide.
+-   Notably, the [Goodie Bag](Goodie_Bag.md) and a few of the exclusive items it contains ([Candy](Candy.md), [Candy Suncorn](Candy_Suncorn.md), [Toffee](Toffee.md), and the [Nocturnal Gem](Nocturnal_Gem.md)) were not included in the 2025 Hallowtide Medal despite releasing with that year's Hallowtide.

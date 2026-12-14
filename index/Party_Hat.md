@@ -1,6 +1,6 @@
 ---
 title: Party Hat
-revid: 222345
+revid: 237071
 source: https://deepwoken.fandom.com/wiki/Party_Hat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Equipment, Event Item, Head, Hats]

@@ -1,9 +1,11 @@
 ---
 title: Crawling Necktie
-revid: 235438
+revid: 237070
 source: https://deepwoken.fandom.com/wiki/Crawling_Necktie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Equipment, Torso, Ties, Hallowtide, Event Item]
+categories: [Event Only Content, Equipment, Torso, Ties, Hallowtide, Event Item]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Crawling Necktie
@@ -21,7 +23,7 @@ categories: [Equipment, Torso, Ties, Hallowtide, Event Item]
 | droppable | No |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '25 Hallowtide Medal [3 Knowledge ], Goodie Bag |
+| obtainment | Any Blacksmith if you have the '25 Hallowtide Medal [7 Knowledge ], Goodie Bag |
 | description | It's showtime! |
 
 ## Description

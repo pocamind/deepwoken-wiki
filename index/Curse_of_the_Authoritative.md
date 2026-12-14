@@ -1,6 +1,6 @@
 ---
 title: Curse of the Authoritative
-revid: 230895
+revid: 237077
 source: https://deepwoken.fandom.com/wiki/Curse_of_the_Authoritative
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments, Curse Enchantments]
@@ -22,11 +22,11 @@ Curse of the Authoritative is a debuffing curse [enchantment](Enchantments.md) t
 
 ## Effect
 
-On uppercut, flourish, or critical attack, Curse of the Authoritative applies the [Authoritative](Status_Effects.md#authoritative) status effect to the user, increasing the posture damage they take by 50% for 30 seconds.
+On uppercut, flourish, or critical attack, Curse of the Authoritative applies the [Authoritative](Status_Effects.md#authoritative) status effect to the user, increasing the posture damage they deal by 50% for 30 seconds.
 
 ### Curse
 
-Upon being guardbroken, **you** take 50% more damage.
+Incoming attacks that guardbreak you gain a 50% damage buff.
 
 ### Notes
 

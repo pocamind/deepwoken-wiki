@@ -1,6 +1,6 @@
 ---
 title: Fragments of Self
-revid: 237010
+revid: 237078
 source: https://deepwoken.fandom.com/wiki/Fragments_of_Self
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Layer, Death, The Depths]

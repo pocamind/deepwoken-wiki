@@ -1,9 +1,11 @@
 ---
 title: Moppet
-revid: 235942
+revid: 237039
 source: https://deepwoken.fandom.com/wiki/Moppet
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Daggers, Weapons with Unique Animations, Event Item, Hallowtide, Light Weapons]
+categories: [Event Only Content, Weapons, Daggers, Weapons with Unique Animations, Event Item, Hallowtide, Light Weapons]
+notices:
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Moppet
@@ -19,7 +21,7 @@ categories: [Weapons, Daggers, Weapons with Unique Animations, Event Item, Hallo
 | range | 6 Sweep |
 | swing speed | 1.2x |
 | attack duration | 0.5s |
-| special effect | On M1, the puppet will take the appearance of the opponent.M1s deal no direct damage, instead the damage is stored until you use your critical. |
+| special effect | On M1, the puppet will take the hair and Aspect features of the opponent hit. Does not apply to non-humanoid enemies.M1s deal no direct damage, instead the damage is stored until you use your critical. |
 | m.equip | No |
 | m.extract | No |
 | stances | 1 Handed |
