@@ -1,6 +1,6 @@
 ---
 title: Thundercall
-revid: 233653
+revid: 237154
 source: https://deepwoken.fandom.com/wiki/Thundercall
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -312,6 +312,7 @@ Lightning [ResistanceThundercall](Thundercall.md)
 -   Deals 5 posture damage per hit (3).
 -   14 second cooldown.
 -   Shared a cooldown with [Ice Daggers](Frostdraw.md#ice-daggers).
+-   Upon usage, briefly disables the use of your critical attack.
 -   Can be modified with a [Multiplying Spark](Mantra_Modifiers.md#sparks) to double the amount of projectiles conjured, but halve the damage and posture damage per projectile.
 -   Can be modified with a [Magnet Spark](Mantra_Modifiers.md#sparks) making the projectiles home towards the target and removing the beams of thunder.
 

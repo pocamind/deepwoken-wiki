@@ -1,6 +1,6 @@
 ---
 title: "Carrion, Father of Evolution"
-revid: 230505
+revid: 237128
 source: https://deepwoken.fandom.com/wiki/Carrion%2C_Father_of_Evolution
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Ganymede NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, NPCs located in the First Layer, NPCs located in the Second Floor of the Second Layer, Black Divers]
@@ -117,16 +117,16 @@ Carrion is initially found in the Grand Library of [New Kyrsa](Second_Layer/New_
 <table>
 <tbody>
 <tr>
-  <td colspan="9">Begin Dialogue</td>
+  <td colspan="12">Begin Dialogue</td>
 </tr>
 <tr>
-  <td colspan="9"><i>*You can barely make out the sounds of laughter as you approach*.</i> [<i><a href="https://en.wikipedia.org/wiki/sic">sic</a></i>] Oh? Salutations! Klaris and I have been getting on just grand. I guess we're friends now!</td>
+  <td colspan="12"><i>*You can barely make out the sounds of laughter as you approach*.</i> [<i><a href="https://en.wikipedia.org/wiki/sic">sic</a></i>] Oh? Salutations! Klaris and I have been getting on just grand. I guess we're friends now!</td>
 </tr>
 <tr>
-  <td colspan="9">Think you can do something with the monster parts I've collected?</td>
+  <td colspan="12">Think you can do something with the monster parts I've collected?</td>
 </tr>
 <tr>
-  <td colspan="9">Oh wonderful, what do you have? I can only work with the ones I'm familiar with.</td>
+  <td colspan="12">Oh wonderful, what do you have? I can only work with the ones I'm familiar with.</td>
 </tr>
 <tr>
   <td>I have a <a href="Broken_Gatling_Gun.md"><font>broken gatling gun</font></a>...?</td>
@@ -138,9 +138,10 @@ Carrion is initially found in the Grand Library of [New Kyrsa](Second_Layer/New_
   <td>I have the <a href="Thresher_Talon.md"><font>talon of a Thresher</font></a>.</td>
   <td>I found what appears to be an <a href="Enforcer_Eye.md"><font>Enforcer's eye</font></a>.</td>
   <td>I have the <a href="Charged_Parasol_Part.md"><font>charged limb of a Parasol</font></a>.</td>
+  <td>I have a <a href="Charged_Bonecharm.md"><font>charged effigy devoted to Ethiron</font></a>.</td>
 </tr>
 <tr>
-  <td colspan="9"><i>*With surprising ferocity, they snatch the ingredient from your hand and begin crushing it into a fine dust. In the blink of an eye, they scatter it in your face, prompting you to cough.*</i> Heheh! Try that. Let me know if it works.</td>
+  <td colspan="12"><i>*With surprising ferocity, they snatch the ingredient from your hand and begin crushing it into a fine dust. In the blink of an eye, they scatter it in your face, prompting you to cough.*</i> Heheh! Try that. Let me know if it works.</td>
 </tr>
 <tr>
   <td>[Grants <a href="Monster_Mantras.md#mecha-gatling"><font><u>Mecha Gatling</u></font></a> Mantra]</td>
@@ -152,9 +153,10 @@ Carrion is initially found in the Grand Library of [New Kyrsa](Second_Layer/New_
   <td>[Grants <a href="Monster_Mantras.md#beast-burrow"><font><u>Beast Burrow</u></font></a> Mantra]</td>
   <td>[Grants <a href="Monster_Mantras.md#enforcer-pull"><font><u>Enforcer Pull</u></font></a> Mantra]</td>
   <td>[Grants <a href="Monster_Mantras.md#abyssal-tendrils"><font><u>Abyssal Tendrils</u></font></a> Mantra]</td>
+  <td>[Grants <font><u>Bone wisp</u></font> Mantra]</td>
 </tr>
 <tr>
-  <td colspan="9">[End Dialogue]</td>
+  <td colspan="12">[End Dialogue]</td>
 </tr>
 </tbody>
 </table>

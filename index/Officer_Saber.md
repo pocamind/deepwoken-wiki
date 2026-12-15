@@ -1,6 +1,6 @@
 ---
 title: Officer Saber
-revid: 229794
+revid: 237150
 source: https://deepwoken.fandom.com/wiki/Officer_Saber
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Swords, Weapons of The Central Authority, Alloyable Weapons, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Medium Weapons]
@@ -33,7 +33,7 @@ categories: [Weapons, Criticals with M1 tag, Swords, Weapons of The Central Auth
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Etrean Guardmaster event, Faction Ambushes (The Central Authority), Fort Sea Event, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Dread Serpent, Chime of Conflict, Fort Merit Armory for 60 (Authority Ensign exclusive), Saramaed HollowAlloyed, Alloying an Officer Saber, Fort Merit Armory for 170 (Authority Ensign exclusive), Moon's Eyrie, Duke Ishamon Erisia, Heart of Enmity |
+| obtainment | Authority Captain vs Legion Captain event, Etrean Guardmaster event, Faction Ambushes (The Central Authority), Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Dread Serpent, Chime of Conflict, Fort Merit Armory for 60 (Authority Ensign exclusive), Saramaed HollowAlloyed, Alloying an Officer Saber, Fort Merit Armory for 170 (Authority Ensign exclusive), Moon's Eyrie, Duke Ishamon Erisia, Heart of Enmity |
 | description | The characteristic saber of an Authority Officer. Typically used in Authority raids on disputed territories. |
 
 ## Description
@@ -44,7 +44,7 @@ The Officer Saber is a Medium type weapon that can be obtained from [Fort Merit]
 
 The user performs a flurry of slashes, hitting up to 4 times. The first hit will deal 0.6x of scaled damage, followed by the last three hits dealing 0.5x scaled damage.
 
-The critical has a cooldown of **5** seconds.
+The critical has a cooldown of **10** seconds.
 
 Your character's rotation speed is slowed during this attack. This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents.md) and [Enchantment](Enchantments.md) effects.
 

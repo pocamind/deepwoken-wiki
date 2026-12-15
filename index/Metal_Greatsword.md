@@ -1,6 +1,6 @@
 ---
 title: Metal Greatsword
-revid: 235608
+revid: 237177
 source: https://deepwoken.fandom.com/wiki/Metal_Greatsword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Greatswords, Heavy Weapons, "Attunement-based Weapons", Weapons with Unique Criticals, Weapons with multiple Criticals, Alloyblood Weapons]

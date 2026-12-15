@@ -1,6 +1,6 @@
 ---
 title: "Raudra, the Winged Lion"
-revid: 235896
+revid: 237132
 source: https://deepwoken.fandom.com/wiki/Raudra%2C_the_Winged_Lion
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Felinor NPCs, Pathfinder Exclusive, Vendors, Individuals with He/him pronouns, NPCs, The Hundred Legions, Humanoids with Unobtainable Outfits, NPCs located in the Eastern Luminant]
@@ -85,7 +85,7 @@ Plundered Haul
 </tr>
 <tr>
   <td><center><figure><figcaption></figcaption></figure>25 <a href="War_Spoils.md">WarSpoils</a><div>War Spoils</div></center></td>
-  <td><div><a href="Hunter's_Coat.md">Hunter's Coat</a></div><div><i></i></div></td>
+  <td><div><a href="Infiltrator's_Coat.md">Infiltrator's Coat</a></div><div><i></i></div></td>
 </tr>
 </tbody>
 </table>
@@ -156,26 +156,38 @@ Plundered Haul
 <table>
 <tbody>
 <tr>
-  <td colspan="5">Begin Dialogue</td>
+  <td colspan="6">Begin Dialogue</td>
 </tr>
 <tr>
-  <td colspan="3">[Mission Incomplete]</td>
+  <td colspan="4">[Mission Incomplete]</td>
   <td colspan="2">[Mission Complete]</td>
 </tr>
 <tr>
-  <td colspan="3">There's a battle to be won, yet.</td>
+  <td colspan="4">There's a battle to be won, yet.</td>
   <td colspan="2">Well fought. To the victor, the spoils.</td>
 </tr>
 <tr>
-  <td>Is there another way to prove myself?</td>
+  <td colspan="2">Is there another way to prove myself?</td>
   <td>What are you doing out here?</td>
   <td>Isn't it usually Khan who wear crowns like that?</td>
   <td>What are you doing out here?</td>
   <td>Isn't it usually Khan who wear crowns like that?</td>
 </tr>
 <tr>
-  <td>You're eager. That's commendable. But war is not mastered by the reckless. Come back later.</td>
+  <td>[No prior mission change]</td>
+  <td>[Prior mission change]</td>
   <td colspan="4">[See first instance]</td>
+</tr>
+<tr>
+  <td>You have a couple choices. Don't disappoint.</td>
+  <td>You're eager. That's commendable. But war is not mastered by the reckless. Come back later.</td>
+</tr>
+<tr>
+  <td>[Player selects a new mission]</td>
+  <td>[End Dialogue]</td>
+</tr>
+<tr>
+  <td>Your task is set. Show me what you've got.</td>
 </tr>
 <tr>
   <td>[End Dialogue]</td>

@@ -1,6 +1,6 @@
 ---
 title: Deepspindle
-revid: 235450
+revid: 237141
 source: https://deepwoken.fandom.com/wiki/Deepspindle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Talents, Rapiers, "Attunement-based Weapons", Legendary Weapons, Weapons with Unique Criticals, Light Weapons, "Weapons with Multi-Hit Criticals", Weapons with multiple Criticals, Weapons of The Ministry]
@@ -14,8 +14,8 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons wi
 | damage type | Slash |
 | requirements | 50 LHT, 75 SDW |
 | oath | Silentheart |
-| damage | 14 |
-| scaling | LHT: 4, SDW: 9 |
+| damage | 15 |
+| scaling | LHT: 5, SDW: 9 |
 | posture damage | 5 |
 | range | 8 Lunge |
 | swing speed | 1.09x |
@@ -72,7 +72,7 @@ The Deepspindle has two different critical attacks.
 
 For the **standing** critical, the user thrusts the weapon forward with both hands, dealing high posture damage and marking the target with a [red telegraph](Combat_Mechanics.md#red) before erupting in several dark blasts, dealing Shadow damage. The blasts cannot be parried after the initial hit however, you can vent out of it. The standing critical deals 1x scaled damage on the thrust, followed by the blasts dealing 0.2x \* 7 scaled damage, totaling to 2.4x scaled damage.
 
-For the **running** critical, the user stabs the weapon into themselves, dealing self-damage and creating dark bullets. The projectiles will teleport to the target and grant the user the [Dark Rift](Talents.md#dark-rift) state after landing, which has a 20 second cooldown. The self-damage is removed if you have the [Deepscorn Casque](Deepscorn_Casque.md) headgear equipped. Each bullet deals 1x scaled damage, totaling to 2x scaled damage.
+For the **running** critical, the user stabs the weapon into themselves and creates dark bullets. The projectiles will teleport to the target and grant the user the [Dark Rift](Talents.md#dark-rift) state after landing, which has a 20 second cooldown. Each bullet deals 1x scaled damage, totaling to 2x scaled damage.
 
 Both critical attacks have a cooldown of 9 **seconds**. However, the standing critical's duration lasts for a long time meaning the standing critical effectively has a cooldown of around 6.5 seconds as long as it lands.
 
@@ -80,5 +80,4 @@ Both critical attacks have a cooldown of 9 **seconds**. However, the standing cr
 
 -   This item _can_ be dropped.
 -   Ironically, this weapon is longer than the [Crypt Blade](Crypt_Blade.md).
--   The running critical damage can be negated by the Unique equipment Talent "Already Dead", available by equipping the Deepscorn Casque.
 -   The magic circle sitting on top of the crossguard sports symbols bearing resemblance to the [Ministry](The_Ministry.md).

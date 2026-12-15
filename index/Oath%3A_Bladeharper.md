@@ -1,6 +1,6 @@
 ---
 title: "Oath: Bladeharper"
-revid: 234121
+revid: 237084
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Bladeharper
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -75,9 +75,8 @@ Upon obtaining this Oath, two snake bracelets will wrap around your arms.
 -   Obtainment: Obtained along with the Oath, after beating the first Mind Reflection fight.
 
 -   **Soaring Storm** - Empower your uppercuts with the way of the blade, after Lithe Stepping, flourishing, or landing an Oath ability.
-    -   Deals a total of 24 Oath & Slash damage (hits 6 times with each hit dealing 4 damage).
+    -   Deals a total of 24 Oath damage (hits 6 times with each hit dealing 4 damage). This is increased to 6.5 damage per tick, or 39 total, when in True Strength.
     -   Proc condition is removed and damage is increased if in True Strength.
-    -   Deals 6.5 Oath & Slash damage per tick in True Strength, dealing 39 damage total.
     -   Applies to all forms of uppercuts, including Mantras such as [Rising Flame](Flamecharm.md#rising-flame), Round Spark [Skyshatter Kick](Attunement-less.md#skyshatter-kick), or certain weapon criticals such as the aerial variant of the [Wraithclaw](Wraithclaw.md) critical.
     -   Obtainment: Obtained after beating the second Mind Reflection fight.
 
@@ -90,7 +89,7 @@ Upon obtaining this Oath, two snake bracelets will wrap around your arms.
 
 -   **Float Like a Butterfly** - While having True Strength active, cancel your air dash to enter a frenzy of slashes.
     -   It has a cooldown of 5 seconds.
-    -   Deals a total of 28 Oath & Slash damage (hits 4 times with each hit dealing 7 damage).
+    -   Deals a total of 28 Oath damage (hits 4 times with each hit dealing 7 damage).
     -   Only accessible when True Strength is active.
     -   It is movestackeable with any Mantra that can be casted mid-air.
     -   Obtainment: Obtained after the beating third Mind Reflection fight.
@@ -160,7 +159,7 @@ _Slice your opponent with your palm._
 
  | 
 
-Blunt ResistanceBlunt + Oath [ResistanceOath](Oaths.md)
+Oath [ResistanceOath](Oaths.md)
 
  | 
 
@@ -200,7 +199,7 @@ _Cut through your opponent_
 
  | 
 
-Slash ResistanceSlash + Oath [ResistanceOath](Oaths.md)
+Oath [ResistanceOath](Oaths.md)
 
  | 
 
@@ -218,8 +217,6 @@ Defeat the final Mind Reflection
 -   Has a 10x PvE multiplier.
 
  |
-
-Note: Attacks with multiple damage typings will be resisted by whatever resistance is higher (e.g. if you had 35% Blunt resistance and 30% Wind resistance, you'd resist 35% of Rising Wind's damage). In this case, all of Bladeharper's attacks deal Oath and Physical damage. This means they will be resisted by your Physical resistance unless you're using [Oathless](Oath%253A_Oathless.md) and you have less than 20% Physical resistance.
 
 ## Strategy
 

@@ -1,6 +1,6 @@
 ---
 title: Crypt Blade
-revid: 236284
+revid: 237144
 source: https://deepwoken.fandom.com/wiki/Crypt_Blade
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Talents, Criticals with M1 tag, Greatswords, "Attunement-based Weapons", Legendary Weapons, Weapons with Unique Criticals, Heavy Weapons]
@@ -15,8 +15,8 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons wi
 | requirements | 40 HVY, 75 SDW, LVL 10 |
 | oath | Silentheart |
 | damage | 22 |
-| scaling | 9 SDW; 4 HVY |
-| posture damage | 8.5 |
+| scaling | 7 SDW; 5 HVY |
+| posture damage | 7.5 |
 | range | 9 Sweep |
 | swing speed | 0.8x |
 | attack duration | 0.8s |
@@ -32,7 +32,7 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons wi
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, The Diluvian Mechanism, Fishing, Heart of Enmity, The Understrand, Maestro Evengarde Rest, The Ferryman, Weird Trader, Sold by Traan Zakshun in the Black Market for 4 |
+| obtainment | Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, The Diluvian Mechanism, Fishing, Heart of Enmity, The Understrand, Maestro Evengarde Rest, The Ferryman, Weird Trader, Sold by Traan Zakshun in the Black Market for 4 |
 | description | A blade said to have been forged from the remains of the Last Dead, the last fortunate souls at the end of the Canticlysm to be spared the Drowning. |
 
 ## Description
@@ -49,7 +49,7 @@ Equipping the Crypt Blade grants its unique [weapon Talent](Talents.md#weapon-ta
 
 The Crypt Blade has two criticals.
 
-For the standing critical, the user plunges the greatsword into the ground, releasing a eruption of darkness, inflicting Shadow and chaining everyone within it. This additionally drains 45 Ether from the target on hit, an additional 10 Ether when the chain breaks. The plunge attack deals **0.8x scaled damage**. The attack is avoidable by jumping.
+For the standing critical, the user plunges the greatsword into the ground, releasing a eruption of darkness, inflicting Shadow and chaining everyone within it. This additionally drains 45 Ether from the target on hit, an additional 10 Ether when the chain breaks. The plunge attack deals **0.8x scaled damage**.
 
 If the user hits a chained target, the chain will break and the target receives three consecutive ticks of damage and Ether steal. This effect is applied when the target's chest is engulfed in shadow. Blocking and parrying will not cancel out this effect. If the target attempts to go beyond the length of the chain, they will be dragged back to center.
 

@@ -1,6 +1,6 @@
 ---
 title: Cavalry Saber
-revid: 236032
+revid: 237152
 source: https://deepwoken.fandom.com/wiki/Cavalry_Saber
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Authority Faction Item, Weapons, Criticals with M1 tag, Swords, Weapons with Unique Criticals, Alloyable Weapons, "Weapons with Multi-Hit Criticals", Medium Weapons]
@@ -34,7 +34,7 @@ categories: [Authority Faction Item, Weapons, Criticals with M1 tag, Swords, Wea
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Moon's Eyrie, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Chime of Conflict, Saramaed HollowAlloyed, Alloying a Cavalry Saber, Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Moon's Eyrie, Heart of Enmity, Fort Merit Armory for 60 (Authority Ensign exclusive) |
+| obtainment | Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Moon's Eyrie, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Chime of Conflict, Saramaed HollowAlloyed, Alloying a Cavalry Saber, Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Moon's Eyrie, Heart of Enmity, Fort Merit Armory for 60 (Authority Ensign exclusive) |
 | description | To those of the current world, the notion of cavalry is farfetched. Still, the cavalry saber lives on as an effective blade for raiding. |
 
 ## Description
@@ -45,7 +45,7 @@ The Cavalry Saber is a midgame weapon obtained from [the Depths](The_Depths.md) 
 
 The user performs a flurry of slashes, hitting up to 4 times. The first hit will deal 0.6x of scaled damage, followed by the last three hits dealing 0.5x scaled damage.
 
-The critical has a cooldown of **5** seconds.
+The critical has a cooldown of **10** seconds.
 
 Your character's rotation speed is slowed during this attack. This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents.md) and [Enchantment](Enchantments.md) effects.
 

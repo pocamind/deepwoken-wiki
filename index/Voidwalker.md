@@ -1,6 +1,6 @@
 ---
 title: Voidwalker
-revid: 236844
+revid: 237090
 source: https://deepwoken.fandom.com/wiki/Voidwalker
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Origins, Character, The Knives of Eylis]
@@ -96,6 +96,8 @@ Your starting faction [reputation](Reputation.md) is:
 -   Having the [Two-Faced](Regalia.md#two-faced) Regalia allows you to purchase the other [Origin](Origins.md)'s exclusive tools from [Rook Rethige](Rook_Rethige.md) for 20. These include: Deepbound's [Call of the Deep](Deepbound.md#call-of-the-deep), Authority Ensign's [Horn of Authority](Authority_Ensign.md#horn-of-authority), and Ignition Delver's [Union Pager](Ignition_Delver.md).
     -   After purchasing one of the tools, the shop will no longer be accessible to you, removing your ability to get another.
 -   Initially, the Grasp of Eylis tool only had the option to hunt with Ferocity. This naturally made bounties unreasonably difficult and annoying, as the large particle effects that gave your intentions away immediately allowed people an abundant amount of time to log out before you could fight them. Fortunately, (or unfortunately depending on who you are) this was redone to add the Stealth option, allowing you to trade the initial sight of your bounty for the ability to attack and leave the target unaware until they were already fighting you.
+-   Despite having "Void" inside the Origin's name, the only locations in [Voidsea](Voidsea.md) they are capable of hunting their targets in, is [Simforea](Simforea.md).
+-   This Origin has exclusive [Dialogue](Dialogue.md) options with the following characters: [Duke Ishamon Erisia](Duke_Ishamon_Erisia.md), [Zi'err (The Fourth Prophet)](<Zi'eer,_the_Fourth_Prophet.md>), Almost every [Alsin's Landing](<Alsin's_Landing.md>) NPC, And [Eiris](Eiris.md).
 
 ## References
 

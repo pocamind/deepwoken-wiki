@@ -1,6 +1,6 @@
 ---
 title: Deep Shrines/Shrine of Ego
-revid: 236580
+revid: 237142
 source: https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Ego
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vendors, NPCs, Mechanics, NPCs located in the Eastern Luminant, NPCs located in the First Layer]
@@ -71,7 +71,7 @@ Shrine of Ego
         -   Category attributes on Talents that require attribute category investment ([Mind](../Attributes.md#body-and-mind), [Body](../Attributes.md#body-and-mind), Element, and Weapon). For example, if you have [Grounding Bolt](../Talents.md#grounding-bolt) (90 Thundercall, 90 Weapon), you can reduce your Weapon investment, but not your Thundercall investment.
         -   [Attributes Unbound](../Attributes_Unbound.md) Talents, though Attunement Unbounded Talents will be removed from your character if you do not meet their requirements.
         -   Attribute requirements for Oath Talents; You can reduce your attributes below your Oath's requirements.
-            -   The only exception to this is [Arcwarder](../Oath%253A_Arcwarder.md) in most scenarios, as you cannot lower your Attunement stats due to the Attunement Adept Talents. This however, can be avoided by using [Shrine of Order](Shrine_of_Order.md) to go _up_ to exactly 20 Flamecharm and/or 20 Thundercall, obtaining the Oath, and then going to Shrine of Ego. Keep in mind that if you invest any attribute points, die (including resetting your character), or leave the game, it will give you the Attunement Adept Talent, preventing you from uninvesting.
+            -   The only exception to this is [Arcwarder](../Oath%253A_Arcwarder.md), and sometimes [Blightsurger](../Oath%253A_Blightsurger.md) depending on your allocated Attunement investment, as you cannot lower your Attunement stats below 20 due to the Attunement Adept Talents.
             -   The theorized reason for why this works at all is that the Oath trainers do a "check" to see if you meet the requirements to obtain their Oath, but the Oath Talents themselves have no stat requirement attached to them.
             -   When this was brought to the attention of Arch\_Mage, one of Deepwoken's developers, he said "3 points aint the end of the world."
 -   You cannot use this shrine if you have a pending Talent hand or [Whisper Draw](../Whisper_Draw.md).

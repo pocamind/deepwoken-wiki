@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237029
+revid: 237178
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -778,14 +778,15 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Tags: \[Fortitude\] \[Willpower\] \[+Sanity\] \[Knock\] \[Status Resistance\]
 
--   **Reinforced Armor** \[Advanced Talent\] - Incoming PEN is reduced by 30%.
-    -   The effects of Reinforced Armor are lessened if you do not meet the Talent's requirements, losing 0.8% PEN resistance per point below 90 Fortitude, capping at 10% PEN resistance at 65 Fortitude.
-        -   Alternatively, this can be stated as 10 + 0.8 × (Fortitude - 65) = RA effectiveness, though this cannot go below 10% or above 30%.
+-   **Reinforced Armor** \[Advanced Talent\] - Incoming PEN is reduced by 40%. Additionally, reduce all armor drain by 15%.
+    -   The effects of Reinforced Armor are lessened if you do not meet the Talent's requirements, losing 0.8% PEN resistance per point below 90 Fortitude, capping at 20% PEN resistance at 65 Fortitude.
+        -   Alternatively, this can be stated as 20 + 0.8 × (Fortitude - 65) = RA effectiveness, though this cannot go below 20% or above 40%.
     -   PEN calculation: incoming PEN × (1 - Reinforced Armor effectiveness%) = reduced incoming PEN.
-        -   For example, 50% PEN vs 30% Reinforced Armor and 50% physical armor:
+        -   For example, 50% PEN vs 40% Reinforced Armor and 50% physical armor:
             -   Base: 50% PEN vs 50% physical armor; 50 × (1 - 50%) = 25% resistance after PEN.
-            -   Reinforced Armor: 50% PEN vs 30% RA; 50 × (1 - 30%) = 35% PEN. 35% PEN vs 50% physical armor = 50 × (1 - 35%) = 32.5% resistance after PEN.  
-                
+            -   Reinforced Armor: 50% PEN vs 40% RA; 50 × (1 - 40%) = 30% PEN. 30% PEN vs 50% physical armor = 50 × (1 - 30%) = 35% resistance after PEN.
+    -   The reduced armor damage taken stacks multiplicatively with other sources of the same effect (e.g. [Steadfast](Boons_and_Flaws.md#steadfast) Boon).  
+        
     -   Prerequisites: [Braced Collapse](#braced-collapse), [Moving Fortress](#moving-fortress), 90 Fortitude  
         
     -   Tags: \[Fortitude\] \[PEN\] \[Scale-down\]
@@ -1144,6 +1145,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Cold Blooded** \[Common Talent\] - [Chilled](Status_Effects.md#chill) enemies passively build up blood poison, alternatively when [crystals](Status_Effects.md#crystals) explode it'll apply blood poison. (DOES NOT STACK)
     -   Has a 0.5s cooldown.
+    -   Multiple instances of this effect cannot be applied at the same time. This prevents multiple stacks or sources of Chill from applying additional Blood Poison.
     -   Applies 25% blood poisoning on crystal explosion.
     -   This Talent does not proc on Crystal explosions caused via guardbreaking the target or [Temperature Shock](#temperature-shock). Instead, all crystal explosions must be procced through applying enough crystals or [Golden Age](#golden-age) in order for this Talent to proc.  
         
@@ -5296,7 +5298,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 ### Stormcaller
 
--   Storm Link \[Common Talent, Dual Attunement, Galebreathe, Thundercall\] - While you have a Static Link on someone, your Wind mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] that hit them are imbued with flashes of Lightning.
+-   Storm Link \[Common Talent, Dual Attunement, Galebreathe, Thundercall\] - While you have a Static Link on someone, your Wind mantras that hit them are imbued with flashes of Lightning.
     -   Adds a secondary instance of damage to your Galebreathe Mantras if they hit a Static Linked target. This deals 10% of your attack's scaled damage as Thundercall damage.
     -   This does not allow your Galebreathe Mantras to proc any Thundercall Talents or status effects.
     -   Prerequisites: Static Link, 60 Thundercall, 50 Galebreathe
@@ -5690,8 +5692,8 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 ### Twisted Puppets
 
--   Wraith Path: Twisted Puppets \[Common Talent, Dual Attunement, Flamecharm, Shadowcast\] - Your Flamecharm mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] summon puppets of shadow and flame. Your flames are now black.
-    -   Turns [Hero Blade of Flame](<Hero's_Blade_of_Flame.md>), [Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>), [Pleeksty's Inferno](<Pleeksty's_Inferno.md>), [Rosen's Hellflame](<Rosen's_Hellflame.md>), [Blazing](Blazing.md), and [Railblade](Railblade.md)'s criticals and all Flamecharm Mantras black. Additionally, the orange on the [Hero Blade of Flame](<Hero's_Blade_of_Flame.md>) to grey, [Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>) to black, and [Pleeksty's Inferno](<Pleeksty's_Inferno.md>) to purple.
+-   Wraith Path: Twisted Puppets \[Common Talent, Dual Attunement, Flamecharm, Shadowcast\] - Your Flamecharm mantras summon puppets of shadow and flame. Your flames are now black.
+    -   Turns the models and critical attacks of most Flamecharm weapons and all Flamecharm Mantras black. Additionally, the orange on the [Hero Blade of Flame](<Hero's_Blade_of_Flame.md>) to grey and [Pleeksty's Inferno](<Pleeksty's_Inferno.md>) to purple.
     -   Twisted Puppets has two different burn types. They both look identical and they **both** scale on your Flamecharm investment, deal Flamecharm damage, and _drain_ 6.25 Ether per tick from affected players.
         -   Shadow damage from any source applies **[Shadow Burn](Status_Effects.md#shadow-burn)**. Shadow Burn does 75% less damage than base Flamecharm burn. This burn type cannot be applied to knocked targets.
         -   Anything that would normally apply burn applies **[Puppet Burn](Status_Effects.md#puppet-burn)**. Puppet Burn does 87.5% less damage than base Flamecharm burn. Puppet Burn spawns Twisted Puppets every 4 seconds, that travel to where the target initially was when the Puppet was spawned.
@@ -6468,6 +6470,8 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
 
 -   **Blood Siphon**: [Necrotic Cowl](Necrotic_Cowl.md) & [Bloodcurdle Cowl](Bloodcurdle_Cowl.md) - Your Critical Attack now siphons a bit of health, healing you 10% of the damage you dealt.
     
+    -   On [Moppet](Moppet.md), the healing is capped to 10 HP per-critical.  
+        
     -   Tags: \[Equipment • Common Talent\] \[Equipment\] \[Critical Attack\] \[Sustain\] \[Weapon Attack\]
 
 -   **Breeze**: [Stratos' Cloak](<Stratos'_Cloak.md>) - Gain a permanent +2 speed buff at all times.
@@ -6879,6 +6883,7 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   Turns your [Medium Weapon Mantras](Attunement-less.md#medium-weapon-mantras) orange while active. This does not change color based on your Flamecharm path.
     -   Unlike Immolation, this can create Eruptions, and this effect is not limited to Physical damage Mantras and attacks with the Slash damage fx, allowing for much more variety.
         -   As mentioned above, since Immolation _always_ applies [burn](Status_Effects.md#burn), and this doesnt, you can create an Eruption and apply burn simultaneously on eligible Mantras.
+    -   Cannot be procced by [Gaze](Attunement-less.md#gaze).
     -   For Flame Worshipper Armor's other Talent, view [Intrepid Flame](#intrepid-flame).
 
 -   Osseous Surge: [Marrowmade Boots](Marrowmade_Boots.md) - Flourishing an enemy enhances your boots for 10 seconds, allowing you to spawn a wave of bones in the way you're facing. Right click to activate this.

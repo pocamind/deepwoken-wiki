@@ -1,6 +1,6 @@
 ---
 title: "Knell, The Lunatic Resonator"
-revid: 236321
+revid: 237110
 source: https://deepwoken.fandom.com/wiki/Knell%2C_The_Lunatic_Resonator
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Anansi NPCs, Pathfinder Exclusive, Individuals with He/him pronouns, Bosses, Humanoid Bosses, Deceased characters, Voiced Characters]
@@ -390,7 +390,7 @@ Knell, The Lunatic Resonator executes his opponent after knocking them:
 
 ## Trivia
 
--   This boss was made by Nuttoons.
+-   Knell was made by the developer Nuttoons.
 -   The frenzied sounds produced by Knell are voiced by iiPessimystic.[\[8\]](#cite-note-8)
 -   Knell's name comes from the noun used to describe the sound of a bell, especially when rung solemnly for a death or funeral.
 -   Knell is the only entity whose title in the [Bestiary](Bestiary.md) differs from their usual name.

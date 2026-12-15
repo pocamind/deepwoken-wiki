@@ -1,6 +1,6 @@
 ---
 title: War Spoils
-revid: 234972
+revid: 237137
 source: https://deepwoken.fandom.com/wiki/War_Spoils
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Currency]
@@ -38,4 +38,4 @@ You can exchange War Spoils for items and equipment at Raudra's item shop:
 2.  [Etherbound Codex](Etherbound_Codex.md) \[10 War Spoils\] - A crafting item for a multitude of [Equipment](Equipment.md) from the [Lost Forge of Leiuna](Lost_Forge_of_Leiuna.md).
 3.  [Champion's Helmet](<Champion's_Helmet.md>) \[10 War Spoils\] - An equipment
 4.  [Champion's Chestplate](<Champion's_Chestplate.md>) \[25 War Spoils\] - An equipment
-5.  [Hunter's Coat](<Hunter's_Coat.md>) \[25 War Spoils\] - An equipment
+5.  [Infiltrator's Coat](<Infiltrator's_Coat.md>) \[25 War Spoils\] - An equipment

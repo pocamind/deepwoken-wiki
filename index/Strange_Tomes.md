@@ -1,6 +1,6 @@
 ---
 title: Strange Tomes
-revid: 229301
+revid: 237188
 source: https://deepwoken.fandom.com/wiki/Strange_Tomes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Quest Item]
@@ -16,7 +16,7 @@ categories: [Pathfinder Exclusive, Items, Quest Item]
 | droppable | No |
 | pass down | No |
 | desc | An odd book with a nigh impenetrable bolt; perhaps what's in here is best left unread. |
-| obtainment | Tome 1, Volu, Tome 2, The Understrand chest, Tome 3, Chaser, Scholar of the Crimson Contract chest |
+| obtainment | Tome 1, Volu, Tome 2, Chaser, Scholar of the Crimson Contract chest, Tome 3, The Understrand chest |
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

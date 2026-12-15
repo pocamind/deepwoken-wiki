@@ -1,6 +1,6 @@
 ---
 title: Flame Worshipper Armor
-revid: 236468
+revid: 237181
 source: https://deepwoken.fandom.com/wiki/Flame_Worshipper_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, The Covenant of Flame, Outfits with Talents, Outfits with Exclusive Talents]

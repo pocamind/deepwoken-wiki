@@ -1,6 +1,6 @@
 ---
 title: Saintsworn (Memento)
-revid: 217938
+revid: 237131
 source: https://deepwoken.fandom.com/wiki/Saintsworn_(Memento)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Mementos]
@@ -1823,3 +1823,4 @@ Defeat [True Heart of Enmity](True_Heart_of_Enmity.md)
 -   At Power 20, this Memento has the attribute invest equivalent of a Power 39 character.
 -   Despite having [Stratoshock](Talents.md#stratoshock) as a starting Talent in the Thundercall Stance, it is also able to be purchased in the starting deck.
 -   [Clutching Shadow](Shadowcast.md#clutching-shadow) can be purchased in the starting shop as well as the [Power](Power.md) 5 shop.
+-   Is known as "TheF4llenSaint" internally.

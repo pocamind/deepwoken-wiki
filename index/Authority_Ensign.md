@@ -1,6 +1,6 @@
 ---
 title: Authority Ensign
-revid: 236727
+revid: 237193
 source: https://deepwoken.fandom.com/wiki/Authority_Ensign
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Central Authority Enemies, The Central Authority, Character, Origins, Faction Origins]
@@ -712,7 +712,7 @@ As a lot of pros and cons have already been previously mentioned under the [Effe
     -   This makes the obtainment of [Tacet](Murmur%253A_Tacet.md), needed for the Tacet Minimization Talent in the Inquisition Division, a tad harder as you would need to rely on bleeding them out with light attacks if you don't have anything that auto-grips. Having outside help with allies that can grip normally also helps immensely.
 -   As mentioned in the [Reputation Issues](#reputation-issues) section, you cannot obtain stuff like [Blightsurger](Oath%253A_Blightsurger.md), [Contractor](Oath%253A_Contractor.md) and etc. without being exiled due to the reputation limitations.
 -   Because your guild is "replaced" by The Central Authority guild, you will not be able to use the [Chime of Dwelling](Chime_of_Dwelling.md) or [Guild Officer](Guild_Bases.md) tools. Being Exiled will remove this restriction.
-    -   If someone from your original guild places down the [Guild Base](Guild_Bases.md) or spawns their [Ship](Ships_&_Sailing.md), you can reset and choose those as your spawn point.
+    -   If someone from your original guild places down the [Guild Base](Guild_Bases.md) or spawns their [Ship](Ships_&_Sailing.md), you can reset and choose those as your spawn point.(bugged. spawns you at merit anyway.)
     -   You are still able to access all the NPCs that are located in the guild base.
 -   There is no option to toggle or limit the shout feature, so your messages to your friends in the server will be intercepted by other Ensigns, and you may be subject to seeing shout messages that breaks Roblox's ToS or are otherwise not family friendly.
     -   Remember to report messages like these.

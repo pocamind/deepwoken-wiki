@@ -1,6 +1,6 @@
 ---
 title: Pale Briar
-revid: 234840
+revid: 237156
 source: https://deepwoken.fandom.com/wiki/Pale_Briar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Greataxes, Weapons with Unique Criticals, Heavy Weapons, "Weapons with Multi-Hit Criticals", Weapons with Unique Animations, The Starkindred Church]
@@ -45,7 +45,7 @@ pale briar crit
 
   
 
-The user chants their weapon, summoning a shower of light that rapidly damages opponents and grows in size over time, totalling up to six times. The damage will gradually decrease per tick. The critical is sent towards the location of the user's cursor, but will always track to the nearest target.
+The user chants their weapon, summoning a shower of light that rapidly damages opponents and grows in size over time, totalling up to six times. The damage gradually decreases with each tick. The critical is sent towards the location of the user's cursor but will always track to the nearest target. It also inflicts the Potion Sickness effect and places [Death From Above](Talents.md#death-from-above) on cooldown for the duration of the critical.
 
 The critical has a cooldown of **10 seconds** and deals around **2.3x** scaled damage if all ticks hit.
 

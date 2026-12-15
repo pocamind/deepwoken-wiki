@@ -1,6 +1,6 @@
 ---
 title: Curse of the No Life King
-revid: 236678
+revid: 237122
 source: https://deepwoken.fandom.com/wiki/Curse_of_the_No_Life_King
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments, Curse Enchantments]
@@ -22,7 +22,7 @@ Curse of the No Life King is a buffing curse [enchantment](Enchantments.md) that
 
 ## Effect
 
-Curse of the No Life King grants passive regeneration to your character, scaling on your weapon investment. This passive regeneration will scale down with the more maximum health you have, with its formula being:  
+Curse of the No Life King grants passive regeneration to your character, scaling on your highest weapon investment. This passive regeneration will scale down with the more maximum health you have, with its formula being:  
 ( f n ( M a x H p ) % of ⁡ M a x H p ) ⋅ W e a p o n I n v e s t 100 + B a s e H e a l t h R e g e n {\\displaystyle \\left(f\_{n}\\left(M\_{axHp}\\right)\\%\\operatorname {of} M\_{axHp}\\right)\\cdot {\\frac {W\_{eaponInvest}}{100}}+B\_{aseHealthRegen}} {\\displaystyle \\left(f\_{n}\\left(M\_{axHp}\\right)\\%\\operatorname {of} M\_{axHp}\\right)\\cdot {\\frac {W\_{eaponInvest}}{100}}+B\_{aseHealthRegen}}  
 [Desmos here](https://www.desmos.com/calculator/dhzch05wnv)
 
@@ -53,8 +53,8 @@ The following effects have reduced effectiveness or are entirely disabled while 
 ## Trivia
 
 -   This enchantment has the most individual balance changes of anything in Deepwoken, and is made fun of within the community as being the most nerfed thing in the game.
--   This Enchantment is a reference to [the No Life King](https://grimgar.fandom.com/wiki/No-Life_King) from _Fantasy of Grimgar and Ash. It might also be a reference to Hellsing, where Alucard's alias is "No-Life King"._
-    
-    Yayafino confirming the "Curse of The No Life King" is a reference from grimgar
-    
-   .
+-   This Enchantment is a reference to the [No Life King](https://grimgar.fandom.com/wiki/No-Life_King) from _Fantasy of Grimgar and Ash._[\[1\]](#cite-note-1)
+
+## References
+
+1.  [↑](#cite-ref-1)

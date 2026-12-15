@@ -1,6 +1,6 @@
 ---
 title: Frostdraw
-revid: 235272
+revid: 237155
 source: https://deepwoken.fandom.com/wiki/Frostdraw
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -697,6 +697,7 @@ Ice [ResistanceFrostdraw](Frostdraw.md)
 -   Has a cooldown of 12 seconds.
 -   This ability has a PvE damage multiplier of 7.96x (up to 8.6x with the Mob Damage [Echo Upgrade](Echoes.md#upgrades-unlocks-and-modifiers)) at Power 20.
 -   Does not inflict Chill.
+-   Gets cancelled early if [Death From Above](Talents.md#death-from-above) is initiated while being cast.
 -   Good for area denial.
 
  |

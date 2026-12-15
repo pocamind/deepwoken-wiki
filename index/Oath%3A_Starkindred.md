@@ -1,6 +1,6 @@
 ---
 title: "Oath: Starkindred"
-revid: 234533
+revid: 237176
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Starkindred
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths, The Starkindred Church]
@@ -67,10 +67,10 @@ This Oath grants 2 Combat Mantra slots, 1 Wildcard Mantra slot, +5% PEN, and 8 H
 
 -   **Wings**
     -   Using any of your Starkindred Mantras or Death from Above will grow two pairs of wings on the user for 60 seconds.
-    -   While active, Air dash goes much further horizontally, but has no increased distance when going vertically.
+    -   While active, Air Dash goes much further horizontally, but has no increased distance when going vertically. Additionally, Air Dash endlag is passively reduced.
     -   Starkindred mantras have slightly faster cast time while the wings are out as you do not repeat the wing growing animation.
     -   If undyed, comes in the color of your hair color.
-    -   The mantra **[Fire Blade](Flamecharm.md#fire-blade)** now launches the user upward before releasing a large plume of flames, dealing increased damage (0.6x Fire Blade Damage, ticks 4 times). Deep Gems are disabled when using this. To remove this effect, apply a [Reversal Spark](Mantra_Modifiers.md#sparks) to **Fire Blade**.
+    -   The mantra **[Fire Blade](Flamecharm.md#fire-blade)** now launches the user upward before releasing a large plume of flames, dealing increased damage (0.6x Fire Blade Damage, ticks 4 times) while allowing the user to slowly turn. Deep Gems are disabled when using this. To remove this effect, apply a [Reversal Spark](Mantra_Modifiers.md#sparks) to **Fire Blade**.
     -   [Kindred Edict](Kindred_Edict.md)'s criticals apply 5 [Wither](Status_Effects.md#wither) on hit when your wings are out.
     -   Kiron, Chrysid, Ganymede and Vesperian will all have different wings instead of what it is usually. Bat wings for Kiron, moth wings for Chrysid, and beetle wings for Ganymede/Vesperian.
 
@@ -202,9 +202,10 @@ Obtained after the second Sinner kill
 **Effect:** _Sinister Halo has no auto-parry frames, making it excelent for block pressure._
 
 -   Deals 3 damage per hit (14) with 1.65 Strength scaling and 14.44 PVE scaling.
--   Deals 0.4 posture damage per hit (14), totaling to 5.6 posture damage if all hits are blocked.
+-   Deals 0.44 posture damage per hit (14), totaling 6.16 posture damage if all hits are blocked.
     -   Amount of hits is relative to the duration, so the further the mantra travels before reaching it's target, the less hits it will deal.
 -   Has a 0.6 second windup (with wings) and a 15 second cooldown.
+-   360 degrees blockable.
 
  |
 | 
@@ -242,6 +243,7 @@ Obtained after the third Sinner kill
 **Effect:** _Deliver a vertical slash (that launches the user and target up) and a horizontal slash (that pushes the target)._
 
 -   Deals 20 damage on the first hit and 16.8 on the second, both with 1.65 Strength scaling and 14.44 PVE scaling.
+-   Has a windup of 0.5s.
 -   Initial hit uppercuts
     -   The second hit does not apply Charm from Charismatic Cast.
     -   Deals 8 posture damage per hit (2).
@@ -266,7 +268,7 @@ Obtained after the third Sinner kill
     -   This "history of bloodshed" is elaborated on by the existence of the [Pale Briar](Pale_Briar.md).
 -   This Oath has a few religious references in the names of the angels, and the most obvious being the entity on a modified cross.
 -   The Oath's icon resembles the Suncross (also known as the Sun, as opposed to the Moonseye being the Moon)
--   The wings will occasionally bug, causing them to disappear before the full duration ends. This is purely a visual bug, and air dash will still behave as if the wings are active until the duration actually ends.
+-   The wings will occasionally bug, causing them to disappear before the full duration ends. This is purely a visual bug, and Air Dash will still behave as if the wings are active until the duration actually ends.
 -   The requirement for this Oath was accidentally leaked by a tester before Verse 2, this presumably caused it to be increased to 50 Strength from the original requirement of 40, though this was reverted a few months after Verse 2.
 -   Using the canteen, you can collect the ichor of the celestial. This is crucial for obtaining the [Saltchemist](Oath%253A_Saltchemist.md) [Oath](Oaths.md), drinking it however will simply make you vomit.
 -   The color of the Hivekin wings do not change based on its variant, Instead you will have to dye your hair.
