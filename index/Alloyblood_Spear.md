@@ -1,6 +1,6 @@
 ---
 title: Alloyblood Spear
-revid: 236739
+revid: 237222
 source: https://deepwoken.fandom.com/wiki/Alloyblood_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons, "Attunement-based Weapons", Alloyblood Weapons, "Weapons with Multi-Attunement Scaling"]
@@ -16,7 +16,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with
 | damage | 18 + 2.7 BLD |
 | scaling | 3 MED, 5 BLD, 5 MTL |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.95x |
 | attack duration | 0.7s |
 | penetration | 25% |

@@ -1,6 +1,6 @@
 ---
 title: True Seraph Spear
-revid: 236325
+revid: 237219
 source: https://deepwoken.fandom.com/wiki/True_Seraph_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Spears, Drops, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Medium Weapons]
@@ -16,7 +16,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Spears, Drops
 | damage | 18.5 |
 | scaling | MED: 7 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.96x |
 | attack duration | 0.6s |
 | penetration | 20% |

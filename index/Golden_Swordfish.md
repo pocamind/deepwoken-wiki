@@ -1,6 +1,6 @@
 ---
 title: Golden Swordfish
-revid: 235994
+revid: 237226
 source: https://deepwoken.fandom.com/wiki/Golden_Swordfish
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Rapiers, Weapons with Unique Criticals, Light Weapons, Fishing Exclusive, "Weapons with Multi-Hit Criticals"]
@@ -16,7 +16,7 @@ categories: [Weapons, Criticals with M1 tag, Rapiers, Weapons with Unique Critic
 | damage | 15 |
 | scaling | LHT: 8 |
 | posture damage | 5 |
-| range | 8.1 Lunge |
+| range | 8.6 Lunge |
 | swing speed | 1.1x |
 | attack duration | 0.5s |
 | penetration | 20% |

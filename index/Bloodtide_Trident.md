@@ -1,6 +1,6 @@
 ---
 title: Bloodtide Trident
-revid: 236510
+revid: 237217
 source: https://deepwoken.fandom.com/wiki/Bloodtide_Trident
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Spears, Weapons with Unique Criticals, Event Item, "Weapons with Multi-Hit Criticals", Hallowtide, Medium Weapons]
@@ -18,7 +18,7 @@ notices:
 | damage | 18 + 2.7 BLD |
 | scaling | MED: 6 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.95x |
 | attack duration | 0.7s |
 | penetration | 25% |
@@ -39,8 +39,6 @@ notices:
 ## Description
 
 The Bloodtide Trident is a Medium Weapon in the Spear category.
-
-Like all other Hallowtide exclusive weapons, it cannot be dropped to other players.
 
 ## Critical
 

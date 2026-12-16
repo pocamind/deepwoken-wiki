@@ -1,6 +1,6 @@
 ---
 title: Kyrstreza
-revid: 224609
+revid: 237231
 source: https://deepwoken.fandom.com/wiki/Kyrstreza
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Rapiers, Light Weapons, Kyrs series]
@@ -16,7 +16,7 @@ categories: [Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals",
 | damage | 15 |
 | scaling | LHT: 8.5 |
 | posture damage | 4 |
-| range | 8 Lunge |
+| range | 8.5 Lunge |
 | swing speed | 1.09x |
 | attack duration | 0.5s |
 | penetration | 30% |

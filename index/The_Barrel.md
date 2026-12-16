@@ -1,6 +1,6 @@
 ---
 title: The Barrel
-revid: 234781
+revid: 237195
 source: https://deepwoken.fandom.com/wiki/The_Barrel
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, "Weapons with Multi-Hit Criticals", Heavy Weapons, Greatcannons, Weapons of The Summer Company]
@@ -25,14 +25,14 @@ categories: [Weapons, Weapons with Talents, "Weapons with Multi-Hit Criticals", 
 | m.equip | No |
 | m.extract | No |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |
-| rarity | Common |
-| selling price | N/A |
+| rarity | Rare |
+| selling price | 25 |
 | weight | 2 |
 | bankable | Yes |
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Fishing, Minityrsa, Interluminary Parasol, Dread Serpent, The Doom of Caeranthil |
+| obtainment | Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Fishing, Minityrsa, Interluminary Parasol, Dread Serpent, The Doom of Caeranthil |
 | description | Once mounted on a royal Etrean galleon, this bulky cannon was salvaged from a wreck by the Summer Company and addapted into a handheld design; still cumbersome, according to those who used it before its eventual retirement. |
 
 _Not to be confused with [Barrels](Barrel.md)._

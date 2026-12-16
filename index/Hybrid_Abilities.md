@@ -1,6 +1,6 @@
 ---
 title: Hybrid Abilities
-revid: 237107
+revid: 237243
 source: https://deepwoken.fandom.com/wiki/Hybrid_Abilities
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras, Character, Attunement, Mechanics]
@@ -158,6 +158,7 @@ _Apply blood then quickly ignite it_
 **Effect:** _User lunges forwards and strikes their opponent with [Black Blood](Status_Effects.md#black-blood) from their left hand, before igniting them with their right._
 
 -   Does not recolor if the user removes the Exotherm Path.
+-   Has 0.5s of windup.
 
  |
 | 

@@ -1,6 +1,6 @@
 ---
 title: Crucible Rapier
-revid: 230929
+revid: 237227
 source: https://deepwoken.fandom.com/wiki/Crucible_Rapier
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Rapiers, Light Weapons]
@@ -16,7 +16,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with
 | damage | 15 |
 | scaling | LHT: 8 |
 | posture damage | 5 |
-| range | 8 Lunge |
+| range | 8.5 Lunge |
 | swing speed | 1.1x |
 | attack duration | 0.5s |
 | penetration | 20% |

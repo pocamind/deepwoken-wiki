@@ -1,60 +1,81 @@
 ---
 title: Voices of the Depths
-revid: 229689
+revid: 237265
 source: https://deepwoken.fandom.com/wiki/Voices_of_the_Depths
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages requiring a cleanup, NPCs, The Depths, Voiced Characters]
+categories: [Stub pages with reason, StubPages, NPCs, The Depths, Voiced Characters]
 notices:
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
+  - "This page is a stub. It requires further information, or has little to no information. Missing many of the Voicelines pertaining to Dialogue."
 ---
 
 # Voices of the Depths
 
-The **Voices of the Depths** are encountered when the player attempts to escape [The Depths](The_Depths.md) and in the [Trial of One](Trial_of_One.md). While they are called voices, it seems that they can manifest in physical forms, such as Heart of Enmity. They seem to oversee [The City of the Drowned](The_City_of_the_Drowned.md), with the few that remain there living in terror of them.
+| Voices of the Depths | |
+|---|---|
+| territory | Cathedral of the Interstice, Trial of One |
+| goals | Oversee those who attempt to escape the Depths. |
+
+## Overview
+
+The Voices of the Depths are encountered when the player attempts to escape [The Depths](The_Depths.md) or participates in the [Trial of One](Trial_of_One.md). The Voices are capable of manifesting in physical forms, as demonstrated by the [Heart of Enmity](Heart_of_Enmity.md).
+
+They appear to oversee [The City of the Drowned](The_City_of_the_Drowned.md), where the remaining inhabitants live in fear of them.[\[1\]](#cite-note-1)
 
 ## The Voices
 
-### Voice of Odium
-
-_"General or widespread hatred or disgust directed toward someone as a result of their actions."_
-
--   The Voice of Odium is the first Voice to talk when the player enters the Trial room.
--   This Voice objects that all of the players are uglier than the previous one, showing obvious distaste and hatred towards the players.
--   It hates the player's stench, calling it "nauseating" and wanting to dispose of them as fast as possible.
--   Odium appears less malicious than Enmity. While it finds those it encounters sickening, it's perfectly fine with removing them from the premises rather than killing them.
-
-### Voice of Sequestration
-
-_"Isolate or hide away."_
-
--   The Voice of Sequestration seems to be the "nicest" out of the Voices, calling the players endearing names like "little ones" and its "lovelies".
--   It wants to lock the players in their "cage" as it is "perfect" from it's point of view.
--   It knows that the player will inevitably return to the depths.
--   They describe the human world as perfect, but it is unknown if these words are envious.
-
-### Voice of Enmity
-
-_"The state or feeling of being actively opposed or hostile to someone or something."_
-
--   The Voice of Enmity is highly aggressive towards the players. They are highly sadistic and it sees higher level players "fit for crushing". It enjoys the scene of players being attacked by the monsters of the trial, hoping that the players will be killed.
--   When multiple players try to escape The Depths together, it decides that the players deserve true punishment, and manifests as the [Heart of Enmity](Heart_of_Enmity.md) to punish the players for their folly.
-
-### Voice of Authority
-
-_"The power or right to give orders, make decisions, and enforce obedience."_
-
--   The Voice of Authority only appears after the player successfully completes the trial.
--   It will order the other Voices to send the player back up into the Surface.
--   Noting it’s title, and dialogue, it seems to have the final say in all decisions. It's assumed that, they have the highest authority and possibly the strongest among the Voices of the Depths.
-
-### Voice of Solitude
-
-_"The state or situation of being alone."_
-
--   The Voice of Solitude is the Voice in charge of operating the [Trial of One](Trial_of_One.md).
--   The Voice seems eager to draw out the player's true strength by testing them through the trial.
--   It mentions that the player could possibly be "what we have been searching for". It is unknown what the Voice means by this.
--   This Voice seems at least more benevolent than the others Voices who run the Trials. The Voice rewards the "Lone Warrior" who pass his trials with a rapid increase of Talents, experience, and unlocking their true potential by allowing the player to face true adversity.
+<table>
+<tbody>
+<tr>
+  <td>Voice</td>
+  <td>Description</td>
+</tr>
+<tr>
+  <td><center><b>Voice of Odium</b></center></td>
+  <td>
+  <ul>
+    <li>The Voice of Odium is the first Voice to address the player upon entering the Trial.</li>
+    <li>Odium expresses distaste towards the player, remarking that each challenger is uglier than the last while even finding the player's stench "nauseating."</li>
+    <li>Unlike Enmity, Odium appears less interested in killing the player, seemingly content with simply removing them from the premises as quickly as possible.</li>
+  </ul></td>
+</tr>
+<tr>
+  <td><center><b>Voice of Sequestration</b></center></td>
+  <td>
+  <ul>
+    <li>The Voice of Sequestration appears to be the most cordial of the Voices, addressing the player with affectionate terms such as "little ones" and "lovelies."</li>
+    <li>Sequestration acknowledges that the player will inevitably return to the Depths.</li>
+    <li>Sequestration describes Lumen to be a "cage" which it considers perfect. Although it is unclear whether this reflects envy or simply its personal belief.</li>
+  </ul></td>
+</tr>
+<tr>
+  <td><center><b>Voice of Enmity</b></center></td>
+  <td>
+  <ul>
+    <li>The Voice of Enmity is particularly hostile towards the player. It displays sadistic tendencies and takes pleasure in watching them face the creatures of the Trial, hoping they will be killed.</li>
+    <li>If any player challenges the Trial in anyway, such as by bringing multiple people or attempting to bargain with the Voice's, Enmity will be the quickest to act and decide them deserving of further punishment and will manifest as the <a href="Heart_of_Enmity.md">Heart of Enmity</a>.</li>
+  </ul></td>
+</tr>
+<tr>
+  <td><center><b>Voice of Authority</b></center></td>
+  <td>
+  <ul>
+    <li>The Voice of Authority only appears after the player successfully completes the Trial.</li>
+    <li>Authority commands the other Voices to return the player to the Surface.</li>
+    <li>Authority's title and dialogue suggest that it holds the highest authority among the Voices and has the final say in their decisions.</li>
+  </ul></td>
+</tr>
+<tr>
+  <td><center><b>Voice of Solitude</b></center></td>
+  <td>
+  <ul>
+    <li>The Voice of Solitude is an outlier compared to the other Voices, as instead of being within the Trial of escaping the depths Solitude instead oversees the <a href="Trial_of_One.md">Trial of One</a>.</li>
+    <li>Solitude appears interested in drawing out the player's potential by subjecting them to increasingly difficult challenges.</li>
+    <li>Solitude suggests that the player may be "what we have been searching for," although the meaning behind this statement is unknown.</li>
+    <li>Unlike the other Voices associated with the Trials, Solitude appears more benevolent towards the player. It rewards those who complete its trials as the "<a href="Lone_Warrior.md">Lone Warrior</a>" with accelerated progression and experience, allowing them to further develop their abilities through adversity.</li>
+  </ul></td>
+</tr>
+</tbody>
+</table>
 
 ## Dialogue
 
@@ -80,7 +101,7 @@ _"The state or situation of being alone."_
   <td>[Voice of Odium] <b>Just be quick about it, will you? Their stench is already nauseating...</b></td>
 </tr>
 <tr>
-  <td colspan="0">[End Dialogue], the <a href="Cathedral_of_the_Interstice.md">Trial</a> begins.</td>
+  <td colspan="0">[End Dialogue], the <a href="Cathedral_of_the_Interstice.md">Trial</a> begins...</td>
 </tr>
 </tbody>
 </table>
@@ -99,7 +120,7 @@ _"The state or situation of being alone."_
   <td>[Voice of Odium] <b>Just be quick about it, will you? Their stench is already nauseating...</b></td>
 </tr>
 <tr>
-  <td colspan="0">[End Dialogue], the <a href="Cathedral_of_the_Interstice.md">Trial</a> begins.</td>
+  <td colspan="0">[End Dialogue], the <a href="Cathedral_of_the_Interstice.md">Trial</a> begins..</td>
 </tr>
 </tbody>
 </table>
@@ -114,7 +135,8 @@ _"The state or situation of being alone."_
   <td colspan="0">Dialogue begins</td>
 </tr>
 <tr>
-  <td>[Voice of Enmity] <b>...</b></td>
+  <td>[Voice of Enmity] <b>...</b><br>
+  </td>
 </tr>
 <tr>
   <td>[Voice of Authority] <b>THE CONDITIONS HAVE BEEN FULFILLED. THEY ARE TO LEAVE UNSCATHED.</b></td>
@@ -202,7 +224,8 @@ If 5 players enter the [Depths Trial](Cathedral_of_the_Interstice.md#difficulty-
   <td colspan="4">Dialogue begins</td>
 </tr>
 <tr>
-  <td>[Voice of Enmity] <b>These ones deserve true punishment... They seek to make a mockery of this place with sheer numbers.</b></td>
+  <td>[Voice of Enmity] <b>These ones deserve true punishment... They seek to make a mockery of this place with sheer numbers.</b><br>
+  </td>
 </tr>
 <tr>
   <td>[Voice of Odium] <b>I suppose we can thin their numbers...</b></td>
@@ -242,6 +265,11 @@ After Defeating [Dravik, The Rat King](Dravik,_The_Rat_King.md) the Voices will 
 
 ## Trivia
 
--   "Odium" is a reference to the book series _The Stormlight Archive_, as are some of the first names that can be chosen.
--   The Voices may be referencing the "Shards" in Brandon Sanderson's novels, including _The Stormlight Archive_.
+-   "Odium" is a reference to the book series [The Stormlight Archive](https://en.wikipedia.org/wiki/The_Stormlight_Archive), as are some of the first names that can be chosen.
+-   The Voices may be referencing the "Shards" in Brandon Sanderson's novels, including [The Stormlight Archive](https://en.wikipedia.org/wiki/The_Stormlight_Archive).
 -   The Voice of Odium is voiced by Naktigonis.
+
+## References
+
+1.  [↑](#cite-ref-1) NPC dialogue: [Andrea](Andrea.md)  
+    _Those... things up there. The ones that loom over this city like a shadow, only a thousand times darker. They put you through a trial. To see if you're worthy of... I don't know what._

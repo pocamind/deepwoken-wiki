@@ -1,6 +1,6 @@
 ---
 title: Iron Spear
-revid: 221462
+revid: 237210
 source: https://deepwoken.fandom.com/wiki/Iron_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons]
@@ -16,7 +16,7 @@ categories: [Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals",
 | damage | 17 |
 | scaling | MED: 2.5 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.9x |
 | attack duration | 0.7s |
 | penetration | 10% |
@@ -32,7 +32,7 @@ categories: [Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals",
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Sold by Astra for 16 , Sold at Etris Weaponry for 16 , Chime of ConflictVow of Iron:, Spear Dancer Memento |
+| obtainment | Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Sold by Astra for 16 , Sold at Etris Weaponry for 16 , Chime of ConflictVow of Iron:, Spear Dancer Memento |
 | description | A spear perfect for poking at a safe distance. |
 
 ## Description

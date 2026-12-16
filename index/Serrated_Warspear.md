@@ -1,6 +1,6 @@
 ---
 title: Serrated Warspear
-revid: 236312
+revid: 237215
 source: https://deepwoken.fandom.com/wiki/Serrated_Warspear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Drops, Medium Weapons]
@@ -16,7 +16,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with
 | damage | 18 + 2.7 BLD |
 | scaling | MED: 6.5 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.93x |
 | attack duration | 0.7s |
 | penetration | 20% |

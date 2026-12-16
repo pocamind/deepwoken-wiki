@@ -1,6 +1,6 @@
 ---
 title: Ritual Spear
-revid: 221418
+revid: 237212
 source: https://deepwoken.fandom.com/wiki/Ritual_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons]
@@ -16,7 +16,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with
 | damage | 19 |
 | scaling | MED: 5 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.9x |
 | attack duration | 0.7s |
 | penetration | 25% |
@@ -33,7 +33,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Sold at Etris Weaponry for 100 , Legion Soldier, Moon's Eyrie, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Dread Serpent, Chime of Conflict |
+| obtainment | Sold at Etris Weaponry for 100 , Legion Soldier, Moon's Eyrie, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Dread Serpent, Chime of Conflict |
 | description | A spear that was once utilised in Gremor rituals pledged to Navae, but has now been appropriated across the Eastern Luminant. |
 
 Variants: [Ritual Sacrifice](Ritual_Sacrifice.md)

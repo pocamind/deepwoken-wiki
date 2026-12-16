@@ -1,6 +1,6 @@
 ---
 title: Thundercall
-revid: 237154
+revid: 237240
 source: https://deepwoken.fandom.com/wiki/Thundercall
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -648,6 +648,7 @@ Lightning [ResistanceThundercall](Thundercall.md)
 -   30 second cooldown.
 -   Can be modified with [Cloud](Mantra_Modifiers.md#regular-modifiers)/[Stratus Stones](Mantra_Modifiers.md#regular-modifiers) to increase the size of the hitbox.
 -   Can be modified with [Crystal](Mantra_Modifiers.md#regular-modifiers)/[Perfect Lenses](Mantra_Modifiers.md#regular-modifiers) to increase the range of the lightning strikes.
+-   Lightning strikes will only spawn in if the initial hit damaged anyone, or hit their block.
 
  |
 | 

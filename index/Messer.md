@@ -1,6 +1,6 @@
 ---
 title: Messer
-revid: 228761
+revid: 237236
 source: https://deepwoken.fandom.com/wiki/Messer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Alloyable Weapons, Medium Weapons]
@@ -35,7 +35,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Alloy
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Sold at Etris Weaponry for 16 , Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Chime of Conflict, Sold at The Floating Keep Blacksmith for 16 Alloyed:, Alloying a Messer |
+| obtainment | Sold at Etris Weaponry for 16 , Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Chime of Conflict, Sold at The Floating Keep Blacksmith for 16 Alloyed:, Alloying a Messer |
 | description | Considered by many to be an overgrown kitchen knife, the Messer is a favourite of rangers and beast hunters the world over. |
 
 ## Description

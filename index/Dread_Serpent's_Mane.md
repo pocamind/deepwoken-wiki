@@ -1,6 +1,6 @@
 ---
 title: "Dread Serpent's Mane"
-revid: 236437
+revid: 237237
 source: https://deepwoken.fandom.com/wiki/Dread_Serpent's_Mane
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Ingredients, Drops]
@@ -11,7 +11,8 @@ categories: [Items, Ingredients, Drops]
 | Dread Serpent's Mane | |
 |---|---|
 | value | 6,000 |
-| weight | None |
+| weight | 0 |
+| stack | x1 |
 | type | Ingredient |
 | rarity | Unique |
 | bankable | Yes |

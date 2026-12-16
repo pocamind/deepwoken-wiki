@@ -1,6 +1,6 @@
 ---
 title: Authority Captain Uniform
-revid: 237185
+revid: 237261
 source: https://deepwoken.fandom.com/wiki/Authority_Captain_Uniform
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Expert Outfits, Outfits, Outfits of The Central Authority]

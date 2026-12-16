@@ -1,6 +1,6 @@
 ---
 title: Second Layer/The Ethironal Shrine
-revid: 235483
+revid: 237245
 source: https://deepwoken.fandom.com/wiki/Second_Layer/The_Ethironal_Shrine
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Layer 2, Floor 1, Dungeons]
@@ -58,7 +58,7 @@ To do this, reach Firfire, talk to [Erosius Amaltus Urivortus Alistus Casius Wal
 
 1.  ~Instead of obtaining the blue spear in the firfire caverns keep going and then make a U turn to the left, keep walking forward and eventually after seeing a fence on the wall there will be a floor collapse, you will then go the opposite way you were going until you see openings to the left which you will go to the deepest one, by then you should see pits of parasites hidden by fog, make a right turn and then keep going until you see rocks which allow you to climb over a layer of fog, you will then find the entrance to the puzzle room~ **(WIP)**
 2.  To complete the puzzle you must enter the right symbols on the floor tiles, the code is **2 - 1 - 3 - 4** ordered by which tiles you come to first. You are supposed to solve this by matching the floor tiles to the symbols drawn on the roof on top of them. **Be extremely careful with the cyan tiles on the wall**, these tiles close in with time and will **one-shot** you, it is reccomended to avoid holding your weapon out while doing this puzzle to avoid your weapon contacting the tile and registrying as your character, killing you instantly.
-3.  Make your way across the porous bridge, **be extremely careful to not fall in these holes**.
+3.  Make your way across the porous bridge, **be extremely careful to not fall in these holes**. Be aware that there is a killzone that will **kill you instantly** if you touch it by going too high up (jumping with the broom mount can trigger it).
 4.  enter the portal, be careful as since you're entering the second layer without Klaris' assitance, you will not have a light hook. **(To enter the portal, you specifically require defeating chaser at least once on your current character)**.
 5.  Additionally, entering Floor 2 this way will activate all obelisks required to fight Ethiron and the bridge from the spawn area to the city as well as skipping the Misérables requirement to activate the purge shrine in Layer 2 Floor 2. **Do note that you are still required to activate the purge shrine.**
 

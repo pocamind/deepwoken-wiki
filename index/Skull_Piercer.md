@@ -1,6 +1,6 @@
 ---
 title: Skull Piercer
-revid: 237042
+revid: 237230
 source: https://deepwoken.fandom.com/wiki/Skull_Piercer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Rapiers, Event Item, Hallowtide, Light Weapons]
@@ -18,7 +18,7 @@ notices:
 | damage | 14 + 2.1 BLD |
 | scaling | LHT: 8 |
 | posture damage | 4 |
-| range | 8.5 Lunge |
+| range | 9 Lunge |
 | swing speed | 1.08x |
 | attack duration | 0.5s |
 | penetration | 10% |

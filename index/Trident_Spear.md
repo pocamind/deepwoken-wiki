@@ -1,6 +1,6 @@
 ---
 title: Trident Spear
-revid: 236776
+revid: 237213
 source: https://deepwoken.fandom.com/wiki/Trident_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Spears, Weapons with Unique Criticals, Alloyable Weapons, "Weapons with Multi-Hit Criticals", Medium Weapons]
@@ -17,7 +17,7 @@ categories: [Weapons, Criticals with M1 tag, Spears, Weapons with Unique Critica
 | damage | 19 |
 | scaling | MED: 6 / MED: 7 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.9x / 0.92x |
 | attack duration | 0.7s |
 | penetration | 25% |
@@ -33,7 +33,7 @@ categories: [Weapons, Criticals with M1 tag, Spears, Weapons with Unique Critica
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Sold by Nyanna for 300 , Legion vs Authority event, Clash of Empires job, Deep Widow, Miner's Landing, Faction Ambushes (The Ignition Union), Chime of Conflict, Sold at The Floating Keep Blacksmith for 100 , Saramaed Hollow, Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security DetailAlloyed:, Alloying a Trident Spear |
+| obtainment | Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Sold by Nyanna for 300 , Legion vs Authority event, Clash of Empires job, Deep Widow, Miner's Landing, Faction Ambushes (The Ignition Union), Chime of Conflict, Sold at The Floating Keep Blacksmith for 100 , Saramaed Hollow, Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security DetailAlloyed:, Alloying a Trident Spear |
 | description | A surprisingly effective weapon despite its previous use by fishermen. |
 
 ## Description

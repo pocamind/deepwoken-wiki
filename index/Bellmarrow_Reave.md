@@ -1,9 +1,9 @@
 ---
 title: Bellmarrow Reave
-revid: 236547
+revid: 237233
 source: https://deepwoken.fandom.com/wiki/Bellmarrow_Reave
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pathfinder Exclusive, Weapons, Twinblades, Medium Weapons, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals"]
+categories: [Weapons that cannot be equipped on silentheart, Pathfinder Exclusive, Weapons, Twinblades, Medium Weapons, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals"]
 ---
 
 # Bellmarrow Reave
@@ -13,6 +13,7 @@ categories: [Pathfinder Exclusive, Weapons, Twinblades, Medium Weapons, Weapons 
 | type | Twinblade |
 | damage type | Slash |
 | requirements | 65 MED |
+| oath | silentheart |
 | damage | 21 |
 | scaling | MED: 5.3 |
 | posture damage | 6 |

@@ -1,6 +1,6 @@
 ---
 title: "Hive Leader's Garment"
-revid: 225167
+revid: 237242
 source: https://deepwoken.fandom.com/wiki/Hive_Leader's_Garment
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive Outfits, Exclusive, Outfits, Developer Spec]
@@ -29,4 +29,5 @@ notices:
 ## Trivia
 
 -   Worn by yayafino
+-   Used to be worn by the [Sibex](Sibex.md) Npc.
 -   Based on the outfit worn by [Scaramouche](https://genshin-impact.fandom.com/wiki/Scaramouche) from _Genshin Impact_.

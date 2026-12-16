@@ -1,6 +1,6 @@
 ---
 title: Kyrsglaive
-revid: 236038
+revid: 237220
 source: https://deepwoken.fandom.com/wiki/Kyrsglaive
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Spears, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Medium Weapons, Kyrs series]
@@ -16,7 +16,7 @@ categories: [Weapons, Criticals with M1 tag, Spears, Weapons with Unique Critica
 | damage | 19 + 2.85 BLD |
 | scaling | MED: 5 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.96x |
 | attack duration | 0.6s |
 | penetration | 20% |

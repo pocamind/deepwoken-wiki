@@ -1,6 +1,6 @@
 ---
 title: Pathfinder Sorcerer
-revid: 237184
+revid: 237264
 source: https://deepwoken.fandom.com/wiki/Pathfinder_Sorcerer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Starter Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
@@ -16,7 +16,6 @@ notices:
 | tier | Starter |
 | crafting_req | x3 Cloth, x1 Fiber, x1 Iron |
 | price | 30 |
-| stat_req | 5 Intelligence |
 | bankable | Yes |
 | droppable | Yes |
 | durability | 1000 |

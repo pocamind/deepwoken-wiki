@@ -1,6 +1,6 @@
 ---
 title: Pathfinder Thaumaturge
-revid: 236323
+revid: 237252
 source: https://deepwoken.fandom.com/wiki/Pathfinder_Thaumaturge
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
@@ -12,6 +12,7 @@ notices:
 
 | Pathfinder Thaumaturge | |
 |---|---|
+| caption | A coat worn by pathfinder scholars who study the art of Thaumaturgy, the mastery of ether. |
 | tier | Adept |
 | crafting_req | x5 Cloth, x5 Fiber, x1 Aeon Logstone |
 | price | 30 |
@@ -21,7 +22,7 @@ notices:
 | durability | 1000 |
 | resistances | +10% Physical Armor , +15% Elemental Armor |
 | talents | Lowstride |
-| obtainment | Sold by Nyanna for 200 , Sold by Traan Zakshun in the Salvaged Stock for 200 , Chests from:, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's EyrieVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 200 |
+| obtainment | Sold by Nyanna for 200 , Sold by Traan Zakshun in the Salvaged Stock for 200 , Chests from:, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's EyrieVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 200 |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

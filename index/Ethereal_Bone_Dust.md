@@ -1,6 +1,6 @@
 ---
 title: Ethereal Bone Dust
-revid: 236867
+revid: 237235
 source: https://deepwoken.fandom.com/wiki/Ethereal_Bone_Dust
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Ingredients]
@@ -10,12 +10,12 @@ categories: [Pathfinder Exclusive, Items, Ingredients]
 
 | Ethereal Bone Dust | |
 |---|---|
-| value | N/A |
+| value | 500 |
 | weight | 0 |
 | stack | x1 |
 | type | Ingredient |
 | rarity | Unique |
-| bankable | Yes |
+| bankable | Yes, (it costs 1 to unbank) |
 | droppable | Yes |
 | pass down | No |
 | desc | This doesn't feel safe to hold... |

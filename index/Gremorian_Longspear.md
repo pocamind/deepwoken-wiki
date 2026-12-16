@@ -1,6 +1,6 @@
 ---
 title: Gremorian Longspear
-revid: 222877
+revid: 237211
 source: https://deepwoken.fandom.com/wiki/Gremorian_Longspear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Spears, Alloyable Weapons, Medium Weapons, Navae Weapons, Weapons of The Children of Navae]
@@ -17,7 +17,7 @@ categories: [Weapons, Criticals with M1 tag, Spears, Alloyable Weapons, Medium W
 | damage | 18 / 20 |
 | scaling | MED: 4 / MED: 6.5 |
 | posture damage | 5 |
-| range | 9 Lunge |
+| range | 9.5 Lunge |
 | swing speed | 0.9x / 1x |
 | attack duration | 0.7s / 0.6s |
 | penetration | 10% |
@@ -32,7 +32,7 @@ categories: [Weapons, Criticals with M1 tag, Spears, Alloyable Weapons, Medium W
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Eastern Nomads (Direct drop), Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Chime of Conflict, Dread Serpent, Saramaed HollowAlloyed:, Alloying a Gremorian Longspear |
+| obtainment | Eastern Nomads (Direct drop), Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Faction Ambushes (Summer Isle), Scope, Summer Isle, Jobs:, Security Detail, Chime of Conflict, Dread Serpent, Saramaed HollowAlloyed:, Alloying a Gremorian Longspear |
 | description | Beyond the safety of walls, these long spears are used by the Children of Navae to defend themselves out in the wilderness. |
 
 ## Description

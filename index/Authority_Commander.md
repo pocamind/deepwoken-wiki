@@ -1,6 +1,6 @@
 ---
 title: Authority Commander
-revid: 226063
+revid: 237262
 source: https://deepwoken.fandom.com/wiki/Authority_Commander
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Master Outfits, Outfits, Outfits of The Central Authority, Outfits with Talents, Outfits with Exclusive Talents]
