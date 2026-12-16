@@ -1,6 +1,6 @@
 ---
 title: Voices of the Depths
-revid: 237265
+revid: 237267
 source: https://deepwoken.fandom.com/wiki/Voices_of_the_Depths
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, NPCs, The Depths, Voiced Characters]
@@ -44,7 +44,6 @@ They appear to oversee [The City of the Drowned](The_City_of_the_Drowned.md), wh
   <ul>
     <li>The Voice of Sequestration appears to be the most cordial of the Voices, addressing the player with affectionate terms such as "little ones" and "lovelies."</li>
     <li>Sequestration acknowledges that the player will inevitably return to the Depths.</li>
-    <li>Sequestration describes Lumen to be a "cage" which it considers perfect. Although it is unclear whether this reflects envy or simply its personal belief.</li>
   </ul></td>
 </tr>
 <tr>

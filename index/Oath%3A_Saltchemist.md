@@ -1,6 +1,6 @@
 ---
 title: "Oath: Saltchemist"
-revid: 230591
+revid: 237272
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Saltchemist
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -72,7 +72,7 @@ This Oath makes the Perpetual Distillery appear on your character's arm.
     -   Potions made with less than 100 Intelligence that are slotted into the Distillery will scale up in potency as Intelligence increases.
 -   Obtained with the Oath.
 
--   **Biotic Salts** - Alter your brews to not provide their positive effects to your enemies. Does not count towards the ingredient limit.
+-   **Biotic Salts** - Alter your brews to have reduced positive effects on your enemies and somewhat reduced negative effects on your allies when thrown. Does not count towards the ingredient limit.
     -   Grants a Talent tool that acts as a potion ingredient.
     -   Halves negative effects for allies, and positive effects for enemies.
     -   Useful when throwing things like Heartening or Hastening Potions at allies.

@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237178
+revid: 237271
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -3119,7 +3119,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
     -   When spreading burn, it will only apply either default Burn or a burn type from one of your Attunement Paths or [Azure Flames](#azure-flames), as they globally affect all burn procs. For [Twisted Puppets](#twisted-puppets), it will apply [Puppet Burn](Status_Effects.md#puppet-burn), allowing it to summon Puppets.
     -   Cannot trigger Eruptions, and always applies burn.
     -   Agitating Spark bypasses block and parry.
-    -   The VFX triggers and the Talent goes on cooldown when you take self damage while you are on fire, but it does not spread burn. [Flame Within](#flame-within) spreads the burn it applies to yourself on cast, however.
+    -   The VFX triggers and the Talent goes on cooldown when you take self damage while you are on fire, but it will not spread burn when procced via self damage.
     -   Has a 1 second cooldown.
     -   Can spread to allies. The [Controlled Combustion](#controlled-combustion) Talent will prevent Agitating Spark spreading burn to yourself and your allies.  
         
@@ -4725,139 +4725,195 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Tags: \[Ironsing\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
 
-## Temporary
-
 ### Saboteur
 
--   _Family Recipe_ \[Quest Talent\] - You can now craft bombs at a crafting bench.
+-   **Family Recipe** \[Quest Talent\] - You can now craft bombs at a crafting bench.
     -   [Iron Bombs](Iron_Bomb.md) are crafted with 2 [Iron](Ores.md#iron) and 1 [Coal](Ores.md#coal) at any crafting bench.
-    -   Bombs have a base damage of 10, scaling on [Intelligence](Attributes.md#int). At 100 Intelligence, they deal 45.5 damage.
+    -   Bombs have a base damage of 10, scaling non-linearly on [Intelligence](Attributes.md#int). At 100 Intelligence, they deal 45.5 damage. A Desmos calculator can be found [here](https://www.desmos.com/calculator/tlnouwpvh9).
     -   Bombs deal typeless damage, ignoring armor resistances. They also [Ragdoll](Status_Effects.md#ragdoll) on hit.
-    -   Press E while holding a bomb to throw it. Press M1 while holding a bomb to drop it at your feet.
-    -   Bombs deal self damage.
+    -   Press E while holding a bomb to throw it. Press M1 while holding a bomb to drop it at your feet
     -   Bombs have a 5 second cooldown on throw.
-    -   It is highly recommended that you use the [Miner's Hardhat](<Miner's_Hardhat.md>) when farming for the crafting materials, as it doubles your mining output with a chance to quadruple it.
-    -   Prerequisite: Complete [Lucien](Lucien.md)'s quest.
+    -   It is highly recommended that you use the [Miner's Hardhat](<Miner's_Hardhat.md>) when farming for the crafting materials, as it doubles your mining output with a chance to quadruple it.  
+        
+    -   Prerequisites: Complete [Lucien](Lucien.md)'s quest  
+        
+    -   Tags: \[Investment Scaling\]
 
--   Incendiary Formula \[Common Talent\] - Bombs will set your enemies on fire upon detonation, as well as launch with more force. Bombs will deal 20% increased damage to burning enemies.
-    -   Bombs apply [burn](Status_Effects.md#burn) on hit. This burn, like all other burn scales on your [Flamecharm](Flamecharm.md) investment and can be improved through the usage of Flamecharm Talents.
-    -   Your bombs go further when thrown.
-    -   Incendiary Formula prevents Hot Potato's double detonate.
-    -   Prerequisite: Family Recipe.
+-   **Incendiary Formula** \[Common Talent\] - Bombs will set your enemies on fire upon detonation, as well as launch with more force. Bombs will deal 20% increased damage to burning enemies.
+    -   Bombs apply [burn](Status_Effects.md#burn) on hit.
+    -   Your bombs travel further when thrown.
+    -   Incendiary Formula prevents [Hot Potato](#hot-potato)'s double detonate.  
+        
+    -   Prerequisites: [Family Recipe](#family-recipe)  
+        
+    -   Tags: \[Burn\] \[Damage Buff\] \[Debuff\]
 
--   Sulphur Surprise \[Common Talent\] - Your cooldown for throwing bombs will be shortened after your first bomb damages an enemy.
+-   **Sulphur Surprise** \[Common Talent\] - Your cooldown for throwing bombs will be shortened after your first bomb damages an enemy.
     -   Reduces the bomb throw cooldown from 5 seconds to 4 seconds. This only applies to the bomb thrown directly after this Talent procs, not on the bomb that procced this Talent.
-    -   20 second cooldown.
-    -   Prerequisite: Incendiary Formula
+    -   20 second cooldown.  
+        
+    -   Prerequisites: [Incendiary Formula](#incendiary-formula)  
+        
 
--   Hot Potato \[Common Talent\] - Gain a large boost of speed after throwing a bomb. Your bombs have a chance to detonate twice. (+6 Passive Agility)
+-   **Hot Potato** \[Common Talent\] - Gain a large boost of speed after throwing a bomb. Your bombs have a chance to detonate twice. (+6 Passive Agility)
     -   This speed boost lasts 2 seconds.
-    -   Double detonate has a ~30% chance.
-    -   Prerequisite: Family Recipe
+    -   Double detonate has an ~30% chance.  
+        
+    -   Prerequisites: [Family Recipe](#family-recipe)  
+        
+    -   Tags: \[+Passive Agility\] \[Speed Boost\]
 
--   Explosive Efficiency \[Common Talent\] - Crafting a bomb will yield two bombs. Chance to make three.
-    -   Prerequisite: Hot Potato
+-   **Explosive Efficiency** \[Common Talent\] - Crafting a bomb will yield two bombs. Chance to make three.
+    
+    -   Prerequisites: [Hot Potato](#hot-potato)  
+        
 
--   Pocket Bombs \[Common Talent\] - You have a chance to activate a bomb in your inventory when damaged. (+1 Health, +5 Carry Load)
+-   **Pocket Bombs** \[Common Talent\] - You have a chance to activate a bomb in your inventory when damaged. (+1 Health, +5 Carry Load)
     -   On proc, this consumes 1 Iron Bomb to drop 2 bombs at your feet.
-    -   Has a 1 second cooldown that will activate upon taking damage, even if the Talent does not proc and even if you do not have Iron Bombs in your inventory.
-    -   Prerequisite: Family Recipe
+    -   Has a 1 second cooldown that will activate upon taking damage, even if the Talent does not proc and even if you do not have Iron Bombs in your inventory.  
+        
+    -   Prerequisites: [Family Recipe](#family-recipe)  
+        
+    -   Tags: \[+Health\] \[+Carry Load\]
 
 ### Sage of Wisps
 
--   _**Chorus of Souls**_ \[Advanced Talent, [Oathless](Oath%253A_Oathless.md)\] - Alone, the Wisps lack a voice. But surrounded by so many, the frequencies overlap and you hear it true. (+1 Wisp Mantra Slot)
-    -   Grants heavily increased health regeneration if you have all Wisps active.
+-   **Chorus of Souls** \[Advanced Talent\] - Alone, the Wisps lack a voice. But surrounded by so many, the frequencies overlap and you hear it true. (+1 Wisp Mantra Slot)
+    -   Grants heavily increased health regeneration if you have all Attuned Wisp Mantras active.
         -   This healing is reduced by 0.477% for every point in each Attunement stat that is below 30. Having more than 30 points in an Attunement does not compensate for this.
     -   This will not proc unless you have every Wisp Mantra equipped and active. If one of your Wisps runs out, this Talent will deactivate until you recast the Wisp.
-    -   This Talent will not work if you do not have the Oathless Oath.
-    -   Prerequisites: [Oath: Oathless](Oath%253A_Oathless.md), 30 Bloodrend, 30 Flamecharm, 30 Frostdraw, 30 Galebreathe, 30 Ironsing, 30 Shadowcast, 30 Thundercall
+    -   This Talent will not work if you do not have the Oathless Oath or [Vow of Iron](Vow_of_Iron.md)'s [Saintsworn](<Saintsworn_(Memento).md>) Memento.  
+        
+    -   Prerequisites: [Oath: Oathless](#oath-oathless), 30 Bloodrend, 30 Flamecharm, 30 Frostdraw, 30 Galebreathe, 30 Ironsing, 30 Shadowcast, 30 Thundercall  
+        
+    -   Tags: \[[Oathless](Oath%253A_Oathless.md)\] \[Bloodrend\] \[Flamecharm\] \[Frostdraw\] \[Galebreathe\] \[Shadowcast\] \[Thundercall\] \[+Mantra Slots\] \[Mantra\] \[Scale-down\] \[Sustain\]
 
--   _**Will o' Wisp**_ \[Advanced Talent, Element\] - Your mastery over the Wisps of the Song enables you to mediate the innate conflicts between your wisps, allowing any number of Wisps to be active at a time. (+1 Wisp Mantra slot)
-    -   Allows the player to summon one of each Wisp at the same time.
-    -   Prerequisites: Any 'Wisp' Mantra (including [Bone Wisp](Monster_Mantras.md#bone-wisp)), 25 Element (25 in any Attunement)
+-   **Will o' Wisp** \[Advanced Talent\] - Your mastery over the Wisps of the Song enables you to mediate the innate conflicts between your wisps, allowing any number of Wisps to be active at a time. (+1 Wisp Mantra Slot)
+    -   Allows the player to summon one of each Wisp at the same time.  
+        
+    -   Prerequisites: Any 'Wisp' Mantra (including [Bone Wisp](Monster_Mantras.md#bone-wisp)), 25 Element (25 in any Attunement)  
+        
+    -   Tags: \[Element\] \[+Mantra Slots\] \[Mantra\]
 
--   _Wisp Convergence_ \[Rare Talent, [Oathless](Oath%253A_Oathless.md)\] - When empowered by the Chorus, your Wisps now grant their elements to your strikes.
+-   **Wisp Convergence** \[Rare Talent\] - When empowered by the Chorus, your Wisps now grant their elements to your strikes.
     -   This will not proc unless you have every Wisp Mantra equipped and active. If one of your Wisps runs out, this Talent will deactivate until you recast the Wisp.
-    -   Your basic attacks will apply the following [Status Effects](Status_Effects.md): [Burn](Status_Effects.md#burn), [Shock](Status_Effects.md#shock), [Chill](Status_Effects.md#chill), [Winded](Status_Effects.md#winded), [Shadow](Status_Effects.md#shadow), [Metal Rods](Status_Effects.md#metal-rods), and [Blood Poison](Status_Effects.md#blood-poison) all at once.
-    -   These effects will be replaced with their Attunement path's counterpart effect if you have the respective Attunement path. (Except crystallization, currently broken)
-    -   This Talent will not work if you do not have the Oathless Oath.
-    -   Prerequisites: [Oath: Oathless](Oath%253A_Oathless.md), Chorus of Souls
+    -   While active, your basic attacks will apply the following [Status Effects](Status_Effects.md): [Burn](Status_Effects.md#burn), [Shock](Status_Effects.md#shock), [Chill](Status_Effects.md#chill), [Winded](Status_Effects.md#winded), [Shadow](Status_Effects.md#shadow), [Metal Rods](Status_Effects.md#metal-rods), and [Blood Poison](Status_Effects.md#blood-poison) all at once.
+    -   These effects will be replaced with their Attunement path's counterpart effect if you have the respective Attunement path. (Except Crystallization, currently broken.)
+    -   This Talent will not work if you do not have the Oathless Oath.  
+        
+    -   Prerequisites: [Chorus of Souls](#chorus-of-souls) [Oath: Oathless](#oath-oathless)  
+        
+    -   Tags: \[[Oathless](Oath%253A_Oathless.md)\] \[Bloodrend\] \[Flamecharm\] \[Frostdraw\] \[Galebreathe\] \[Ironsing\] \[Shadowcast\] \[Thundercall\] \[Debuff\] \[Mantra\] \[Weapon Attack\]
 
 ### Saintsworn
 
--   [**Oath: Saintsworn**](Oath%253A_Saintsworn.md) - A vow to the fallen heroes. Press L to swap to Saintsblade. (+2 Combat Mantra Slots, +2 Support Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   For more information, view [Oath: Saintsworn](Oath%253A_Saintsworn.md).
+-   **Oath: Saintsworn** \[Oath Talent\] - A [vow](Glossary.md#vows) to the fallen heroes. Press L to swap to [Saintsblade](Oath%253A_Saintsworn.md#saintsblade). (+2 Combat Mantra Slots, +2 Support Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
+    -   For more information, view [Oath: Saintsworn](Oath%253A_Saintsworn.md).  
+        
     -   Prerequisites: 15 Flamecharm, 15 Galebreathe, 15 Shadowcast, 15 Frostdraw, 15 Thundercall, resonate with all of the Attunement obelisks in any order.
-        -   Note: The Attunement requirement only needs to be met when speaking to that Attunements respective obelisk. See [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more details.
-        -   The Flamecharm obelisk is at [Saramaed Summit](Saramaed_Summit.md), the Galebreathe obelisk is at [The Garden Reservoir](The_Garden_Reservoir.md), the Shadowcast obelisk is at [Moon's Eyrie](<Moon's_Eyrie.md>), the Frostdraw obelisk is atop the [Crypt of the Unbroken](Crypt_of_the_Unbroken.md), and the Thundercall obelisk is at [Boatman's Watch](<Boatman's_Watch.md>). See the [Saintsworn](Oath%253A_Saintsworn.md) page for more info.
+        -   Note: The Attunement requirement only needs to be met when speaking to that Attunements respective obelisk. See [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more details on this and the location of each obelisk.  
+            
+    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Flamecharm\] \[Frostdraw\] \[Galebreathe\] \[Shadowcast\] \[Thundercall\] \[+Mantra Slots\] \[+PEN\]
 
--   Ether Proselyte \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - All of your Elemental Mantras below Lv. 5 are now 1 level higher. Your Mantras are now converted to the element of your current stance.
-    -   Increases the level of all Attuned Mantras by 1 unless they are already level 5.
-    -   Allows your Attuned Mantras to proc the Attunement Talents of your current Saint Stance. (E.g. Clutching Shadow in the Flamecharm Stance can proc Scorched Peak, creating a lightning strike if you guard break with this Mantra.)
-        -   Not all Attuned Talents are eligible to proc Ether Proselyte and does not work on Ironsing or Bloodrend Mantras (might be an oversight / bug since Ironsing & Bloodrend Mantras are Elemental Mantras). More info as to what does and doesn't work is on the [Saintsworn](Oath%253A_Saintsworn.md) page, or can be found on the Talents page by searching for Talents with the \[Ether Proselyte\] tag.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
+-   **Ether Proselyte** \[Oath Talent\] - All of your Elemental Mantras below Lv. 5 are now 1 level higher. Your Mantras are now converted to the element of your current stance.
+    -   Increases the level of all Attuned Mantras by 1 unless they are already level 5. This will be active even if [Saintsblade](Oath%253A_Saintsworn.md#saintsblade) isn't.
+    -   While [Saintsblade](Oath%253A_Saintsworn.md#saintsblade) is active, this allows your Attuned Mantras to proc the corresponding Attunement Talents of your current Saint Stance. (E.g. [Clutching Shadow](Shadowcast.md#clutching-shadow) in the Flamecharm Stance can proc [Scorched Peak](#scorched-peak), creating a lightning strike if you guard break with this Mantra.)
+    -   Not all Attuned Talents are eligible to proc Ether Proselyte, and this Talent does not work on Ironsing or Bloodrend Mantras. More info as to what does and does not work is on the [Saintsworn](Oath%253A_Saintsworn.md) page, or can be found on the Talents page by searching for Talents with the \[Ether Proselyte\] tag.  
+        
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information  
+        
+    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Ether Proselyte\] \[Mantra\]
 
--   Hero's Assist \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - Heroes come to your aid based on your current stance.
+-   **Hero's Assist** \[Oath Talent\] - Heroes come to your aid based on your current stance.
     -   Hero's Assist summons the past heroes of the attunements themselves to aid you in battle. You can spawn heroes independent of your current Saint Stance.
     -   This passive ability works **once** per Saint Stance, requiring you to cycle to the next one to reactivate.
+    -   Whenever this effect procs, the respective sword on the Saintsworn visual will be hidden. For example, upon proccing the Flamecharm Hero's Assist effect, the Flamecharm blade will be hidden. They will return to normal after cycling through all Saint Stances.
     -   **Flamecharm**: Upon flourishing an enemy, set down 3 deadly eruptions in the direction of the flourish, each of which **innately** proc the talent **[The Floor is Lava](#the-floor-is-lava)**.
     -   **Galebreathe**: Upon uppercutting, block-breaking an enemy with a Mantra, or taking damage while casting a Mantra (can be from any source), shoot a miniscule version of the Galebreathe Mantra _Tornado_ at the enemy, while also suffocating and knocking them away.
     -   **Shadowcast**: Upon parrying an attack, summon the Hero of Shadow to do minor damage in an AoE, proccing the [Sightless Still](#sightless-still) Talent on anyone hit.
     -   **Frostdraw**: Upon landing a Frostdraw Mantra, any attuned Mantra while in the Frostdraw Saint Stance, or the Frostdraw-specific Blade of Saints version, summon a stationary turret that fires ice projectiles in a straight line. Applies chill/crystals on hit.
     -   **Thundercall**: Upon casting a Mantra for the first time, your Mantra cast will have much higher windup and damage.
-        -   The damage buff is currently bugged and does not work, meaning this does nothing but nerf your Mantra.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
+        -   The damage buff is currently bugged and does not work, meaning this does nothing but nerf your Mantra.  
+            
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information  
+        
+    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Damage Buff\] \[Debuff\] \[Flourish\] \[Guardbreak\] \[Mantra\] \[Parry\] \[Uppercut\] \[Weapon Attack\]
 
--   Saint's Negation \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - Once per stance cycle you can fully block an attack that matches your Saint Stance.
+-   **Saint's Negation** \[Oath Talent\] - Once per stance cycle you can fully block an attack that matches your Saint Stance.
     -   Allows you to fully negate the damage of one attack that has a damage type that corresponds with your current Saint Stance.
-    -   Can only proc once per **full cycle**, meaning you'll have to fully cycle through all of the Stances before you can proc it again.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
+    -   Can only proc once per **full cycle**, meaning you'll have to fully cycle through all of the Stances before you can proc it again.  
+        
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information  
+        
+    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Mantra\]
 
--   Saint's Overload \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - After a full rotation of stances your elemental scaling is increased by 15% and Mantra Modifiers increased by 10%.
+-   **Saint's Overload** \[Oath Talent\] - After a full rotation of stances your elemental scaling is increased by 15% and Mantra Modifiers increased by 10%.
     -   Increases your Attunement investment scaling by 15% and the effects of your Mantra modifiers by 10% for a few seconds after preforming a **full rotation** of Saint stances. You'll need to fully cycle through all of the Stances before you can proc this effect again.
     -   Acts similarly to [Songchant](Traits.md#songchant) in the sense that it increases the effectiveness of your investment.
-    -   Turns your Saintsblade and the Saintsworn Oath cosmetic (the swords on your back) white on proc.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
+    -   Turns your [Saintsblade](Oath%253A_Saintsworn.md#saintsblade) and the Saintsworn Oath cosmetic (the swords on your back) white on proc.  
+        
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information  
+        
+    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Mantra\]
 
--   Saint's Synergy \[Oath Talent, [Saintsworn](Oath%253A_Saintsworn.md)\] - 15% of your highest element scaling is applied to other elemental damage.
-    -   15% of the investment scaling from your highest Attuned stat is added to your other Attuned Mantras, granting them slight dual scaling.
-    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information
+-   **Saint's Synergy** \[Oath Talent\] - 15% of your highest element scaling is applied to other elemental damage.
+    -   15% of the investment scaling from your highest Attuned stat is added to your other Attuned Mantras, granting them slight dual scaling.  
+        
+    -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information  
+        
+    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Investment Scaling\] \[Mantra\]
 
 ### Saltchemist
 
--   [**Oath: Saltchemist**](Oath%253A_Saltchemist.md) - You vow to dedicate body and mind to the furthering of the Material Arts. Your body is a conduit through which true knowledge shall be siphoned. Knowledge is power, and you shall be its vessel. (+1 Wildcard Mantra Slot, +1 Support Mantra Slot, +20 Carry Load, +5% PEN)
-    -   For more information, view [Oath: Saltchemist](Oath%253A_Saltchemist.md).
-    -   Prerequisites: 75 Intelligence, complete [Ciea](Ciea.md)'s quest once.
+-   **Oath: Saltchemist** \[Oath Talent\] - You [vow](Glossary.md#vows) to dedicate body and mind to the furthering of the Material Arts. Your body is a conduit through which true knowledge shall be siphoned. Knowledge is power, and you shall be its vessel. (+1 Support Mantra Slot, +1 Wildcard Mantra Slot, +5% PEN, +20 Carry Load)
+    -   For more information, view [Oath: Saltchemist](Oath%253A_Saltchemist.md).  
+        
+    -   Prerequisites: 75 Intelligence, complete [Ciea](Ciea.md)'s quest at least once, speak to [Adrofalis](Adrofalis.md)  
+        
+    -   Tags: \[[Saltchemist](Oath%253A_Saltchemist.md)\] \[Intelligence\] \[+Mantra Slots\] \[+PEN\] \[+Carry Load\] \[Potion\]
 
--   Perpetual Distillery \[Oath Talent, [Saltchemist](Oath%253A_Saltchemist.md)\] - Your very body has become a distillery for your alchemy. Gain 3 Autobrew slots that will automatically produce 3 concoctions of your choice.
-    -   Upon clicking the Distillery Talent, you're given three empty spaces where you input your potions. You're able to switch the mode from "Throw" to "Drink", and vice versa. Upon clicking on a key you'll automatically drink or throw the potion in that slot. Some potions are unable to be slotted.
-    -   The potions within the Distillery are infinite, and are used within their directed cooldowns. This allows builds to be able to use up to three individual potions without the lackluster windup and cooldown in the throwing and drinking process.
+-   **Perpetual Distillery** \[Oath Talent\] - Your very body has become a distillery for your alchemy. Gain 3 Autobrew slots that will automatically produce 3 concoctions of your choice.
+    -   Upon clicking the Distillery Talent tool, you're given three empty spaces where you can place your potions. Add potions to the Distillery by right clicking them in your inventory. Placing a potion in the same slot where another potion is already equipped will overwrite and **delete** the old one, replacing it with the new one. Some potions cannot be added to the Distillery.
+    -   In the Distillery, you're able to switch the usage of the potions from "Throw" to "Drink", and vice versa by clicking on them, changing how they'll be used when you cast one of their tools.
+    -   The potions within the Distillery are infinitely produced, having a cooldown on use instead.
     -   Drink potions place other drink slots on a cooldown if they share buffs.
-    -   When replacing a potion in the Distillery, the one that was previously there is voided. **Potions cannot be recovered once placed in the Distillery.**
     -   Potions in the distillery will scale their potency to the Salchemist's _current_ Intelligence investment, even if they were made with higher/lower Intelligence.
-    -   Upon casting [Lethal Injection](Oath%253A_Saltchemist.md), all potions in your Distillery will be used at once unless they're on cooldown.
-    -   Prerequisite: [Oath: Saltchemist](Oath%253A_Saltchemist.md)
+    -   Upon casting [Lethal Injection](Oath%253A_Saltchemist.md#lethal-injection), all potions in your Distillery will be used at once unless they're on cooldown.  
+        
+    -   Prerequisites: [Oath: Saltchemist](Oath%253A_Saltchemist.md)  
+        
+    -   Tags: \[[Saltchemist](Oath%253A_Saltchemist.md)\] \[Potion\] \[Tool\]
 
--   Antithetic Salts \[Oath Talent, [Saltchemist](Oath%253A_Saltchemist.md)\] - Alter your brews to invert their effects. Does not count towards the ingredient limit.
+-   **Antithetic Salts** \[Oath Talent\] - Alter your brews to invert their effects. Does not count towards the ingredient limit.
     -   Gives you a Talent tool-like ability that acts as a potion ingredient on use.
-    -   When applied to your potions, it inverts the effects of the ingredients in the potion. For example, 3 Urchins and 2 Goblettos would restore sanity, lower health regen, and slightly increase speed.
-    -   The name of the potion will change to fit its new effect. The color can change, but this is inconsistent.
-    -   Prerequisites: [Oath: Saltchemist](Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](Oath%253A_Saltchemist.md) for more information
+    -   When applied to your potions, it inverts the effects of the ingredients in the potion. For example, 3 Urchins and 2 Goblettos would normally drain sanity and reduce movement speed in exchange for health regeneration. With Antithetic Salts, they will instead restore sanity, lower health regen, and slightly increase movement speed.
+    -   The name of the potion will change to fit its new effect. The color can change, but this is inconsistent.  
+        
+    -   Prerequisites: [Oath: Saltchemist](Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](Oath%253A_Saltchemist.md) for more information  
+        
+    -   Tags: \[[Saltchemist](Oath%253A_Saltchemist.md)\] \[Potion\] \[Tool\]
 
--   Aromatic Salts \[Oath Talent, [Saltchemist](Oath%253A_Saltchemist.md)\] - Alter your brews to create lingering clouds of mist on shattering. Does not count towards the ingredient limit.
+-   **Aromatic Salts** \[Oath Talent\] - Alter your brews to create lingering clouds of mist on shattering. Does not count towards the ingredient limit.
     -   Gives you a Talent tool-like ability that acts as a potion ingredient on use.
     -   Each "hit" of the mist count as a potion application, triggering the enhanced potion effects from Chain Reaction.
-    -   Lasts for roughly 10 seconds.
-        -   Ingredients that alter a potion's duration such as Redds and Spider Eggs do not affect the lingering clouds.
-    -   Prerequisites: [Oath: Saltchemist](Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](Oath%253A_Saltchemist.md) for more informationTemplate:Ulud
+    -   The clouds last for roughly 10 seconds. This is unaffected by potion ingredients that affect potion duration.  
+        
+    -   Prerequisites: [Oath: Saltchemist](Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](Oath%253A_Saltchemist.md) for more information  
+        
+    -   Tags: \[[Saltchemist](Oath%253A_Saltchemist.md)\] \[Potion\] \[Tool\]
 
--   Biotic Salts \[Oath Talent, [Saltchemist](Oath%253A_Saltchemist.md)\] - Alter your brews to not provide their positive effects to your enemies. Does not count towards the ingredient limit.
+-   **Biotic Salts** \[Oath Talent\] - Alter your brews to have reduced positive effects on your enemies and somewhat reduced negative effects on your allies when thrown. Does not count towards the ingredient limit.
     -   Gives you a Talent tool-like ability that acts as a potion ingredient on use.
     -   Biotic Salts half negative effects of potions for allies, and positive effects for enemies.
     -   This should be used in every potion possible, as it has no downsides whatsoever.
     -   Due to how potions work, even your negative potions may have some positive effects and vice versa; this Talent is very good for diminishing those unwanted effects to basically nothing without any downsides.
-    -   Biotic Salts count yourself as an ally.
-    -   Prerequisites: [Oath: Saltchemist](Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](Oath%253A_Saltchemist.md) for more information
+    -   Biotic Salts count yourself as an ally.  
+        
+    -   Prerequisites: [Oath: Saltchemist](Oath%253A_Saltchemist.md), progress the Saltchemist Oath; see [Oath: Saltchemist](Oath%253A_Saltchemist.md) for more information  
+        
+    -   Tags: \[[Saltchemist](Oath%253A_Saltchemist.md)\] \[Potion\] \[Tool\]
+
+## Temporary
 
 ### Sanguine Wager
 
