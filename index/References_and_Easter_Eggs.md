@@ -1,6 +1,6 @@
 ---
 title: References and Easter Eggs
-revid: 235125
+revid: 237309
 source: https://deepwoken.fandom.com/wiki/References_and_Easter_Eggs
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Deepwoken]
@@ -255,6 +255,7 @@ This is a page dedicated to all of the easter eggs and references to other works
 -   The names **Phos, Padparadscha, Rutile, Diamond,** and **Cinnabar** are references to the manga _Land of the Lustrous_.
 -   The name **Kaladin** is a reference to Kaladin Stormblessed from the Stormlight Archive and Cosmere book series written by Brandon Sanderson
 -   The names **Maxwell, Walter, Wilson, Wormwood,** and **Willow** are references to the playable characters in the game _Don't Starve_ and _Don't Starve Together._
+-   The name **Gaia** and **Fimbulvetr** are references to [Rogue Lineage](https://rogue-lineage.fandom.com/wiki/Rogue_Lineage_Wiki). [Gaia](https://rogue-lineage.fandom.com/wiki/Gaia) is the name of one of the worlds in-game, and [Fimbulvetr](https://rogue-lineage.fandom.com/wiki/Fimbulvetr) is the name of one of the spells.
 
 ## World
 
