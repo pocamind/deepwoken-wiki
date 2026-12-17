@@ -1,6 +1,6 @@
 ---
 title: Yakob
-revid: 216001
+revid: 237299
 source: https://deepwoken.fandom.com/wiki/Yakob
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adret NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant, Military personnel of The Central Authority]
@@ -48,7 +48,7 @@ Yakob is located inside of [The Three Cheers](The_Three_Cheers.md), sitting at a
   <td>Begin Dialogue</td>
 </tr>
 <tr>
-  <td><i>*The Adret beckons you over, grinning.*</i> Yet another new face! Nice to see some more recruits, I've been to tired of taking double shifts on those ramparts. That sea wind really stings through armour, huh?</td>
+  <td><i>*The <a href="Glossary.md#adret">Adret</a> beckons you over, grinning.*</i> Yet another new face! Nice to see some more recruits, I've been to tired of taking double shifts on those ramparts. That sea wind really stings through armour, huh?</td>
 </tr>
 <tr>
   <td>Double shifts?</td>
@@ -70,7 +70,7 @@ Yakob is located inside of [The Three Cheers](The_Three_Cheers.md), sitting at a
   <td>Begin Dialogue</td>
 </tr>
 <tr>
-  <td><i>*The Adret beckons you over, feigning brushing a tear away.*</i> Hey, hey! Look at you climbing the ranks, like a Brainsuckling flying the nest... Three cheers, soldier!</td>
+  <td><i>*The <a href="Glossary.md#adret">Adret</a> beckons you over, feigning brushing a tear away.*</i> Hey, hey! Look at you climbing the ranks, like a Brainsuckling flying the nest... Three cheers, soldier!</td>
 </tr>
 <tr>
   <td>[End Dialogue]</td>

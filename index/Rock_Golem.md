@@ -1,6 +1,6 @@
 ---
 title: Rock Golem
-revid: 226786
+revid: 237303
 source: https://deepwoken.fandom.com/wiki/Rock_Golem
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Monsters]
@@ -148,7 +148,7 @@ High posture
 -   This attack is only used if there is a ceiling above it, making it rare outside of the [Trial of One](Trial_of_One.md).
 -   The rubble falls in a random location within a fairly large AoE.
 -   The rubble falls incredibly fast making it very hard to react to.
--   Due to the above two points, this attack is generally not worth defending yourself against, as there's a chance that it won't even hit you, and even if it would hit you, the chance of you reacting to it and responding accordingly is relatively low.
+-   Uppercut (ctrl + m1) to avoid all damage from this attack. However, due to the above two points, this attack is generally not worth defending yourself against, as there's a chance that it won't even hit you, and even if it would hit you, the chance of you reacting to it and responding accordingly is relatively low.
 -   This can lag players on lower-end devices.
 
 _Uses Telegraph_
