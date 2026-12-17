@@ -1,6 +1,6 @@
 ---
 title: Flamecharm
-revid: 235991
+revid: 237291
 source: https://deepwoken.fandom.com/wiki/Flamecharm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -1141,8 +1141,8 @@ N/A
 
 **Effect:** _The caster summons a wisp of magma. Ritual Casted._
 
--   Flame Wisp converts all burn tick damage you apply (whether onto yourself or other player), and converts it into healing for you.
--   Ignites nearby campfire pits if not currently healing you.
+-   Flame Wisp heals you based on all burn damage you inflict, whether on yourself or other players. The amount of healing received is based on the total burn damage dealt.
+-   Ignites nearby campfire pits when it is not actively healing you.
 -   With **[Wraith Path: Twisted Puppets](Talents.md#wraith-path-twisted-puppets)**, you will heal from [Shadow Burn](Status_Effects.md#shadow-burn), but not [Puppet Burn](Status_Effects.md#puppet-burn).
     -   Because the burn damage on Twisted Puppets is so low, the healing received will be significantly reduced, compared to base Flamecharm's burn.
 -   With **[Eruption Path: Lava Serpent](Talents.md#eruption-path-lava-serpent)**, you will heal 5 hp from every Eruption that hits. It does not reduce Eruption damage however.

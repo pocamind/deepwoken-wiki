@@ -1,6 +1,6 @@
 ---
 title: "Raudra, the Winged Lion"
-revid: 237266
+revid: 237289
 source: https://deepwoken.fandom.com/wiki/Raudra%2C_the_Winged_Lion
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Felinor NPCs, Pathfinder Exclusive, Vendors, Individuals with He/him pronouns, NPCs, The Hundred Legions, Humanoids with Unobtainable Outfits, NPCs located in the Eastern Luminant]
@@ -227,6 +227,7 @@ This dialogue is unlocked if the player is a [Starkindred](Oath%253A_Starkindred
     -   Winged Lions are used as a symbol for courage and resurrection, possibly alluding to how he morphed the [Starkindred](Oath%253A_Starkindred.md) [Oath](Oaths.md) into his own.
     -   Statues of lions act as a guardian of sorts for cities and temples; this possibly refers to the role he takes in [The Hundred Legions](The_Hundred_Legions.md).
 -   Despite his tough appearance, he was able to be scared using a [Hallowtide Mask](Hallowtide_Mask.md) during [Hallowtide](Hallowtide.md).
+-   If the player does not want either of the 2 missions Raudra offers when asked for another way to prove themselves, they can end the dialogue without choosing and speak to him again to be offered different ones.
 
 ## References
 

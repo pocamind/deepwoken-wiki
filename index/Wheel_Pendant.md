@@ -1,6 +1,6 @@
 ---
 title: Wheel Pendant
-revid: 228226
+revid: 237290
 source: https://deepwoken.fandom.com/wiki/Wheel_Pendant
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Torso, Necklaces]
@@ -21,7 +21,7 @@ categories: [Equipment with Styles, Equipment, Torso, Necklaces]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Chests from:, Lodestar Bounty, Duke Ishamon Erisia, Primadon, Titan of the East, Elder Primadon |
+| obtainment | Chests from:, Lodestar Bounty, Duke Ishamon Erisia, Primadon, Titan of the East, Elder Primadon, Scyphozia |
 | description | ... |
 
 ## Description
