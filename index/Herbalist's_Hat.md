@@ -1,6 +1,6 @@
 ---
 title: "Herbalist's Hat"
-revid: 231125
+revid: 237320
 source: https://deepwoken.fandom.com/wiki/Herbalist's_Hat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Head, Hats, Equipment with Talents, "Equipment with Non-exclusive Talents", Equipment with Exclusive Talents]
@@ -22,7 +22,7 @@ categories: [Equipment with Styles, Equipment, Head, Hats, Equipment with Talent
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Chests from:, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Bounties, Duke Ishamon Erisia |
+| obtainment | Chests from:, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Bounties, Duke Ishamon Erisia |
 | description | ... |
 
 Variants: [Lifeweaver's Hat](<Lifeweaver's_Hat.md>)
@@ -37,6 +37,6 @@ The Herbalist's Hat is torn to pieces and hidden when entering combat. It is ret
 
 ## Trivia
 
--   The [Herbivore](Talents.md#herbivore) Talent was removed from thr standard Talent pool on the [April 15th, 2025](Version_History/2025.md#april-15th-2025) update, but the Herbalist's Hat and [Big Herbalist's Hat](<Big_Herbalist's_Hat.md>) kept a working version of the Talent.
+-   The [Herbivore](Talents.md#herbivore) Talent was removed from the standard Talent pool on the [April 15th, 2025](Version_History/2025.md#april-15th-2025) update, but the Herbalist's Hat and [Big Herbalist's Hat](<Big_Herbalist's_Hat.md>) kept a working version of the Talent.
 -   The Herbalist's Hat and the [Alchemist's Hat](<Alchemist's_Hat.md>) have a very similar model, with the only difference being the color of the strings.
 -   The Herbalist's Hat has a bigger version of itself, which is called the [Big Herbalist's Hat](<Big_Herbalist's_Hat.md>).

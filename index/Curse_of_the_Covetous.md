@@ -1,6 +1,6 @@
 ---
 title: Curse of the Covetous
-revid: 234454
+revid: 237323
 source: https://deepwoken.fandom.com/wiki/Curse_of_the_Covetous
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments, Curse Enchantments, The Vat Exclusive]
@@ -38,7 +38,6 @@ Whenever you parry, block, dodge, or take damage from any source, lose 15–50 N
 -   While at 7,500, this Enchantment does not provide a damage buff nor debuff.
 -   This enchantment has a coin splash sound effect on hit and upon taking damage.
 -   This enchantment's curse functions somewhat similarly to, and stacks with, the [Loose Change](Echoes.md#upgrades-unlocks-and-modifiers) Echo Modifier.
--   This enchantment is particularly vulnerable to multi-hit attacks and damage-over-time effects (e.g., [Rapid Punches](Attunement-less.md#rapid-punches), [Burn](Status_Effects.md#burn), [Bleed](Status_Effects.md#bleed), etc.) as each individual tick of damage, parry, block, or dodge will cause you to lose notes.
 
 ## Trivia
 

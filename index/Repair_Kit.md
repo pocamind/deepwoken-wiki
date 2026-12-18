@@ -1,6 +1,6 @@
 ---
 title: Repair Kit
-revid: 177690
+revid: 237318
 source: https://deepwoken.fandom.com/wiki/Repair_Kit
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Tools]
@@ -33,7 +33,7 @@ Alternatively you can purchase it from [Castle Light](Castle_Light.md) next to t
 
 If you lack a [Graceful Flame](Flamecharm.md#graceful-flame), or aren't [Ignition Delver](Ignition_Delver.md) or [Deepbound](Deepbound.md), repair Kits can be extremely useful when used in the [First Layer](First_Layer.md) due to [Campfires](Campfire_Pit.md) being unable to be lit.
 
--   [Hell Mode](Hell_Mode.md), [The Diluvian Mechanism](The_Diluvian_Mechanism.md), and the [Heart of Enmity](Heart_of_Enmity.md) are all place where your armor durability gets shredded, try bringing one into your next run.
+-   [Hell Mode](Hell_Mode.md), [The Diluvian Mechanism](The_Diluvian_Mechanism.md), [Interluminary Parasol](Interluminary_Parasol.md) and the [Heart of Enmity](Heart_of_Enmity.md) are all places where your armor durability gets shredded, try bringing one into your next run.
 
 ## Trivia
 
