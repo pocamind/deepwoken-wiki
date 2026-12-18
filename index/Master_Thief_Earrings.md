@@ -21,7 +21,7 @@ categories: [Equipment, Ears]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Chests from:, Etrean Guardmaster event, Faction Ambushes (The Central Authority), Fort Sea Event, The Ferryman (Summer/Autumn) |
+| obtainment | Chests from:, Authority Captain vs Legion Captain event, Etrean Guardmaster event, Faction Ambushes (The Central Authority), The Ferryman (Summer/Autumn) |
 | description | ... |
 
 ## Description

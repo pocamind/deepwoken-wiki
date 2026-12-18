@@ -33,7 +33,7 @@ categories: [Weapons, Weapons with Talents, Swords, Katanas, Weapons with Unique
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Crypt of the Unbroken, Faction Ambushes (The Ministry), The Understrand |
+| obtainment | Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), The Understrand |
 | description | The dark tachi of a Threadcutter. Weighted by its alloys, the center of mass runs further along the length of the blade, making for slow but devastating cutting power. |
 
 ## Description

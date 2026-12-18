@@ -19,7 +19,7 @@ categories: [Expert Outfits, Outfits]
 | droppable | Yes |
 | durability | 2500 |
 | resistances | +25% Physical Armor , +20% Elemental Armor |
-| obtainment | Moon's Eyrie, The Doom of Caeranthil, Sold by Nyanna for 200 , Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Interluminary Parasol, Primadon, Titan of the East |
+| obtainment | Moon's Eyrie, The Doom of Caeranthil, Sold by Nyanna for 200 , Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Interluminary Parasol, Primadon, Titan of the East |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |

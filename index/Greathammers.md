@@ -102,8 +102,8 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
 <tr>
   <td><b><a href="Boltcrusher.md"><font>Boltcrusher</font></a></b></td>
   <td>55 HVY<br>
-  80 LTN<br>
-  20 STR</td>
+  20 STR<br>
+  80 LTN</td>
   <td>23</td>
   <td>HVY: 4.2<br>
   LTN: 7</td>
@@ -113,7 +113,7 @@ Greathammers uses the default Greathammer critical, an overhead swing. It has a 
   <td>8.5</td>
   <td>0.82x<br>
   <div>0.05s Endlag<br>
-  0.8s Attack Duration</div></td>
+  0.9s Attack Duration</div></td>
   <td>42.3</td>
   <td><b>✓</b></td>
 </tr>

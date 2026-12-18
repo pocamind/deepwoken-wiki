@@ -1,6 +1,6 @@
 ---
 title: Pernach
-revid: 230812
+revid: 237336
 source: https://deepwoken.fandom.com/wiki/Pernach
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Clubs, Medium Weapons]
@@ -34,7 +34,7 @@ categories: [Weapons, Weapons with Talents, Clubs, Medium Weapons]
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Duke Ishamon Erisia, Chaser, Scholar of the Crimson Contract, The Diluvian Mechanism, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Minityrsa, Saramaed Hollow, The Doom of Caeranthil, Scion of Ethiron, Heart of Enmity, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Interluminary Parasol, War Mode, Dread Serpent |
+| obtainment | Duke Ishamon Erisia, Chaser, Scholar of the Crimson Contract, The Diluvian Mechanism, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Minityrsa, Saramaed Hollow, The Doom of Caeranthil, Scion of Ethiron, Heart of Enmity, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Interluminary Parasol, War Mode, Dread Serpent |
 | description | ... |
 
 ## Description
@@ -49,8 +49,8 @@ Equipping the Pernach grants its unique [weapon Talent](Talents.md#weapon-talent
 
 ## Critical
 
-Pernach uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x** and a cooldown of **5 seconds**. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will insta-guardbreak them if they attempt to block it.
+Pernach uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, a cooldown of **5 seconds**, and an innate **15%** penetration. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.
 
 ## Trivia
 
--   Most likely based off the real life Pernach, a flanged mace.
+-   Most likely based off the [real life](https://en.wikipedia.org/wiki/Earth) Pernach, a flanged mace.

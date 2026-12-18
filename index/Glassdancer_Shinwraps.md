@@ -23,7 +23,7 @@ categories: [Equipment, Legs, Boots, Fishing Loot, Echo Unlockables]
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Minityrsa |
+| obtainment | Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Minityrsa |
 | description | ... |
 
 Glassdancer Set

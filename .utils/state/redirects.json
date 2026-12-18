@@ -1942,6 +1942,9 @@
     "to": "Echoes",
     "fragment": "Upgrades, Unlocks, and Modifiers"
   },
+  "Free Trainings": {
+    "to": "Leveling"
+  },
   "Freshwater": {
     "to": "Fishing",
     "fragment": "Habitats"
@@ -1988,6 +1991,10 @@
   },
   "Full Counter": {
     "to": "Payback"
+  },
+  "Full Trainings": {
+    "to": "Leveling",
+    "fragment": "Full Trainings"
   },
   "Funke": {
     "to": "Funke, Master of Thunder"
@@ -2924,6 +2931,9 @@
     "fragment": "Lethal Injection"
   },
   "Level": {
+    "to": "Power"
+  },
+  "Leveling": {
     "to": "Power"
   },
   "Light Weapons": {
@@ -5139,6 +5149,10 @@
   },
   "Training Items": {
     "to": "Training Gear"
+  },
+  "Training Points": {
+    "to": "Power",
+    "fragment": "Training Points"
   },
   "Trance": {
     "to": "Prince of the Moon",

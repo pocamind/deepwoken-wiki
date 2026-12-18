@@ -19,7 +19,7 @@ categories: [Relics, Items, Spires]
 | droppable | No |
 | pass down | No |
 | desc | Summon a temporary storm at your location. |
-| obtainment | Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Chaser, Scion of Ethiron, The Diluvian Mechanism, Pure Astruline Turn-ins, Chime of Conflict, Fishing, Lodestar Bounty job, Primadon, Titan of the East, Elder Primadon, The Titan Warlord, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, The Doom of Caeranthil, War Mode, Sold by Traan Zakshun in the Black Market for 1 |
+| obtainment | Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Chaser, Scion of Ethiron, The Diluvian Mechanism, Pure Astruline Turn-ins, Chime of Conflict, Fishing, Lodestar Bounty job, Primadon, Titan of the East, Elder Primadon, The Titan Warlord, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, The Doom of Caeranthil, War Mode, Sold by Traan Zakshun in the Black Market for 1 |
 
 ## Description
 

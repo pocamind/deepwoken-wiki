@@ -21,7 +21,7 @@ notices:
 | durability | 1000 |
 | resistances | +8% Physical Armor , +10% Elemental Armor |
 | talents | Scholar's Intuition |
-| obtainment | Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's Eyrie, Sold by Traan Zakshun in the Salvaged Stock for 200 , Sold by Nyanna for 200 |
+| obtainment | Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's Eyrie, Sold by Traan Zakshun in the Salvaged Stock for 200 , Sold by Nyanna for 200 |
 | selling_price | 10 |
 | weight | 1 |
 

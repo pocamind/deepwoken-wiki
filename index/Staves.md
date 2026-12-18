@@ -74,7 +74,8 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>6</td>
   <td>6</td>
-  <td>1.01x</td>
+  <td>1.01x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22</td>
   <td><b>✓</b></td>
 </tr>
@@ -88,7 +89,8 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>6</td>
   <td>7</td>
-  <td>1x</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -103,7 +105,8 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>6.5</td>
   <td>8</td>
-  <td>0.96x</td>
+  <td>0.96x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.5</td>
   <td><b>✗</b></td>
 </tr>
@@ -117,7 +120,8 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>5</td>
   <td>8</td>
-  <td>0.95x</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>31.2</td>
   <td><b>✓</b></td>
 </tr>

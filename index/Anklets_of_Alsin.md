@@ -31,7 +31,7 @@ categories: [Weapons, Fists, Light Weapons, Justicars, Jus Karita Weapons]
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Chests from:, Duke Ishamon Erisia, Chaser, Cinders of Etris, Fishing, Deep Widow, Interluminary Parasol, Saramaed Hollow, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Polis, Heart of Enmity, Etrean Guardmaster event, Faction Ambushes (The Central Authority), Fort Sea Event, Bounties, Scion of Ethiron, Other sources:, Direct drop from Dread Serpent, Vow of Iron:, Direct drop from Dravik, The Rat King |
+| obtainment | Chests from:, Duke Ishamon Erisia, Chaser, Cinders of Etris, Fishing, Deep Widow, Interluminary Parasol, Saramaed Hollow, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Polis, Heart of Enmity, Authority Captain vs Legion Captain event, Etrean Guardmaster event, Faction Ambushes (The Central Authority), Bounties, Scion of Ethiron, Other sources:, Direct drop from Dread Serpent, Vow of Iron:, Direct drop from Dravik, The Rat King |
 | description | [REQUIRES A KICK STYLE] |
 
 ## Description
@@ -44,9 +44,11 @@ While functionally similar in all shapes and form to Jus Karita, the Anklet of A
 
 ## Critical
 
-Anklets of Alsin uses the [Jus Karita](Jus_Karita.md) critical, a dash forward while performing a kick. This critical has a scaled damage multiplier of **2x**.
+Dash forward while performing a kick. This critical has a scaled damage multiplier of **2x**.
 
 This critical has a **3 second cooldown**.
+
+If this critical attack is used on a non-Jus Karita weapon, it will deal 20 flat damage with no investment scaling. For [Markor's Inheritor](<Markor's_Inheritor.md>) in particular, it will use this value of 20 as its base damage for the critical, but it will retain its Heavy Weapons investment scaling.
 
 ## Trivia/Notes
 

@@ -30,7 +30,7 @@ categories: [Weapons, Twinblades, Weapons with Unique Criticals, "Weapons with M
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | The Ferryman, Crypt of the Unbroken, Faction Ambushes (The Ministry), Carnival of Hearts, Sold by Traan Zakshun in the Salvaged Stock for 1,250 |
+| obtainment | The Ferryman, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Carnival of Hearts, Sold by Traan Zakshun in the Salvaged Stock for 1,250 |
 | description | ... |
 
 ## Description

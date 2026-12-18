@@ -3,7 +3,7 @@ title: Guns
 revid: 231956
 source: https://deepwoken.fandom.com/wiki/Guns
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages using duplicate arguments in template calls, Weapon Classes]
+categories: [Weapon Classes]
 ---
 
 # Guns
@@ -255,11 +255,11 @@ Rifle moveset has a 5 hit combo (melee, shoot, melee, shoot, flourish). Rifles a
 </tr>
 <tr>
   <td><b><a href="Rosen's_Hellflame.md"><font>Rosen's Hellflame</font></a></b></td>
-  <td>75 FIR<br>
-  40 MED</td>
+  <td>40 MED<br>
+  75 FIR</td>
   <td>19</td>
-  <td>FIR: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  FIR: 4</td>
   <td>-</td>
   <td>-</td>
   <td>3</td>
@@ -270,11 +270,11 @@ Rifle moveset has a 5 hit combo (melee, shoot, melee, shoot, flourish). Rifles a
 </tr>
 <tr>
   <td><b><a href="Stormseye.md"><font>Stormseye</font></a></b></td>
-  <td>75 LTN<br>
-  40 MED</td>
+  <td>40 MED<br>
+  75 LTN</td>
   <td>19.5</td>
-  <td>LTN: 6<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  LTN: 6</td>
   <td>-</td>
   <td>-</td>
   <td>5</td>
@@ -292,8 +292,9 @@ Rifle moveset has a 5 hit combo (melee, shoot, melee, shoot, flourish). Rifles a
   <td>25%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
+  <td>9.5</td>
+  <td>0.9x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>32</td>
   <td><b>✗</b></td>
 </tr>
@@ -465,13 +466,13 @@ _This section is transcluded from [Talents § Outlaw](Talents.md#outlaw). To cha
     -   Prerequisites: 50 Light Weapon, using a Pistol  
         
 
--   **Rapid Reload** \[Outlaw • Common Talent\] - You have 20% faster reload when reloading an empty pistol.
+-   **Rapid Reload** \[Outlaw • Common Talent\] - 1H Guns You have 20% faster reload when reloading an empty pistol.
     -   It takes 0.4 seconds to reload each bullet of an empty gun instead of the default 0.5 seconds.  
         
     -   Prerequisites: 50 Light Weapon, using a Pistol  
         
 
--   **Sleight of Hands** \[Outlaw • Common Talent\] - When you flourish an opponent you instantly load a bullet.
+-   **Sleight of Hands** \[Outlaw • Common Talent\] - 1H Guns When you flourish an opponent you instantly load a bullet.
     -   Also works on dual guns, allowing you to utilize [Iron Requiem](Iron_Requiem.md)'s running critical while using this sub-weapon type.  
         
     -   Prerequisites: 50 Light Weapon, using a Pistol  

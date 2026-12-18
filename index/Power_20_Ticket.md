@@ -1,19 +1,18 @@
 ---
 title: Power 20 Ticket
-revid: 237327
+revid: 237338
 source: https://deepwoken.fandom.com/wiki/Power_20_Ticket
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Exclusive, Stub pages without reason, StubPages, Relics, Items]
+categories: [Exclusive, Relics, Items]
 notices:
   - "This page describes Exclusives/Specs This content is currently exclusive to Developers or other notable members, and as such, is not available to the general public."
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Power 20 Ticket
 
 | Power 20 Ticket | |
 |---|---|
-| value | Unsellable |
+| value | N/A |
 | weight | 1 |
 | stack | x1 |
 | type | Treasure |

@@ -1,6 +1,6 @@
 ---
 title: The Pastry Paster
-revid: 235920
+revid: 237340
 source: https://deepwoken.fandom.com/wiki/The_Pastry_Paster
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Weapons with Unique Criticals, Clubs, Medium Weapons, "Core-Attribute based weapons"]
@@ -35,7 +35,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Weapons with 
 
 ## Description
 
-The Pastry Paster is a Club with a very odd appearance; a rolling pin which is supposed to be in the kitchen, until you wielded it as a deadly weapon.
+The Pastry Paster is a Club with a very odd appearance; a [rolling pin](https://en.wikipedia.org/wiki/Rolling_pin) which is supposed to be in the [kitchen](https://en.wikipedia.org/wiki/Kitchen), until you wielded it as a deadly weapon.
 
 The Pastry Paster can be upgraded with the [Chef's Toque](<Chef's_Toque.md>) equipment, granting it a 35% chance to steal 1.95 \* ln(D) + 1.075 hunger and thirst from your opponent on weapon hits, where D = scaled damage dealt (calculator [here](https://www.desmos.com/calculator/yktgme7xnc)). This has a 3 second cooldown per proc attempt, going on cooldown even if it didn't proc. This stacks additively with [Gluttony](Gluttony.md).
 
@@ -47,7 +47,7 @@ Equipping the The Pastry Paster grants its unique [weapon Talent](Talents.md#wea
 
 ## Critical
 
-The user winds up the rolling pin before striking the target, applying [Daze](Status_Effects.md#dazed) and dealing 22 posture damage if blocked.
+The user winds up the [rolling pin](https://en.wikipedia.org/wiki/Rolling_pin) before striking the target, applying [Daze](Status_Effects.md#dazed) and dealing 22 posture damage if blocked.
 
 This attack has a scaled damage multiplier of 1.25x.
 

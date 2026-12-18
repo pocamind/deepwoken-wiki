@@ -1087,8 +1087,8 @@ N/A
 
 **Effect:** _The caster summons a wisp of magma. Ritual Casted._
 
--   Flame Wisp converts all burn tick damage you apply (whether onto yourself or other player), and converts it into healing for you.
--   Ignites nearby campfire pits if not currently healing you.
+-   Flame Wisp heals you based on all burn damage you inflict, whether on yourself or other players. The amount of healing received is based on the total burn damage dealt.
+-   Ignites nearby campfire pits when it is not actively healing you.
 -   With **[Wraith Path: Twisted Puppets](../Talents.md#wraith-path-twisted-puppets)**, you will heal from [Shadow Burn](../Status_Effects.md#shadow-burn), but not [Puppet Burn](../Status_Effects.md#puppet-burn).
     -   Because the burn damage on Twisted Puppets is so low, the healing received will be significantly reduced, compared to base Flamecharm's burn.
 -   With **[Eruption Path: Lava Serpent](../Talents.md#eruption-path-lava-serpent)**, you will heal 5 hp from every Eruption that hits. It does not reduce Eruption damage however.
@@ -1720,6 +1720,7 @@ Ice [ResistanceFrostdraw](../Frostdraw.md)
 -   Has a cooldown of 12 seconds.
 -   This ability has a PvE damage multiplier of 7.96x (up to 8.6x with the Mob Damage [Echo Upgrade](../Echoes.md#upgrades-unlocks-and-modifiers)) at Power 20.
 -   Does not inflict Chill.
+-   Gets cancelled early if [Death From Above](../Talents.md#death-from-above) is initiated while being cast.
 -   Good for area denial.
 
  |
@@ -2602,6 +2603,7 @@ Lightning [ResistanceThundercall](../Thundercall.md)
 -   Deals 5 posture damage per hit (3).
 -   14 second cooldown.
 -   Shared a cooldown with [Ice Daggers](../Frostdraw.md#ice-daggers).
+-   Upon usage, briefly disables the use of your critical attack.
 -   Can be modified with a [Multiplying Spark](../Mantra_Modifiers.md#sparks) to double the amount of projectiles conjured, but halve the damage and posture damage per projectile.
 -   Can be modified with a [Magnet Spark](../Mantra_Modifiers.md#sparks) making the projectiles home towards the target and removing the beams of thunder.
 
@@ -2937,6 +2939,7 @@ Lightning [ResistanceThundercall](../Thundercall.md)
 -   30 second cooldown.
 -   Can be modified with [Cloud](../Mantra_Modifiers.md#regular-modifiers)/[Stratus Stones](../Mantra_Modifiers.md#regular-modifiers) to increase the size of the hitbox.
 -   Can be modified with [Crystal](../Mantra_Modifiers.md#regular-modifiers)/[Perfect Lenses](../Mantra_Modifiers.md#regular-modifiers) to increase the range of the lightning strikes.
+-   Lightning strikes will only spawn in if the initial hit damaged anyone, or hit their block.
 
  |
 | 
@@ -3609,14 +3612,14 @@ Wind [ResistanceGalebreathe](../Galebreathe.md)
 
 **Twister Kicks** (★☆☆)
 
-_Go forth with spinning kicks infused with the wind. hit em w a bit of dis n a lil bit of dat_
+_Go forth with spinning kicks infused with the wind, hitting opponents with a little bit of this, and that._
 
  | 
 
 ## Twister Kicks (★☆☆)
 
   
-_Go forth with spinning kicks infused with the wind. hit em w a bit of dis n a lil bit of dat_
+_Go forth with spinning kicks infused with the wind, hitting opponents with a little bit of this, and that._
 
  |
 | 
@@ -3916,7 +3919,7 @@ Wind [ResistanceGalebreathe](../Galebreathe.md) + Slash ResistanceSlash
  |
 | 
 
-**Effect:** _Cast several fast, wind-enhanced slashes that form a star._
+**Effect:** _Cast several fast, wind-enhanced slashes that form a pentagram._
 
 -   Has a base damage of 4.25/5.35/6.45/7.55/8.65 per level, per hit (5) with 2.75 Galebreathe scaling.
 -   Deals 1.7 posture damage per hit (5) for a total of 8.5 Posture.
@@ -4308,7 +4311,7 @@ Shadow [ResistanceShadowcast](../Shadowcast.md)
 
 -   Has a base damage of 10.5/11.48/12.46/13.44/14.42 per level, per hit (3, 4 at level 5) with 2.75 Shadowcast scaling.
 -   Drains 2.12/2.32/2.52/2.72/2.92 Ether per level, per hit (3, 4 at level 5) with 2.75 Shadowcast scaling.
--   Deals no posture damage.
+-   Deals ? posture damage.
 -   Has a 15 second cooldown.
 -   Has 9.178x PvE scaling (multiply damage dealt by 9.178 to get PvE damage).
 -   The chains slow your opponent on hit.
@@ -6880,6 +6883,7 @@ _Apply blood then quickly ignite it_
 **Effect:** _User lunges forwards and strikes their opponent with [Black Blood](../Status_Effects.md#black-blood) from their left hand, before igniting them with their right._
 
 -   Does not recolor if the user removes the Exotherm Path.
+-   Has 0.5s of windup.
 
  |
 | 
@@ -6918,8 +6922,7 @@ Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Iro
 
 **Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent and teleports behind the target before slashing them with daggers made of blood and metal._
 
--   Has a base damage of 10/13/16/19/21 + [Bleed](../Status_Effects.md#bleed) at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling.
--   Cannot be blocked.
+-   Has a base damage of 10/13/16/19/22 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
 -   Changes the user's weapon to the **[Alloyblood Daggers](../Alloyblood_Daggers.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
 -   15 second cooldown.
 -   The teleportation has a range limit of ? studs.
@@ -6964,7 +6967,7 @@ Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Iro
 
 **Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent and uppercuts them with a blood alloy greataxe._
 
--   Has a base damage of 21/25.2/29.4/33.6/37.8 + [Bleed](../Status_Effects.md#bleed) at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Has a base damage of 21/25.2/29.4/33.6/37.8 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
 -   Deals 35 posture damage.
 -   Changes the user's weapon to the **[Alloyblood Axe](../Alloyblood_Axe.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
 -   15 second cooldown.
@@ -7011,7 +7014,7 @@ Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Iro
 
 **Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent before winding up and performing a spinning attack spinning in their direction with a spear of steel and blood._
 
--   Has a base damage of 6/9/12/15/18 at each level, per hit (3) with 2.75 Bloodrend and 2.75 Ironsing scaling.
+-   Has a base damage of 6/9/12/15/18 at each level, per hit (3) with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
 -   Deals 17 posture damage per hit (3).
 -   Changes the user's weapon to the **[Alloyblood Spear](../Alloyblood_Spear.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
 -   15 second cooldown.

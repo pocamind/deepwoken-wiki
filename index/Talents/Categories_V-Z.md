@@ -3,7 +3,7 @@ title: "Talents/Categories V-Z"
 revid: 231993
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_V-Z
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
+categories: [Pages transcluding nonexistent sections, In progress with reason, InProgressPages, Talents, Mechanics, Skills]
 notices:
   - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
@@ -23,63 +23,6 @@ Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories G-K
 Variants: [Talents/Oaths](Oaths.md) · [Talents/Equipment](Equipment.md)
 
 **The information on this page has been _transcluded_ from [Talents](../Talents.md). To change it, edit that page.**
-
-## Foreword
-
-**Here's an explanation on how to use _\[CTRL + F\]_ or _\[F3\]_ for this page. (You can also do this on mobile! Press the 3 dots on the mobile Google browser and tap on "Find in page"!)**
-
--   FIND A SPECIFIC TALENT: Input the Talent name to find the specific Talent and its requirements.
-    -   _(i.e "Orbital lce" to find the description, requirements, and effect for Orbital lce)_
--   FIND TALENTS GIVEN A REQUIREMENT: Input an investment number along with its attribute to find Talents that require that many points in that attribute.
-    -   _(i.e "40 Agility" to find Talents that require 40 Agility)_
--   FIND A GROUP OF TALENTS: Input a tree/category name to find Talents pertaining to that tree/category.
-    -   _(i.e "Butterfly" to find Talents that are within Butterfly)_
--   Talent requirements display additional and alternative requirements of the Talents.
-    -   Additional requirements on Talents are separated with commas.
-        -   _(i.e Suffocating Impact requires 15 Strength and 35 Galebreathe, written as "15 Strength, 35 Galebreathe")_
-    -   Alternative requirements on Talents are displayed as "OR" or "//".
-        -   "//" is used if there is an alternative individual requirement.
-            -   _(i.e Hell's Partisan requires 35 Flamecharm and \[the Fire Forge Mantra or the Warding Radiance Talent\], written as "35 Flamecharm, [Fire Forge](../Flamecharm.md#fire-forge) (Mantra) // [Warding Radiance](../Talents.md#warding-radiance))_
-        -   "OR" is used if there is an alternative group of requirements.
-            -   _(i.e Murmur: Tacet can be obtained by doing its [obtainment quest](../Cestis.md) OR by obtaining [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md))_
-
-### Talent Tags
-
-Each Talent has a list of tags listed at the very bottom of a Talent. These tags list the Talent's rarity, the name of the individual attribute(s) required to obtain it, any additional stat the Talent may provide, and any additional categories that have been added by the editors. These tags are bracketed, i.e. "\[Strength\]", to allow for easier searching with \[CTRL + F\] / F3, or mobile's Find in page. See above.
-
-List of tags:
-
--   Notice: Underlined text is replaced with the related value. e.g. "Rarity", as listed below, is replaced with the rarity of the Talent.
--   General:
-    -   \[Talent Category • Rarity Talent\] - see [below](#card-terminology).
-    -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
-    -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
--   Specific Terms; given if applicable:
-    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
-    -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
-    -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
-    -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
--   (Relatively) Unintuitive Terms:
-    -   \[Combat Tag\] - Talents that do not work unless the player is in combat and/or Talents that scale on the quantity of [Combat Tags](../Combat_Tag.md) that the player has.
-    -   \[M1 Tag\] - Talents that proc on criticals with the M1 tag on top of proccing on light attacks OR Talents that provide abilities that have the M1 tag.
-    -   \[[Spec](../Developer_Specs.md)\] - Deepwoken Developer or Moderator exclusive Talents.
-    -   \[Tool\] - Talents that provide a Talent tool. Use the tool to activate the Talent's effects.
-    -   \[Knock\] - Talents that proc upon being knocked **[Unconscious](../Status_Effects.md#unconscious)**, knocking other people Unconscious, or can be used as the Unconscious party.
-    -   \[Grip\] - Talents that proc upon executing a target.
-    -   \[Status Resistance\] - Talents that lessen the effectiveness of specific [Status Effects](../Status_Effects.md).
-    -   \[Economy\] - Talents that either provide some effect upon selling an item, or pertain to the obtainment of loot in some fashion.
-    -   \[Ether Proselyte\] - Talents that are eligible for use with the Ether Proselyte Talent, allowing them to be used on any Attuned Mantra while in the respective [Saint Stance](../Oath%253A_Saintsworn.md).
-    -   \[Vaulted\] - Talents that have been removed from the Talent pool to await balance changes.
-    -   \[Investment Scaling\] - Talents that scale above their base values when you have more than the required amount of attribute investment.
-    -   \[Scale-down\] - Talents that lose effectiveness, or are otherwise downgraded in some fashion, if you do not meet their requirements. Mutually exclusive with \[Hard Requirements\].
-    -   \[Hard Requirements\] - Talents that do not function _unless_ you meet their requirements. Mutually exclusive with \[Scale-down\].
--   Notes:
-    -   If a prerequisite Talent or Mantra requires an attribute that the listed Talent doesn't, then the attribute tags on the prerequisite will carry-over to the listed one, with these carry-over attribute tags being underlined. The only exception to this are Oath Talents, which will list the Oath's name in the tags instead.  
-        (e.g. [Carnivore](../Talents.md#carnivore) requires 5 Strength & 5 Willpower, while [Grand Feast](../Talents.md#grand-feast) only requires Carnivore. Despite this, Grand Feast will still list \[Strength\] and \[Willpower\] in its tags.
-    -   If a Talent grants Mantra Slots or PEN, then the tags will list \[+Mantra Slots\] or \[+PEN\] respectively without specifying the type.
-    -   The \[Attunement Path\] tag is only given to the parent Talent in the path (e.g. [Wraith Path: Twisted Puppets](../Talents.md#wraith-path-twisted-puppets)).
-
-[See all Talents here](#talents).
 
 ## Mechanics
 
@@ -257,12 +200,13 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Visionshaper
 
 -   [**Oath: Visionshaper**](../Oath%253A_Visionshaper.md) \[Oath Talent\] - You vow to only see that which you wish to see. Reality itself is malleable, pliable to your deft hands. (+1 Support Mantra Slot, +2 Combat Mantra Slots, +5% PEN)
+    -   For more information, view [Oath: Visionshaper](../Oath%253A_Visionshaper.md).
     -   Prerequisites: 50 Charisma, complete [Aelita's Encounter](../Aelita.md) // [Carnival of Hearts](../Carnival_of_Hearts.md), bring a [Dark Feather](../Dark_Feather.md) to [Surge](../Surge.md)
 
 -   Cheap Trick \[Oath Talent, [Visionshaper](../Oath%253A_Visionshaper.md)\] - When hit below half health briefly disappear, leaving behind an illusion clone to keep your enemy occupied for a short duration. Briefly disappear after knocking an enemy.
     -   Being hit while under half HP grants I-frames and turns you invisible for a very short duration. 60s CD.
     -   Knocking an opponent turns you invisible for 2.5 seconds with no I-frames.
-    -   Prerequisites: [Oath: Visionshaper](../Oath%253A_Visionshaper.md), turn in X [Void Feathers](../Dark_Feather.md#void-feather) to [Surge](../Surge.md) OR pay Surge 10 to skip Visionshaper's progression (requires you to have fully progressed the Oath previously).
+    -   Prerequisites: [Oath: Visionshaper](../Oath%253A_Visionshaper.md), progress the Visionshaper Oath; see [Oath: Visionshaper](../Oath%253A_Visionshaper.md) for more information
 
 -   Reality Shift \[Oath Talent, [Visionshaper](../Oath%253A_Visionshaper.md)\] - Command the closest conjured servant to attack their hallucinating target, either using a Critical Attack or a Mantra.
     -   The last non-Oath Mantra or critical attack you used before spawning your clones will be stored into the clone. The stored ability will be listed above the clone's head in white text with a purple outline.
@@ -271,12 +215,12 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   If the clone is too far away from your opponent upon using Reality Shift, they will teleport to them.
     -   Clones will copy your attunement path and Mantra modifiers when utilizing your Mantras, but they do **not** utilize your enchants or most Talents.
     -   Clones will only copy the neutral or aerial criticals of weapons and cannot trigger any other alternate criticals such as running or sliding criticals.
-    -   Prerequisites: [Oath: Visionshaper](../Oath%253A_Visionshaper.md), turn in X [Void Feathers](../Dark_Feather.md#void-feather) to [Surge](../Surge.md) OR pay Surge 10 to skip Visionshaper's progression (requires you to have fully progressed the Oath previously).
+    -   Prerequisites: [Oath: Visionshaper](../Oath%253A_Visionshaper.md), progress the Visionshaper Oath; see [Oath: Visionshaper](../Oath%253A_Visionshaper.md) for more information
 
 -   Shaper Mimicry \[Oath Talent, [Visionshaper](../Oath%253A_Visionshaper.md)\] - The servants you have conjured will imitate your actions when you Swing/Block/Parry/Jump.
     -   Although it isn't listed in the Talent description, your clones will also Vent when you Vent.
         -   Your clones will still Vent even if _you_ can't Vent due to not having enough Tempo or currently being in an animation.
-    -   Prerequisites: [Oath: Visionshaper](../Oath%253A_Visionshaper.md), turn in X [Void Feathers](../Dark_Feather.md#void-feather) to [Surge](../Surge.md) OR pay Surge 10 to skip Visionshaper's progression (requires you to have fully progressed the Oath previously).
+    -   Prerequisites: [Oath: Visionshaper](../Oath%253A_Visionshaper.md), progress the Visionshaper Oath; see [Oath: Visionshaper](../Oath%253A_Visionshaper.md) for more information
 
 ### Vocalist
 

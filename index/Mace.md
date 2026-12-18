@@ -32,7 +32,7 @@ categories: [Weapons, Clubs, Medium Weapons]
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Sold by Astra for 16 , Sold at Etris Weaponry for 16 , Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event)Vow of Iron:, Berserker Memento |
+| obtainment | Sold by Astra for 16 , Sold at Etris Weaponry for 16 , Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event)Vow of Iron:, Berserker Memento |
 | description | A simple blunt weapon effective at breaking guards. |
 
 ## Description
@@ -41,7 +41,7 @@ The **Mace** is a medium weapon that does blunt damage, it is sold at the Weapon
 
 ## Critical
 
-Mace uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x** and a cooldown of **5 seconds**. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will insta-guardbreak them if they attempt to block it.
+Mace uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, a cooldown of **5 seconds**, and an innate **15%** penetration. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.
 
 ## Trivia
 

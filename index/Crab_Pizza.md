@@ -1,6 +1,6 @@
 ---
 title: Crab Pizza
-revid: 235933
+revid: 237334
 source: https://deepwoken.fandom.com/wiki/Crab_Pizza
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Food]
@@ -39,4 +39,4 @@ When consumed, it replenishes 40% Stomach and 2% Water.
 
 ## Trivia
 
--   Crab Pizza is a reference to [Pizza](https://en.wikipedia.org/wiki/Pizza) from real life.
+-   Crab Pizza is a reference to [Pizza](https://en.wikipedia.org/wiki/Pizza) from [real life](https://en.wikipedia.org/wiki/Earth).

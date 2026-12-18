@@ -22,7 +22,7 @@ categories: [Equipment with Styles, Equipment, Torso, Capes]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Chests from:, Minityrsa, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Duke Ishamon Erisia, Saramaed Summit |
+| obtainment | Chests from:, Minityrsa, Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Duke Ishamon Erisia, Saramaed Summit |
 | description | ... |
 
 ## Description

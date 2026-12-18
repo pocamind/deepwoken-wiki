@@ -1,6 +1,6 @@
 ---
 title: Cow
-revid: 212110
+revid: 237343
 source: https://deepwoken.fandom.com/wiki/Cow
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Content not present in-game", "Non-sapient species"]

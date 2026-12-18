@@ -23,7 +23,7 @@ categories: [Equipment, Arms, Garbs, Equipment with Talents, "Equipment with Non
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Chests from:, Crypt of the Unbroken, Faction Ambushes (The Ministry), Miner's Landing, Faction Ambushes (The Ignition Union), War Mode, Heart of Enmity |
+| obtainment | Chests from:, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Miner's Landing, Faction Ambushes (The Ignition Union), War Mode, Heart of Enmity |
 | description | ... |
 
 Variants: [Gallery](<Mercenary's_Garb/Gallery.md>)

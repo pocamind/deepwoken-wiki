@@ -21,7 +21,7 @@ categories: [Equipment, Face, Masks]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Chests from:, Miner's Landing, Faction Ambushes (The Ignition Union), Saramaed Hollow, Crypt of the Unbroken, Faction Ambushes (The Ministry), Dread Serpent, Chime of Conflict, Heart of Enmity, Voidsea |
+| obtainment | Chests from:, Miner's Landing, Faction Ambushes (The Ignition Union), Saramaed Hollow, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Dread Serpent, Chime of Conflict, Heart of Enmity, Voidsea |
 | description | ... |
 
 Variants: [Corrupted Duelist Mask](Corrupted_Duelist_Mask.md)

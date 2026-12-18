@@ -34,7 +34,7 @@ categories: [Weapons, Weapons with Talents, Clubs, Medium Weapons]
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Crypt of the Unbroken, Faction Ambushes (The Ministry), Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Deep Widow, Chime of Conflict, Dread Serpent, Saramaed Hollow, Bounties |
+| obtainment | Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Deep Widow, Chime of Conflict, Dread Serpent, Saramaed Hollow, Bounties |
 | description | ... |
 
 Variants: [Night Star](Night_Star.md)
@@ -51,4 +51,4 @@ Equipping the Morning Star grants its unique [weapon Talent](Talents.md#weapon-t
 
 ## Critical
 
-Morning Star uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x** and a cooldown of **5 seconds**. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will insta-guardbreak them if they attempt to block it.
+Morning Star uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, a cooldown of **5 seconds**, and an innate **15%** penetration. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.

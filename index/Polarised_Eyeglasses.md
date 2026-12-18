@@ -21,7 +21,7 @@ categories: [Equipment, Face, Glasses]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Duke Ishamon Erisia, Minityrsa, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Dread Serpent |
+| obtainment | Duke Ishamon Erisia, Minityrsa, Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Dread Serpent |
 | description | ... |
 
 ## Description

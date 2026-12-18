@@ -3,7 +3,7 @@ title: "Talents/Categories G-K"
 revid: 235443
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_G-K
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
+categories: [Pages transcluding nonexistent sections, In progress with reason, InProgressPages, Talents, Mechanics, Skills]
 notices:
   - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
@@ -23,63 +23,6 @@ Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories L-P
 Variants: [Talents/Oaths](Oaths.md) · [Talents/Equipment](Equipment.md)
 
 **The information on this page has been _transcluded_ from [Talents](../Talents.md). To change it, edit that page.**
-
-## Foreword
-
-**Here's an explanation on how to use _\[CTRL + F\]_ or _\[F3\]_ for this page. (You can also do this on mobile! Press the 3 dots on the mobile Google browser and tap on "Find in page"!)**
-
--   FIND A SPECIFIC TALENT: Input the Talent name to find the specific Talent and its requirements.
-    -   _(i.e "Orbital lce" to find the description, requirements, and effect for Orbital lce)_
--   FIND TALENTS GIVEN A REQUIREMENT: Input an investment number along with its attribute to find Talents that require that many points in that attribute.
-    -   _(i.e "40 Agility" to find Talents that require 40 Agility)_
--   FIND A GROUP OF TALENTS: Input a tree/category name to find Talents pertaining to that tree/category.
-    -   _(i.e "Butterfly" to find Talents that are within Butterfly)_
--   Talent requirements display additional and alternative requirements of the Talents.
-    -   Additional requirements on Talents are separated with commas.
-        -   _(i.e Suffocating Impact requires 15 Strength and 35 Galebreathe, written as "15 Strength, 35 Galebreathe")_
-    -   Alternative requirements on Talents are displayed as "OR" or "//".
-        -   "//" is used if there is an alternative individual requirement.
-            -   _(i.e Hell's Partisan requires 35 Flamecharm and \[the Fire Forge Mantra or the Warding Radiance Talent\], written as "35 Flamecharm, [Fire Forge](../Flamecharm.md#fire-forge) (Mantra) // [Warding Radiance](../Talents.md#warding-radiance))_
-        -   "OR" is used if there is an alternative group of requirements.
-            -   _(i.e Murmur: Tacet can be obtained by doing its [obtainment quest](../Cestis.md) OR by obtaining [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md))_
-
-### Talent Tags
-
-Each Talent has a list of tags listed at the very bottom of a Talent. These tags list the Talent's rarity, the name of the individual attribute(s) required to obtain it, any additional stat the Talent may provide, and any additional categories that have been added by the editors. These tags are bracketed, i.e. "\[Strength\]", to allow for easier searching with \[CTRL + F\] / F3, or mobile's Find in page. See above.
-
-List of tags:
-
--   Notice: Underlined text is replaced with the related value. e.g. "Rarity", as listed below, is replaced with the rarity of the Talent.
--   General:
-    -   \[Talent Category • Rarity Talent\] - see [below](#card-terminology).
-    -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
-    -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
--   Specific Terms; given if applicable:
-    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
-    -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
-    -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
-    -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
--   (Relatively) Unintuitive Terms:
-    -   \[Combat Tag\] - Talents that do not work unless the player is in combat and/or Talents that scale on the quantity of [Combat Tags](../Combat_Tag.md) that the player has.
-    -   \[M1 Tag\] - Talents that proc on criticals with the M1 tag on top of proccing on light attacks OR Talents that provide abilities that have the M1 tag.
-    -   \[[Spec](../Developer_Specs.md)\] - Deepwoken Developer or Moderator exclusive Talents.
-    -   \[Tool\] - Talents that provide a Talent tool. Use the tool to activate the Talent's effects.
-    -   \[Knock\] - Talents that proc upon being knocked **[Unconscious](../Status_Effects.md#unconscious)**, knocking other people Unconscious, or can be used as the Unconscious party.
-    -   \[Grip\] - Talents that proc upon executing a target.
-    -   \[Status Resistance\] - Talents that lessen the effectiveness of specific [Status Effects](../Status_Effects.md).
-    -   \[Economy\] - Talents that either provide some effect upon selling an item, or pertain to the obtainment of loot in some fashion.
-    -   \[Ether Proselyte\] - Talents that are eligible for use with the Ether Proselyte Talent, allowing them to be used on any Attuned Mantra while in the respective [Saint Stance](../Oath%253A_Saintsworn.md).
-    -   \[Vaulted\] - Talents that have been removed from the Talent pool to await balance changes.
-    -   \[Investment Scaling\] - Talents that scale above their base values when you have more than the required amount of attribute investment.
-    -   \[Scale-down\] - Talents that lose effectiveness, or are otherwise downgraded in some fashion, if you do not meet their requirements. Mutually exclusive with \[Hard Requirements\].
-    -   \[Hard Requirements\] - Talents that do not function _unless_ you meet their requirements. Mutually exclusive with \[Scale-down\].
--   Notes:
-    -   If a prerequisite Talent or Mantra requires an attribute that the listed Talent doesn't, then the attribute tags on the prerequisite will carry-over to the listed one, with these carry-over attribute tags being underlined. The only exception to this are Oath Talents, which will list the Oath's name in the tags instead.  
-        (e.g. [Carnivore](../Talents.md#carnivore) requires 5 Strength & 5 Willpower, while [Grand Feast](../Talents.md#grand-feast) only requires Carnivore. Despite this, Grand Feast will still list \[Strength\] and \[Willpower\] in its tags.
-    -   If a Talent grants Mantra Slots or PEN, then the tags will list \[+Mantra Slots\] or \[+PEN\] respectively without specifying the type.
-    -   The \[Attunement Path\] tag is only given to the parent Talent in the path (e.g. [Wraith Path: Twisted Puppets](../Talents.md#wraith-path-twisted-puppets)).
-
-[See all Talents here](#talents).
 
 ## Mechanics
 
@@ -664,7 +607,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   When spreading burn, it will only apply either default Burn or a burn type from one of your Attunement Paths or [Azure Flames](../Talents.md#azure-flames), as they globally affect all burn procs. For [Twisted Puppets](../Talents.md#twisted-puppets), it will apply [Puppet Burn](../Status_Effects.md#puppet-burn), allowing it to summon Puppets.
     -   Cannot trigger Eruptions, and always applies burn.
     -   Agitating Spark bypasses block and parry.
-    -   The VFX triggers and the Talent goes on cooldown when you take self damage while you are on fire, but it does not spread burn. [Flame Within](../Talents.md#flame-within) spreads the burn it applies to yourself on cast, however.
+    -   The VFX triggers and the Talent goes on cooldown when you take self damage while you are on fire, but it will not spread burn when procced via self damage.
     -   Has a 1 second cooldown.
     -   Can spread to allies. The [Controlled Combustion](../Talents.md#controlled-combustion) Talent will prevent Agitating Spark spreading burn to yourself and your allies.  
         
@@ -1039,7 +982,7 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
 -   **Acceleration Points** \[Oath Talent\] - Striking an opponent in the back with mobility mantras or Basic Attacks now steals and grants additional momentum. (+5 Passive Agility)
     -   Any Mantra equipped in Mobility Slots can activate this effect.  
         
-    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), speak to [Alirian](../Alirian.md) after collecting X Jetstriker Orbs OR pay 10 to Alirian to skip Jetstriker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), progress the Jetstriker Oath; see [Oath: Jetstriker](../Oath%253A_Jetstriker.md) for more information  
         
     -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[+Passive Agility\] \[Backhit\] \[Debuff\]
 
@@ -1049,14 +992,14 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
     -   Procs through block/parry/dodge, despite the description stating otherwise. But it does not proc on self damage.
     -   Opposite to the description, Decisive Wind's has no "aura", there is no SFX or VFX, with the only activation cue for this talent being the [Cooldown Indicator](../Combat_Mechanics.md#gui).  
         
-    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), speak to [Alirian](../Alirian.md) after collecting X Jetstriker Orbs OR pay 10 to Alirian to skip Jetstriker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), progress the Jetstriker Oath; see [Oath: Jetstriker](../Oath%253A_Jetstriker.md) for more information  
         
     -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[+Ether\] \[Speed Boost\]
 
 -   **Jetstream Pursuit** \[Oath Talent\] - Upon a successful flourish, teleport to the opponent when they stop moving. Receive a significant boost of momentum.
     -   When proccing on non-humanoid NPCs, sends you to the center of the NPC's hitbox.  
         
-    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), speak to [Alirian](../Alirian.md) after collecting X Jetstriker Orbs OR pay 10 to Alirian to skip Jetstriker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), progress the Jetstriker Oath; see [Oath: Jetstriker](../Oath%253A_Jetstriker.md) for more information  
         
     -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[Flourish\] \[Weapon Attack\]
 
@@ -1064,14 +1007,14 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
     -   Extends your dash distance and makes you invisible for a very brief duration when you dash.
     -   Has an 8 second cooldown while in combat.  
         
-    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), speak to [Alirian](../Alirian.md) after collecting X Jetstriker Orbs OR pay 10 to Alirian to skip Jetstriker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), progress the Jetstriker Oath; see [Oath: Jetstriker](../Oath%253A_Jetstriker.md) for more information  
         
     -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[+Passive Agility\] \[Dodge\] \[Mobility\]
 
 -   **Stratos Step** \[Oath Talent\] - Holding space while climbing will now let your perform Stratos Steps to get even higher. (+5 Health, +3 Passive Agility)
     -   Stratos Steps will only proc twice before going on a cooldown. Said cooldown applies to individual steps. Additionally, Stratos Step consumes Ether per step.  
         
-    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), speak to [Alirian](../Alirian.md) after collecting X Jetstriker Orbs OR pay 10 to Alirian to skip Jetstriker's progression entirely (requires you to have fully progressed the Oath at least once)  
+    -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), progress the Jetstriker Oath; see [Oath: Jetstriker](../Oath%253A_Jetstriker.md) for more information  
         
     -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[+Health\] \[+Passive Agility\] \[Mobility\]
 
@@ -1115,11 +1058,20 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
 ### Justicar
 
 -   **Jus Karita** \[Quest Talent\] - Adopt the kick-based fighting style of [the Justicars](../The_Justicar.md).
-    -   Allows you to use the [Jus Karita](../Jus_Karita.md) [fist style](../Fists.md).  
+    -   Allows you to use the [Jus Karita](../Jus_Karita.md) [fist style](../Fists.md).
+    -   Jus Karita's base damage will be reduced if you have less than 40 Light Weapon.  
         
     -   Prerequisites: Achieve a [Power](../Power.md) level of 5 and a Light Weapons attribute of 40, talk with [Polis](../Polis.md) OR [Justicar](<../Justicar_(Origin).md>) Origin OR chosen in [Character Creation](../Character_Creation.md)  
         
-    -   Tags: \[Light Weapon\] \[Fist\] \[[Fist Style](../Fists.md#styles)\]
+    -   Tags: \[Light Weapon\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Scale-down\]
+
+-   **Justicar's Call** \[Origin Talent\] - Lend your aid to those in need.
+    -   Grants a Talent tool that pulls up a roster of all players who have put out a [Justicar's Whistle](../Talents.md#justicars-whistle), showcasing their username, general location, and server region. Upon clicking their name, you will be teleported into their server, and you will be tasked with protecting then and helping them with events for Rank Points.
+    -   For more information, view [Justicar](<../Justicar_(Origin).md>).  
+        
+    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin  
+        
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Tool\]
 
 -   **Justicar's Prowess** \[Common Talent\] - [Jus Karita](../Jus_Karita.md) gains +30% posture damage against other [fist styles](../Fists.md#styles).
     -   Gain +30% posture damage on weapon attacks against opponents using [Way of Navae](../Way_of_Navae.md), [Fang and Coil](../Fang_and_Coil.md), [Imperium Kata](../Imperium_Kata.md), [Untrained Fist](../Untrained_Fist.md), or [Legion Kata](../Legion_Kata.md).  

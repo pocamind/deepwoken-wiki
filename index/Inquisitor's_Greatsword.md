@@ -33,7 +33,7 @@ categories: [Authority Faction Item, Weapons, Weapons with Talents, Greatswords,
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Crypt of the Unbroken, Faction Ambushes (The Ministry), Merchant Ships, Fort Merit Armory for 90 (Authority Ensign exclusive) |
+| obtainment | Aratel Island, Artifact Turn-ins (Eastern Luminant), Faction Ambushes (Cloaked Assassin, Etrea, Hive, The Hundred Legions), False Merchant Ship Sea Event, Fishing, Island Sea Events, Megalodaunt on a Ship Sea Event, Rogue Construct, Jobs:, Most Aratel Island jobs, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Merchant Ships, Fort Merit Armory for 90 (Authority Ensign exclusive) |
 | description | ... |
 
 ## Description

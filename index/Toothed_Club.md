@@ -34,7 +34,7 @@ categories: [Weapons, Weapons with Talents, Clubs, Medium Weapons]
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Bounties, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Chime of Conflict, Minityrsa, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Moon's Eyrie, The Diluvian Mechanism, Saramaed Hollow |
+| obtainment | Bounties, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Chime of Conflict, Minityrsa, Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Moon's Eyrie, The Diluvian Mechanism, Saramaed Hollow |
 | description | ... |
 
 ## Description
@@ -49,4 +49,4 @@ Equipping the Toothed Club grants its unique [weapon Talent](Talents.md#weapon-t
 
 ## Critical
 
-Toothed Club uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x** and a cooldown of **5 seconds**. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will insta-guardbreak them if they attempt to block it.
+Toothed Club uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, a cooldown of **5 seconds**, and an innate **15%** penetration. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.

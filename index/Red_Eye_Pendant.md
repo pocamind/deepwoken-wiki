@@ -21,7 +21,7 @@ categories: [Equipment, Torso, Necklaces]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Crypt of the Unbroken, Faction Ambushes (The Ministry), Miner's Landing, Faction Ambushes (The Ignition Union), Heart of Enmity, Dread Serpent, Lodestar Bounty, Saramaed Hollow |
+| obtainment | Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Miner's Landing, Faction Ambushes (The Ignition Union), Heart of Enmity, Dread Serpent, Lodestar Bounty, Saramaed Hollow |
 | description | ... |
 
 ## Description

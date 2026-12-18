@@ -52,7 +52,8 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>5</td>
   <td>9</td>
-  <td>0.9x</td>
+  <td>0.9x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>20.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -64,8 +65,9 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>10%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
+  <td>9.5</td>
+  <td>0.9x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>20.2</td>
   <td><b>✗</b></td>
 </tr>
@@ -78,8 +80,9 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
+  <td>9.5</td>
+  <td>0.9x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>23.4</td>
   <td><b>✗</b></td>
 </tr>
@@ -91,27 +94,31 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>25%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
+  <td>9.5</td>
+  <td>0.9x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.1</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Acheron's_Warspear.md">Acheron's Warspear</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>40 MED</td>
   <td>18</td>
   <td>MED: 6</td>
   <td>15%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.93x</td>
+  <td>9.5</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.1<br>
-  (<a href="Status_Effects.md#bleed">+3.9 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.9 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Red_Death.md"><font>Red Death</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Red_Death.md"><font>Red Death</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>30 MED<br>
   25 MND<br>
   45 SDW<br>
@@ -120,19 +127,21 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>16</td>
   <td>MED: 2.5<br>
   MND: 2<br>
-  SDW: 3<br>
-  BLD: 3</td>
+  BLD: 3<br>
+  SDW: 3</td>
   <td>25%</td>
   <td>-</td>
   <td>6</td>
   <td>9.5</td>
-  <td>0.92x</td>
+  <td>0.92x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.9<br>
-  (<a href="Status_Effects.md#bleed">+4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Black_Death.md"><font>Black Death</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Black_Death.md"><font>Black Death</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>30 MED<br>
   50 MND<br>
   70 SDW<br>
@@ -145,9 +154,10 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>6</td>
   <td>9.5</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>29.5<br>
-  (<a href="Status_Effects.md#bleed">+4.4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.4 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -160,25 +170,28 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>25%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
+  <td>9.5</td>
+  <td>0.9x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>27.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Kyrswynter.md"><font>Kyrswynter</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Kyrswynter.md"><font>Kyrswynter</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 MED<br>
   75 ICE</td>
   <td>17</td>
-  <td>ICE: 4<br>
-  MED: 5</td>
+  <td>MED: 5<br>
+  ICE: 4</td>
   <td>20%</td>
   <td>5%</td>
   <td>5</td>
   <td>9</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28.5<br>
-  (<a href="Status_Effects.md#bleed">+4.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -191,37 +204,42 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>-</td>
   <td>7</td>
-  <td>8.5</td>
-  <td>1x</td>
+  <td>9</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>29.8</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Serrated_Warspear.md">Serrated Warspear</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Serrated_Warspear.md">Serrated Warspear</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>65 MED</td>
   <td>18</td>
   <td>MED: 6.5</td>
   <td>20%</td>
   <td>10%</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.93x</td>
+  <td>9.5</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>26.8<br>
-  (<a href="Status_Effects.md#bleed">+4 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodtide_Trident.md">Bloodtide Trident</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodtide_Trident.md">Bloodtide Trident</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 MED</td>
   <td>18</td>
   <td>MED: 6</td>
   <td>25%</td>
   <td>10%</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.95x</td>
+  <td>9.5</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>26.1<br>
-  (<a href="Status_Effects.md#bleed">+3.9 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.9 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -234,8 +252,9 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>10%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>1x</td>
+  <td>9.5</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>29.8</td>
   <td><b>✗</b></td>
 </tr>
@@ -248,8 +267,9 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>25%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.9x</td>
+  <td>9.5</td>
+  <td>0.9x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>32</td>
   <td><b>✗</b></td>
 </tr>
@@ -261,8 +281,9 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>20%</td>
   <td>40%</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.96x</td>
+  <td>9.5</td>
+  <td>0.96x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28.2</td>
   <td><b>✓</b></td>
 </tr>
@@ -277,7 +298,8 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>5%</td>
   <td>7.5</td>
   <td>9</td>
-  <td>0.92x</td>
+  <td>0.92x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>32.6</td>
   <td><b>✓</b></td>
 </tr>
@@ -288,13 +310,14 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   80 FTD</td>
   <td>20</td>
   <td>MED: 2<br>
-  FTD: 4<br>
-  STR: 3</td>
+  STR: 3<br>
+  FTD: 4</td>
   <td>20%</td>
   <td>-</td>
   <td>7</td>
   <td>11</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>33.5</td>
   <td><b>✓</b></td>
 </tr>
@@ -308,8 +331,9 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>25%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.92x</td>
+  <td>9.5</td>
+  <td>0.92x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>29</td>
   <td><b>✗</b></td>
 </tr>
@@ -322,10 +346,11 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>20%</td>
   <td>-</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.96x</td>
+  <td>9.5</td>
+  <td>0.96x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>26.1<br>
-  (<a href="Status_Effects.md#bleed">+3.9 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.9 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -339,10 +364,11 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>25%</td>
   <td>10%</td>
   <td>5</td>
-  <td>9</td>
-  <td>0.95x</td>
+  <td>9.5</td>
+  <td>0.95x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>35.6<br>
-  (<a href="Status_Effects.md#bleed">+5.3</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+5.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -354,7 +380,8 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td>-</td>
   <td>5</td>
   <td>10</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>37.7</td>
   <td><b>✗</b></td>
 </tr>

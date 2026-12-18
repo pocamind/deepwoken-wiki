@@ -1171,21 +1171,23 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 **Three or More Attunements:**
 
--   _**Chorus of Souls**_ \[Advanced Talent, [Oathless](Oath%253A_Oathless.md)\] - Alone, the Wisps lack a voice. But surrounded by so many, the frequencies overlap and you hear it true. (+1 Wisp Mantra Slot)
-    -   Grants heavily increased health regeneration if you have all Wisps active.
+-   **Chorus of Souls** \[Sage of Wisps • Advanced Talent\] - Alone, the Wisps lack a voice. But surrounded by so many, the frequencies overlap and you hear it true. (+1 Wisp Mantra Slot)
+    -   Grants heavily increased health regeneration if you have all Attuned Wisp Mantras active.
         -   This healing is reduced by 0.477% for every point in each Attunement stat that is below 30. Having more than 30 points in an Attunement does not compensate for this.
     -   This will not proc unless you have every Wisp Mantra equipped and active. If one of your Wisps runs out, this Talent will deactivate until you recast the Wisp.
-    -   This Talent will not work if you do not have the Oathless Oath.
-    -   Prerequisites: [Oath: Oathless](Oath%253A_Oathless.md), 30 Bloodrend, 30 Flamecharm, 30 Frostdraw, 30 Galebreathe, 30 Ironsing, 30 Shadowcast, 30 Thundercall
+    -   This Talent will not work if you do not have the Oathless Oath or [Vow of Iron](Vow_of_Iron.md)'s [Saintsworn](<Saintsworn_(Memento).md>) Memento.  
+        
+    -   Prerequisites: [Oath: Oathless](Talents.md#oath-oathless), 30 Bloodrend, 30 Flamecharm, 30 Frostdraw, 30 Galebreathe, 30 Ironsing, 30 Shadowcast, 30 Thundercall  
+        
 
--   _Wisp Convergence_ \[Rare Talent, [Oathless](Oath%253A_Oathless.md)\] - When empowered by the Chorus, your Wisps now grant their elements to your strikes.
-    
+-   **Wisp Convergence** \[Sage of Wisps • Rare Talent\] - When empowered by the Chorus, your Wisps now grant their elements to your strikes.
     -   This will not proc unless you have every Wisp Mantra equipped and active. If one of your Wisps runs out, this Talent will deactivate until you recast the Wisp.
-    -   Your basic attacks will apply the following [Status Effects](Status_Effects.md): [Burn](Status_Effects.md#burn), [Shock](Status_Effects.md#shock), [Chill](Status_Effects.md#chill), [Winded](Status_Effects.md#winded), [Shadow](Status_Effects.md#shadow), [Metal Rods](Status_Effects.md#metal-rods), and [Blood Poison](Status_Effects.md#blood-poison) all at once.
-    -   These effects will be replaced with their Attunement path's counterpart effect if you have the respective Attunement path. (Except crystallization, currently broken)
-    -   This Talent will not work if you do not have the Oathless Oath.
-    -   Prerequisites: [Oath: Oathless](Oath%253A_Oathless.md), Chorus of Souls
-    
+    -   While active, your basic attacks will apply the following [Status Effects](Status_Effects.md): [Burn](Status_Effects.md#burn), [Shock](Status_Effects.md#shock), [Chill](Status_Effects.md#chill), [Winded](Status_Effects.md#winded), [Shadow](Status_Effects.md#shadow), [Metal Rods](Status_Effects.md#metal-rods), and [Blood Poison](Status_Effects.md#blood-poison) all at once.
+    -   These effects will be replaced with their Attunement path's counterpart effect if you have the respective Attunement path. (Except Crystallization, currently broken.)
+    -   This Talent will not work if you do not have the Oathless Oath.  
+        
+    -   Prerequisites: [Chorus of Souls](Talents.md#chorus-of-souls) [Oath: Oathless](Talents.md#oath-oathless)  
+        
 
 ## Equipment
 

@@ -32,7 +32,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Alloy
 | droppable | Yes / No |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Minityrsa, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Miner's Landing, Faction Ambushes (The Ignition Union), Sold at The Floating Keep Blacksmith for 100 , Sold by Traan Zakshun in the Salvaged Stock for 300 , Sold by Nyanna for 300 , Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Crypt of the Unbroken, Faction Ambushes (The Ministry), Chime of Conflict, Voidwalker chestsVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 300 Alloyed:, Alloying a Vigil Longsword |
+| obtainment | Minityrsa, Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Miner's Landing, Faction Ambushes (The Ignition Union), Sold at The Floating Keep Blacksmith for 100 , Sold by Traan Zakshun in the Salvaged Stock for 300 , Sold by Nyanna for 300 , Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Chime of Conflict, Voidwalker chestsVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 300 Alloyed:, Alloying a Vigil Longsword |
 | description | Despite the popularity of the Katana, the Vigil Longsword represents Etrea's need for more cost-efficient production processes in blades. Regarded as an equally fine blade, nonetheless. |
 
 ## Description

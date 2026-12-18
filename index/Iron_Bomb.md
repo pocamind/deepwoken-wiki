@@ -49,39 +49,50 @@ You are able to get up to high obstacles by propelling yourself using your bombs
 
 This section is transcluded from [a different page](Talents.md#saboteur). To change it, please edit the transcluded page.
 
--   _Family Recipe_ \[Quest Talent\] - You can now craft bombs at a crafting bench.
+-   **Family Recipe** \[Saboteur • Quest Talent\] - You can now craft bombs at a crafting bench.
     -   **Iron Bombs** are crafted with 2 [Iron](Ores.md#iron) and 1 [Coal](Ores.md#coal) at any crafting bench.
-    -   Bombs have a base damage of 10, scaling on [Intelligence](Attributes.md#int). At 100 Intelligence, they deal 45.5 damage.
+    -   Bombs have a base damage of 10, scaling non-linearly on [Intelligence](Attributes.md#int). At 100 Intelligence, they deal 45.5 damage. A Desmos calculator can be found [here](https://www.desmos.com/calculator/tlnouwpvh9).
     -   Bombs deal typeless damage, ignoring armor resistances. They also [Ragdoll](Status_Effects.md#ragdoll) on hit.
-    -   Press E while holding a bomb to throw it. Press M1 while holding a bomb to drop it at your feet.
-    -   Bombs deal self damage.
+    -   Press E while holding a bomb to throw it. Press M1 while holding a bomb to drop it at your feet
     -   Bombs have a 5 second cooldown on throw.
-    -   It is highly recommended that you use the [Miner's Hardhat](<Miner's_Hardhat.md>) when farming for the crafting materials, as it doubles your mining output with a chance to quadruple it.
-    -   Prerequisite: Complete [Lucien](Lucien.md)'s quest.
+    -   It is highly recommended that you use the [Miner's Hardhat](<Miner's_Hardhat.md>) when farming for the crafting materials, as it doubles your mining output with a chance to quadruple it.  
+        
+    -   Prerequisites: Complete [Lucien](Lucien.md)'s quest  
+        
 
--   Incendiary Formula \[Common Talent\] - Bombs will set your enemies on fire upon detonation, as well as launch with more force. Bombs will deal 20% increased damage to burning enemies.
-    -   Bombs apply [burn](Status_Effects.md#burn) on hit. This burn, like all other burn scales on your [Flamecharm](Flamecharm.md) investment and can be improved through the usage of Flamecharm Talents.
-    -   Your bombs go further when thrown.
-    -   Incendiary Formula prevents Hot Potato's double detonate.
-    -   Prerequisite: Family Recipe.
+-   **Incendiary Formula** \[Saboteur • Common Talent\] - Bombs will set your enemies on fire upon detonation, as well as launch with more force. Bombs will deal 20% increased damage to burning enemies.
+    -   Bombs apply [burn](Status_Effects.md#burn) on hit.
+    -   Your bombs travel further when thrown.
+    -   Incendiary Formula prevents [Hot Potato](Talents.md#hot-potato)'s double detonate.  
+        
+    -   Prerequisites: [Family Recipe](Talents.md#family-recipe)  
+        
 
--   Sulphur Surprise \[Common Talent\] - Your cooldown for throwing bombs will be shortened after your first bomb damages an enemy.
+-   **Sulphur Surprise** \[Saboteur • Common Talent\] - Your cooldown for throwing bombs will be shortened after your first bomb damages an enemy.
     -   Reduces the bomb throw cooldown from 5 seconds to 4 seconds. This only applies to the bomb thrown directly after this Talent procs, not on the bomb that procced this Talent.
-    -   20 second cooldown.
-    -   Prerequisite: Incendiary Formula
+    -   20 second cooldown.  
+        
+    -   Prerequisites: [Incendiary Formula](Talents.md#incendiary-formula)  
+        
 
--   Hot Potato \[Common Talent\] - Gain a large boost of speed after throwing a bomb. Your bombs have a chance to detonate twice. (+6 Passive Agility)
+-   **Hot Potato** \[Saboteur • Common Talent\] - Gain a large boost of speed after throwing a bomb. Your bombs have a chance to detonate twice. (+6 Passive Agility)
     -   This speed boost lasts 2 seconds.
-    -   Double detonate has a ~30% chance.
-    -   Prerequisite: Family Recipe
+    -   Double detonate has an ~30% chance.  
+        
+    -   Prerequisites: [Family Recipe](Talents.md#family-recipe)  
+        
 
--   Explosive Efficiency \[Common Talent\] - Crafting a bomb will yield two bombs. Chance to make three.
-    -   Prerequisite: Hot Potato
+-   **Explosive Efficiency** \[Saboteur • Common Talent\] - Crafting a bomb will yield two bombs. Chance to make three.
+    
+    -   Prerequisites: [Hot Potato](Talents.md#hot-potato)  
+        
 
--   Pocket Bombs \[Common Talent\] - You have a chance to activate a bomb in your inventory when damaged. (+1 Health, +5 Carry Load)
+-   **Pocket Bombs** \[Saboteur • Common Talent\] - You have a chance to activate a bomb in your inventory when damaged. (+1 Health, +5 Carry Load)
     -   On proc, this consumes 1 Iron Bomb to drop 2 bombs at your feet.
-    -   Has a 1 second cooldown that will activate upon taking damage, even if the Talent does not proc and even if you do not have Iron Bombs in your inventory.
-    -   Prerequisite: Family Recipe
+    -   Has a 1 second cooldown that will activate upon taking damage, even if the Talent does not proc and even if you do not have Iron Bombs in your inventory.  
+        
+    -   Prerequisites: [Family Recipe](Talents.md#family-recipe)  
+        
 
 ## Information
 

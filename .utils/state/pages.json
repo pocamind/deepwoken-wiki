@@ -143,10 +143,6 @@
     "title": "Crafting Recipes",
     "lastrevid": 235177
   },
-  "997": {
-    "title": "Leveling",
-    "lastrevid": 230411
-  },
   "1002": {
     "title": "Guilds",
     "lastrevid": 235492
@@ -4125,7 +4121,7 @@
   },
   "11958": {
     "title": "Pernach",
-    "lastrevid": 230812
+    "lastrevid": 237336
   },
   "11967": {
     "title": "Sovereign's Punishment",
@@ -4793,7 +4789,7 @@
   },
   "14480": {
     "title": "The Pastry Paster",
-    "lastrevid": 235920
+    "lastrevid": 237340
   },
   "14487": {
     "title": "Whistling Periapt",
@@ -6225,7 +6221,7 @@
   },
   "18308": {
     "title": "Crab Pizza",
-    "lastrevid": 235933
+    "lastrevid": 237334
   },
   "18310": {
     "title": "Crab Stuffed Browncaps",
@@ -6265,7 +6261,7 @@
   },
   "18352": {
     "title": "Curse of the No Life King",
-    "lastrevid": 237122
+    "lastrevid": 237342
   },
   "18353": {
     "title": "Curse of Repulsion",
@@ -8565,7 +8561,7 @@
   },
   "22694": {
     "title": "Cow",
-    "lastrevid": 212110
+    "lastrevid": 237343
   },
   "22709": {
     "title": "Prophet Pariah",
@@ -10087,10 +10083,6 @@
     "title": "Tien",
     "lastrevid": 234341
   },
-  "27311": {
-    "title": "Free Trainings",
-    "lastrevid": 234397
-  },
   "27323": {
     "title": "Raudra, the Winged Lion",
     "lastrevid": 237307
@@ -10189,6 +10181,6 @@
   },
   "27601": {
     "title": "Power 20 Ticket",
-    "lastrevid": 237327
+    "lastrevid": 237338
   }
 }

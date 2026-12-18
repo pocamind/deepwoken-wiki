@@ -41,7 +41,7 @@ The Clubs weapon class comes with a set of default weapon animations.
 
 ## Default Critical
 
-Clubs uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x** and a cooldown of **5 seconds**. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will insta-guardbreak them if they attempt to block it.
+Clubs uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, a cooldown of **5 seconds**, and an innate **15%** penetration. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.
 
 ## Weapons
 
@@ -69,12 +69,14 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>-</td>
   <td>6</td>
   <td>7.5</td>
-  <td>0.93x</td>
+  <td>0.93x<br>
+  <div>0.7s Attack Duration</div></td>
   <td>27.5</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Toothed_Club.md">Toothed Club</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Toothed_Club.md">Toothed Club</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>30 MED</td>
   <td>16</td>
   <td>MED: 5</td>
@@ -82,9 +84,10 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>5%</td>
   <td>6</td>
   <td>7.5</td>
-  <td>0.98x</td>
+  <td>0.98x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>22<br>
-  (<a href="Status_Effects.md#bleed">+3.3 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.3 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -92,19 +95,20 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>40 MED<br>
   80 FIR</td>
   <td>22</td>
-  <td>FIR: 4<br>
-  MED: 3</td>
+  <td>MED: 3<br>
+  FIR: 4</td>
   <td>10%</td>
   <td>10%</td>
   <td>7.5</td>
   <td>8</td>
-  <td>0.94x</td>
+  <td>0.94x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>33.6</td>
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a> (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
-  <td>Sword &amp; Club</td>
+  <td><b><a href="Ignition_Deepcrusher.md"><font>Ignition Deepcrusher</font></a><br>
+  (<a href="Status_Effects.md#bleed">1H Bleed</a>)</b></td>
   <td>40 MED<br>
   75 MTL</td>
   <td>20 (2H)<br>
@@ -117,15 +121,15 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   4 (1H)</td>
   <td>8</td>
   <td>1x (2H)<br>
-  1.05x (1H)<br>
-  <div>0.6s Attack Duration</div></td>
+  1.05x (1H)</td>
   <td>30.5 (2H)<br>
   27.5 (1H)<br>
   <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div>(1H)</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Morning_Star.md">Morning Star</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Morning_Star.md">Morning Star</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 MED</td>
   <td>16</td>
   <td>MED: 6</td>
@@ -133,9 +137,10 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>20%</td>
   <td>5</td>
   <td>7.5</td>
-  <td>0.98x</td>
+  <td>0.98x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>23.2<br>
-  (<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
@@ -147,7 +152,8 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>-</td>
   <td>6</td>
   <td>7.5</td>
-  <td>0.97x</td>
+  <td>0.97x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>29.7</td>
   <td><b>✓</b></td>
 </tr>
@@ -159,15 +165,17 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>MED: 5<br>
   MND: 3</td>
   <td>-</td>
+  <td>-</td>
   <td>7</td>
   <td>7.5</td>
-  <td>1x</td>
-  <td>-</td>
+  <td>1x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>28.8</td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Pernach.md">Pernach</a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Pernach.md">Pernach</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>75 MED</td>
   <td>19</td>
   <td>MED: 6</td>
@@ -175,13 +183,15 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>-</td>
   <td>7</td>
   <td>8</td>
-  <td>0.98x</td>
+  <td>0.98x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>27.6<br>
-  (<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+4.1 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Night_Star.md">Night Star<abbr></abbr></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Night_Star.md">Night Star<abbr></abbr></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 MED</td>
   <td>15</td>
   <td>MED: 5.5</td>
@@ -189,9 +199,10 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>20%</td>
   <td>4</td>
   <td>7.5</td>
-  <td>0.98x</td>
+  <td>0.98x<br>
+  <div>0.6s Attack Duration</div></td>
   <td>21.2<br>
-  (<a href="Status_Effects.md#bleed">+3.2 BLD</a>)</td>
+  <div>(<a href="Status_Effects.md#bleed">+3.2 BLD</a>)</div></td>
   <td><b>✓</b></td>
 </tr>
 </tbody>

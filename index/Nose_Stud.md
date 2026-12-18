@@ -21,7 +21,7 @@ categories: [Equipment, Face, Piercings]
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Sold by Traan Zakshun in the Salvaged Stock for 35 , Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Knives of Eylis vs Etrea Sea Event, Faction Ambushes (The Knives of Eylis), Aelita, The Ferryman (Winter)Vow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 35 |
+| obtainment | Sold by Traan Zakshun in the Salvaged Stock for 35 , Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Knives of Eylis vs Etrea Sea Event, Faction Ambushes (The Knives of Eylis), Aelita, The Ferryman (Winter)Vow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 35 |
 | description | FEAR. IRONSINGERS. |
 
 ## Description

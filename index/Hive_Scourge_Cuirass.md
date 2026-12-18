@@ -21,7 +21,7 @@ categories: [Equipment, Arms, Cuirasses, Equipment with Talents, "Equipment with
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Duke Ishamon Erisia, Interluminary Parasol, Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Crypt of the Unbroken, Faction Ambushes (The Ministry), Bought from Merchant Ships |
+| obtainment | Duke Ishamon Erisia, Interluminary Parasol, Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Bought from Merchant Ships |
 | description | ... |
 
 ## Description

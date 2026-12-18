@@ -24,7 +24,7 @@ categories: [Equipment with Styles, Equipment, Arms, Wraps, Equipment with Talen
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Chests from:, Minityrsa, Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest |
+| obtainment | Chests from:, Minityrsa, Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest |
 | description | ... |
 
 Glassdancer Set

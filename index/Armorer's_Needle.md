@@ -19,7 +19,7 @@ categories: [Pathfinder Exclusive, Relics]
 | droppable | Yes, but not on death |
 | pass down | No |
 | desc | A needle imbued with Ironsing, capable of making precise adjustments to the characteristics of equipment. |
-| obtainment | Duke Ishamon Erisia, Cinders of Etris, Fishing, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Hollow Forge, Lysander Spellhardt, Bounties, Maestro Evengarde Rest, Heart of Enmity, Primadon, Diver Expedition Sea Event, Saramaed Hollow, Scion of Ethiron, The Diluvian Mechanism, The Doom of Caeranthil, Interluminary Parasol, The Ferryman, War Mode, Artifacts, Captain Solaire, Captain Marley, Titus Fulminus Destellus, Elder Primadon, The Titan Warlord, Sold by Traan Zakshun in the Black Market for 1 , Jeremiah |
+| obtainment | Duke Ishamon Erisia, Cinders of Etris, Fishing, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Hollow Forge, Lysander Spellhardt, Bounties, Maestro Evengarde Rest, Heart of Enmity, Primadon, Diver Expedition Sea Event, Saramaed Hollow, Scion of Ethiron, The Diluvian Mechanism, The Doom of Caeranthil, Interluminary Parasol, The Ferryman, War Mode, Artifacts, Captain Solaire, Captain Marley, Titus Fulminus Destellus, Elder Primadon, The Titan Warlord, Sold by Traan Zakshun in the Black Market for 1 , Jeremiah |
 
 Variants: [Forge Needle](Forge_Needle.md) · [Gilded Needle](Gilded_Needle.md)
 

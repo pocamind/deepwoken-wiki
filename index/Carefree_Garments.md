@@ -20,7 +20,7 @@ notices:
 | durability | 2000 |
 | resistances | +10% Physical Armor , +15% Elemental Armor |
 | talents | Fleetfoot |
-| obtainment | Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Carnival of Hearts, Sold by Nyanna for 80 , Sold by Traan Zakshun in the Salvaged Stock for 80 Vow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 80 |
+| obtainment | Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Carnival of Hearts, Sold by Nyanna for 80 , Sold by Traan Zakshun in the Salvaged Stock for 80 Vow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 80 |
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants (Default), Shirt • Pants (Dress) |

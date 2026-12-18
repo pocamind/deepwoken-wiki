@@ -22,7 +22,7 @@ notices:
 | durability | 1000 |
 | resistances | +10% Physical Armor , +15% Elemental Armor |
 | buffs | +20% Ether Regen |
-| obtainment | Deepbound Origin (automatically crafted), Sold by Nyanna for 80 , Sold by Traan Zakshun in the Salvaged Stock for 80 Chests from:, Lodestar Bounty job, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobsVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 80 |
+| obtainment | Deepbound Origin (automatically crafted), Sold by Nyanna for 80 , Sold by Traan Zakshun in the Salvaged Stock for 80 Chests from:, Lodestar Bounty job, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobsVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 80 |
 | selling_price | 10 |
 | weight | 1 |
 

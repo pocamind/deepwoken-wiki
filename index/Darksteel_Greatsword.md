@@ -32,7 +32,7 @@ categories: [Pathfinder Exclusive, Weapons, Weapons with Talents, Greatswords, W
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Blacksteel Pirates, Minityrsa, Songseeker Wilds, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Duke Ishamon Erisia, Pure Astruline turn-in, Sold at The Floating Keep Blacksmith for 200 Alloyed:, Alloying a Darksteel Greatsword, Blacksteel Pirate Captain, Sold by Traan Zakshun in the Salvaged Stock for 650 |
+| obtainment | Blacksteel Pirates, Minityrsa, Songseeker Wilds, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Duke Ishamon Erisia, Pure Astruline turn-in, Sold at The Floating Keep Blacksmith for 200 Alloyed:, Alloying a Darksteel Greatsword, Blacksteel Pirate Captain, Sold by Traan Zakshun in the Salvaged Stock for 650 |
 | description | Wrought from durable darksteel, these blades were popularised by the Ignition Union as tools against the Deep. |
 
 Variants: [Darksteel Cleaver](Darksteel_Cleaver.md)

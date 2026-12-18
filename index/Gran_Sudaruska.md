@@ -33,7 +33,7 @@ categories: [Weapons that cannot be equipped on Silentheart, Weapons that cannot
 | droppable | Yes |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Crypt of the Unbroken, Faction Ambushes (The Ministry), Scion of Ethiron, The Diluvian Mechanism (wave 30-50), Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Weird Trader |
+| obtainment | Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Scion of Ethiron, The Diluvian Mechanism (wave 30-50), Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Weird Trader |
 | description | In her dying breaths, Sudaruska the Unbroken infused her very being into this weapon, cutting through hundreds of ancient Ministry as the last front to keep Minityrsa safe. Now that her mortal shell is no more, she has become Gran Sudaruska. |
 
 ## Description

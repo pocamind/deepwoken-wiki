@@ -31,7 +31,7 @@ categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Daggers, Weap
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Ancient Rotlands, Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Minityrsa, Crypt of the Unbroken, Faction Ambushes (The Ministry) |
+| obtainment | Ancient Rotlands, Mid-tier Faction Ambushes (Bounty Hunter), Fishing, Songseeker Wilds, Zana's quest, Minityrsa, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry) |
 | description | ... |
 
 ## Description

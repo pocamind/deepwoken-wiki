@@ -46,8 +46,8 @@ _For the Deepwoken soundtrack, see [Deepwoken OST](Deepwoken_OST.md)._
 |  | 2.8s | [Luck](Luck.md) Gain (Verse One) |
 |  | 1.9s | [Knowledge](Knowledge.md) Gain \[1\] |
 |  | 1.6s | [Knowledge](Knowledge.md) Gain \[2\] |
-|  | 1.2s | [EXP](Leveling.md) Gain \[1\] |
-|  | 1.4s | [EXP](Leveling.md) Gain \[2\] |
+|  | 1.2s | [EXP](Power.md) Gain \[1\] |
+|  | 1.4s | [EXP](Power.md) Gain \[2\] |
 |  | 1.0s | Small Splash |
 |  | 1.3s | Big Splash |
 |  | 1.9s | Swimming loop |
@@ -254,7 +254,7 @@ _For the Deepwoken soundtrack, see [Deepwoken OST](Deepwoken_OST.md)._
 |  | 9.9s | [Hallowtide](Hallowtide.md) Castle Summon (Charge) |
 |  | 6.3s | [Hallowtide](Hallowtide.md) Castle Summon (End) |
 
-### **[Talents &](Talents.md) [Leveling](Leveling.md)**
+### **[Talents &](Talents.md) [Leveling](Power.md)**
 
 | **File** | **Length** | **Notes** |
 | --- | --- | --- |

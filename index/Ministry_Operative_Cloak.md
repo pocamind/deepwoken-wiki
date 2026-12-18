@@ -21,7 +21,7 @@ categories: [Equipment, Arms, Cloaks, Equipment with Talents, "Equipment with No
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Chests From:, Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Crypt of the Unbroken, Faction Ambushes (The Ministry), Duke Ishamon Erisia, Dread Serpent, Heart of Enmity, War Mode, Saramaed HollowVow of Iron:, Mystery Boxes |
+| obtainment | Chests From:, Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, Crypt of the Unbroken, High-tier Faction Ambushes (The Ministry), Duke Ishamon Erisia, Dread Serpent, Heart of Enmity, War Mode, Saramaed HollowVow of Iron:, Mystery Boxes |
 | description | ... |
 
 Variants: [Prophet's Operative Cloak](<Prophet's_Operative_Cloak.md>)
