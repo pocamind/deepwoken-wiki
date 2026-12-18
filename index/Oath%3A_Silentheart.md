@@ -1,6 +1,6 @@
 ---
 title: "Oath: Silentheart"
-revid: 236506
+revid: 237326
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Silentheart
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -73,6 +73,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
 -   Attunements are unable to be obtained.
 -   "Elemental" weapons and the [Fondant Splitter](Fondant_Splitter.md) **cannot** be equipped.
 -   All Silentheart abilities gain a secondary damage instance in PvE that deals 133% of the original attack's damage. This benefits from [Chain of Perfection](Talents.md#chain-of-perfection) twice.
+-   All Silentheart abilities will inherit your weapon's innate PEN, unaffected by PEN granted by stars.
 -   You gain glowing red tattoos coursing over your arms and torso.
 -   Your eye color becomes duller and darker.
 

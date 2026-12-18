@@ -1,6 +1,6 @@
 ---
 title: Power 20 Ticket
-revid: 237191
+revid: 237327
 source: https://deepwoken.fandom.com/wiki/Power_20_Ticket
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Stub pages without reason, StubPages, Relics, Items]
@@ -13,14 +13,14 @@ notices:
 
 | Power 20 Ticket | |
 |---|---|
-| value | ? |
+| value | Unsellable |
 | weight | 1 |
-| stack | x? |
+| stack | x1 |
 | type | Treasure |
 | rarity | Relic |
 | usage | Instantly grants 999 Full Training Points., Grants enough EXP to reach Power 20., Instantly grants 999 Knowledge. |
-| bankable | ? |
-| droppable | ? |
+| bankable | Yes |
+| droppable | No |
 | pass down | No |
 | desc | Lucky you! Pop this to get 999 full points and all the EXP needed to immediately power up to power [sic] 20! |
 | obtainment | Unobtainable |
