@@ -1,6 +1,6 @@
 ---
 title: Azure Sentinel Pauldrons
-revid: 229378
+revid: 237391
 source: https://deepwoken.fandom.com/wiki/Azure_Sentinel_Pauldrons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, In progress with loot table reason, InProgressPages, Equipment, Arms, Pauldrons]

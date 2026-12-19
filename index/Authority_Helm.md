@@ -1,6 +1,6 @@
 ---
 title: Authority Helm
-revid: 230716
+revid: 237388
 source: https://deepwoken.fandom.com/wiki/Authority_Helm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Authority Faction Item, Equipment with Styles, In progress with loot table reason, InProgressPages, Equipment, Head, Helmets, Drops, Equipment of The Central Authority, Equipment with Talents, "Equipment with Non-exclusive Talents"]

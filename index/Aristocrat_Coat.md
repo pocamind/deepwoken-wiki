@@ -1,6 +1,6 @@
 ---
 title: Aristocrat Coat
-revid: 228476
+revid: 237383
 source: https://deepwoken.fandom.com/wiki/Aristocrat_Coat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Arms, Coats, Equipment with Talents, Equipment with Exclusive Talents]

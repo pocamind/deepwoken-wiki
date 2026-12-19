@@ -342,8 +342,10 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Alley Cat
 
 -   **Endurance Runner** \[Common Talent\] - Your speed is decreased less by low health. (+2 Passive Agility)
-    -   Reduces the movement speed penalty tied to lost health.
-    -   Does not affect the distance lost from Mobility Mantras while at low health.  
+    -   Does not reduces the movement speed penalty tied to lost health.
+    -   Does not affect the distance lost from Mobility Mantras while at low health.
+    -   Does not affect climb height.
+    -   It is currently unknown what the talent does, but it is not bugged and functions as intended.  
         
     -   Prerequisites: 25 Fortitude, 25 Agility  
         
@@ -2078,6 +2080,9 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 ### Ether Conduit
 
 -   **Ether Absorption** \[Common Talent\] - Receive Ether back when inflicted with damage from Mantras.
+-   On being hit by any mantra you will receive 1% Ether back with a short cooldown.
+-   The short cooldown almost always prevents multi-hit mantras from proccing this more than once.
+-   You don't actually have to take damage from the mantra for this to proc allowing the talent to activate in invulnerable states.
     
     -   Prerequisites: 15 Intelligence  
         

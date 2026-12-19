@@ -1,6 +1,6 @@
 ---
 title: "Brigand's Cloak"
-revid: 229050
+revid: 237436
 source: https://deepwoken.fandom.com/wiki/Brigand's_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Arms, Cloaks]

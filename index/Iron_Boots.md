@@ -1,6 +1,6 @@
 ---
 title: Iron Boots
-revid: 221982
+revid: 237418
 source: https://deepwoken.fandom.com/wiki/Iron_Boots
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Legs, Boots]

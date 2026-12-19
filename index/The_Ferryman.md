@@ -1,6 +1,6 @@
 ---
 title: The Ferryman
-revid: 233481
+revid: 237459
 source: https://deepwoken.fandom.com/wiki/The_Ferryman
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [NPCs, Humanoid Bosses, Bosses, Voiced Characters]
@@ -51,8 +51,8 @@ The Ferryman is a fairly easy boss to fight solo, if you are familiar with his m
 
 _For a visual guide consider watching [this video](https://youtu.be/HWThb2Qrn-I)._ Note: Teal means phase 1, Violet means phase 2. If it isn't listed, then it doesn't happen during its respective phase.
 
-| Name | Description |
-| --- | --- |
+| Name | Description | Media |
+| --- | --- | --- |
 | 
 **Displacement**  
 (☆☆☆)
@@ -65,6 +65,8 @@ _For a visual guide consider watching [this video](https://youtu.be/HWThb2Qrn-I)
 
 -   ⛧ Teleport
 -   ☕︎ Harmless
+
+ | 
 
  |
 | 
@@ -83,10 +85,12 @@ _For a visual guide consider watching [this video](https://youtu.be/HWThb2Qrn-I)
 -   \+ Summon
 -   ☕︎ Harmless
 
+ | 
+
  |
 | 
 
-**Lightning Strike**  
+**Lightning Strikes**  
 (★☆☆)
 
  | The Ferryman spins around, triggering a long attack opportunity while raining down multiple bolts of thunder from the skies upon the battlefield, dealing high damage and an incredibly long stun to anybody hit.
@@ -101,6 +105,8 @@ _For a visual guide consider watching [this video](https://youtu.be/HWThb2Qrn-I)
 -   ⛊ Blockable
 -   § Dodgeable
 -   💀 Autogrip
+
+ | 
 
  |
 | 
@@ -121,6 +127,8 @@ _For a visual guide consider watching [this video](https://youtu.be/HWThb2Qrn-I)
 -   ⛊ Blockable
 -   § Dodgeable
 -   💀 Autogrip
+
+ | 
 
  |
 | **Attacks unlocked on Phase 2** |
@@ -144,6 +152,8 @@ _For a visual guide consider watching [this video](https://youtu.be/HWThb2Qrn-I)
 -   § Dodgeable
 -   ⤻ Ragdoll
 -   💀 Autogrip
+
+ | 
 
  |
 

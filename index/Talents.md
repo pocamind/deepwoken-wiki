@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237348
+revid: 237461
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -2153,6 +2153,9 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 ### Ether Conduit
 
 -   **Ether Absorption** \[Common Talent\] - Receive Ether back when inflicted with damage from Mantras.
+-   On being hit by any mantra you will receive 1% Ether back with a short cooldown.
+-   The short cooldown almost always prevents multi-hit mantras from proccing this more than once.
+-   You don't actually have to take damage from the mantra for this to proc allowing the talent to activate in invulnerable states.
     
     -   Prerequisites: 15 Intelligence  
         

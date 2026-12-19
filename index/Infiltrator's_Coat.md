@@ -1,6 +1,6 @@
 ---
 title: "Infiltrator's Coat"
-revid: 237192
+revid: 237366
 source: https://deepwoken.fandom.com/wiki/Infiltrator's_Coat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Arms, Coats]
@@ -33,5 +33,6 @@ This item is bought from [Raudra, the Winged Lion](Raudra,_the_Winged_Lion.md) f
 
 ## Trivia
 
+-   The coat, specifically the Carmine style, is likely based off of the coat worn by Dante in _[Devil May Cry](https://en.wikipedia.org/wiki/Devil_May_Cry)_.
 -   Formerly known as "Hunter's Coat".
 -   On release, the right arm had it's sleeve inverted.

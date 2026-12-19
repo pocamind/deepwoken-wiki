@@ -1,6 +1,6 @@
 ---
 title: Varicosa Medallion
-revid: 223102
+revid: 237382
 source: https://deepwoken.fandom.com/wiki/Varicosa_Medallion
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Torso, Necklaces]
@@ -29,6 +29,8 @@ categories: [Equipment with Styles, Equipment, Torso, Necklaces]
 
 The Varicosa Medallion is an [Equipment](Equipment.md) item under the "Torso" category.
 
-Its name references the [Varicosa District](Varicosa_District.md) in [The City of the Drowned](The_City_of_the_Drowned.md).
-
 The medallion itself is a black circle with small geometric shapes embedded into it.
+
+## Trivia
+
+-   Its name references the [Varicosa District](Varicosa_District.md) in [The City of the Drowned](The_City_of_the_Drowned.md).

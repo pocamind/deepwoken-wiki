@@ -1,6 +1,6 @@
 ---
 title: Flameguard Pauldrons
-revid: 223030
+revid: 237395
 source: https://deepwoken.fandom.com/wiki/Flameguard_Pauldrons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Equipment, Arms, Pauldrons]

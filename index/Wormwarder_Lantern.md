@@ -1,6 +1,6 @@
 ---
 title: Wormwarder Lantern
-revid: 235264
+revid: 237430
 source: https://deepwoken.fandom.com/wiki/Wormwarder_Lantern
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Pathfinder Exclusive, Equipment, Torso, Backpack, Craftable, Equipment with Talents, Equipment with Exclusive Talents]

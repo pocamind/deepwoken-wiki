@@ -1,6 +1,6 @@
 ---
 title: "Big Alchemist's Hat"
-revid: 231123
+revid: 237376
 source: https://deepwoken.fandom.com/wiki/Big_Alchemist's_Hat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, In progress with loot table reason, InProgressPages, Equipment, Head, Hats, Equipment with Talents, "Equipment with Non-exclusive Talents"]
