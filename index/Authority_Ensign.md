@@ -1,6 +1,6 @@
 ---
 title: Authority Ensign
-revid: 237193
+revid: 237349
 source: https://deepwoken.fandom.com/wiki/Authority_Ensign
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Central Authority Enemies, The Central Authority, Character, Origins, Faction Origins]
@@ -111,7 +111,7 @@ Upon killing another Authority Ensign member of equal or higher rank, you will b
 
 Non-direct kills, such as dropping someone in water or blowing someone up from cannon fire do not mark you as a Traitor.
 
-Do keep in mind, you need to grip someone in Eastern Luminant. Gripping another Authority Ensign in Etrean Luminant will not brand you as a traitor.
+Do keep in mind, you need to grip someone in Etrean Luminant. Gripping another Authority Ensign in Eastern Luminant will not brand you as a traitor.
 
 ## Progression
 

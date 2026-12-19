@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Hat
-revid: 225354
+revid: 237351
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Hat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Equipment, Head, Hats, Event Item]
@@ -23,7 +23,7 @@ notices:
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Scion of Ethiron (Kyrsmas Exclusive), Chaser, Scholar of the Crimson Contract (Kyrsmas Exclusive) |
+| obtainment | Derelict Highchurch (Ministry Bloodrender event), New Kyrsa, The Sleeping City, The Eternal Gale, The Diluvian Mechanism, Chaser, Scholar of the Crimson Contract, Scion of Ethiron |
 | description | A cheerful cozy hat donned by the most festive Kyrsgarde. |
 
 ## Description

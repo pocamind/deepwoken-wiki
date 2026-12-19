@@ -1,6 +1,6 @@
 ---
 title: Whirlpools
-revid: 230789
+revid: 237346
 source: https://deepwoken.fandom.com/wiki/Whirlpools
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -30,6 +30,8 @@ Allows the player to access and escape The Depths, Unstaining them without addin
 
 -   Next to [Duke's Manor](<Duke_Erisia's_Manor.md>).
 -   In between [Minityrsa](Minityrsa.md) and the [Beloved Zofia](Beloved_Zofia.md).
+
+Map of the Etrean Luminant with dots marking the location of Whirlpools
 
 ### Eastern Luminant
 

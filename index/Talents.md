@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237271
+revid: 237348
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -403,8 +403,10 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Alley Cat
 
 -   **Endurance Runner** \[Common Talent\] - Your speed is decreased less by low health. (+2 Passive Agility)
-    -   Reduces the movement speed penalty tied to lost health.
-    -   Does not affect the distance lost from Mobility Mantras while at low health.  
+    -   Does not reduces the movement speed penalty tied to lost health.
+    -   Does not affect the distance lost from Mobility Mantras while at low health.
+    -   Does not affect climb height.
+    -   It is currently unknown what the talent does, but it is not bugged and functions as intended.  
         
     -   Prerequisites: 25 Fortitude, 25 Agility  
         

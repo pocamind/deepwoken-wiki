@@ -1,6 +1,6 @@
 ---
 title: Ms Stick
-revid: 236930
+revid: 237350
 source: https://deepwoken.fandom.com/wiki/Ms_Stick
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Chrysid NPCs, Pathfinder Exclusive, NPCs, NPCs located in the Etrean Luminant, Vendors, Individuals with unspecified pronouns, Humanoids with Unobtainable Outfits]
@@ -56,3 +56,4 @@ Ms Stick can be found standing behind [Lance](Lance.md) inside of Lance's Food a
 -   Stick's position as a cook may also be a nod to the term "flipping burgers" or "putting the fries in the bag," which means resorting to entry level, minimum wage jobs due to suddenly being rendered unemployed.
 -   Stick's name is also a reference to her former job as "Ms Stick" is pronounced like "Mystic."
 -   Aside from their [Aspect](Aspects.md), Ms Stick is not based on any of the previous Mystics.
+-   Ms Stick's hair ID is 8152737062.

@@ -1,6 +1,6 @@
 ---
 title: Primal Vesperian
-revid: 237316
+revid: 237344
 source: https://deepwoken.fandom.com/wiki/Primal_Vesperian
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Aspects, Exclusive Aspects, Developer Spec]
@@ -90,9 +90,3 @@ A layer of protective armor that regenerates at rest.
 
 -   Stag Acrossus
 -   Haske Vantage
-
-  
-
-## Trivia
-
--   Both Stag & Haske are the remaining members of an Ancient clan of [Vesperians](Vesperian.md) who deviated and took their own form roughly around the initial split of the hivekin aspects. The reason why Haske and Stag remain, as opposed to their kin who had died out millenniums ago, is that they both have 'immortal' properties, with Haske actually being an Immortal and Stag being bewitched to elude death by an Unknown entity.
