@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237461
+revid: 237462
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -2520,7 +2520,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Tags: \[Fortitude\] \[Damage Resistance\]
 
--   **To The Finish** \[Rare Talent\] - You take 10% less damage when below 30% health.
+-   **To The Finish** \[Rare Talent\] - You take 10% less damage when below 30% health. (+5 Health)
     -   For every point of Fortitude below 50, To the Finish loses 0.166% damage reduction, having a minimum value of 5.833% damage reduction at 25 Fortitude.  
         
     -   Prerequisites: 50 Fortitude  

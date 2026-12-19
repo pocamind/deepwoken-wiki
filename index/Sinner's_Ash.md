@@ -1,6 +1,6 @@
 ---
 title: "Sinner's Ash"
-revid: 236349
+revid: 237463
 source: https://deepwoken.fandom.com/wiki/Sinner's_Ash
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items]
@@ -27,7 +27,7 @@ This content is not accessible outside of this gamemode.
 
 ## Description
 
-The **Sinner's Ash** [Relic](Relics.md) are remnants of the Forge of Sin that stain one's very soul and corrupting their [Resonance](Resonance.md) in the process.  
+The **Sinner's Ash** [Relic](Relics.md) are remnants of the Forge of Sin that stain one's very soul, corrupting their [Resonance](Resonance.md) in the process.  
 _(one-time use, re-obtainable)_
 
 Using **Sinner's Ash** whilst having a bell will **not** reroll your bell's current allocated [Resonance](Resonance.md) stats. Alternatively, with an already corrupted [Resonance](Resonance.md), It will only reroll its downside. Using the Sinner's Ash without having obtained a [Resonance](Resonance.md) will do nothing, and dialogue will appear saying "The ashes don't seem to have any effect."
