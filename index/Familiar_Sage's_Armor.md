@@ -1,6 +1,6 @@
 ---
 title: "Familiar Sage's Armor"
-revid: 237241
+revid: 237503
 source: https://deepwoken.fandom.com/wiki/Familiar_Sage's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Event Item, Outfits with Talents, Outfits with Exclusive Talents]
@@ -50,7 +50,7 @@ Some abilities can give you enough altitude required for [Lightning Drop](Talent
 -   [Wind Step](Talents.md#wind-step) Talent
 -   [**Flame Leap**](Flamecharm.md#flame-leap), [**Metal Rampart**](Ironsing.md#metal-rampart), and [**Strong Leap**](Attunement-less.md#strong-leap) Mantras
 -   [**Flame Leap**](Flamecharm.md#flame-leap) (Reversal Spark), [**Heavenly Wind**](Galebreathe.md#heavenly-wind), and [Vicious Descent](Bloodrend.md#vicious-descent) Mantras when feinted
--   [Updraft](Galebreathe.md#updraft) and [Rising Wind](Galebreathe.md#rising-wind), when hit by them
+-   [**Updraft**](Galebreathe.md#updraft) and [**Rising Wind**](Galebreathe.md#rising-wind), when hit by them
 -   TBA
 
 ## Trivia

@@ -1,6 +1,6 @@
 ---
 title: "Day-night cycle"
-revid: 217806
+revid: 237505
 source: https://deepwoken.fandom.com/wiki/Day-night_cycle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -25,7 +25,7 @@ XX:10 refers to any hour at 10 minutes. As this page refers to _[UTC+0](https://
 
 -   The period of the day-night cycle is the same regardless of server region or server creation time.
 -   The cycle still progresses in [Dungeons](Dungeons.md).
--   In the [First Layer](First_Layer.md), it will always remain night time.
+-   In the [First Layer](First_Layer.md), it will always be night time.
 -   The peak lighting during the day lasts for 15 minutes, and the peak darkness during the night lasts for 10 minutes.
     -   The brightest time of day is from **XX:20 to XX:40**, and the darkest time of night is from **XX:55 to X1:05**.
 -   The transition periods between the two phases (dawn and dusk) last 10 minutes each.
@@ -40,5 +40,5 @@ The day-night cycle, mechanically, has little effect in _Deepwoken_ besides chan
 
 ## Trivia
 
--   In sped-up footage, you can notice two abrupt points during the night near the end and beginning of the cycle where the cycle progresses 5 minutes backward.
+-   In sped-up footage, you can notice two abrupt points during the night near the end and beginning of the cycle where the cycle regresses 5 minutes backward.
 -   A Flaw called "[Wishbound](Boons_and_Flaws.md#special-flaws)" was given to players who made a wish with a, now retired, [developer](Developer_Specs.md#iltria-leafre-spellhardt-retired) for Money, Power, or [Astral](Astral.md) (which was the only way to obtain Astral until later on). The Wishbound flaw gave you insanity whenever night fell.

@@ -1,6 +1,6 @@
 ---
 title: Kadrivus Entomolius Auditan
-revid: 224822
+revid: 237501
 source: https://deepwoken.fandom.com/wiki/Kadrivus_Entomolius_Auditan
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Kyrsan NPCs, Pathfinder Exclusive, NPCs, Quests, NPCs located in the First Floor of the Second Layer, Individuals with unspecified pronouns]
@@ -110,3 +110,9 @@ Kadrivus Entomolius Auditan is a [Kyrsan](Kyrsgarde.md) located at the edges of 
 </tr>
 </tbody>
 </table>
+
+  
+
+## Trivia
+
+-   Attempting to choose one without letting the rest play out will cause Kadrivus to say "Keep listening, There's another one."
