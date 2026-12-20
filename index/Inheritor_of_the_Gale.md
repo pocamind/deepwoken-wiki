@@ -1,6 +1,6 @@
 ---
 title: Inheritor of the Gale
-revid: 231084
+revid: 237493
 source: https://deepwoken.fandom.com/wiki/Inheritor_of_the_Gale
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Mementos]
@@ -334,7 +334,7 @@ _A blast of wind._
 
  | 
 
-(?)
+Wind [ResistanceGalebreathe](Galebreathe.md)
 
  | 
 
@@ -532,7 +532,7 @@ _A blast of wind._
 
  | 
 
-(?)
+Wind [ResistanceGalebreathe](Galebreathe.md)
 
  | 
 

@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237483
+revid: 237489
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -1853,9 +1853,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 
 -   **Shadow Overflow** \[Common Talent\] - Extra ether stolen with mantras are exerted as dark energy, damaging and absorbing ether from those nearby.
     -   Has a 4 second cooldown.
-    -   Deals 5 Shadowcast damage around you in a small aoe from the target you hit.
-    -   Whether it steal the ether need a testing.
-    -   The description states that it applies to mantras, but it also works with Dark Synergy.  
+    -   Deals 5 Shadowcast damage around you in a small aoe from the target you hit.  
         
     -   Prerequisites: [Dark God](#dark-god), 55 Shadowcast  
         
@@ -2155,9 +2153,6 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 ### Ether Conduit
 
 -   **Ether Absorption** \[Common Talent\] - Receive Ether back when inflicted with damage from Mantras.
--   On being hit by any mantra you will receive 1% Ether back with a short cooldown.
--   The short cooldown almost always prevents multi-hit mantras from proccing this more than once.
--   You don't actually have to take damage from the mantra for this to proc allowing the talent to activate in invulnerable states.
     
     -   Prerequisites: 15 Intelligence  
         
@@ -2514,6 +2509,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 -   **Sclerosteosis** \[Advanced Talent\] - Anytime you lose 10% of your health in one hit, reduce the next instance of damage you take by 99%. \[5 sec CD\]
     -   You need to lose 10% of your health from a singular instance of damage, post mitigation, to proc this effect. Because of this, using the [Viscosity](Viscosity.md) Enchantment will result in this Talent never proccing.
     -   Once procced, the damage resistance will only go into effect when taking damage from weapon attacks or Mantras that deal at least 10 damage.
+    -   Unlike all other sources of damage resistance, this can reduce damage taken from the [Poser's Ring](<Poser's_Ring.md>) sheathe and other sources of the [Stored Damage Mechanic](Stored_Damage_Mechanic.md).
     -   This Talent is significantly less effective against multi-hits, as the damage from each hit likely won't deal 10% of your maximum health, and the damage resistance will only affect the first instance of damage anyways.
     -   While removing other sources of damage resistance _would_ increase the likelihood of this effect proccing, it is not guaranteed nor recommended, as most attacks don't deal enough damage to pass the 10% maximum health threshold to begin with. In a similar vain, although self damage can be used to proc this Talent, it is not recommended to intentionally take self damage to trigger it.
     -   Briefly applies a [Reinforce](Attunement-less.md#reinforce)\-like visual effect on resist proc.  
@@ -2527,7 +2523,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 50 Fortitude  
         
-    -   Tags: \[Fortitude\] \[Damage Resistance\] \[Scale-down\]
+    -   Tags: \[Fortitude\] \[+Health\] \[Damage Resistance\] \[Scale-down\]
 
 ### Frost Forger
 
@@ -5459,6 +5455,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 -   Controlled Combustion \[Common Talent, Charisma, Flamecharm\] - Your Agitating Spark no longer spreads to your allies. All-Consuming Flame no longer applies against allies.
     -   Your Agitating Spark no longer spreads to yourself too.
+    -   Makes Emperor Flame unusable.
     -   In some places, this Talent doesn't work well, spreading to your allies if they are too close to the target.
     -   "All-Consuming Flame" is an old Talent that was merged into [Corpse Explosion](#corpse-explosion); this Talent disables the halved incineration timer effect of your Corpse Explosion against your allies.
     -   Prerequisites: [Agitating Spark](#agitating-spark), 40 Charisma

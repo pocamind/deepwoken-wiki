@@ -1,6 +1,6 @@
 ---
 title: Deepbound
-revid: 226773
+revid: 237497
 source: https://deepwoken.fandom.com/wiki/Deepbound
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, The Divers, Origins, Character]
@@ -93,6 +93,8 @@ Your starting faction [reputation](Reputation.md) is:
 -   Deepbound is obtained only after talking to Akira about joining The Divers; you don't have to accept the request to join the Guild in order to obtain Deepbound. This misconception led to a handful of players leaving/disbanding their guilds.
     -   There was a bug in which joining The Divers as an Officer or Leader of your own guild would make you one in the Divers guild.
 -   Both [Voidwalker](Voidwalker.md) and Deepbound were suggested by user MrTheBest2, who was later made a tester.[\[1\]](#cite-note-1)
+-   The "Justicar Whistle" is currently bugged for Deepbound, Normally it's intended you lose it at Power 16, But it's still usable even as a power 16 or higher.
+    -   (It could possibly be the same case with [Lone Warrior](Lone_Warrior.md), But testing is needed.)
 
 ## References
 

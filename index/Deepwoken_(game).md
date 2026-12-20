@@ -1,6 +1,6 @@
 ---
 title: Deepwoken (game)
-revid: 233565
+revid: 237492
 source: https://deepwoken.fandom.com/wiki/Deepwoken_(game)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Deepwoken]
@@ -14,13 +14,25 @@ _[Deepwoken](https://www.roblox.com/games/4111023553)_ is an open world, rogueli
 
 ## Gameplay
 
-Players control a [Pathfinder](The_Pathfinder.md) who sets out to explore the world. Players can choose from a variety of [Origins](Origins.md), [Attunements](Attunements.md), and [Oaths](Oaths.md) to alter their progression. The game features a much greater emphasis on Player versus Environment (PvE) mechanics than it's predecessor, though still features and encourages Player versus Player (PvP) encounters.
+For the full guide to Deepwoken's combat, see [Combat Mechanics](Combat_Mechanics.md).
 
-The combat revolves around balancing one's Posture and Health, parrying attacks to empty a player's own Posture while filling the Posture of enemies.
+_Deepwoken_ centers around the Pathfinder, the player character who sets out to explore the world. The Pathfinder makes use of a wide selection of [Weapons](Weapons.md) and [Attunements](Attunements.md) to master their combat skills. The combat revolves around balancing one's Posture and Health, parrying attacks to empty one's own Posture while filling the Posture of enemies.
+
+The game features a much greater emphasis on Player versus Environment (PvE) mechanics than its predecessor, though still features and encourages Player versus Player (PvP) encounters.
+
+### Progression
+
+Players can choose from a variety of [Origins](Origins.md), Attunements, and [Oaths](Oaths.md) to alter their progression. The Pathfinder must train their [Attributes](Attributes.md) by acquiring sufficient EXP and using [Training Gear](Training_Gear.md) to spend their points. Attributes are categorized into four separate groups: Body, Mind, Weapons, and Attunements. Acquiring 15 points allows the Pathfinder to raise their [Power](Power.md) level and receive a handful of [Talents](Talents.md) and [Mantras](Mantras.md) to strengthen their abilities. The player can reach a maximum [Power](Power.md) of 20.
 
 ## Plot
 
-The game follows the adventures of various individuals in the world of Lumen, chiefly the [Eastern Luminant](Luminants.md). Due to heavy usage of a magic source known as the Song, humanity finds itself beset on all sides by rising Tides and monsters from below, which have claimed much of what exists of the world. What remains are disparate factions with various conflicting ideas for how humanity should conduct itself, driving humanity to infighting as various eldritch monsters from the beyond and their servants begin to close in.
+For a general understanding of the game's lore, see [Glossary](Glossary.md).
+
+The story takes place in the fictional world of Lumen. Lumen is split into five known regions known as Luminants, being the Eastern, Western, Northern, Southern, and Central Luminants. The game is primarily centered in the Eastern Luminant, where the Pathfinder delves into the conflicts and wars within it. Outside of the Luminants is a vast expanse of nothingness known as the Voidsea, representing the Depths encroaching towards Lumen.
+
+Following the overuse of the world's 'magic' known as the Song, the Tides emerged, a series of extreme phenomena that causes Lumen to be dragged into purgatories known as [the Depths](The_Depths.md). One phenomenon of the Tides is the Drowning, causing one to wake up in the Depths upon death. Although the Song is believed to be responsible for the Tides, society continues to function with it as a necessity for survival due to the power it grants.
+
+What remains of Lumen are distinct factions with various conflicting ideas for how humanity should conduct itself, driving humanity to infighting as various eldritch monsters from the beyond and their servants begin to close in.
 
 ### Influences
 
