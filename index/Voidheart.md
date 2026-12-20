@@ -1,6 +1,6 @@
 ---
 title: Voidheart
-revid: 231950
+revid: 237512
 source: https://deepwoken.fandom.com/wiki/Voidheart
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Lawless Territory, The Knives of Eylis]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Lawless Territory, The Knives of E
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Voidheart LocationR
+LocationLVoidheartLocationR
 
 LAWLESS TERRITORY OF The Knives of Eylis
 

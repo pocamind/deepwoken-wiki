@@ -1,6 +1,6 @@
 ---
 title: Legion Phalanx Plate
-revid: 228546
+revid: 237506
 source: https://deepwoken.fandom.com/wiki/Legion_Phalanx_Plate
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Arms, Plates, Equipment with Talents, "Equipment with Non-exclusive Talents", Equipment of The Hundred Legions]
@@ -37,3 +37,7 @@ Variants: [Alloyed Phalanx Plate](Alloyed_Phalanx_Plate.md)
 The Legion Phalanx Plate is an [Equipment](Equipment.md) item under the "Arms" category.
 
 The [Hoplite](Talents.md#hoplite) Talent reduces incoming posture damage by 15% when standing still and wielding a Spear.
+
+## Obtainment
+
+It's highly recommended to optain it through [The Eternal Gale](Second_Layer.md) as its a rare drop from most other sources.
