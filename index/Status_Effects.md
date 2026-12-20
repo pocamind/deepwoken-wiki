@@ -1,6 +1,6 @@
 ---
 title: Status Effects
-revid: 236533
+revid: 237480
 source: https://deepwoken.fandom.com/wiki/Status_Effects
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -286,6 +286,14 @@ Applied when you get hit by a [Bloodrend](Bloodrend.md) Mantra, and through cert
 -   At 60% Blood Poisoning, [Bloodwarden's Sense](Talents.md#bloodwardens-sense) Talent is activatable, highlighting enemies when you hit them.
 -   At 70% Blood Poisoning, [Gruesome Harvest](Talents.md#gruesome-harvest) Talent is activatable, granting you 15 Temporary Health when hitting people at or above 70% BP with Bloodrend Mantras.
 
+### Black Blood
+
+Applied through Bloodrend and [Exotherm](Hybrid_Abilities.md) Mantras with the [Sanguine Path: Exotherm](Talents.md#sanguine-path-exotherm) Attunement Path, each stack of Black Blood applies an anti-heal effect. Upon dealing non-burn Flamecharm damage to a Black Blood affected target, they will be _ignited_, taking damage and igniting with pink flames.
+
+### Composite Plasma
+
+Bloodrend and Ironsing Mantras with the [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood) Attunement Path build up Composite Plasma on the target; a resource that is expended to cast the [Alloyblood Mantras](Hybrid_Abilities.md#infused-slash). Targets with significant Composite Alloy buildup will gain a grey corrosion visual effect on their health bar, similar to [Harrowing](#harrowing).
+
 ## Origin Applied
 
 These status effects are applied exclusively through [Origin](Origins.md)\-exclusive Talents or Mantras.
@@ -472,7 +480,11 @@ These status effects are applied exclusively through certain [Weapon](Weapons.md
 
 _This is about the status effect. For other uses, see [Moon (disambiguation)](<Moon_(disambiguation).md>)._
 
-Become marked by the Moonseye, allowing users of the [Nocturne](Nocturne.md) to use their follow up attack to their critical, or users of the [Soulthorn](Soulthorn.md) to use their 2nd and 3rd stage criticals on you depending on the amount of Moonseye Mark stacks applied. The Moonseye mark will apply a speed debuff to opponents.
+Become marked by the Moonseye, allowing users of the [Nocturne](Nocturne.md) to use their follow up attack to their critical. This is also applied by the [Soulthorn](Soulthorn.md)'s critical attacks. The Moonseye mark will apply a speed debuff to opponents.
+
+#### Soul Sear
+
+Basic attacks with the [Soulthorn](Soulthorn.md) apply stacks of Soul Sear, altering their next critical attack they cast. See [Soulthorn](Soulthorn.md) for more information.
 
 ### Fractine Shard
 
@@ -494,13 +506,17 @@ Applied by being hit by the [Krulian Knife](Krulian_Knife.md)'s Krulian Charge c
 
 After parrying any guardbreak attack with the [Crucible Rapier](Crucible_Rapier.md), gain the Punishing Riposte status effect for 15 seconds, making your critical attack automatically guardbreak if blocked. This is signified by a special vfx on parry.
 
+### Clumsy
+
+Applied through dodging the [Toothed Club](Toothed_Club.md) critical attack, become briefly [Ragdolled](#ragdolled) whenever you dodge again in the next few seconds. This effect has no visual indicator.
+
 ### Vital Wound
 
 Upon being uppercutted by someone wielding the [Acheron's Warspear](<Acheron's_Warspear.md>), your passive posture recovery will be reduced for the next 20 seconds. This starts at a 100% reduction, with its potency being lost over time. This cannot be reapplied to the same target once active.
 
 ### Shattered Spine
 
-Upon being hit by the [Crescent Cleaver](Crescent_Cleaver.md)'s critical, you become unable to sprint for 8 seconds. 10 second cooldown.
+Upon being hit by the [Crescent Cleaver](Crescent_Cleaver.md)'s critical, you become unable to sprint for 8 seconds. 10 second cooldown. This effect has no visual indicator.
 
 ### Expeditious Combo
 
@@ -513,25 +529,6 @@ When landing a backhit with your [Big Brother](Big_Brother.md) basic attack, gai
 ### Forced Fulfilment
 
 When landing your critical with the [Metal Greatsword](Metal_Greatsword.md), apply the Forced Fulfilment status effect for 15 seconds, lodging a large iron rod into your opponent's leg and applying a -52.5% movement speed debuff. You can stack multiple Forced Fulfilment rods on the same target, entirely removing their ability to move unless they have a [speed boost](#speed-boost).
-
-### Pugnacious
-
-Upon landing an M1 with the [Warmonger](Warmonger.md), gain a variety of stat boosts for 5 seconds, with the potency of these effects scaling on how many combat tags you have. This status effect has no visual indicator. See the Warmonger page for more info.
-
-### Bloodletting
-
-Upon being hit by the critical of the [Bloodbane](Bloodbane.md), gain a damage over time status effect. This effect can be applied even if you dodge the attack, and will deal 6 damage per tick. If you get knocked during the duration of this status, you will be autogripped and you'll instantly die. This effect has no visual indicator.
-
-### Blessing
-
-Gain a random Blessing upon using the [Ritual Sacrifice](Ritual_Sacrifice.md)'s Talent tool. This Talent costs 5 Knowledge to activate and has a 0.5 second cooldown. The list of blessings are as follows:
-
--   20% damage buff. This is also applied to Mantras
--   [Hyperarmor](#hyperarmor) for 10 seconds. Casting any Mantra will remove this hyperarmor
--   Instantly heal 50 health
--   Thirst restoration
--   Stomach restoration
--   [Speed boost](#speed-boost) for 10 seconds
 
 ### Fortified
 
@@ -610,7 +607,7 @@ These status effects are applied through use of [Resonances](Resonance.md).
 
 ### Sacred Field
 
-Applied by standing within an ally's [Sacred Field](Sacred_Field.md) [Resonance](Resonance.md) zone. Gain physical, elemental, and sanity resistance, with the amount of each being based on the Resonance points of the Sacred Field user. Signified by vibrant particles emanating off your character. The color of these particles is based on the color of the Sacred Field, which is also dependent on Resonance points.
+Applied by standing within an ally's [Sacred Field](Sacred_Field.md) [Resonance](Resonance.md) zone. Gain physical, elemental, and sanity resistance, with the amount of each being based on the variant of the Sacred Field. Signified by vibrant particles emanating off your character. The color of these particles is based on the color of the Sacred Field, which is dependent on Resonance points.
 
 ### Paralyzed
 
@@ -628,15 +625,27 @@ When applying Charm to an already Charmed target: if the current Charm's _remain
 
 #### Chaotic Charm
 
-Deal less damage to the player who Charmed you and deal 20% more damage to all other players. The effectiveness of this Talent scales on the user's Charisma investment, gaining 0.15% damage reduction per point in Charisma. This status effect is entirely separate from Charm itself and thus will be entirely unaffected by the [Disbelief](Talents.md#disbelief) Talent. No visual effect. Procced when hitting a player who has [Chaotic Charm](Talents.md#chaotic-charm) while they are under 25% HP.
+Deal less damage to the player who Charmed you and deal 20% more damage to all other players. The effectiveness of this Talent scales on the caster's Charisma investment, gaining 0.15% damage reduction per point in Charisma. This status effect is entirely separate from Charm itself and thus will be entirely unaffected by the [Disbelief](Talents.md#disbelief) Talent. No visual effect. Procced when hitting a player who has [Chaotic Charm](Talents.md#chaotic-charm) while they are under 25% HP.
 
 #### Overcharm
 
 Apply Charm on every basic attack and Mantra landed and deal 10% more damage with basic attacks to enemies Charmed by you. Signified by a pink circle around your head. Applied by proccing the [Rule Through Fear](Talents.md#rule-through-fear) Talent, using [Sing](Attunement-less.md#sing) with the [Propagandist](Talents.md#propagandist) Talent, and can also be applied to self with the [Narcissist](Talents.md#narcissist) Talent. All procs of Overcharm will also self proc [Charm](#charm), thereby reducing your self-damage by 10% and allowing you to get up twice as fast if you have [Charismatic Cast](Talents.md#charismatic-cast).
 
+#### Guilt Trip
+
+Applied through the [Guilt Trip](Talents.md#guilt-trip) Talent, this enhanced form of Charm doubles your Mantra [feint](Combat_Mechanics.md#feints) cooldown on top of the base effect of Charm. Turns your Charm blue.
+
 #### Target Focus
 
 Applied from the [Target Focus](Talents.md#target-focus) Talent, your Charm increases the damage your [squadmates](Authority_Ensign.md#squads) deal to targets you Charm. This effect has no visual indication.
+
+### Rage Bait
+
+Upon proccing the [Manipulator](Talents.md#manipulator) Talent while having the [Rage Bait](Talents.md#rage-bait) Talent, apply the Rage Bait effect for a duration that scales with the caster's combined Charisma and Willpower investment (0.12 × (Charisma + Willpower) seconds). While active, your opponent gains +10% damage on their Mantras, but if you block their Mantras, they will take 1% of their maximum health as damage. The damage procs from this effect have a 5 second cooldown. Signified by red 💢 emojis orbiting the affected party's head.
+
+### Depressive State
+
+Applied when proccing the [Rage Bait](Talents.md#rage-bait) Talent on a target who is affected by [Guilt Trip](Talents.md#guilt-trip)'s [enhanced Charm](#guilt-trip), reduce the afflicted target's damage modifier hard cap from 50% to 5%. This lasts for as long as [Rage Bait](#rage-bait) is active. This effect is extremely useful for reducing, or fully negating, the effects of abilities or items that increase your opponent's outgoing damage for a benefit (e.g. [Isshin's Ring](<Isshin's_Ring.md>), [Taunt](Attunement-less.md#taunt), [Rage Bait](Talents.md#rage-bait), etc.). Signified by Rage Bait's visual effect turning purple.
 
 ### Intangible
 
@@ -845,10 +854,6 @@ Screen turns slightly black around the edges and have your vision obscured. Gain
 ### Ironclad Defenses
 
 Gain 60% damage reduction for 2 seconds after dodging an attack. This damage reduction will be lost upon taking a hit. This effect is applied by the [Ironsinger's Instinct](Talents.md#ironsingers-instinct) Talent. 18 second cooldown. Indicated by a grey highlight on your character.
-
-### Augmented
-
-Upon proccing the [Rending Needle: Augmenter](Talents.md#rending-needle-augmenter) Talent, your weapon will be replaced with the [Metal Greatsword](Metal_Greatsword.md), a high damage Ironsing greatsword, for 10 seconds. While the Metal Greatsword is equipped, you will deal double damage with the [Metal Armament](Ironsing.md#metal-armament) Mantra and your critical will proc the [Forced Fulfilment](#forced-fulfilment) status effect.
 
 ### Shackled
 

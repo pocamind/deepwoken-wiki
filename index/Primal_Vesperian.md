@@ -1,6 +1,6 @@
 ---
 title: Primal Vesperian
-revid: 237344
+revid: 237481
 source: https://deepwoken.fandom.com/wiki/Primal_Vesperian
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Aspects, Exclusive Aspects, Developer Spec]
@@ -58,8 +58,6 @@ _This is not an entirely different aspect in and of itself, more so a racial var
 **Lore:**
 
   
-
-Primal Vesperians do not play a significant role in the lore, though they did exist, and have some brief lore behind them.
 
 Emblem of the Primal Vesperian clan Stag was a part of (Made by Nuttoons)
 

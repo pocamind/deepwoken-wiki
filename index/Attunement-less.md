@@ -1,6 +1,6 @@
 ---
 title: "Attunement-less"
-revid: 236679
+revid: 237484
 source: https://deepwoken.fandom.com/wiki/Attunement-less
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -326,7 +326,7 @@ Blunt ResistanceBlunt
 
  | 
 
-5 Strength/20 Strength (With Attunement), [Jus Karita](Jus_Karita.md), [Murmur: Tacet](Murmur%253A_Tacet.md)
+5 Strength, [Jus Karita](Jus_Karita.md), [Murmur: Tacet](Murmur%253A_Tacet.md)
 
  |
 | 
@@ -651,7 +651,7 @@ Slash ResistanceSlash + [Bleed](Status_Effects.md#bleed)
 
  | 
 
-5 Agility,20 Agility if you have an Attunement
+5 Agility
 
  |
 | 
@@ -1102,7 +1102,7 @@ N/A
 
  | 
 
-5 Willpower/20 Willpower (With Attunement), 25 Charisma
+5 Willpower, 25 Charisma
 
  |
 | 

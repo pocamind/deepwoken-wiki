@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237462
+revid: 237483
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -1853,7 +1853,9 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 
 -   **Shadow Overflow** \[Common Talent\] - Extra ether stolen with mantras are exerted as dark energy, damaging and absorbing ether from those nearby.
     -   Has a 4 second cooldown.
-    -   Deals 5 Shadowcast damage around you in a small aoe from the target you hit.  
+    -   Deals 5 Shadowcast damage around you in a small aoe from the target you hit.
+    -   Whether it steal the ether need a testing.
+    -   The description states that it applies to mantras, but it also works with Dark Synergy.  
         
     -   Prerequisites: [Dark God](#dark-god), 55 Shadowcast  
         
