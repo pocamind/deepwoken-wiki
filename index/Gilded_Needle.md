@@ -1,6 +1,6 @@
 ---
 title: Gilded Needle
-revid: 236356
+revid: 237649
 source: https://deepwoken.fandom.com/wiki/Gilded_Needle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics]
@@ -10,7 +10,7 @@ categories: [Pathfinder Exclusive, Relics]
 
 | Gilded Needle | |
 |---|---|
-| type | Utility |
+| type | Relics |
 | rarity | Relic |
 | selling price | 400 |
 | bankable | Yes, (it costs 1 to unbank) |

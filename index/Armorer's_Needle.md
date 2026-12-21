@@ -1,6 +1,6 @@
 ---
 title: "Armorer's Needle"
-revid: 236368
+revid: 237647
 source: https://deepwoken.fandom.com/wiki/Armorer's_Needle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics]
 |---|---|
 | value | 80 |
 | stack | x25 |
-| type | Utility |
+| type | Relics |
 | rarity | Relic |
 | usage | Rerolling the Pips on Equipment items. |
 | bankable | Yes, (it costs 1 to unbank) |

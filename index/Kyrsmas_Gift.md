@@ -1,9 +1,9 @@
 ---
 title: Kyrsmas Gift
-revid: 237581
+revid: 237646
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Gift
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pathfinder Exclusive, Event Only Content, Relics, Items]
+categories: [Pathfinder Exclusive, Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
 notices:
   - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---
@@ -13,8 +13,9 @@ notices:
 | Kyrsmas Gift | |
 |---|---|
 | value | 200 |
+| weight | 0 |
 | stack | x25 |
-| type | Tools |
+| type | Relics |
 | rarity | Relic |
 | usage | Gives 1-5 random Kyrsmas items on use. |
 | bankable | Yes, (it costs 1 to unbank) |

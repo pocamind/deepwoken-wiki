@@ -1,6 +1,6 @@
 ---
 title: Remnants of Soul
-revid: 228838
+revid: 237672
 source: https://deepwoken.fandom.com/wiki/Remnants_of_Soul
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics]
@@ -12,6 +12,7 @@ categories: [Pathfinder Exclusive, Relics]
 |---|---|
 | value | 200 |
 | stack | x2 |
+| type | Relics |
 | rarity | Relic |
 | usage | Heals in an aoe around the user for 30 HP. |
 | bankable | Yes |

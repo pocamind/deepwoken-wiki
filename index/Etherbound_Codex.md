@@ -1,6 +1,6 @@
 ---
 title: Etherbound Codex
-revid: 237277
+revid: 237665
 source: https://deepwoken.fandom.com/wiki/Etherbound_Codex
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Ingredients]
@@ -12,7 +12,7 @@ categories: [Items, Ingredients]
 |---|---|
 | value | N/A |
 | stack | x20 |
-| type | Ingredient |
+| type | Relics |
 | rarity | Unique |
 | usage | Crafting material |
 | bankable | Yes |

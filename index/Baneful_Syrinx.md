@@ -1,6 +1,6 @@
 ---
 title: Baneful Syrinx
-revid: 232054
+revid: 237662
 source: https://deepwoken.fandom.com/wiki/Baneful_Syrinx
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items, Effigies]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics, Items, Effigies]
 |---|---|
 | value | N/A |
 | stack | x10 |
-| type | Effigy |
+| type | Utility |
 | rarity | Relic |
 | usage | Teleporting to locations within The Depths. |
 | bankable | No |

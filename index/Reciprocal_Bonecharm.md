@@ -1,6 +1,6 @@
 ---
 title: Reciprocal Bonecharm
-revid: 229963
+revid: 237663
 source: https://deepwoken.fandom.com/wiki/Reciprocal_Bonecharm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items, Effigies]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics, Items, Effigies]
 |---|---|
 | value | N/A |
 | stack | x10 |
-| type | Effigy |
+| type | Utility |
 | rarity | Relic |
 | usage | Teleporting the user to the Second Layer. |
 | bankable | No |

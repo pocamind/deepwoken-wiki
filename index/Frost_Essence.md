@@ -1,6 +1,6 @@
 ---
 title: Frost Essence
-revid: 237127
+revid: 237671
 source: https://deepwoken.fandom.com/wiki/Frost_Essence
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items, Ingredients]
@@ -13,6 +13,7 @@ categories: [Pathfinder Exclusive, Relics, Items, Ingredients]
 | value | N/A |
 | weight | 0 |
 | stack | x99 |
+| type | Relics |
 | rarity | Relic |
 | usage | Crafting |
 | bankable | Yes |

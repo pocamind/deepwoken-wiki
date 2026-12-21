@@ -1,6 +1,6 @@
 ---
 title: Dye Packet
-revid: 236336
+revid: 237648
 source: https://deepwoken.fandom.com/wiki/Dye_Packet
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Relics]
@@ -12,7 +12,7 @@ categories: [Items, Relics]
 |---|---|
 | value | 0 |
 | stack | x99 |
-| type | Treasure |
+| type | Relics |
 | rarity | Common |
 | usage | Changing the color of Equipment items, Aspect/character features, and other cosmetics. |
 | bankable | Yes, (it costs 1 to unbank) |

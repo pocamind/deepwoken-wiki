@@ -1,6 +1,6 @@
 ---
 title: Rain Spire
-revid: 236346
+revid: 237660
 source: https://deepwoken.fandom.com/wiki/Rain_Spire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Relics, Items, Spires]
@@ -12,7 +12,7 @@ categories: [Relics, Items, Spires]
 |---|---|
 | value | 100 |
 | stack | x25 |
-| type | Utility |
+| type | Relics |
 | rarity | Relic |
 | usage | Causing it to Rain and creating fishing spots in nearby water for 5 minutes. |
 | bankable | Yes, (it costs 1 to unbank) |

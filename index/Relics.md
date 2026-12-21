@@ -1,6 +1,6 @@
 ---
 title: Relics
-revid: 236758
+revid: 237626
 source: https://deepwoken.fandom.com/wiki/Relics
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Relics]
@@ -67,6 +67,16 @@ On use, the user will gain 3 to 5 [Hallowtide](Hallowtide.md)\-related items or 
 | 
 
  | **[Idol of Yun'Shul](<Idol_of_Yun'Shul.md>)** - A ritual idol that is used to redeem a [Yun'Shul Wish](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) without the need of a [Resonance](Resonance.md). Can be used in any location.
+
+-   _(Consumed upon usage)_
+
+ |
+| 
+
+ | **[Kyrsmas Gift](Kyrsmas_Gift.md)** - A giftbox crafted by the lower brass of [the Divers](The_Divers.md) to boost morale. Merry Kyrsmas!
+
+  
+On use, the user will gain 1 to 5 [Kyrsmas](Kyrsmas.md)\-related items. The full loot pool can be found on the Kyrsmas Gift page.
 
 -   _(Consumed upon usage)_
 

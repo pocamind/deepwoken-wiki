@@ -1,11 +1,11 @@
 ---
 title: Pumpkin Earrings
-revid: 233442
+revid: 237668
 source: https://deepwoken.fandom.com/wiki/Pumpkin_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Equipment, Ears, Hallowtide, Event Item]
 notices:
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
+  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Pumpkin Earrings
@@ -17,13 +17,13 @@ notices:
 | selling price | 50 |
 | requirements | None |
 | weight | 0.1 |
-| innate stats | 1 |
+| innate stats | +1 Health |
 | innate talent | N/A |
 | bankable | Yes, (it costs 1 to unbank) |
 | droppable | No |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Goodie Bag |
+| obtainment | Any Blacksmith if you have the '26 Hallowtide Medal [15 Knowledge ], Goodie Bag |
 | description | Muahaha... The Jack o' Lantern... |
 
 ## Description

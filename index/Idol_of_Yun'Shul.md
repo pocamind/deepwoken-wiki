@@ -1,6 +1,6 @@
 ---
 title: "Idol of Yun'Shul"
-revid: 237115
+revid: 237651
 source: https://deepwoken.fandom.com/wiki/Idol_of_Yun'Shul
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics, Items]
 |---|---|
 | value | 200 |
 | stack | x25 |
-| type | Treasure |
+| type | Relics |
 | rarity | Relic |
 | usage | Allows you to make a Yun'Shul wish from anywhere, even if you do not have a Resonance. |
 | bankable | Yes, (it costs 1 to unbank) |

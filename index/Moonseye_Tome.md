@@ -1,6 +1,6 @@
 ---
 title: Moonseye Tome
-revid: 236861
+revid: 237653
 source: https://deepwoken.fandom.com/wiki/Moonseye_Tome
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items]
@@ -13,7 +13,7 @@ categories: [Pathfinder Exclusive, Relics, Items]
 | value | N/A |
 | weight | 1 |
 | stack | x25 |
-| type | Treasure |
+| type | Relics |
 | rarity | Relic |
 | bankable | Yes, (it costs 1 to unbank) |
 | droppable | Yes, but not on death |

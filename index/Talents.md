@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237601
+revid: 237681
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -2940,9 +2940,8 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
     -   On use, this reduces your [Sanity](Insanity.md). If your Sanity is above or at 80%, it gets set to 65%. If your sanity is below 80%, lose 15% Sanity instead.
     -   This automatically activates [Shared Misery](#shared-misery) and [Piercing Will](#piercing-will) for 15 seconds. [Lose Your Mind](#lose-your-mind) also begins to scale, due to your Sanity being less than 70%.
     -   A speech bubble appears on use that says a quote from a set list. This speech bubble is green, with yellow text and a unique font. You can reproduce this effect with any message by writing "££" at the start.
-    -   Heretic's Sutra has a base windup of 0.4s and a base cooldown of 24 seconds at 30 Willpower. For every point in Willpower above 30, the windup is reduced by 0.00429 seconds.
+    -   Heretic's Sutra has a base windup of 0.4s and a base cooldown of 24 seconds at 30 Willpower. For every point in Willpower above 30, the windup is reduced by 0.00429 seconds and the cooldown is reduced by 0.085 seconds.
         -   Has a windup of 0.186 seconds at 80 Willpower, a maximum windup of 0.293 seconds at 55 Willpower, and a minimum windup of 0.1 seconds at 100 Willpower.
-    -   Heretic's Sutra has a base cooldown of 24 seconds at 30 Willpower. For every point in Willpower above 30, the cooldown is reduced by 0.085s.
         -   Has a cooldown of 19.71 seconds at 80 Willpower, a maximum cooldown of 21.86 seconds at 55 Willpower, and a minimum cooldown of 18 seconds at 100 Willpower.  
             
     -   Prerequisites: 80 Willpower, have had tier 1 insanity (shivering), and talk to [Kasen](Kasen.md), located in [Layer 2 Floor 1](Second_Layer/The_Ethironal_Shrine.md)  
@@ -5266,7 +5265,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Phantasmic Duet** \[Common Talent\] - [Haunted Gale](#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
     -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
         
-    -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), [Haunted Gale](#haunted-gale), 50 Frostdraw, 50 Galebreathe  
+    -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), [Freezing Wight](#freezing-wight), 50 Frostdraw, 50 Galebreathe  
         
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\]
 

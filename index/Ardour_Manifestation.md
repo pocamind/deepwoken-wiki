@@ -1,6 +1,6 @@
 ---
 title: Ardour Manifestation
-revid: 236331
+revid: 237645
 source: https://deepwoken.fandom.com/wiki/Ardour_Manifestation
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Relics]
@@ -13,7 +13,7 @@ categories: [Items, Relics]
 | value | N/A |
 | weight | 0 |
 | stack | x4 |
-| type | Relic |
+| type | Relics |
 | rarity | Common |
 | usage | Spawn a Dread Serpent when used in the Voidsea |
 | bankable | No |

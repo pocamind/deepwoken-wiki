@@ -1,9 +1,9 @@
 ---
 title: Kyrsan Gingerbread
-revid: 237594
+revid: 237623
 source: https://deepwoken.fandom.com/wiki/Kyrsan_Gingerbread
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Event Only Content, Food, Event Item]
+categories: [Event Only Content, Food, Event Item, Kyrsmas]
 notices:
   - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---

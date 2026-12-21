@@ -1,9 +1,9 @@
 ---
 title: Enchant Grease
-revid: 225991
+revid: 237659
 source: https://deepwoken.fandom.com/wiki/Enchant_Grease
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Items, Relics, Enchantments, Equipment Enchantments]
+categories: [Pages using duplicate arguments in template calls, Items, Relics, Enchantments, Equipment Enchantments]
 ---
 
 # Enchant Grease
@@ -12,7 +12,7 @@ categories: [Items, Relics, Enchantments, Equipment Enchantments]
 |---|---|
 | value | 200 |
 | stack | x25 (per Enchant) |
-| type | Relic |
+| type | Relics |
 | rarity | Mythical |
 | usage | Enchanting equipped Equipment items. |
 | bankable | Yes, for 1 |

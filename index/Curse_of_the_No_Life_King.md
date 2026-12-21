@@ -1,6 +1,6 @@
 ---
 title: Curse of the No Life King
-revid: 237347
+revid: 237677
 source: https://deepwoken.fandom.com/wiki/Curse_of_the_No_Life_King
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments, Curse Enchantments]
@@ -53,6 +53,7 @@ The following effects have reduced effectiveness or are entirely disabled while 
 ## Trivia
 
 -   This enchantment has the most individual balance changes of anything in Deepwoken, and is made fun of within the community as being the most nerfed thing in the game.
+-   The Curse of the No Life King grants the most amount of healing (~440 health), though the difference it will make compared to a normal health pool (>500) is negligible.
 -   This Enchantment is a reference to the [No Life King](https://grimgar.fandom.com/wiki/No-Life_King) from _Fantasy of Grimgar and Ash._[\[1\]](#cite-note-1)
 
 ## References

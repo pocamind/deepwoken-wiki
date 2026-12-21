@@ -1,6 +1,6 @@
 ---
 title: "Sinner's Ash"
-revid: 237530
+revid: 237655
 source: https://deepwoken.fandom.com/wiki/Sinner's_Ash
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics, Items]
 |---|---|
 | value | 250 |
 | stack | x25 |
-| type | Treasure |
+| type | Relics |
 | rarity | Relic |
 | usage | Corrupting your Resonance, obtaining the Soulbreaker Oath or summoning Elder Primadon. |
 | bankable | Yes, (it costs 1 to unbank) |

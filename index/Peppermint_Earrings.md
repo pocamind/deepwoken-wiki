@@ -1,6 +1,6 @@
 ---
 title: Peppermint Earrings
-revid: 237593
+revid: 237676
 source: https://deepwoken.fandom.com/wiki/Peppermint_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Event Only Content, Equipment, Ears, Kyrsmas, Event Item]
@@ -24,7 +24,7 @@ notices:
 | droppable | No |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Goodie Bag |
+| obtainment | Kyrsmas Gift |
 | description | A fine pair of earrings in mint condition. |
 
 ## Description

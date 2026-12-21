@@ -1,6 +1,6 @@
 ---
 title: Hybrid Abilities
-revid: 237539
+revid: 237638
 source: https://deepwoken.fandom.com/wiki/Hybrid_Abilities
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras, Character, Attunement, Mechanics]
@@ -15,6 +15,10 @@ _**FOREWORD**: **A table visualizing the requirements of every hybrid ability ca
 **Hybrid Abilities** are a special category of [Mantras](Mantras.md) and [Talents](Talents.md) that require investment in multiple [Attunements](Attunements.md) to use. Hybrid Mantras typically use elemental effects and Talents from both attunements and can even inherit Attunement path exclusive effects such as Surge Path's rods or Wraith Path's burn types. These Mantras can be upgraded at either one of their respective [attunement trainers](Attunement_Trainers.md), and only require investment in one of the attributes for Mantra levels. For example, you can have level 5 Permafrost Prison with 80 Shadowcast OR 80 Frostdraw.
 
 ## Mantras
+
+  
+
+### Combat Mantras
 
 | 
 **Name**
@@ -300,6 +304,83 @@ Blood [ResistanceBloodrend](Bloodrend.md) + Metal [ResistanceIronsing](Ironsing.
  |
 | 
 
+**Frigid Embrace** (☆☆☆)
+
+**Combat Mantra**
+
+_Drag a distant enemy into your grasp, then strike them._
+
+ | 
+
+## Frigid Embrace (☆☆☆)
+
+  
+**Combat Mantra**  
+_Drag a distant enemy into your grasp, then strike them._
+
+ |
+| 
+
+75 Ether [IconEther](Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](Galebreathe.md) + Ice [ResistanceFrostdraw](Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](Galebreathe.md) + [Frostdraw](Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   Has an upgraded variant at 3 snowflakes that applies a weak freeze.
+
+ |
+| 
+
+**Rime Rising** (☆☆☆)
+
+**Combat Mantra**
+
+_Seize your enemy and carry them skyward. Press F to kick them down._
+
+ | 
+
+## Rime Rising (☆☆☆)
+
+  
+**Combat Mantra**  
+_Seize your enemy and carry them skyward. Press F to kick them down._
+
+ |
+| 
+
+60 Ether [IconEther](Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](Galebreathe.md) + Ice [ResistanceFrostdraw](Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](Galebreathe.md) + [Frostdraw](Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   The down-slam is parryable.
+-   Has an upgraded variant at 3 snowflakes that does a down-slam during block input to apply a weak freeze.
+
+ |
+| 
+
 **Iron Tether** (★★☆)
 
 **Combat Mantra**
@@ -427,6 +508,77 @@ Fire [ResistanceFlamecharm](Flamecharm.md) + Blunt ResistanceBlunt (Uppercut)
 -   Procs Meteor Impact.
 
  |
+
+### Mobility Mantras
+
+| 
+**Name**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+**Requirements**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+  
+**Requirements**
+
+ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 
+
+**Pirouette** (☆☆☆)
+
+**Mobility Mantra**
+
+_Glide forward on a trail of ice, chilling the enemy you strike._
+
+ | 
+
+## Pirouette (☆☆☆)
+
+  
+**Mobility Mantra**  
+_Glide forward on a trail of ice, chilling the enemy you strike._
+
+ |
+| 
+
+60 Ether [IconEther](Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](Galebreathe.md) + Ice [ResistanceFrostdraw](Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](Galebreathe.md) + [Frostdraw](Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   Has an upgraded variant at 3 snowflakes that applies [Bottom Freeze](Talents.md#bottom-freeze).
+
+ |
 | 
 
 **Tempest Blitz** (★★☆)
@@ -465,6 +617,77 @@ Wind [ResistanceGalebreathe](Galebreathe.md) + Lightning [ResistanceThundercall]
 -   Can be feinted to end early.
 -   Inflicts Shock and Winded.
 -   Compatible with Surge Path and Specter Path.
+
+ |
+
+### Support Mantras
+
+| 
+**Name**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+**Requirements**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+  
+**Requirements**
+
+ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 
+
+**Numbing Adagio** (☆☆☆)
+
+**Support Mantra**
+
+_Cover the ground in ice, chilling nearby enemies._
+
+ | 
+
+## Numbing Adagio (☆☆☆)
+
+  
+**Support Mantra**  
+_Cover the ground in ice, chilling nearby enemies._
+
+ |
+| 
+
+70 Ether [IconEther](Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](Galebreathe.md) + Ice [ResistanceFrostdraw](Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](Galebreathe.md) + [Frostdraw](Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   Has an upgraded variant at 5 snowflakes that applies [Bottom Freeze](Talents.md#bottom-freeze), seemingly does no damage but is incredibly fast.
 
  |
 
@@ -544,8 +767,6 @@ Oath [ResistanceOath](Oaths.md)
 -   Cannot be modified using [Deep Gems](Deep_Gems.md).
 
  |
-
-  
 
 ## Oaths
 
@@ -934,7 +1155,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 -   **Phantasmic Duet** \[Snowdrifter • Common Talent\] - [Haunted Gale](Talents.md#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
     -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
         
-    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 50 Frostdraw, 50 Galebreathe  
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Freezing Wight](Talents.md#freezing-wight), 50 Frostdraw, 50 Galebreathe  
         
 
 **Thundercall:**
@@ -1018,7 +1239,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 -   **Phantasmic Duet** \[Snowdrifter • Common Talent\] - [Haunted Gale](Talents.md#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
     -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
         
-    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 50 Frostdraw, 50 Galebreathe  
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Freezing Wight](Talents.md#freezing-wight), 50 Frostdraw, 50 Galebreathe  
         
 
 **Shadowcast:**

@@ -1,6 +1,6 @@
 ---
 title: Void Spire
-revid: 236347
+revid: 237661
 source: https://deepwoken.fandom.com/wiki/Void_Spire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Relics, Items, Spires]
@@ -12,7 +12,7 @@ categories: [Relics, Items, Spires]
 |---|---|
 | value | 100 |
 | stack | x25 |
-| type | Utility |
+| type | Relics |
 | rarity | Relic |
 | usage | Creates a temporary Voidzone on use. |
 | bankable | Yes, (it costs 1 to unbank) |

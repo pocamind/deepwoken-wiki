@@ -1,6 +1,6 @@
 ---
 title: Ouroboral Husk
-revid: 218080
+revid: 237664
 source: https://deepwoken.fandom.com/wiki/Ouroboral_Husk
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items, Effigies]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics, Items, Effigies]
 |---|---|
 | value | N/A |
 | stack | x10 |
-| type | Effigy |
+| type | Utility |
 | rarity | Relic |
 | usage | Teleporting the player to Saramaed Hollow or Saramaed Summit. |
 | bankable | No |

@@ -1,6 +1,6 @@
 ---
 title: Enchant Stone
-revid: 236332
+revid: 237657
 source: https://deepwoken.fandom.com/wiki/Enchant_Stone
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Relics, Enchantments, Weapon Enchantments]
@@ -13,7 +13,7 @@ categories: [Items, Relics, Enchantments, Weapon Enchantments]
 | value | 200 |
 | weight | None |
 | stack | x25 (per Enchant) |
-| type | Relic |
+| type | Relics |
 | rarity | Mythical |
 | usage | Enchanting your equipped Weapon. |
 | bankable | Yes |

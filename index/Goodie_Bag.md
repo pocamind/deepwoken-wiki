@@ -1,6 +1,6 @@
 ---
 title: Goodie Bag
-revid: 236428
+revid: 237650
 source: https://deepwoken.fandom.com/wiki/Goodie_Bag
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Event Only Content, Relics, Items, Hallowtide]
@@ -15,7 +15,7 @@ notices:
 | value | N/A |
 | weight | 0 |
 | stack | x25 |
-| type | Treasure |
+| type | Relics |
 | rarity | Relic |
 | usage | Gives 3-5 random Relics or Hallowtide items on use. |
 | bankable | Yes |

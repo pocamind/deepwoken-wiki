@@ -1,6 +1,6 @@
 ---
 title: "Smith's Alloy"
-revid: 236341
+revid: 237656
 source: https://deepwoken.fandom.com/wiki/Smith's_Alloy
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics, Items]
 |---|---|
 | value | 80 |
 | stack | x25 |
-| type | Treasure |
+| type | Relics |
 | rarity | Relic |
 | usage | Increase or reroll Quality Stars on weapons, Obtain Motifs |
 | bankable | Yes, (it costs 1 to unbank) |

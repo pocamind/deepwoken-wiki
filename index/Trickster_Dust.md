@@ -1,6 +1,6 @@
 ---
 title: Trickster Dust
-revid: 236435
+revid: 237666
 source: https://deepwoken.fandom.com/wiki/Trickster_Dust
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Relics, Items]
@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Relics, Items]
 |---|---|
 | value | 0 |
 | stack | x5 |
-| type | Treasure |
+| type | Relics |
 | rarity | Relic |
 | usage | Crafting |
 | bankable | Yes |
