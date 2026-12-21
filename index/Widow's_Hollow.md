@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Voidzones]
 
 # Widow's Hollow
 
-LocationL Widow's Hollow LocationR
+LocationLWidow's HollowLocationR
 
 Voidzone
 

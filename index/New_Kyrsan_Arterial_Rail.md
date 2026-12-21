@@ -12,10 +12,9 @@ categories: [Pathfinder Exclusive, Locations, Chime of Conflict Arenas]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Kyrsan Railways LocationR
+LocationLKyrsan RailwaysLocationR
 
   
-
   
 
 **Kyrsan Railways** is a location in _Deepwoken_. It is one of the unique and randomly selected arenas exclusive to the 1v1 [Chime of Conflict](Chime_of_Conflict.md) gamemode.

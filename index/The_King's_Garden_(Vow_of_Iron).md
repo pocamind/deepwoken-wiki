@@ -14,7 +14,7 @@ Variants: [The King's Garden](<The_King's_Garden.md>)
 You are currently viewing the version of this content that only applies to the **[Vow of Iron](Vow_of_Iron.md)** gamemode.  
 For its gameplay counterpart in **[Pathfinder](Pathfinder.md)**, use the above navigation.
 
-LocationL The King's Garden LocationR
+LocationLThe King's GardenLocationR
 
 TERRITORY OF Etrea
 

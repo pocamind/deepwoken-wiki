@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Cent
 
 # The Three Cheers
 
-LocationL The Three Cheers LocationR
+LocationLThe Three CheersLocationR
 
 TERRITORY OF The Central Authority
 

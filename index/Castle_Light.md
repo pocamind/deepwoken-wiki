@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer, Territory of The Divers]
 
 # Castle Light
 
-LocationL Castle Light LocationR
+LocationLCastle LightLocationR
 
 TERRITORY OF The Divers
 

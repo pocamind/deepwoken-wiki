@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, World Event]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Lost Forge of Leiuna LocationR
+LocationLLost Forge of LeiunaLocationR
 
 Leiuna's pride, and the birthplace of the Imperators' armaments. Seeking ever-greater artistry, its smiths wrought their own ruin.
 
@@ -66,7 +66,7 @@ Use **CTRL + F** to search for a specific item.
 1x [Windswept](Windswept.md) [Enchant Stone](Enchant_Stone.md) |
 | [Suffocated](<Suffocated_(enchantment).md>) [Enchant Stone](Enchant_Stone.md) | 2x [Gale Essence](Gale_Essence.md)  
 1x [Windswept](Windswept.md) [Enchant Stone](Enchant_Stone.md) |
-| 999x [Gale Bullet](Bullets.md#gale) | 1x [Bullet](Bullets.md)  
+| 999x [Gale Bullet](Bullets.md#bullet-casings) | 1x [Bullet](Bullets.md)  
 1x [Gale Essence](Gale_Essence.md) |
 | [Frost Ring](Frost_Ring.md) | 1x [Heavy Hands Ring](Heavy_Hands_Ring.md)  
 1x [Frost Essence](Frost_Essence.md) |
@@ -81,7 +81,7 @@ Use **CTRL + F** to search for a specific item.
 | [Vaporfrost Earrings](Vaporfrost_Earrings.md) | 1x [Dew Drop Earrings](Dew_Drop_Earrings.md)  
 5x [Frigid Prism](Frigid_Prism.md)  
 1x [Frost Essence](Frost_Essence.md) |
-| 999x [Frost Bullet](Bullets.md#frost) | 1x [Bullet](Bullets.md)  
+| 999x [Frost Bullet](Bullets.md#bullet-casings) | 1x [Bullet](Bullets.md)  
 1x [Frost Essence](Frost_Essence.md) |
 | [Ethereal Osseous Plate](Ethereal_Osseous_Plate.md) | 1x [Giant Femur](Giant_Femur.md)  
 1x [Dread Serpent's Tooth](<Dread_Serpent's_Tooth.md>)  

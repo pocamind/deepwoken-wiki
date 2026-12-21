@@ -10,7 +10,7 @@ notices:
 
 # Widow's Wail Cemetery
 
-LocationL Widow's Wail Cemetery LocationR
+LocationLWidow's Wail CemeteryLocationR
 
 The restless dead stir beneath the ground. Just what manner of trickery is this?
 

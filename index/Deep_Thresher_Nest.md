@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Voidzones]
 
 # Deep Thresher Nest
 
-LocationL Deep Thresher Nest LocationR
+LocationLDeep Thresher NestLocationR
 
 Voidzone
 

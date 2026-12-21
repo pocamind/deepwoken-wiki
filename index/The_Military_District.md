@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer, Territory of Lost Celtor]
 
 # The Military District
 
-LocationL The Military District LocationR
+LocationLThe Military DistrictLocationR
 
 TERRITORY OF Lost Celtor
 

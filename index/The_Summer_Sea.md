@@ -10,7 +10,7 @@ notices:
 
 # The Summer Sea
 
-LocationL The Summer Sea LocationR
+LocationLThe Summer SeaLocationR
 
 The taste of smog lingers on your lips. The clangour of industry clamours on the wind.
 

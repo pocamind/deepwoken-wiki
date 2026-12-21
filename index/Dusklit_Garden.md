@@ -10,7 +10,7 @@ notices:
 
 # Dusklit Garden
 
-LocationL Dusklit Garden LocationR
+LocationLDusklit GardenLocationR
 
 TERRITORY OF The Knives of Eylis
 

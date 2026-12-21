@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of th
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Pilgrim's Respite LocationR
+LocationLPilgrim's RespiteLocationR
 
 Before continuing on your journey, rest and gather your mind.
 

@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Lower Erisia LocationR
+LocationLLower ErisiaLocationR
 
 A land lost to time, now made a battleground for warriors who know not why they fight.
 

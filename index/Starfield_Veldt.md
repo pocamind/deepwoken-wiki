@@ -8,7 +8,7 @@ categories: [Locations, Voidzones]
 
 # Starfield Veldt
 
-LocationL Starfield Veldt LocationR
+LocationLStarfield VeldtLocationR
 
 Voidzone
 

@@ -12,7 +12,7 @@ categories: [Vow of Iron Exclusive, Locations]
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Polymarch LocationR
+LocationLThe PolymarchLocationR
 
 A mighty flagship of the Hundred Legions cuts across the tides - a harbringer of blood and thunder.
 

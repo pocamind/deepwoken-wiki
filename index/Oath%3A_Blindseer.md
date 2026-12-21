@@ -1,6 +1,6 @@
 ---
 title: "Oath: Blindseer"
-revid: 236718
+revid: 237519
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Blindseer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -138,7 +138,7 @@ Oath [ResistanceOath](Oaths.md)
 
 **Effect:** _User fires a high pressure beam from their eyes at the cost of their Sanity._
 
--   The entire beam deals around 150 damage. The damage and posture damage is front loaded towards the start of the attack, with subsequent hits dealing less damage.
+-   The entire beam deals around 80 damage. The damage and posture damage is front loaded towards the start of the attack, with subsequent hits dealing less damage.
 -   Has a base duration of 2 seconds.
 -   Has a windup of 1.1 seconds.
 -   This Mantra can make you go insane if you use it too much.

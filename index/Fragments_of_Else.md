@@ -16,7 +16,7 @@ Variants: [Fragments of Self](Fragments_of_Self.md)
 You are currently viewing the version of this content that only applies to the **[Vow of Iron](Vow_of_Iron.md)** gamemode.  
 For its gameplay counterpart in **[Pathfinder](Pathfinder.md)**, use the above navigation.
 
-LocationL Fragments of Else LocationR
+LocationLFragments of ElseLocationR
 
 Woven memories split and fray before you. The sharp edge of a paradox has severed you from this story.
 

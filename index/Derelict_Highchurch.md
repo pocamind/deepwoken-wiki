@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, The Starkindred Churc
 
 # Derelict Highchurch
 
-LocationL Derelict Highchurch LocationR
+LocationLDerelict HighchurchLocationR
 
 High above the ancient rot, a place of worship to the unimaginable resides.
 

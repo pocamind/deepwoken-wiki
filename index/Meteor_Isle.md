@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, The Children of Navae
 
 # Meteor Isle
 
-LocationL Meteor Isle LocationR
+LocationLMeteor IsleLocationR
 
 TERRITORY OF The Children of Navae
 

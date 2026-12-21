@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Second Floor of t
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Sunken Railways LocationR
+LocationLThe Sunken RailwaysLocationR
 
 Once a testament to the grand technologies of Kyrsa, now left to the rot of eternity.
 

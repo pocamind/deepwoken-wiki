@@ -10,7 +10,7 @@ notices:
 
 # The Cradle of Symphonies
 
-LocationL The Cradle of Symphonies LocationR
+LocationLThe Cradle of SymphoniesLocationR
 
 A vast amphitheatre, where cataclysm once took form in ruinous verse, its echoes devouring far more than was ever theirs to claim.
 

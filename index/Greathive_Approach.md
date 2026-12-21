@@ -10,7 +10,7 @@ notices:
 
 # Greathive Approach
 
-LocationL Greathive Approach LocationR
+LocationLGreathive ApproachLocationR
 
 LAWLESS TERRITORY OF The Hive
 

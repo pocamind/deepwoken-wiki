@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Viridian Sanctuary Ruins LocationR
+LocationLViridian Sanctuary RuinsLocationR
 
 The once-home of the devout Clan Mofisu now turns to cinders, engulfed in the roaring flames of civil war.
 

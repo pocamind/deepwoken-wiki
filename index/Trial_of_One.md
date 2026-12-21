@@ -8,7 +8,7 @@ categories: [Dungeons, Locations in the Etrean Luminant, Locations]
 
 # Trial of One
 
-LocationL Trial of One LocationR
+LocationLTrial of OneLocationR
 
 And now, a road that only one may walk...
 

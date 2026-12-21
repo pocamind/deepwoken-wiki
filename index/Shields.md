@@ -116,6 +116,12 @@ Please view the [related page](Attunement-less.md) for more info.
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Spearmint_Shield.md">Spearmint Shield</a></b></td>
+  <td>50 FTD</td>
+  <td>7</td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Legion_Shield.md">Legion Shield</a></b></td>
   <td>60 FTD</td>
   <td>8</td>
@@ -128,7 +134,7 @@ Please view the [related page](Attunement-less.md) for more info.
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield</a><abbr></abbr></b></td>
+  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield<abbr></abbr></a></b></td>
   <td>60 FTD</td>
   <td>10</td>
   <td><b>✓</b></td>

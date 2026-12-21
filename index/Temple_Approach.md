@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant, Territory of The Vigil
 
 # Temple Approach
 
-LocationL Temple Approach LocationR
+LocationLTemple ApproachLocationR
 
 TERRITORY OF The Vigil of Winds
 

@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Burning Stone Gardens LocationR
+LocationLBurning Stone GardensLocationR
 
 Acid runs along the stones, giving way to a forest guarded by immortal giants.
 

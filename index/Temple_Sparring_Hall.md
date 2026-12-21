@@ -10,7 +10,7 @@ notices:
 
 # Temple Sparring Hall
 
-LocationL Temple Sparring Hall LocationR
+LocationLTemple Sparring HallLocationR
 
 LAWLESS TERRITORY OF The Vigil of Winds
 

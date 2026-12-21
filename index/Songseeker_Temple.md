@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant]
 
 # Songseeker Temple
 
-LocationL Songseeker Temple LocationR
+LocationLSongseeker TempleLocationR
 
 There are those who seek to wield the Song as those of the Old World once did, as an artform to be cultivated into something transcendent.
 

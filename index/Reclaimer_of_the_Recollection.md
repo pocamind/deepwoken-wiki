@@ -1,6 +1,6 @@
 ---
 title: Reclaimer of the Recollection
-revid: 231602
+revid: 237603
 source: https://deepwoken.fandom.com/wiki/Reclaimer_of_the_Recollection
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Gremor NPCs, Vow of Iron Exclusive, SpoilerPages, Stub pages with reason, StubPages, Vendors, NPCs, Voiced Characters, Circle of Honour members, NPCs located in the Cerebral Spire, Humanoids with Unobtainable Outfits, Individuals with unspecified pronouns]
@@ -140,7 +140,7 @@ Recollection
   <td>Tell me about the memory of the commander.</td>
 </tr>
 <tr>
-  <td>I see glimpses of a Legion Commander... Perhaps you are familiar with him? I caution you that he'll be closer to his prime in these days. The events of this memory will have already transpired once you surpass <b>Power [X]</b>, so if you seek this memory you must find it before then.</td>
+  <td>I see glimpses of a <a href="Glossary.md#legion">Legion</a> Commander... Perhaps you are familiar with him? I caution you that he'll be closer to his prime in these days. The events of this memory will have already transpired once you surpass <b>Power [X]</b>, so if you seek this memory you must find it before then.</td>
 </tr>
 <tr>
   <td>[End Dialogue]</td>

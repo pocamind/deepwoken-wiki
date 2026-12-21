@@ -10,7 +10,7 @@ notices:
 
 # Seeker's Cove
 
-LocationL Seeker's Cove LocationR
+LocationLSeeker's CoveLocationR
 
 Warm winds gently pass over you, as the ceaseless sounds of martial trials echo in the distance.
 

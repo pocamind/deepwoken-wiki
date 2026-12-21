@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Glade of Strife LocationR
+LocationLThe Glade of StrifeLocationR
 
 Overcome the challenges ahead and you shall be greatly rewarded.
 

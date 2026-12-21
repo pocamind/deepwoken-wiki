@@ -14,7 +14,7 @@ Variants: [The Depths (Vow of Iron)](<The_Depths_(Vow_of_Iron).md>)
 You are currently viewing the version of this content that only applies to the **[Pathfinder](Pathfinder.md)** gamemode.  
 For its gameplay counterpart in **[Vow of Iron](Vow_of_Iron.md)**, use the above navigation.
 
-LocationL The Depths LocationR
+LocationLThe DepthsLocationR
 
 You can feel your soul dragging down like a weight, deeper, further into the depths.
 

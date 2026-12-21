@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer]
 
 # Marauder's Entrance
 
-LocationL Marauder's Entrance LocationR
+LocationLMarauder's EntranceLocationR
 
 Hewn into rock, the ritual mechanism shudders. Scattered papers and schemes flit by in the current.
 

@@ -14,7 +14,7 @@ Variants: [Etris Docks (Vow of Iron)](<Etris_Docks_(Vow_of_Iron).md>)
 You are currently viewing the version of this content that only applies to the **[Pathfinder](Pathfinder.md)** gamemode.  
 For its gameplay counterpart in **[Vow of Iron](Vow_of_Iron.md)**, use the above navigation.
 
-LocationL Etris Docks LocationR
+LocationLEtris DocksLocationR
 
 TERRITORY OF Etrea
 

@@ -10,7 +10,7 @@ notices:
 
 # Corvus Manor
 
-LocationL Corvus Manor LocationR
+LocationLCorvus ManorLocationR
 
 The infamous manor of House Corvus, a prominent noble family of Celtor. Like a heaving ship, it now cuts across the Voidsea, without a captain at the stern...
 

@@ -10,7 +10,7 @@ notices:
 
 # Open Sea
 
-LocationL Open Sea LocationR
+LocationLOpen SeaLocationR
 
 A dread washes over you - what if you were to lose sight of the land forever?
 

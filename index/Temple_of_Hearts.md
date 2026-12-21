@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Layer]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Temple of Hearts LocationR
+LocationLTemple of HeartsLocationR
 
 An esoteric place even the most pious of men are known to seek out, though all take the secret to their graves.
 

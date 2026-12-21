@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Chime of Conflict Arenas]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Condemned Archives LocationR
+LocationLThe Condemned ArchivesLocationR
 
 A forbidden store of Old World texts once deemed to be too dangerous for common consumption, now laid bare for profiteers.
 

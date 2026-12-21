@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Cent
 
 # Merit's Reach
 
-LocationL Merit's Reach LocationR
+LocationLMerit's ReachLocationR
 
 LAWLESS TERRITORY OF The Central Authority
 

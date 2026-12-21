@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237489
+revid: 237601
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -2721,12 +2721,12 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 40 Frostdraw  
         
-    -   Mutual Exclusives: [Unyielding Frost](#unyielding-frost), [Flashboil](#flashboil)  
+    -   Mutual Exclusives: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), [Flashboil](#flashboil), [Unyielding Frost](#unyielding-frost)  
         
     -   Tags: \[Frostdraw\] \[Attunement Path\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
 
 -   **Crystal Shrapnel** \[Common Talent\] - Your crystal explosions now have an AoE that applies crystals to all hit.
-    -   Does not hit allies or the target procced on.
+    -   Does not hit allies or the target it procced on.
     -   Has a range of 10 studs from the target procced on.  
         
     -   Prerequisites: [Glass Path: Crystallization](#glass-path-crystallization), 60 Frostdraw  
@@ -3065,6 +3065,8 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
     -   The [Heal Boost](Status_Effects.md#heal-boost) status effect increases all offensive healing (such as from [Bloodless Gems](Bloodless_Gem.md)) gained from targeting PvE enemies who are currently affected by your [Anti-Heal](Status_Effects.md#anti-heal). All Heal Boost sources are additive to eachother, and are applied as long as the target is suffering from any type of [Anti-Heal](Status_Effects.md#anti-heal). This Talent grants +10% Heal Boost.  
         
     -   Prerequisites: [Frostbite](#frostbite)  
+        
+    -   Mutual Exclusives: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter)  
         
     -   Tags: \[Frostdraw\] \[Sustain\]
 
@@ -5223,6 +5225,51 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   Snake Oil \[Common Talent, Charisma\] - Gain 40% more Notes from selling items. This is getting downright criminal. But I'm just a talent description, I can't stop you.
     -   Prerequisite: 30 Charisma
 
+### Snowdrifter
+
+-   **Blizzard Path: Snowdrifter** \[Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+        
+    -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
+        
+    -   Mutual Exclusives: [Glass Path: Crystallization](#glass-path-crystallization), [Haunted Path: Specter](#haunted-path-specter), [Saint Jay](#saint-jay)  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Attunement Path\] \[Dodge\] \[Mantra\] \[Multi-Attunement\]
+
+-   **Biting Crosswind** \[Common Talent\] - Ice mantras leave enemies [Winded](Status_Effects.md#winded).
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
+
+-   **Coupe** \[Common Talent\] - At max [Snowflakes](Status_Effects.md#snowflake), your M1s build [Haunted Gale](#haunted-gale) stacks.
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), [Haunted Gale](#haunted-gale), 40 Frostdraw, 40 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\] \[Weapon Attack\]
+
+-   **Entrechat** \[Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](Status_Effects.md#suffocation) them.
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Dodge\] \[Feint\] \[Multi-Attunement\]
+
+-   **Fermata** \[Common Talent\] - The [Chill](Status_Effects.md#chill) you inflict lasts at least 3 seconds.
+    -   Massively increases the Chill duration of some Mantras, as well as mitigating the downside of [Unyielding Frost](#unyielding-frost).  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), 60 Frostdraw, 40 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Multi-Attunement\]
+
+-   **Phantasmic Duet** \[Common Talent\] - [Haunted Gale](#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), [Haunted Gale](#haunted-gale), 50 Frostdraw, 50 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\]
+
 ### Songmaster
 
 -   _**Absolute Pitch**_ \[Advanced Talent, Intelligence\] - You can cast Ritual Mantras instantly.
@@ -5278,18 +5325,19 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 ### Specter
 
--   Haunted Path: Specter \[Common Talent, Galebreathe\] - Build up spectral energy by performing successful dodges and landing Wind mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\]. Your abilities no longer suffocate enemies.
+-   Haunted Path: Specter \[Common Talent, Galebreathe\] - Build up spectral energy by performing successful dodges and landing Wind mantras. Your abilities no longer suffocate enemies.
     -   Turns your [Galebreathe](Galebreathe.md) white ([Curved Blade of Winds](Curved_Blade_of_Winds.md), [Wraithclaw](Wraithclaw.md), Mantras, [Winded](Status_Effects.md#winded), etc.).
     -   Increases the potency of the [Winded](Status_Effects.md#winded) effect from a 5% swing speed reduction to 15%.
     -   Any Talent that **requires** you to have suffocated an enemy beforehand to activate, such as [Silencer's Song](#silencers-song) or [Stifled Jump](#stifled-jump), will be unable to, making them not worth taking.
     -   Any Talent or Mantra that **applies** suffocation will have the status effect replaced with a Haunted Phantom.
-    -   Prerequisites: Haunted Gale, 50 Galebreathe
+    -   Prerequisites: [Haunted Gale](#haunted-gale), 50 Galebreathe
+    -   Mutual exclusives: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter)
 
 -   Apparitions \[Common Talent, Galebreathe\] - Your Haunted Phantoms become Apparitions that apply **[Winded](Status_Effects.md#winded)** on hit. Apparitions cannot be parried if you are in **[Phantom Step](Status_Effects.md#phantom-step)**.
     -   Apparitions can be parried in "Phantom step" (Possibly a bug)
     -   Landing an ability that would normally apply [Suffocation](Status_Effects.md#suffocation) or landing a Galebreathe Mantra during [Haunted Gale](Status_Effects.md#haunted) creates an Apparition.
     -   Apparitions have the same stats as Haunted Gale's Ghosts, with 15 base damage and 5 Galebreathe scaling. Though, their model is very different and Apparitions can proc Specter Talents.
-    -   Prerequisites: Haunted Path: Specter, 50 Galebreathe
+    -   Prerequisites: [Haunted Path: Specter](#haunted-path-specter), 50 Galebreathe
 
 -   Phantom Step \[Common Talent, Galebreathe\] - Press X to begine running at high speeds. While in Phantom Step, your dashes transform into Gale Dashes. (Must have at least 10% Spectral Gauge)
     -   Has a 3 second cooldown on activation.
@@ -5299,15 +5347,15 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Phantom Step dashes have a 3 second cooldown.
         -   Phantom Step dashes and Gale Dashes have separate cooldowns.
     -   Phantom Step dashes can proc Cyclone Blade.
-    -   Prerequisites: Haunted Path: Specter, 55 Galebreathe
+    -   Prerequisites: [Haunted Path: Specter](#haunted-path-specter), 55 Galebreathe
 
 -   _Vanishing Wraith_ \[Rare Talent, Galebreathe\] - Your 'Aerial Attacks' while in Phantom Step will now teleport you behind your target
-    -   Prerequisites: Phantom Step, 60 Galebreathe
+    -   Prerequisites: [Phantom Step](#phantom-step), 60 Galebreathe
 
 -   _**Possession**_ \[Advanced Talent, Galebreathe\] - After an apparition hits an enemy, receive 7.5% posture damage on all Galebreath attacks for 8 seconds. If the apparition hits while you have Phantom Step active, receive a 7.55% chip damage buff for 6 seconds.
     -   Only applies to Galebreathe Mantras.
     -   The posture damage and chip damage buffs have reduced effects if you have under 75 Galebreathe.
-    -   Prerequisites: Haunted Path: Specter, 75 Galebreathe
+    -   Prerequisites: [Haunted Path: Specter](#haunted-path-specter), 75 Galebreathe
 
 ### Starkindred
 

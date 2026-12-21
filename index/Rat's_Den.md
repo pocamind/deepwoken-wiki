@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant, 
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Rat's Den LocationR
+LocationLRat's DenLocationR
 
 A den of valiant outlaws and illustrous mercenaries, constructed as a mirror image of its far more glamorous predecessor.
 

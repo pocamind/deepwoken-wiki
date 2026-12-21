@@ -230,7 +230,8 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -246,6 +247,23 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>31.8<br>
   <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Treesword.md">Kyrsmas Treesword</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 HVY<br>
+  10 STR</td>
+  <td>24</td>
+  <td>HVY: 9.5</td>
+  <td>-</td>
+  <td>-</td>
+  <td>9</td>
+  <td>9</td>
+  <td>0.77x<br>
+  <div>0.8s Attack Duration</div></td>
+  <td>41.1<br>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>

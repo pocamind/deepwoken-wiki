@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Viper's Jaw LocationR
+LocationLThe Viper's JawLocationR
 
 When Erisia was whole, these caverns were used by smugglers to sneak past the watchful eye of the Erisian nobles and ply their goods to the townsfolk.
 

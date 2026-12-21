@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Eastern Luminant,
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Merit Detainment Core LocationR
+LocationLMerit Detainment CoreLocationR
 
 Deep below the fortress, all that the Authority wishes to extinguish are buried.
 

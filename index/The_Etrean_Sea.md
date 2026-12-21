@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant]
 
 # The Etrean Sea
 
-LocationL The Etrean Sea LocationR
+LocationLThe Etrean SeaLocationR
 
 These waters are tamer than most, but the stillness makes many uneasy.
 

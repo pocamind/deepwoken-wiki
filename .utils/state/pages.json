@@ -61,7 +61,7 @@
   },
   "828": {
     "title": "Weapons",
-    "lastrevid": 236206
+    "lastrevid": 237550
   },
   "829": {
     "title": "Iron Spear",
@@ -593,7 +593,7 @@
   },
   "1875": {
     "title": "Talents",
-    "lastrevid": 237489
+    "lastrevid": 237601
   },
   "1880": {
     "title": "Razor Cutlass",
@@ -3173,7 +3173,7 @@
   },
   "8135": {
     "title": "Oath: Blindseer",
-    "lastrevid": 236718
+    "lastrevid": 237519
   },
   "8136": {
     "title": "Oath: Visionshaper",
@@ -3569,7 +3569,7 @@
   },
   "9598": {
     "title": "Sinner's Ash",
-    "lastrevid": 237463
+    "lastrevid": 237530
   },
   "9601": {
     "title": "Moonseye Tome",
@@ -3833,7 +3833,7 @@
   },
   "10487": {
     "title": "Kyrsmas",
-    "lastrevid": 230458
+    "lastrevid": 237564
   },
   "10629": {
     "title": "Conquest",
@@ -3857,7 +3857,7 @@
   },
   "10756": {
     "title": "Hybrid Abilities",
-    "lastrevid": 237243
+    "lastrevid": 237539
   },
   "10764": {
     "title": "Infamous Baz",
@@ -5005,7 +5005,7 @@
   },
   "14980": {
     "title": "Wretched Mawblades",
-    "lastrevid": 237047
+    "lastrevid": 237566
   },
   "14982": {
     "title": "Death's Reverie",
@@ -5025,7 +5025,7 @@
   },
   "15043": {
     "title": "Familiar Knight's Armor",
-    "lastrevid": 237287
+    "lastrevid": 237517
   },
   "15046": {
     "title": "Familiar Heretic's Armor",
@@ -5081,7 +5081,7 @@
   },
   "15369": {
     "title": "Vows",
-    "lastrevid": 237516
+    "lastrevid": 237549
   },
   "15393": {
     "title": "Loot Tables",
@@ -5181,7 +5181,7 @@
   },
   "15601": {
     "title": "Interluminary Parasol",
-    "lastrevid": 236683
+    "lastrevid": 237600
   },
   "15607": {
     "title": "Eye of Malice",
@@ -5397,7 +5397,7 @@
   },
   "16213": {
     "title": "Glossary",
-    "lastrevid": 236974
+    "lastrevid": 237602
   },
   "16223": {
     "title": "Inquisitor's Duster/Gallery",
@@ -6817,7 +6817,7 @@
   },
   "19931": {
     "title": "Maljuror",
-    "lastrevid": 236117
+    "lastrevid": 237518
   },
   "19965": {
     "title": "Deukalion Akarad",
@@ -7693,7 +7693,7 @@
   },
   "21422": {
     "title": "Reclaimer of the Recollection",
-    "lastrevid": 231602
+    "lastrevid": 237603
   },
   "21423": {
     "title": "Assassin's Earrings",
@@ -8597,7 +8597,7 @@
   },
   "22722": {
     "title": "Version History/2026",
-    "lastrevid": 237464
+    "lastrevid": 237580
   },
   "22730": {
     "title": "Suri's brother",
@@ -9921,7 +9921,7 @@
   },
   "26901": {
     "title": "Talents/Categories Q-U",
-    "lastrevid": 237015
+    "lastrevid": 237546
   },
   "26902": {
     "title": "Talents/Categories V-Z",
@@ -10186,5 +10186,41 @@
   "27674": {
     "title": "Nagatony Photo Booth",
     "lastrevid": 237453
+  },
+  "27685": {
+    "title": "Kyrsmas Treesword",
+    "lastrevid": 237574
+  },
+  "27689": {
+    "title": "Kyrsmas Miracle",
+    "lastrevid": 237568
+  },
+  "27690": {
+    "title": "Sparkler Headband",
+    "lastrevid": 237590
+  },
+  "27693": {
+    "title": "Mint Piercer",
+    "lastrevid": 237577
+  },
+  "27695": {
+    "title": "Kyrsmas Gift",
+    "lastrevid": 237581
+  },
+  "27697": {
+    "title": "Spearmint Shield",
+    "lastrevid": 237560
+  },
+  "27699": {
+    "title": "Peppermint Earrings",
+    "lastrevid": 237593
+  },
+  "27700": {
+    "title": "Kyrsan Gingerbread",
+    "lastrevid": 237594
+  },
+  "27702": {
+    "title": "Deep Gem Gummies",
+    "lastrevid": 237587
   }
 }

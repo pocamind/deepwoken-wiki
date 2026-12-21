@@ -16,7 +16,7 @@ Variants: [Miner's Landing](<Miner's_Landing.md>)
 You are currently viewing the version of this content that only applies to the **[Vow of Iron](Vow_of_Iron.md)** gamemode.  
 For its gameplay counterpart in **[Pathfinder](Pathfinder.md)**, use the above navigation.
 
-LocationL Miner's Landing LocationR
+LocationLMiner's LandingLocationR
 
 TERRITORY OF The Ignition Union
 

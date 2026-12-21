@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Summ
 
 # The Furnace
 
-LocationL The Furnace LocationR
+LocationLThe FurnaceLocationR
 
 LAWLESS TERRITORY OF The Summer Company
 

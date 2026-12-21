@@ -12,7 +12,7 @@ categories: [Vow of Iron Exclusive, Locations, Territory of Etrean Royalists]
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Sable Estate LocationR
+LocationLThe Sable EstateLocationR
 
 TERRITORY OF Etrean Royalists
 

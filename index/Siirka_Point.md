@@ -10,7 +10,7 @@ notices:
 
 # Siirka Point
 
-LocationL Siirka Point LocationR
+LocationLSiirka PointLocationR
 
 Omens made form as blue petals carry themselves on the wind.
 

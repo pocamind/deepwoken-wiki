@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Voidzones]
 
 # Starfield Grove
 
-LocationL Starfield Grove LocationR
+LocationLStarfield GroveLocationR
 
 Voidzone
 

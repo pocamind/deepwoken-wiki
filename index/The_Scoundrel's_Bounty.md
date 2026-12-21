@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Dungeons]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Scoundrel's Bounty LocationR
+LocationLThe Scoundrel's BountyLocationR
 
 Home to the Rotten Lot, a vessel carrying crew members of countless origins hoping for a brighter future.
 

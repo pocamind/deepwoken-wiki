@@ -213,6 +213,22 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Mint_Piercer.md">Mint Piercer</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>75 LHT</td>
+  <td>16</td>
+  <td>LHT: 7.5</td>
+  <td>10%</td>
+  <td>10%</td>
+  <td>4</td>
+  <td>8.5</td>
+  <td>1.07x<br>
+  <div>0.6s Attack Duration</div></td>
+  <td>25<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.8 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Kyrstreza.md">Kyrstreza</a></b></td>
   <td>75 LHT</td>
   <td>15</td>

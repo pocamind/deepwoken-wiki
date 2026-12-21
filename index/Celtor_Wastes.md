@@ -10,7 +10,7 @@ notices:
 
 # Celtor Wastes
 
-LocationL Celtor Wastes LocationR
+LocationLCeltor WastesLocationR
 
 The once-vibrant outskirts of a fallen city are now nothing but a barren testament to tragedy.
 

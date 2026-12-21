@@ -10,7 +10,7 @@ notices:
 
 # The City of the Drowned
 
-LocationL The City of the Drowned LocationR
+LocationLThe City of the DrownedLocationR
 
 LAWLESS TERRITORY OF Lost Celtor
 

@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Profane Cavern LocationR
+LocationLThe Profane CavernLocationR
 
 It's said that the lifeforce of those who have been defeated here has seeped into the walls of the cavern, sprouting forth all manner of insidious flora.
 

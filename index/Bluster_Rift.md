@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Eastern Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Bluster Rift LocationR
+LocationLBluster RiftLocationR
 
 The winds pick up - and so too do the rapids of this treacherous gorge.
 

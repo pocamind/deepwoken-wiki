@@ -8,7 +8,7 @@ categories: [Layer 2, Floor 1, Dungeons]
 
 # Second Layer/The Ethironal Shrine
 
-LocationL Ethironal Shrine Outskirts LocationR
+LocationLEthironal Shrine OutskirtsLocationR
 
 You awake to a land covered in frost, the wind piercing your ears like the cries of lost souls.
 

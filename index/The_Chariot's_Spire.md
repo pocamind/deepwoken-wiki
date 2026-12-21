@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Layer, Terr
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Chariot's Spire LocationR
+LocationLThe Chariot's SpireLocationR
 
 LAWLESS TERRITORY OF The Ignition Union
 

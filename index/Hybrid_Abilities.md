@@ -1,6 +1,6 @@
 ---
 title: Hybrid Abilities
-revid: 237243
+revid: 237539
 source: https://deepwoken.fandom.com/wiki/Hybrid_Abilities
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras, Character, Attunement, Mechanics]
@@ -900,6 +900,43 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Prerequisites: [Haunted Gale](Talents.md#haunted-gale), 40 Frostdraw  
         
 
+-   **Blizzard Path: Snowdrifter** \[Snowdrifter • Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+        
+    -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
+        
+    -   Mutual Exclusives: [Glass Path: Crystallization](Talents.md#glass-path-crystallization), [Haunted Path: Specter](Talents.md#haunted-path-specter), [Saint Jay](Talents.md#saint-jay)  
+        
+
+-   **Biting Crosswind** \[Snowdrifter • Common Talent\] - Ice mantras leave enemies [Winded](Status_Effects.md#winded).
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
+        
+
+-   **Coupe** \[Snowdrifter • Common Talent\] - At max [Snowflakes](Status_Effects.md#snowflake), your M1s build [Haunted Gale](Talents.md#haunted-gale) stacks.
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 40 Frostdraw, 40 Galebreathe  
+        
+
+-   **Entrechat** \[Snowdrifter • Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](Status_Effects.md#suffocation) them.
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
+        
+
+-   **Fermata** \[Snowdrifter • Common Talent\] - The [Chill](Status_Effects.md#chill) you inflict lasts at least 3 seconds.
+    -   Massively increases the Chill duration of some Mantras, as well as mitigating the downside of [Unyielding Frost](Talents.md#unyielding-frost).  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 60 Frostdraw, 40 Galebreathe  
+        
+
+-   **Phantasmic Duet** \[Snowdrifter • Common Talent\] - [Haunted Gale](Talents.md#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 50 Frostdraw, 50 Galebreathe  
+        
+
 **Thundercall:**
 
 -   **Frozen Web** \[Doomsday Engine • Common Talent\] - Landing a critical with a [Static Link](Status_Effects.md#static-link) on your opponent applies [Chilled](Status_Effects.md#chill).
@@ -945,6 +982,43 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Changes the damage type of Haunted Gale Ghosts/Specter Apparitions from pure Galebreathe to Galebreathe & Frostdraw, making them easier to resist, while allowing them to proc things that require the Frostdraw damage type (e.g. [Flashboil](Talents.md#flashboil)).  
         
     -   Prerequisites: [Haunted Gale](Talents.md#haunted-gale), 40 Frostdraw  
+        
+
+-   **Blizzard Path: Snowdrifter** \[Snowdrifter • Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+        
+    -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
+        
+    -   Mutual Exclusives: [Glass Path: Crystallization](Talents.md#glass-path-crystallization), [Haunted Path: Specter](Talents.md#haunted-path-specter), [Saint Jay](Talents.md#saint-jay)  
+        
+
+-   **Biting Crosswind** \[Snowdrifter • Common Talent\] - Ice mantras leave enemies [Winded](Status_Effects.md#winded).
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
+        
+
+-   **Coupe** \[Snowdrifter • Common Talent\] - At max [Snowflakes](Status_Effects.md#snowflake), your M1s build [Haunted Gale](Talents.md#haunted-gale) stacks.
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 40 Frostdraw, 40 Galebreathe  
+        
+
+-   **Entrechat** \[Snowdrifter • Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](Status_Effects.md#suffocation) them.
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
+        
+
+-   **Fermata** \[Snowdrifter • Common Talent\] - The [Chill](Status_Effects.md#chill) you inflict lasts at least 3 seconds.
+    -   Massively increases the Chill duration of some Mantras, as well as mitigating the downside of [Unyielding Frost](Talents.md#unyielding-frost).  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 60 Frostdraw, 40 Galebreathe  
+        
+
+-   **Phantasmic Duet** \[Snowdrifter • Common Talent\] - [Haunted Gale](Talents.md#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 50 Frostdraw, 50 Galebreathe  
         
 
 **Shadowcast:**

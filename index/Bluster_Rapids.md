@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Bluster Rapids LocationR
+LocationLBluster RapidsLocationR
 
 The winds pick up - and so too do the rapids of this treacherous gorge.
 

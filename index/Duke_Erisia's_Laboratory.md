@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Duke Erisia's Laboratory LocationR
+LocationLDuke Erisia's LaboratoryLocationR
 
 What was stolen from below lies within.
 

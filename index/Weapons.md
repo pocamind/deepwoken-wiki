@@ -1,9 +1,9 @@
 ---
 title: Weapons
-revid: 236206
+revid: 237550
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Character, Mechanics]
+categories: [Pages where template include size is exceeded, Weapons, Character, Mechanics]
 ---
 
 # Weapons
@@ -994,6 +994,22 @@ All weapons within the game have the chance of being found with or without diffe
   <div></div></td>
   <td>22.4<br>
   <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
+  <td><b><a href="Mint_Piercer.md">Mint Piercer</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>75 LHT</td>
+  <td>16</td>
+  <td>LHT: 7.5</td>
+  <td>10%</td>
+  <td>10%</td>
+  <td>4</td>
+  <td>8.5</td>
+  <td>1.07x<br>
+  <div></div></td>
+  <td>25<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -2026,6 +2042,22 @@ All weapons within the game have the chance of being found with or without diffe
   <td>23.2<br>
   <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Miracle.md">Kyrsmas Miracle</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 MED</td>
+  <td>21</td>
+  <td>MED: 6</td>
+  <td>5%</td>
+  <td>5%</td>
+  <td>7.5</td>
+  <td>8</td>
+  <td>0.96x<br>
+  <div></div></td>
+  <td>30.5<br>
+  <div>(<a href="Status_Effects.md#bleed">+4.6 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Sacred_Hammer.md">Sacred Hammer</a></b></td>
@@ -3311,7 +3343,8 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -3327,6 +3360,23 @@ All weapons within the game have the chance of being found with or without diffe
   <td>31.8<br>
   <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Treesword.md">Kyrsmas Treesword</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 HVY<br>
+  10 STR</td>
+  <td>24</td>
+  <td>HVY: 9.5</td>
+  <td>-</td>
+  <td>-</td>
+  <td>9</td>
+  <td>9</td>
+  <td>0.77x<br>
+  <div></div></td>
+  <td>41.1<br>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
@@ -5830,6 +5880,22 @@ All weapons within the game have the chance of being found with or without diffe
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Mint_Piercer.md">Mint Piercer</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>75 LHT</td>
+  <td>16</td>
+  <td>LHT: 7.5</td>
+  <td>10%</td>
+  <td>10%</td>
+  <td>4</td>
+  <td>8.5</td>
+  <td>1.07x<br>
+  <div></div></td>
+  <td>25<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.8 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Kyrstreza.md">Kyrstreza</a></b></td>
   <td>75 LHT</td>
   <td>15</td>
@@ -6990,6 +7056,22 @@ Rapiers
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Mint_Piercer.md">Mint Piercer</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>75 LHT</td>
+  <td>16</td>
+  <td>LHT: 7.5</td>
+  <td>10%</td>
+  <td>10%</td>
+  <td>4</td>
+  <td>8.5</td>
+  <td>1.07x<br>
+  <div></div></td>
+  <td>25<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.8 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Kyrstreza.md">Kyrstreza</a></b></td>
   <td>75 LHT</td>
   <td>15</td>
@@ -8056,6 +8138,22 @@ Pistols
   <td>23.2<br>
   <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Miracle.md">Kyrsmas Miracle</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 MED</td>
+  <td>21</td>
+  <td>MED: 6</td>
+  <td>5%</td>
+  <td>5%</td>
+  <td>7.5</td>
+  <td>8</td>
+  <td>0.96x<br>
+  <div></div></td>
+  <td>30.5<br>
+  <div>(<a href="Status_Effects.md#bleed">+4.6 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Sacred_Hammer.md">Sacred Hammer</a></b></td>
@@ -9731,6 +9829,22 @@ Clubs
   <td><b>✓</b></td>
 </tr>
 <tr>
+  <td><b><a href="Kyrsmas_Miracle.md">Kyrsmas Miracle</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 MED</td>
+  <td>21</td>
+  <td>MED: 6</td>
+  <td>5%</td>
+  <td>5%</td>
+  <td>7.5</td>
+  <td>8</td>
+  <td>0.96x<br>
+  <div></div></td>
+  <td>30.5<br>
+  <div>(<a href="Status_Effects.md#bleed">+4.6 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Sacred_Hammer.md">Sacred Hammer</a></b></td>
   <td>65 MED</td>
   <td>19.5</td>
@@ -11119,7 +11233,8 @@ Bows
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -11135,6 +11250,23 @@ Bows
   <td>31.8<br>
   <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Treesword.md">Kyrsmas Treesword</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 HVY<br>
+  10 STR</td>
+  <td>24</td>
+  <td>HVY: 9.5</td>
+  <td>-</td>
+  <td>-</td>
+  <td>9</td>
+  <td>9</td>
+  <td>0.77x<br>
+  <div></div></td>
+  <td>41.1<br>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
@@ -12317,7 +12449,8 @@ Greatswords
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -12333,6 +12466,23 @@ Greatswords
   <td>31.8<br>
   <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Treesword.md">Kyrsmas Treesword</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 HVY<br>
+  10 STR</td>
+  <td>24</td>
+  <td>HVY: 9.5</td>
+  <td>-</td>
+  <td>-</td>
+  <td>9</td>
+  <td>9</td>
+  <td>0.77x<br>
+  <div></div></td>
+  <td>41.1<br>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
@@ -14200,6 +14350,12 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Spearmint_Shield.md">Spearmint Shield</a></b></td>
+  <td>50 FTD</td>
+  <td>7</td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Legion_Shield.md">Legion Shield</a></b></td>
   <td>60 FTD</td>
   <td>8</td>
@@ -14212,7 +14368,7 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield</a><abbr></abbr></b></td>
+  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield<abbr></abbr></a></b></td>
   <td>60 FTD</td>
   <td>10</td>
   <td><b>✓</b></td>
@@ -14439,6 +14595,12 @@ Shields
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Spearmint_Shield.md">Spearmint Shield</a></b></td>
+  <td>50 FTD</td>
+  <td>7</td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Legion_Shield.md">Legion Shield</a></b></td>
   <td>60 FTD</td>
   <td>8</td>
@@ -14451,7 +14613,7 @@ Shields
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield</a><abbr></abbr></b></td>
+  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield<abbr></abbr></a></b></td>
   <td>60 FTD</td>
   <td>10</td>
   <td><b>✓</b></td>
@@ -14694,8 +14856,8 @@ Pressing Y will change your stance, changing the way you wield your weapon.
 
 -   **Requirements:** [Attribute(s)](Attributes.md) and/or [levels](Power.md) required to wield a weapon.
 -   **Base Damage:** Base weapon damage dealt with 0 investment in scaling attributes.
--   **Penetration:** Weapon damage% ignoring [armor](Outfits.md) resistances. For example 50% PEN vs 50% armor resistance = 25% damage resisted. PEN caps at 50%, but the cap can be removed with the [Million Ton Piercer](Talents.md#million-ton-piercer) or [Ether Overdrive](Talents.md#ether-overdrive) Talents.
--   **Chip Damage:** A percentage of your weapon's scaled damage that goes through block. E.g. 20% chip with 30 damage = 6 damage to blocking opponents. Chip damage is not affected by PEN, and cannot receive most damage modifiers. Attacks that guardbreak do not deal their chip damage.
+-   **Penetration:** Weapon damage% ignoring [armor](Outfits.md) resistances. For example 50% PEN vs 50% armor resistance = 25% damage resisted. PEN caps at 50%, but the cap on Melee PEN can be removed with the [Million Ton Piercer](Talents.md#million-ton-piercer) Talent.
+-   **Chip Damage:** A percentage of your weapon's scaled damage that goes through block. E.g. 20% chip with 30 damage = 6 damage to blocking opponents. Chip damage is not affected by PEN, and cannot receive most damage modifiers and cannot receive PEN. Attacks that guardbreak do not deal their chip damage. If an attack has more than 100% Chip, it will deal more raw damage.
 -   **Scaling:** Attribute scaling for weapons.
 -   **Weight:** Posture damage dealt. Weapons deal 10% more posture damage when two-handed.
 -   **Range:** Horizontal reach of a weapon (not counted by studs).
@@ -14710,7 +14872,7 @@ Pressing Y will change your stance, changing the way you wield your weapon.
     -   Relic: [Relic](Relics.md) rarity weapons that are functionally identical to Legendary Weapons, though they often have more unique obtainment methods. These will be treated as Legendary Weapons as they are functionally identical with only differing drop sources.
         
 -   Alloyed Weapon: Weapons stats from the [Alloyed](Pluripotent_Alloy.md) version. Stats which remain white are the same as the non-alloyed version.
--   Hallowtide: Weapons only obtainable during the [Hallowtide event](Hallowtide.md), which occurs yearly to celebrate Halloween, or with [Hallowtide Medals](Seasonal_Medals.md) at [Blacksmiths](Blacksmith.md) outside of the event. These weapons cannot be dropped but can be passed down normally through the [Hippocampal Pool](Hippocampal_Pool.md) located in the [Fragments of Self](Fragments_of_Self.md).
+-   Event: Weapons only obtainable during their respective Deepwoken event. In most cases, such as [Hallowtide](Hallowtide.md), these events come back around yearly as a seasonal tradition. These weapons can often be obtained year-round through [Blacksmiths](Blacksmith.md) if the player has the respective [Seasonal Medal](Seasonal_Medals.md). These weapons cannot be dropped but can be passed down normally through the [Hippocampal Pool](Hippocampal_Pool.md) located in the [Fragments of Self](Fragments_of_Self.md).
 -   **Boss Weapon:** Weapons that can only be obtained by killing certain [Bosses](Bosses.md). Boss Weapons with additional tags (e.g. Legendary Weapon) will have the other tags prioritized instead.
 -   [**Origin Weapon:**](Origins.md) Weapons exclusive to a specific [Origin](Origins.md). These weapons often have unique obtainment methods.
 -   **Ability-bound Weapons:** Weapons gained from activating a specific ability. These weapons will replace your currently held weapon while active. These weapons may be granted from an [Oath](Oaths.md), [Talent](Talents.md), or a [Resonance](Resonance.md).
@@ -15886,6 +16048,22 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Mint_Piercer.md">Mint Piercer</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>75 LHT</td>
+  <td>16</td>
+  <td>LHT: 7.5</td>
+  <td>10%</td>
+  <td>10%</td>
+  <td>4</td>
+  <td>8.5</td>
+  <td>1.07x<br>
+  <div></div></td>
+  <td>25<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.8 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Kyrstreza.md">Kyrstreza</a></b></td>
   <td>75 LHT</td>
   <td>15</td>
@@ -16873,6 +17051,22 @@ For more in-depth info about the weapon class, see [Rapiers](Rapiers.md).
   <div></div></td>
   <td>22.4<br>
   <div>(<a href="Status_Effects.md#bleed">+3.4 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
+  <td><b><a href="Mint_Piercer.md">Mint Piercer</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>75 LHT</td>
+  <td>16</td>
+  <td>LHT: 7.5</td>
+  <td>10%</td>
+  <td>10%</td>
+  <td>4</td>
+  <td>8.5</td>
+  <td>1.07x<br>
+  <div></div></td>
+  <td>25<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.8 BLD</a>)</div></td>
   <td><b>✗</b></td>
 </tr>
 <tr>
@@ -18401,6 +18595,22 @@ For more in-depth info about the weapon class, see [Clubs](Clubs.md).
   <td><b>✓</b></td>
 </tr>
 <tr>
+  <td><b><a href="Kyrsmas_Miracle.md">Kyrsmas Miracle</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 MED</td>
+  <td>21</td>
+  <td>MED: 6</td>
+  <td>5%</td>
+  <td>5%</td>
+  <td>7.5</td>
+  <td>8</td>
+  <td>0.96x<br>
+  <div></div></td>
+  <td>30.5<br>
+  <div>(<a href="Status_Effects.md#bleed">+4.6 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Sacred_Hammer.md">Sacred Hammer</a></b></td>
   <td>65 MED</td>
   <td>19.5</td>
@@ -19715,6 +19925,22 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>23.2<br>
   <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Miracle.md">Kyrsmas Miracle</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 MED</td>
+  <td>21</td>
+  <td>MED: 6</td>
+  <td>5%</td>
+  <td>5%</td>
+  <td>7.5</td>
+  <td>8</td>
+  <td>0.96x<br>
+  <div></div></td>
+  <td>30.5<br>
+  <div>(<a href="Status_Effects.md#bleed">+4.6 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Sacred_Hammer.md">Sacred Hammer</a></b></td>
@@ -21044,7 +21270,8 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -21060,6 +21287,23 @@ Greatswords are bigger than normal swords, possessing a large grip for the wield
   <td>31.8<br>
   <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Treesword.md">Kyrsmas Treesword</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 HVY<br>
+  10 STR</td>
+  <td>24</td>
+  <td>HVY: 9.5</td>
+  <td>-</td>
+  <td>-</td>
+  <td>9</td>
+  <td>9</td>
+  <td>0.77x<br>
+  <div></div></td>
+  <td>41.1<br>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
@@ -22266,7 +22510,8 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -22282,6 +22527,23 @@ Greatcannons are large cannon weapons, wielded with both hands. These weapons ha
   <td>31.8<br>
   <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Treesword.md">Kyrsmas Treesword</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 HVY<br>
+  10 STR</td>
+  <td>24</td>
+  <td>HVY: 9.5</td>
+  <td>-</td>
+  <td>-</td>
+  <td>9</td>
+  <td>9</td>
+  <td>0.77x<br>
+  <div></div></td>
+  <td>41.1<br>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
@@ -24027,6 +24289,12 @@ Shields are defensive tools that when wielded in your offhand, apply their postu
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Spearmint_Shield.md">Spearmint Shield</a></b></td>
+  <td>50 FTD</td>
+  <td>7</td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Legion_Shield.md">Legion Shield</a></b></td>
   <td>60 FTD</td>
   <td>8</td>
@@ -24039,7 +24307,7 @@ Shields are defensive tools that when wielded in your offhand, apply their postu
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield</a><abbr></abbr></b></td>
+  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield<abbr></abbr></a></b></td>
   <td>60 FTD</td>
   <td>10</td>
   <td><b>✓</b></td>
@@ -24278,6 +24546,12 @@ For more in-depth info about the weapon class, see [Pistols](Pistols.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Spearmint_Shield.md">Spearmint Shield</a></b></td>
+  <td>50 FTD</td>
+  <td>7</td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Legion_Shield.md">Legion Shield</a></b></td>
   <td>60 FTD</td>
   <td>8</td>
@@ -24290,7 +24564,7 @@ For more in-depth info about the weapon class, see [Pistols](Pistols.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield</a><abbr></abbr></b></td>
+  <td><b><a href="Icarus_Sun_Shield.md">Icarus Sun Shield<abbr></abbr></a></b></td>
   <td>60 FTD</td>
   <td>10</td>
   <td><b>✓</b></td>
@@ -25462,6 +25736,22 @@ Every player-obtainable weapon, excluding offhands.
   <td><b>✗</b></td>
 </tr>
 <tr>
+  <td><b><a href="Mint_Piercer.md">Mint Piercer</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>75 LHT</td>
+  <td>16</td>
+  <td>LHT: 7.5</td>
+  <td>10%</td>
+  <td>10%</td>
+  <td>4</td>
+  <td>8.5</td>
+  <td>1.07x<br>
+  <div></div></td>
+  <td>25<br>
+  <div>(<a href="Status_Effects.md#bleed">+3.8 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Kyrstreza.md">Kyrstreza</a></b></td>
   <td>75 LHT</td>
   <td>15</td>
@@ -26491,6 +26781,22 @@ Every player-obtainable weapon, excluding offhands.
   <td>23.2<br>
   <div>(<a href="Status_Effects.md#bleed">+3.5 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Miracle.md">Kyrsmas Miracle</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 MED</td>
+  <td>21</td>
+  <td>MED: 6</td>
+  <td>5%</td>
+  <td>5%</td>
+  <td>7.5</td>
+  <td>8</td>
+  <td>0.96x<br>
+  <div></div></td>
+  <td>30.5<br>
+  <div>(<a href="Status_Effects.md#bleed">+4.6 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Sacred_Hammer.md">Sacred Hammer</a></b></td>
@@ -27776,7 +28082,8 @@ Every player-obtainable weapon, excluding offhands.
   <td><b>✓</b></td>
 </tr>
 <tr>
-  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a> (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td><b><a href="Bloodfouler.md"><font>Bloodfouler</font></a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
   <td>50 HVY<br>
   75 BLD<br>
   LVL 10</td>
@@ -27792,6 +28099,23 @@ Every player-obtainable weapon, excluding offhands.
   <td>31.8<br>
   <div>(<a href="Status_Effects.md#bleed">+4.8 BLD</a>)</div></td>
   <td><b>✓</b></td>
+</tr>
+<tr>
+  <td><b><a href="Kyrsmas_Treesword.md">Kyrsmas Treesword</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 HVY<br>
+  10 STR</td>
+  <td>24</td>
+  <td>HVY: 9.5</td>
+  <td>-</td>
+  <td>-</td>
+  <td>9</td>
+  <td>9</td>
+  <td>0.77x<br>
+  <div></div></td>
+  <td>41.1<br>
+  <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
+  <td><b>✗</b></td>
 </tr>
 <tr>
   <td><b><a href="Hailbreaker.md"><font>Hailbreaker</font></a></b></td>
@@ -29411,3 +29735,5 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
 -   The [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), [Metal Greatsword](Metal_Greatsword.md), [Handcuffs](Handcuffs.md), and [Formless Shard](Formless_Shard.md) are the only weapons to lack a scaling stat. To make up for this, Saintsblade, Metal Greatsword, and Sovereign Bangle have very high base damage; Formless Shard and Handcuffs on the other hand...
     -   The above weapons are also the only weapons in the game that do not naturally benefit from [Proficiency](Traits.md#proficiency)'s weapon scaling increase buff. Scaling Rings will still benefit from your Proficiency even on these weapons, however.
 -   Medium has both the highest individual weapon count, as well as the highest amount of weapon categories, out of all three weapon stats.
+
+Template:Nav

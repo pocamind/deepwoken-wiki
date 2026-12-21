@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Eastern Luminant,
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Simforea LocationR
+LocationLSimforeaLocationR
 
 At the outermost extremities of a vast and ancient mechanism, whose true purpose has long since been swallowed by the passage of ages.
 

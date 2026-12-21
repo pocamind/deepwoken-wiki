@@ -12,7 +12,7 @@ categories: [Vow of Iron Exclusive, Locations, Locations in the First Layer, Ter
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Cathedral's Spire LocationR
+LocationLCathedral's SpireLocationR
 
 TERRITORY OF Lost Celtor
 

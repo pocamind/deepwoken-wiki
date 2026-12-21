@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Igni
 
 # Saramaed Crossing
 
-LocationL Saramaed Crossing LocationR
+LocationLSaramaed CrossingLocationR
 
 LAWLESS TERRITORY OF The Ignition Union
 

@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Valiant Valley LocationR
+LocationLValiant ValleyLocationR
 
 LAWLESS TERRITORY OF The Hundred Legions
 

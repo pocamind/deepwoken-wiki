@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Cerebral Spire LocationR
+LocationLThe Cerebral SpireLocationR
 
 Your surroundings fold in on themselves, their absence forming the pillar that binds these memories together.
 

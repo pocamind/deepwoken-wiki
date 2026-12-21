@@ -10,7 +10,7 @@ notices:
 
 # District of Commerce
 
-LocationL District of Commerce LocationR
+LocationLDistrict of CommerceLocationR
 
 LAWLESS TERRITORY OF Lost Celtor
 

@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Summ
 
 # Summer Isle
 
-LocationL Summer Isle LocationR
+LocationLSummer IsleLocationR
 
 TERRITORY OF The Summer Company
 

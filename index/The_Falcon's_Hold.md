@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Falcon's Hold LocationR
+LocationLThe Falcon's HoldLocationR
 
 A mountain fortress at the edge of the Luminants, contested not only by the machinations of Man, but by the encroaching Void.
 

@@ -10,7 +10,7 @@ notices:
 
 # The Harvest Ritual
 
-LocationL The Harvest Ritual LocationR
+LocationLThe Harvest RitualLocationR
 
 At Hallow's Tide, with reaping blade - o, Ardenstar, we call thy name!
 

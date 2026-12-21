@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Interstice LocationR
+LocationLThe IntersticeLocationR
 
 Just what is this place?
 

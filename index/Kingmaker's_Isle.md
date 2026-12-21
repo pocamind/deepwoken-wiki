@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Kingmaker's Isle LocationR
+LocationLKingmaker's IsleLocationR
 
 LAWLESS TERRITORY OF The Hundred Legions
 

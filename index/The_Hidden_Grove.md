@@ -10,7 +10,7 @@ notices:
 
 # The Hidden Grove
 
-LocationL The hidden grove LocationR
+LocationLThe hidden groveLocationR
 
 TERRITORY OF The Summer Company
 

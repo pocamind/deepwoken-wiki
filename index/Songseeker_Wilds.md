@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant]
 
 # Songseeker Wilds
 
-LocationL Songseeker Wilds LocationR
+LocationLSongseeker WildsLocationR
 
 In these ancient wilds, where the dedicated faithful seek mastery over the Song, the ever-turning wheel of life blurs the line between predator and prey.
 

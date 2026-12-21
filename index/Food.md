@@ -108,11 +108,11 @@ Mantra Damage +10% | Plant | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](C
 |   
 [Candy](Candy.md) | +10% Stomach  
 +5% Water  
-Reduced Hunger Loss +10% | Generic | [Goodie Bag](Goodie_Bag.md) Exclusive |
+Reduced Hunger Loss +10% | Generic | [Hallowtide](Hallowtide.md) Exclusive |
 |   
 [Candy Suncorn](Candy_Suncorn.md) | +10% Stomach  
 +5% Water  
-Health Regeneration +10% | Generic | [Goodie Bag](Goodie_Bag.md) Exclusive |
+Health Regeneration +10% | Generic | [Hallowtide](Hallowtide.md) Exclusive |
 |   
 [Century Finger](Century_Finger.md) | +15% Stomach  
 \-35% Water | Generic | Food-Vendor Exclusive |
@@ -149,6 +149,10 @@ Health Regeneration +25% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfi
 |   
 [Crustacean Meat](Crustacean_Meat.md) | +2% Stomach  
 +2% Water | Meat | [Crustaceous Rex](Crustaceous_Rex.md) (direct drop) |
+|   
+[Deep Gem Gummies](Deep_Gem_Gummies.md) | +35% Stomach  
++35% Water  
+Brain +40% | Generic | [Kyrsmas](Kyrsmas.md) Exclusive |
 |   
 [Dentifilo](Dentifilo.md) | +5% Stomach  
 +2% Water | Generic | Foraged from the grass and ground |
@@ -221,6 +225,10 @@ Deep Gem Effectiveness +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCam
 Scale +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
 1 [Raw Heavy Meat](Raw_Heavy_Meat.md) |
 |   
+[Kyrsan Gingerbread](Kyrsan_Gingerbread.md) | +35% Stomach  
++35% Water  
+Scale +40% | Generic | [Kyrsmas](Kyrsmas.md) Exclusive |
+|   
 [Kyrsdog](Kyrsdog.md) | +50% Stomach  
 +20% Water | Meat | 1 [Bread](Bread.md)  
 1 [Frozen Membrane](Frozen_Membrane.md)  
@@ -278,7 +286,7 @@ Weapon Damage +20% | Plant | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](C
 +9% Water | Plant | Foraged from trees |
 |   
 [Pumpkin](Pumpkin.md) | +15% Stomach  
-+15% Water | Plant | [Goodie Bag](Goodie_Bag.md) Exclusive |
++15% Water | Plant | [Hallowtide](Hallowtide.md) Exclusive |
 |   
 [Pumpkin Pie](Pumpkin_Pie.md) | +50% Stomach  
 +20% Water  
@@ -369,7 +377,7 @@ Ether Regeneration +30% | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCamp
 |   
 [Toffee](Toffee.md) | +10% Stomach  
 +5% Water  
-Weapon Damage +10% | Generic | [Goodie Bag](Goodie_Bag.md) Exclusive |
+Weapon Damage +10% | Generic | [Hallowtide](Hallowtide.md) Exclusive |
 |   
 [Urchin](Urchin.md) | +2% Stomach  
 +0% Water | Meat | Foraged from [First Layer](First_Layer.md) |

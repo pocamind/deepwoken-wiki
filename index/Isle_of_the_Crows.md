@@ -11,7 +11,7 @@ notices:
 
 # Isle of the Crows
 
-LocationL Isle of the Crows LocationR
+LocationLIsle of the CrowsLocationR
 
 The cawwing of crows seems to beckon you inland.
 

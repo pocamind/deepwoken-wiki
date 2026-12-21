@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant, Voidzones]
 
 # The Valley of Heroes
 
-LocationL The Valley of Heroes LocationR
+LocationLThe Valley of HeroesLocationR
 
 Voidzone
 

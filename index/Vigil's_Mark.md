@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant, Territory of The Vigil
 
 # Vigil's Mark
 
-LocationL Vigil's Mark LocationR
+LocationLVigil's MarkLocationR
 
 LAWLESS TERRITORY OF The Vigil of Winds
 

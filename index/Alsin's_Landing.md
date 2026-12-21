@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Alsin's Landing LocationR
+LocationLAlsin's LandingLocationR
 
 The lively fortress of the Justicars - followers of Alsin, devoted to the creed of the Path.
 

@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant, Territory of The Vigil
 
 # Temple of the Blade
 
-LocationL Temple of the Blade LocationR
+LocationLTemple of the BladeLocationR
 
 TERRITORY OF The Vigil of Winds
 

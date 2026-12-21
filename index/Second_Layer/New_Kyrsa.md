@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Second Floor of t
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL New Kyrsa, The Sleeping City LocationR
+LocationLNew Kyrsa, The Sleeping CityLocationR
 
 Far below the Gale, a city of gleaming lights was rekindled by the flames of religious fervour into a grand temple.
 

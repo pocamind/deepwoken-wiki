@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Yarix Yard LocationR
+LocationLYarix YardLocationR
 
 LAWLESS TERRITORY OF The Hundred Legions
 

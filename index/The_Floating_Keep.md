@@ -10,7 +10,7 @@ notices:
 
 # The Floating Keep
 
-LocationL The Floating Keep LocationR
+LocationLThe Floating KeepLocationR
 
 The awe-inspiring moving keep of the mysterious [Spellhardt family](Spellhardt_family.md).
 

@@ -11,7 +11,7 @@ notices:
 
 # The Seranece Mountains
 
-LocationL The Seranece Mountains LocationR
+LocationLThe Seranece MountainsLocationR
 
 The cloud-piercing peaks of the Seranece Mountains beckon those who would seek refuge from the rising sea.
 

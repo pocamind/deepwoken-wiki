@@ -15,9 +15,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Nagatony Photo Booth LocationR
-
-  
+LocationLNagatony Photo BoothLocationR
 
   
 The **Nagatony Photo Booth** is an unofficial Location in _Deepwoken_. It is an [Easter Egg](References_and_Easter_Eggs.md) featuring hidden areas meant to take pictures.

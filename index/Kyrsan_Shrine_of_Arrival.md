@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Second Floor of t
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Kyrsan Shrine of Arrival LocationR
+LocationLKyrsan Shrine of ArrivalLocationR
 
 A brooding darkness welcomes those delving far below the Gale.
 

@@ -12,7 +12,7 @@ categories: [Vow of Iron Exclusive, Locations, Territory of Etrean Royalists]
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Indigo Citadel LocationR
+LocationLThe Indigo CitadelLocationR
 
 TERRITORY OF Etrean Royalists
 

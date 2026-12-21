@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Voidzones, Dungeons]
 
 # Boatman's Watch
 
-LocationL Boatman's Watch LocationR
+LocationLBoatman's WatchLocationR
 
 Voidzone
 

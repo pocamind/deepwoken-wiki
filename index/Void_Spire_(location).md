@@ -12,7 +12,7 @@ notices:
 
 _This page is about the Location. For the [Relic](Relics.md), see [Void Spire](Void_Spire.md)._
 
-LocationL Void Spire LocationR
+LocationLVoid SpireLocationR
 
 Voidzone
 

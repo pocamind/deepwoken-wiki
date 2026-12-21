@@ -8,7 +8,7 @@ categories: [Locations, Voidzones]
 
 # Voidsea
 
-LocationL Voidsea LocationR
+LocationLVoidseaLocationR
 
 Voidzone
 

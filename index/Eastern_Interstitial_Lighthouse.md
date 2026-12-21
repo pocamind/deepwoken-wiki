@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant]
 
 # Eastern Interstitial Lighthouse
 
-LocationL Eastern Interstitial Lighthouse LocationR
+LocationLEastern Interstitial LighthouseLocationR
 
 The only means of transportation to other Luminants. Without it, we may as well be drowned to the outside world.
 

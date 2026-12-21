@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Random Encounters, Etrea, Disaster]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Cinders of Etris LocationR
+LocationLCinders of EtrisLocationR
 
 DEFEND ETRIS OR BRING IT TO ITS KNEES
 

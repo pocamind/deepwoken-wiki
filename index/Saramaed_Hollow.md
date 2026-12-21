@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Dungeons, Locations, Locations in the Eastern
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Saramaed Hollow LocationR
+LocationLSaramaed HollowLocationR
 
 The deeper one digs, the more the fruits of the earth avail themselves, though there are things better left interred within...
 

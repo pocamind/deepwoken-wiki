@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Cent
 
 # Fort Merit
 
-LocationL Fort Merit LocationR
+LocationLFort MeritLocationR
 
 TERRITORY OF The Central Authority
 

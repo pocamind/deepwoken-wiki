@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer]
 
 # Brinepool Passage
 
-LocationL Brinepool Passage LocationR
+LocationLBrinepool PassageLocationR
 
 Warmer waters brush past you with the current, a contrast to the bitter chill beneath your feet.
 

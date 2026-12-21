@@ -10,7 +10,7 @@ notices:
 
 # The Hall of Shattered Wills
 
-LocationL The Hall of Shattered Wills LocationR
+LocationLThe Hall of Shattered WillsLocationR
 
 What inhuman acts of cruelty were committed here?
 

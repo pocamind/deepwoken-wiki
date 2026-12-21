@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant]
 
 # The Starswept Valley
 
-LocationL The Starswept Valley LocationR
+LocationLThe Starswept ValleyLocationR
 
 Glimmers of starlight mingle with the pungent rot that afflicts these lifeless sands.
 

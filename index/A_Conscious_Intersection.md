@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Layer]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL A Conscious Intersection LocationR
+LocationLA Conscious IntersectionLocationR
 
 I am one of many.
 

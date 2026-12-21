@@ -14,7 +14,7 @@ Variants: [Etrean Wilds](Etrean_Wilds.md)
 You are currently viewing the version of this content that only applies to the **[Vow of Iron](Vow_of_Iron.md)** gamemode.  
 For its gameplay counterpart in **[Pathfinder](Pathfinder.md)**, use the above navigation.
 
-LocationL Etrean Wilds LocationR
+LocationLEtrean WildsLocationR
 
 Billowing smoke in the distance. The sound of clashing blades. War has come to Etrea's doorstep.
 

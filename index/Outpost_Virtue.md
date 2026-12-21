@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Outpost Virtue LocationR
+LocationLOutpost VirtueLocationR
 
 TERRITORY OF The Central Authority
 

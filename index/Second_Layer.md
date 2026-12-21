@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, The Depths, Layer 2]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Eternal Gale LocationR
+LocationLThe Eternal GaleLocationR
 
 The harsh winds seem to seep beneath your skin.
 

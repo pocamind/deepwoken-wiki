@@ -10,7 +10,7 @@ notices:
 
 # Caudal Glade
 
-LocationL Caudal Glade LocationR
+LocationLCaudal GladeLocationR
 
 A remote clearing atop the Spine sometimes utilised by the Vigils as a ground for training and mock exercises
 

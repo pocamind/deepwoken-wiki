@@ -10,7 +10,7 @@ notices:
 
 # Glacial Remnant
 
-LocationL Glacial Remnant LocationR
+LocationLGlacial RemnantLocationR
 
 Voidzone
 

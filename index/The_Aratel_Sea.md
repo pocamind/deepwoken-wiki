@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant]
 
 # The Aratel Sea
 
-LocationL The Aratel Sea LocationR
+LocationLThe Aratel SeaLocationR
 
 A turbulent region fraught with disputes major and minor.
 

@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Duke Erisia's Manor LocationR
+LocationLDuke Erisia's ManorLocationR
 
 What was stolen from below lies within.
 

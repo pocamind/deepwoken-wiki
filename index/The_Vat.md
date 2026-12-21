@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Layer, Dung
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Vat LocationR
+LocationLThe VatLocationR
 
 A stench not unlike rotting flesh permeates the air. But where rot and decay is in itself a form of life, something is lacking here.
 

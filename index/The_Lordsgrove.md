@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Hive
 
 # The Lordsgrove
 
-LocationL The Lordsgrove LocationR
+LocationLThe LordsgroveLocationR
 
 LAWLESS TERRITORY OF The Hive
 

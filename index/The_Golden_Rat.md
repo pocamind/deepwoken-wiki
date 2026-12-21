@@ -12,7 +12,7 @@ categories: [Vow of Iron Exclusive, Locations, The Golden Rats]
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Golden Rat LocationR
+LocationLThe Golden RatLocationR
 
 Off with your hats, and three times three!
 

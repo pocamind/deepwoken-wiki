@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Hive
 
 # Greathive Aratel
 
-LocationL Greathive Aratel LocationR
+LocationLGreathive AratelLocationR
 
 TERRITORY OF The Hive
 

@@ -10,7 +10,7 @@ notices:
 
 # Citadel Enclave
 
-LocationL Citadel Enclave LocationR
+LocationLCitadel EnclaveLocationR
 
 Under the watchful eye of the Citadel, the Sons and Daughters of Markor practice the games of war.
 

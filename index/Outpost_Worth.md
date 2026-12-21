@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Outpost Worth LocationR
+LocationLOutpost WorthLocationR
 
 TERRITORY OF The Central Authority
 

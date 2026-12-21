@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Temple Courtyard LocationR
+LocationLTemple CourtyardLocationR
 
 As the temple ruins tower before you, you cannot help but feel like you are being watched.
 

@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Temple of The Forgotten Flame LocationR
+LocationLThe Temple of The Forgotten FlameLocationR
 
 A temple old as the island itself, robbed of its heart.
 

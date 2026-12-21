@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, World Event, Dungeons]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Carnival of Hearts LocationR
+LocationLCarnival of HeartsLocationR
 
 COME ONE, COME ALL! A BRUTAL SERIES OF TRIALS HOSTED BY AELITA AND TILLIAN AWAITS!
 

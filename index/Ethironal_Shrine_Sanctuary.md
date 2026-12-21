@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of th
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Ethironal Shrine Sanctuary LocationR
+LocationLEthironal Shrine SanctuaryLocationR
 
 Stepping into the shrine the storm takes new form.
 

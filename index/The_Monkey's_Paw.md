@@ -8,16 +8,15 @@ categories: [Locations, Locations in the Eastern Luminant]
 
 # The Monkey's Paw
 
-LocationL The Monkey's Paw LocationR
+LocationLThe Monkey's PawLocationR
 
 Be careful what you wish for.
 
   
 
-LocationL Primadon's Hunting Grounds LocationR
+LocationLPrimadon's Hunting GroundsLocationR
 
   
-
   
 
 ## Description

@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of th
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Maw of Ethiron LocationR
+LocationLThe Maw of EthironLocationR
 
 The air around you falls to an unsettling silence. The air is still, as a tower rises above.
 

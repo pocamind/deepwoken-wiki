@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Erisor's Church LocationR
+LocationLErisor's ChurchLocationR
 
 Why does this name speak to me and why do I know it so well?
 

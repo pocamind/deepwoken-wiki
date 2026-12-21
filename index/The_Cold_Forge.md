@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer]
 
 # The Cold Forge
 
-LocationL The Cold Forge LocationR
+LocationLThe Cold ForgeLocationR
 
 Coldheart Fortinbras' fabled lab hums at a precise chill, the perfect temperature for materials of the deep to transform, bending nature's laws in eerie, frostbitten secrecy.
 

@@ -10,7 +10,7 @@ notices:
 
 # Cascabel Bay
 
-LocationL Cascabel Bay LocationR
+LocationLCascabel BayLocationR
 
 TERRITORY OF The Central Authority
 

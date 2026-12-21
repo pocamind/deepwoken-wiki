@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant, Territory of The Minis
 
 # Outpost Antumbra
 
-LocationL Outpost Antumbra LocationR
+LocationLOutpost AntumbraLocationR
 
 TERRITORY OF The Ministry
 

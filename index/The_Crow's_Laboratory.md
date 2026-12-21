@@ -10,7 +10,7 @@ notices:
 
 # The Crow's Laboratory
 
-LocationL The Crow's Laboratory LocationR
+LocationLThe Crow's LaboratoryLocationR
 
 This is surely not a place of honour, for no deed of virtue is commemorated here.
 

@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Voidzones]
 
 # The Entropy Catalyst
 
-LocationL The Entropy Catalyst LocationR
+LocationLThe Entropy CatalystLocationR
 
 Voidzone
 

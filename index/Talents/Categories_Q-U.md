@@ -1,9 +1,9 @@
 ---
 title: "Talents/Categories Q-U"
-revid: 237015
+revid: 237546
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_Q-U
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages transcluding nonexistent sections, In progress with reason, InProgressPages, Talents, Mechanics, Skills]
+categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
 notices:
   - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
@@ -23,6 +23,63 @@ Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories G-K
 Variants: [Talents/Oaths](Oaths.md) · [Talents/Equipment](Equipment.md)
 
 **The information on this page has been _transcluded_ from [Talents](../Talents.md). To change it, edit that page.**
+
+## Foreword
+
+**Here's an explanation on how to use _\[CTRL + F\]_ or _\[F3\]_ for this page. (You can also do this on mobile! Press the 3 dots on the mobile Google browser and tap on "Find in page"!)**
+
+-   FIND A SPECIFIC TALENT: Input the Talent name to find the specific Talent and its requirements.
+    -   _(i.e "Orbital lce" to find the description, requirements, and effect for Orbital lce)_
+-   FIND TALENTS GIVEN A REQUIREMENT: Input an investment number along with its attribute to find Talents that require that many points in that attribute.
+    -   _(i.e "40 Agility" to find Talents that require 40 Agility)_
+-   FIND A GROUP OF TALENTS: Input a tree/category name to find Talents pertaining to that tree/category.
+    -   _(i.e "Butterfly" to find Talents that are within Butterfly)_
+-   Talent requirements display additional and alternative requirements of the Talents.
+    -   Additional requirements on Talents are separated with commas.
+        -   _(i.e Suffocating Impact requires 15 Strength and 35 Galebreathe, written as "15 Strength, 35 Galebreathe")_
+    -   Alternative requirements on Talents are displayed as "OR" or "//".
+        -   "//" is used if there is an alternative individual requirement.
+            -   _(i.e Hell's Partisan requires 35 Flamecharm and \[the Fire Forge Mantra or the Warding Radiance Talent\], written as "35 Flamecharm, [Fire Forge](../Flamecharm.md#fire-forge) (Mantra) // [Warding Radiance](../Talents.md#warding-radiance))_
+        -   "OR" is used if there is an alternative group of requirements.
+            -   _(i.e Murmur: Tacet can be obtained by doing its [obtainment quest](../Cestis.md) OR by obtaining [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md))_
+
+### Talent Tags
+
+Each Talent has a list of tags listed at the very bottom of a Talent. These tags list the Talent's rarity, the name of the individual attribute(s) required to obtain it, any additional stat the Talent may provide, and any additional categories that have been added by the editors. These tags are bracketed, i.e. "\[Strength\]", to allow for easier searching with \[CTRL + F\] / F3, or mobile's Find in page. See above.
+
+List of tags:
+
+-   Notice: Underlined text is replaced with the related value. e.g. "Rarity", as listed below, is replaced with the rarity of the Talent.
+-   General:
+    -   \[Talent Category • Rarity Talent\] - see [below](#card-terminology).
+    -   \[Attribute name\] - the name(s) of the attribute(s) the Talent requires. Attribute categories (\[Mind\], \[Body\], \[Weapon\], and \[Element\]) all have their own tags.
+    -   \[+Stat\] - the name of any additional stat a Talent provides (e.g. \[+Passive Agility\]).
+-   Specific Terms; given if applicable:
+    -   Categories: \[Anti-Sustain\], \[Anti-Heal\], \[[Ardour](../Murmur%253A_Ardour.md)\], \[Armor Durability\], \[Assassination\], \[Attunement Path\], \[Backhit\], \[Bleed\], \[Burn\], \[Charm\], \[Chip Damage\], \[Critical Attack\], \[Damage Buff\], \[Damage Resistance\], \[Debuff\], \[[Deep Gem](../Deep_Gems.md)\], \[Dodge\], \[Feint\], \[Food\], \[Guardbreak\], \[Mantra\], \[Mobility\], \[Multi-Attunement\], \[Murmur\], \[Overcharm\], \[Parry\], \[PEN\], \[Posture Damage Buff\], \[Posture Resistance\], \[Potion\], \[Range\], \[Resonance\], \[[Rhythm](../Murmur%253A_Rhythm.md)\], \[Running Attack\], \[Sanity\], \[Slow\], \[Speed Boost\], \[Static Link\], \[Sustain\], \[[Tacet](../Murmur%253A_Tacet.md)\], \[Tempo\], \[Temporary Health\], \[True Damage\], \[Uppercut\], \[Weapon Attack\], \[Wither\]
+    -   Weapon Types: \[Dagger\] \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Pistol\] \[Dual Pistols\] \[Single Pistol\] \[Offhand Pistol\] \[Rapier\] \[Bow\] \[Club\] \[Spear\] \[Staff\] \[Greataxe\] \[Greatcannon\] \[Greathammer\] \[Greatsword\]
+    -   \[Outfit\] and/or \[Equipment\] or \[Weapon\] - for Talents that are exclusively obtained by equipping an item or Outfit.
+    -   \[Aspect name\], \[Oath name\], \[Origin name\], or \[Weapon category\] if applicable, with hyperlinks.
+-   (Relatively) Unintuitive Terms:
+    -   \[Combat Tag\] - Talents that do not work unless the player is in combat and/or Talents that scale on the quantity of [Combat Tags](../Combat_Tag.md) that the player has.
+    -   \[M1 Tag\] - Talents that proc on criticals with the M1 tag on top of proccing on light attacks OR Talents that provide abilities that have the M1 tag.
+    -   \[[Spec](../Developer_Specs.md)\] - Deepwoken Developer or Moderator exclusive Talents.
+    -   \[Tool\] - Talents that provide a Talent tool. Use the tool to activate the Talent's effects.
+    -   \[Knock\] - Talents that proc upon being knocked **[Unconscious](../Status_Effects.md#unconscious)**, knocking other people Unconscious, or can be used as the Unconscious party.
+    -   \[Grip\] - Talents that proc upon executing a target.
+    -   \[Status Resistance\] - Talents that lessen the effectiveness of specific [Status Effects](../Status_Effects.md).
+    -   \[Economy\] - Talents that either provide some effect upon selling an item, or pertain to the obtainment of loot in some fashion.
+    -   \[Ether Proselyte\] - Talents that are eligible for use with the Ether Proselyte Talent, allowing them to be used on any Attuned Mantra while in the respective [Saint Stance](../Oath%253A_Saintsworn.md).
+    -   \[Vaulted\] - Talents that have been removed from the Talent pool to await balance changes.
+    -   \[Investment Scaling\] - Talents that scale above their base values when you have more than the required amount of attribute investment.
+    -   \[Scale-down\] - Talents that lose effectiveness, or are otherwise downgraded in some fashion, if you do not meet their requirements. Mutually exclusive with \[Hard Requirements\].
+    -   \[Hard Requirements\] - Talents that do not function _unless_ you meet their requirements. Mutually exclusive with \[Scale-down\].
+-   Notes:
+    -   If a prerequisite Talent or Mantra requires an attribute that the listed Talent doesn't, then the attribute tags on the prerequisite will carry-over to the listed one, with these carry-over attribute tags being underlined. The only exception to this are Oath Talents, which will list the Oath's name in the tags instead.  
+        (e.g. [Carnivore](../Talents.md#carnivore) requires 5 Strength & 5 Willpower, while [Grand Feast](../Talents.md#grand-feast) only requires Carnivore. Despite this, Grand Feast will still list \[Strength\] and \[Willpower\] in its tags.
+    -   If a Talent grants Mantra Slots or PEN, then the tags will list \[+Mantra Slots\] or \[+PEN\] respectively without specifying the type.
+    -   The \[Attunement Path\] tag is only given to the parent Talent in the path (e.g. [Wraith Path: Twisted Puppets](../Talents.md#wraith-path-twisted-puppets)).
+
+[See all Talents here](#talents).
 
 ## Mechanics
 
@@ -748,6 +805,51 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 -   Snake Oil \[Common Talent, Charisma\] - Gain 40% more Notes from selling items. This is getting downright criminal. But I'm just a talent description, I can't stop you.
     -   Prerequisite: 30 Charisma
 
+### Snowdrifter
+
+-   **Blizzard Path: Snowdrifter** \[Common Talent\] - Landing a Gale mantra on a [Chilled](../Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](../Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+        
+    -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
+        
+    -   Mutual Exclusives: [Glass Path: Crystallization](../Talents.md#glass-path-crystallization), [Haunted Path: Specter](../Talents.md#haunted-path-specter), [Saint Jay](../Talents.md#saint-jay)  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Attunement Path\] \[Dodge\] \[Mantra\] \[Multi-Attunement\]
+
+-   **Biting Crosswind** \[Common Talent\] - Ice mantras leave enemies [Winded](../Status_Effects.md#winded).
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
+
+-   **Coupe** \[Common Talent\] - At max [Snowflakes](../Status_Effects.md#snowflake), your M1s build [Haunted Gale](../Talents.md#haunted-gale) stacks.
+    
+    -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), [Haunted Gale](../Talents.md#haunted-gale), 40 Frostdraw, 40 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\] \[Weapon Attack\]
+
+-   **Entrechat** \[Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](../Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](../Status_Effects.md#suffocation) them.
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Dodge\] \[Feint\] \[Multi-Attunement\]
+
+-   **Fermata** \[Common Talent\] - The [Chill](../Status_Effects.md#chill) you inflict lasts at least 3 seconds.
+    -   Massively increases the Chill duration of some Mantras, as well as mitigating the downside of [Unyielding Frost](../Talents.md#unyielding-frost).  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 60 Frostdraw, 40 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Multi-Attunement\]
+
+-   **Phantasmic Duet** \[Common Talent\] - [Haunted Gale](../Talents.md#haunted-gale) procs grant 2 [Snowflakes](../Status_Effects.md#snowflake).
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](../Status_Effects.md#haunted) status is gained.  
+        
+    -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), [Haunted Gale](../Talents.md#haunted-gale), 50 Frostdraw, 50 Galebreathe  
+        
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\]
+
 ### Songmaster
 
 -   _**Absolute Pitch**_ \[Advanced Talent, Intelligence\] - You can cast Ritual Mantras instantly.
@@ -803,18 +905,19 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Specter
 
--   Haunted Path: Specter \[Common Talent, Galebreathe\] - Build up spectral energy by performing successful dodges and landing Wind mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\]. Your abilities no longer suffocate enemies.
+-   Haunted Path: Specter \[Common Talent, Galebreathe\] - Build up spectral energy by performing successful dodges and landing Wind mantras. Your abilities no longer suffocate enemies.
     -   Turns your [Galebreathe](../Galebreathe.md) white ([Curved Blade of Winds](../Curved_Blade_of_Winds.md), [Wraithclaw](../Wraithclaw.md), Mantras, [Winded](../Status_Effects.md#winded), etc.).
     -   Increases the potency of the [Winded](../Status_Effects.md#winded) effect from a 5% swing speed reduction to 15%.
     -   Any Talent that **requires** you to have suffocated an enemy beforehand to activate, such as [Silencer's Song](../Talents.md#silencers-song) or [Stifled Jump](../Talents.md#stifled-jump), will be unable to, making them not worth taking.
     -   Any Talent or Mantra that **applies** suffocation will have the status effect replaced with a Haunted Phantom.
-    -   Prerequisites: Haunted Gale, 50 Galebreathe
+    -   Prerequisites: [Haunted Gale](../Talents.md#haunted-gale), 50 Galebreathe
+    -   Mutual exclusives: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)
 
 -   Apparitions \[Common Talent, Galebreathe\] - Your Haunted Phantoms become Apparitions that apply **[Winded](../Status_Effects.md#winded)** on hit. Apparitions cannot be parried if you are in **[Phantom Step](../Status_Effects.md#phantom-step)**.
     -   Apparitions can be parried in "Phantom step" (Possibly a bug)
     -   Landing an ability that would normally apply [Suffocation](../Status_Effects.md#suffocation) or landing a Galebreathe Mantra during [Haunted Gale](../Status_Effects.md#haunted) creates an Apparition.
     -   Apparitions have the same stats as Haunted Gale's Ghosts, with 15 base damage and 5 Galebreathe scaling. Though, their model is very different and Apparitions can proc Specter Talents.
-    -   Prerequisites: Haunted Path: Specter, 50 Galebreathe
+    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 50 Galebreathe
 
 -   Phantom Step \[Common Talent, Galebreathe\] - Press X to begine running at high speeds. While in Phantom Step, your dashes transform into Gale Dashes. (Must have at least 10% Spectral Gauge)
     -   Has a 3 second cooldown on activation.
@@ -824,15 +927,15 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Phantom Step dashes have a 3 second cooldown.
         -   Phantom Step dashes and Gale Dashes have separate cooldowns.
     -   Phantom Step dashes can proc Cyclone Blade.
-    -   Prerequisites: Haunted Path: Specter, 55 Galebreathe
+    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 55 Galebreathe
 
 -   _Vanishing Wraith_ \[Rare Talent, Galebreathe\] - Your 'Aerial Attacks' while in Phantom Step will now teleport you behind your target
-    -   Prerequisites: Phantom Step, 60 Galebreathe
+    -   Prerequisites: [Phantom Step](../Talents.md#phantom-step), 60 Galebreathe
 
 -   _**Possession**_ \[Advanced Talent, Galebreathe\] - After an apparition hits an enemy, receive 7.5% posture damage on all Galebreath attacks for 8 seconds. If the apparition hits while you have Phantom Step active, receive a 7.55% chip damage buff for 6 seconds.
     -   Only applies to Galebreathe Mantras.
     -   The posture damage and chip damage buffs have reduced effects if you have under 75 Galebreathe.
-    -   Prerequisites: Haunted Path: Specter, 75 Galebreathe
+    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 75 Galebreathe
 
 ### Starkindred
 
@@ -980,6 +1083,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   Controlled Combustion \[Common Talent, Charisma, Flamecharm\] - Your Agitating Spark no longer spreads to your allies. All-Consuming Flame no longer applies against allies.
     -   Your Agitating Spark no longer spreads to yourself too.
+    -   Makes Emperor Flame unusable.
     -   In some places, this Talent doesn't work well, spreading to your allies if they are too close to the target.
     -   "All-Consuming Flame" is an old Talent that was merged into [Corpse Explosion](../Talents.md#corpse-explosion); this Talent disables the halved incineration timer effect of your Corpse Explosion against your allies.
     -   Prerequisites: [Agitating Spark](../Talents.md#agitating-spark), 40 Charisma

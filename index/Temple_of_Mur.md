@@ -12,10 +12,9 @@ categories: [Vow of Iron Exclusive, Locations in the Eastern Luminant, Locations
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Temple of Mur LocationR
+LocationLTemple of MurLocationR
 
   
-
   
 
 ## Overview

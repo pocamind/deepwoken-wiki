@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Guilds, Locations]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL \[Guild Name\]'s Base LocationR
+LocationL\[Guild Name\]'s BaseLocationR
 
 The headquarters of \[Guild Name\], and a testament to their achievements.
 

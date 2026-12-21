@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Throne of Lies LocationR
+LocationLThe Throne of LiesLocationR
 
 TERRITORY OF The Ministry
 

@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Territory of The Vigil of Winds, L
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Temple Sparring Hall LocationR
+LocationLTemple Sparring HallLocationR
 
 LAWLESS TERRITORY OF The Vigil of Winds
 

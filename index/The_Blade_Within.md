@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Dungeons]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Blade Within LocationR
+LocationLThe Blade WithinLocationR
 
 Within your mind, many futures present themselves before you. Only your own must stand supreme.
 

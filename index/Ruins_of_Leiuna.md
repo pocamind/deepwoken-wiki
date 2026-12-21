@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Ruins of Leiuna LocationR
+LocationLRuins of LeiunaLocationR
 
 Ash buries its people and the secrets that brought it.
 

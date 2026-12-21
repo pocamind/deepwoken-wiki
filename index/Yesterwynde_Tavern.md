@@ -13,7 +13,7 @@ notices:
 
 _This is about The **Yesterwynde Tavern**, which was created as a part of the event. For more general information on the event and obtainment of the Gilded [Instruments](Instruments.md), see [Nightwish x Deepwoken Promotional Event](Nightwish_x_Deepwoken_Promotional_Event.md)._
 
-LocationL Yesterwynde Tavern LocationR
+LocationLYesterwynde TavernLocationR
 
 Music permeates the halls of this inn between space and time.
 

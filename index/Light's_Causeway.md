@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer, Territory of The Divers, L
 
 # Light's Causeway
 
-LocationL Light's Causeway LocationR
+LocationLLight's CausewayLocationR
 
 LAWLESS TERRITORY OF The Divers
 

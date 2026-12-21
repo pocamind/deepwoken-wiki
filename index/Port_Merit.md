@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Eastern Luminant, Territory of The Cent
 
 # Port Merit
 
-LocationL Port Merit LocationR
+LocationLPort MeritLocationR
 
 TERRITORY OF The Central Authority
 

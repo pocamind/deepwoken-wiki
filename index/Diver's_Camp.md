@@ -10,10 +10,9 @@ notices:
 
 # Diver's Camp
 
-LocationL Diver's Camp LocationR
+LocationLDiver's CampLocationR
 
   
-
   
 
 ## Description

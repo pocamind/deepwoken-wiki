@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer, Dungeons, Layer 1]
 
 # The Diluvian Mechanism
 
-LocationL Diluvian Mechanism LocationR
+LocationLDiluvian MechanismLocationR
 
 An inscrutable mechanism looms in the centre of the hall. Many hearts have been consumed to spur its accursed gears into motion.
 

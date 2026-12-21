@@ -10,7 +10,7 @@ categories: [Locations, Locations in the Eastern Luminant, Voidzones]
 
 _This page is about the Location within the [Voidsea](Voidsea.md). For other uses, see [Moon (disambiguation)](<Moon_(disambiguation).md>)._
 
-LocationL Moon's Eyrie LocationR
+LocationLMoon's EyrieLocationR
 
 Voidzone
 

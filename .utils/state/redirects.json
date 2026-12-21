@@ -1625,8 +1625,8 @@
     "fragment": "Erisore"
   },
   "Erisore Bullet": {
-    "to": "Bullet Casings",
-    "fragment": "Erisore"
+    "to": "Bullets",
+    "fragment": "Bullet Casings"
   },
   "Erudition": {
     "to": "Traits",
@@ -1943,7 +1943,8 @@
     "fragment": "Upgrades, Unlocks, and Modifiers"
   },
   "Free Trainings": {
-    "to": "Leveling"
+    "to": "Power",
+    "fragment": "Training Points"
   },
   "Freshwater": {
     "to": "Fishing",
@@ -1960,8 +1961,8 @@
     "to": "The Frontier Furnace"
   },
   "Frost Bullet": {
-    "to": "Bullet Casings",
-    "fragment": "Frost"
+    "to": "Bullets",
+    "fragment": "Bullet Casings"
   },
   "Frost Grab": {
     "to": "Frostdraw",
@@ -1993,8 +1994,8 @@
     "to": "Payback"
   },
   "Full Trainings": {
-    "to": "Leveling",
-    "fragment": "Full Trainings"
+    "to": "Power",
+    "fragment": "Training Points"
   },
   "Funke": {
     "to": "Funke, Master of Thunder"
@@ -2011,8 +2012,8 @@
     "fragment": "Gae Bolg"
   },
   "Gale Bullet": {
-    "to": "Bullet Casings",
-    "fragment": "Gale"
+    "to": "Bullets",
+    "fragment": "Bullet Casings"
   },
   "Gale Kata": {
     "to": "Training Gear",
@@ -2137,8 +2138,8 @@
     "to": "Treasures"
   },
   "Gold Bullet": {
-    "to": "Bullet Casings",
-    "fragment": "Gold"
+    "to": "Bullets",
+    "fragment": "Bullet Casings"
   },
   "Golden Fool": {
     "to": "The Golden Fool"
@@ -2616,16 +2617,16 @@
     "fragment": "Irithine"
   },
   "Irithine Bullet": {
-    "to": "Bullet Casings",
-    "fragment": "Irithine"
+    "to": "Bullets",
+    "fragment": "Bullet Casings"
   },
   "Iron": {
     "to": "Ores",
     "fragment": "Iron"
   },
   "Iron Bullet": {
-    "to": "Bullet Casings",
-    "fragment": "Iron"
+    "to": "Bullets",
+    "fragment": "Bullet Casings"
   },
   "Iron Confinement": {
     "to": "Iron Vessel",
@@ -5270,8 +5271,8 @@
     "fragment": "Umbrite"
   },
   "Umbrite Bullet": {
-    "to": "Bullet Casings",
-    "fragment": "Umbrite"
+    "to": "Bullets",
+    "fragment": "Bullet Casings"
   },
   "Unbidden": {
     "to": "Curse of the Unbidden"

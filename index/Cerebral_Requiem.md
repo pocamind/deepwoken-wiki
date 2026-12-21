@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Cerebral Requiem LocationR
+LocationLCerebral RequiemLocationR
 
 Woven memories split and fray before you. This is where their story ends.
 

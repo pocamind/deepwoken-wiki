@@ -10,7 +10,7 @@ notices:
 
 # Shrine of Winter
 
-LocationL Shrine of Winter LocationR
+LocationLShrine of WinterLocationR
 
 Winter's call beckons you to join its frozen embrace.
 

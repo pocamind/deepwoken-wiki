@@ -10,7 +10,7 @@ notices:
 
 # The Forest of Lights
 
-LocationL The Forest of Lights LocationR
+LocationLThe Forest of LightsLocationR
 
 Radiant nettle polyps sway in the currents, swathing the cliff's edge in their bioluminescence. Tainted light bleeds out, a lie that paints the deathmasks of fools who go astray.
 

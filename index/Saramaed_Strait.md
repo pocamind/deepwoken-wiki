@@ -10,7 +10,7 @@ notices:
 
 # Saramaed Strait
 
-LocationL Saramaed Strait LocationR
+LocationLSaramaed StraitLocationR
 
 Curled alongside a jagged landscape, the waters here seem less choppy than the land it borders.
 

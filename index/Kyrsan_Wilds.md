@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Second Floor of t
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Kyrsan Wilds LocationR
+LocationLKyrsan WildsLocationR
 
 Deep cavern walls painted with the serene glow of starlight emanating from a city lost to time.
 

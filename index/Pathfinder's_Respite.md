@@ -10,7 +10,7 @@ notices:
 
 # Pathfinder's Respite
 
-LocationL Pathfinder's Respite LocationR
+LocationLPathfinder's RespiteLocationR
 
 A peaceful grotto to escape the horrors of a cursed land lost to time.
 

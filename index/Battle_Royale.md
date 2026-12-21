@@ -8,7 +8,7 @@ categories: [StubPages, World Event]
 
 # Battle Royale
 
-LocationL Battle Royale LocationR
+LocationLBattle RoyaleLocationR
 
 Starting from scratch, warriors from across Lumen compete to be the last one standing!
 

@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant, Voidzones]
 
 # Crypt of the Unbroken
 
-LocationL Crypt of the Unbroken LocationR
+LocationLCrypt of the UnbrokenLocationR
 
 Voidzone
 

@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Crucible of the Unbroken LocationR
+LocationLCrucible of the UnbrokenLocationR
 
 The only thing holding you together appears to be an unbreakable sense of pride.
 

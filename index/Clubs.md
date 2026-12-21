@@ -144,6 +144,22 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td><b>✓</b></td>
 </tr>
 <tr>
+  <td><b><a href="Kyrsmas_Miracle.md">Kyrsmas Miracle</a><br>
+  (<a href="Status_Effects.md#bleed">Bleed</a>)</b></td>
+  <td>60 MED</td>
+  <td>21</td>
+  <td>MED: 6</td>
+  <td>5%</td>
+  <td>5%</td>
+  <td>7.5</td>
+  <td>8</td>
+  <td>0.96x<br>
+  <div>0.6s Attack Duration</div></td>
+  <td>30.5<br>
+  <div>(<a href="Status_Effects.md#bleed">+4.6 BLD</a>)</div></td>
+  <td><b>✗</b></td>
+</tr>
+<tr>
   <td><b><a href="Sacred_Hammer.md">Sacred Hammer</a></b></td>
   <td>65 MED</td>
   <td>19.5</td>

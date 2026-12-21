@@ -10,7 +10,7 @@ notices:
 
 # The Vashtir Sea
 
-LocationL The Vashtir Sea LocationR
+LocationLThe Vashtir SeaLocationR
 
 Although named after the legendary dynasty of Etrean rulers, these waters bear the marks of their dominion no longer.
 

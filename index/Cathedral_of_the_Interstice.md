@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer, Territory of Lost Celtor]
 
 # Cathedral of the Interstice
 
-LocationL Cathedral of the Interstice LocationR
+LocationLCathedral of the IntersticeLocationR
 
 TERRITORY OF Lost Celtor
 

@@ -1,6 +1,6 @@
 ---
 title: Interluminary Parasol
-revid: 236683
+revid: 237600
 source: https://deepwoken.fandom.com/wiki/Interluminary_Parasol
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, World Event, Monsters, Bosses]
@@ -135,6 +135,8 @@ Jump
 ## Loot Table/Rewards
 
 The Parasol drops an assortment of late game items, such as [Relics](Relics.md) and the exclusive [Parasol Planter](Parasol_Planter.md).
+
+The number of chests and relics in the chests scales on how many players were in the server, the [Charged Parasol Part](Charged_Parasol_Part.md) and [Parasol Part](Parasol_Part.md) chance of dropping instead of [Raw Parasol Brain](Raw_Parasol_Brain.md) **may** increase relative to the amount of players that were in the server.
 
 ### 
 

@@ -11,10 +11,9 @@ notices:
 
 # Ironfist Island
 
-LocationL Ironfist Island LocationR
+LocationLIronfist IslandLocationR
 
   
-
   
 
 ## Description

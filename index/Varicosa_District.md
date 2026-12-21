@@ -8,7 +8,7 @@ categories: [Locations, Locations in the First Layer, Territory of Lost Celtor, 
 
 # Varicosa District
 
-LocationL Varicosa District LocationR
+LocationLVaricosa DistrictLocationR
 
 LAWLESS TERRITORY OF Lost Celtor
 

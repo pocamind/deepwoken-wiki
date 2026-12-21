@@ -10,7 +10,7 @@ notices:
 
 # Minityrsa Bight
 
-LocationL Minityrsa Bight LocationR
+LocationLMinityrsa BightLocationR
 
 The glacial cold snarls and pulls at a ship’s hull, longing to claim yet more souls.
 

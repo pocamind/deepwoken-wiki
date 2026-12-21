@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Birdcage LocationR
+LocationLThe BirdcageLocationR
 
 Now abandoned, the floors still void of the ashes they so desparately crave.
 

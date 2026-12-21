@@ -16,7 +16,7 @@ Variants: [Minityrsa (Vow of Iron)](<Minityrsa_(Vow_of_Iron).md>)
 You are currently viewing the version of this content that only applies to the **[Pathfinder](Pathfinder.md)** gamemode.  
 For its gameplay counterpart in **[Vow of Iron](Vow_of_Iron.md)**, use the above navigation.
 
-LocationL Minityrsa LocationR
+LocationLMinityrsaLocationR
 
 Ocean water freezes against the stone, as if trying to climb onto the shore.
 

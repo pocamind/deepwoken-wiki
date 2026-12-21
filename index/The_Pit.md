@@ -12,7 +12,7 @@ notices:
 
 # The Pit
 
-LocationL The Pit LocationR
+LocationLThe PitLocationR
 
 Only one can stay at the center of this place.
 

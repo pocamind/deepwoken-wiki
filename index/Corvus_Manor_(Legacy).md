@@ -11,10 +11,9 @@ notices:
 
 # Corvus Manor (Legacy)
 
-LocationL Corvus Manor LocationR
+LocationLCorvus ManorLocationR
 
   
-
   
 
 ## Description

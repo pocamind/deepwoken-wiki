@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Pillar Peak LocationR
+LocationLPillar PeakLocationR
 
 LAWLESS TERRITORY OF The Hundred Legions
 

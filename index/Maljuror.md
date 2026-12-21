@@ -1,6 +1,6 @@
 ---
 title: Maljuror
-revid: 236117
+revid: 237518
 source: https://deepwoken.fandom.com/wiki/Maljuror
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enemies, Random Encounters, The Starkindred Church, Humanoids with Unobtainable Outfits]
@@ -116,7 +116,7 @@ Killing them rewards you with a [chest](Chests_&_Sacks.md) with regular [Songsee
 ## Trivia
 
 -   The prefix 'Mal-' means bad or ill, and a juror is someone who takes an oath, combining these gives you 'Bad Oath taker', or simplified to 'Oathbreaker'.
--   Malijurors became like this because of Ichor's rejection, in result of them "losing faith and falling into sin, punished by divinity within them that twisted them into wretched beasts."[\[1\]](#cite-note-samael-1)
+-   Maljurors became like this because of Ichor's rejection, in result of them "losing faith and falling into sin, punished by divinity within them that twisted them into wretched beasts."[\[1\]](#cite-note-samael-1)
 
 ## References
 

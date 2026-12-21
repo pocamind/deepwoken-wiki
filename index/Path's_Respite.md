@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Path's Respite LocationR
+LocationLPath's RespiteLocationR
 
 A rest stop carved out from the untamed wilds by a conglomerate of Pathfinder companies.
 

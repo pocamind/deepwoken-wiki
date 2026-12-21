@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Firfire Cliffs LocationR
+LocationLFirfire CliffsLocationR
 
 The sound of harsh winds falls away. You've escaped that place but for how long?
 

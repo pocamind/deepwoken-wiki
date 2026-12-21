@@ -14,7 +14,7 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL The Unearthed Colosseum LocationR
+LocationLThe Unearthed ColosseumLocationR
 
 Overcome the challenges ahead and you shall be greatly rewarded.
 

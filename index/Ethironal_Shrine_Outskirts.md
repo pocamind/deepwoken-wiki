@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of th
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Ethironal Shrine Outskirts LocationR
+LocationLEthironal Shrine OutskirtsLocationR
 
 You awake to a land covered in frost, the wind piercing your ears like the cries of lost souls.
 

@@ -8,7 +8,7 @@ categories: [Locations, Locations in the Etrean Luminant, Territory of The Vigil
 
 # Isle of Vigils
 
-LocationL Isle of Vigils LocationR
+LocationLIsle of VigilsLocationR
 
 TERRITORY OF The Vigil of Winds
 

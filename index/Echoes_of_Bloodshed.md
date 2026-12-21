@@ -12,7 +12,7 @@ categories: [Pathfinder Exclusive, Locations, Chime of Conflict Arenas]
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
-LocationL Echoes of Bloodshed LocationR
+LocationLEchoes of BloodshedLocationR
 
 When all is said and done, all that will be remembered of this battle are the steps you each took in the dance of bloodshed.
 

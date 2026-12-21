@@ -10,7 +10,7 @@ notices:
 
 # Starfield Tundra
 
-LocationL Starfield Tundra LocationR
+LocationLStarfield TundraLocationR
 
 Voidzone
 

@@ -10,7 +10,7 @@ notices:
 
 # Ancient Rotlands
 
-LocationL Ancient Rotlands LocationR
+LocationLAncient RotlandsLocationR
 
 Voidzone
 

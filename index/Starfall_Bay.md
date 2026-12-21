@@ -10,7 +10,7 @@ notices:
 
 # Starfall Bay
 
-LocationL Starfall Bay LocationR
+LocationLStarfall BayLocationR
 
 Showered in starfall and sheltered by the sky-piercing peaks of Aratel, these waters are a sanctuary for all kinds of life.
 

@@ -13,7 +13,7 @@ notices:
 
 _This is about The **72 Seasons** inn, which was created as a part of the event. For more general information on the event, see [Metallica x Deepwoken '72 Seasons' Listening Party](<Metallica_x_Deepwoken_'72_Seasons'_Listening_Party.md>)._
 
-LocationL The 72 Seasons LocationR
+LocationLThe 72 SeasonsLocationR
 
 Music permeates the halls of this inn between space and time.
 
