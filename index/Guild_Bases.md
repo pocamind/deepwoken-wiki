@@ -1,6 +1,6 @@
 ---
 title: Guild Bases
-revid: 229680
+revid: 237869
 source: https://deepwoken.fandom.com/wiki/Guild_Bases
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Guilds, Locations]

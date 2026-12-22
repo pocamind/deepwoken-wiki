@@ -1,6 +1,6 @@
 ---
 title: "Rat's Den"
-revid: 230707
+revid: 237912
 source: https://deepwoken.fandom.com/wiki/Rat's_Den
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant, Territory of The Golden Rats, Lawless Territory]
@@ -17,7 +17,6 @@ LocationLRat's DenLocationR
 A den of valiant outlaws and illustrous mercenaries, constructed as a mirror image of its far more glamorous predecessor.
 
   
-
 **Rat's Den** is a location in _Deepwoken._ It is a landmark in [Burning Stone Gardens](Burning_Stone_Gardens.md) found in [Upper Erisia](Upper_Erisia.md).
 
 ## Overview

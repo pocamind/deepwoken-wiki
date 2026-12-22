@@ -1,6 +1,6 @@
 ---
 title: Fisher Hut
-revid: 228303
+revid: 237862
 source: https://deepwoken.fandom.com/wiki/Fisher_Hut
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Articles with conjectural titles, Locations, Locations in the Etrean Luminant]

@@ -1,6 +1,6 @@
 ---
 title: Fort Merit
-revid: 227123
+revid: 237863
 source: https://deepwoken.fandom.com/wiki/Fort_Merit
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant, Territory of The Central Authority]
@@ -15,7 +15,6 @@ TERRITORY OF The Central Authority
 Once a prison at the edge of Etrean influence, now a forward base for the Authority.
 
   
-
 **Fort Merit** is a location in _Deepwoken._ It is a landmark on [Aratel Island](Aratel_Island.md) found in the [Aratel Sea](The_Aratel_Sea.md).
 
 ## Overview
@@ -102,7 +101,7 @@ A bar for Authority Ensign to relax on their time off.
 
 ## Quests
 
-### **[Brutus Quest (Fortitude Uncap)](Attributes_Unbound.md)**
+### [Brutus Quest (Fortitude Uncap)](Attributes_Unbound.md)
 
 -   Reach 75 Fortitude.
 -   Talk to Brutus, this will result in Brutus damaging you until you are knocked granting you Fortitude Unbound card. (As a result, you can be easily gripped, best to come with a companion)

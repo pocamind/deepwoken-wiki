@@ -1,6 +1,6 @@
 ---
 title: Luminants
-revid: 196465
+revid: 237881
 source: https://deepwoken.fandom.com/wiki/Luminants
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Map, Locations]

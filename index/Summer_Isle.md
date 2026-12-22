@@ -1,6 +1,6 @@
 ---
 title: Summer Isle
-revid: 226003
+revid: 237937
 source: https://deepwoken.fandom.com/wiki/Summer_Isle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant, Territory of The Summer Company]

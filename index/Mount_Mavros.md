@@ -1,6 +1,6 @@
 ---
 title: Mount Mavros
-revid: 213454
+revid: 237891
 source: https://deepwoken.fandom.com/wiki/Mount_Mavros
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Stub pages without reason, StubPages, Locations, Locations in Battle Royale, Territory of The Hundred Legions, Lawless Territory]
@@ -21,7 +21,6 @@ LAWLESS TERRITORY OF The Hundred Legions
 Far to the west, warriors are forged in the heat of battle.
 
   
-
 **Mount Mavros** is a location in _Deepwoken_. It is one of the unique areas exclusive to the [Battle Royale](Battle_Royale.md) gamemode.
 
 ## Overview

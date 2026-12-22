@@ -1,6 +1,6 @@
 ---
 title: The Hidden Village
-revid: 234022
+revid: 237972
 source: https://deepwoken.fandom.com/wiki/The_Hidden_Village
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
@@ -17,7 +17,6 @@ LocationLThe Hidden VillageLocationR
 A village created far away from the watchful eyes of the Stonelife Lord.
 
   
-
 **The Hidden Village** is a location found in _Deepwoken_. It is a landmark found in the [Towerstruck Lands](Towerstruck_Lands.md).
 
 ## Description

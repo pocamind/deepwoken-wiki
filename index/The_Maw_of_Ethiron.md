@@ -1,6 +1,6 @@
 ---
 title: The Maw of Ethiron
-revid: 213409
+revid: 237975
 source: https://deepwoken.fandom.com/wiki/The_Maw_of_Ethiron
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of the Second Layer]

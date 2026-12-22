@@ -1,6 +1,6 @@
 ---
 title: Fragments of Self
-revid: 237078
+revid: 237968
 source: https://deepwoken.fandom.com/wiki/Fragments_of_Self
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Layer, Death, The Depths]
@@ -19,7 +19,6 @@ LocationLFragments of SelfLocationR
 What will become of us?
 
   
-
 **Fragments of Self** is a location in _Deepwoken_. It is a sub-location in [The Depths](The_Depths.md), yet also a place entirely within your mind...
 
 ## Overview
@@ -48,7 +47,7 @@ Located before Self, a statue that allows you to pay 1000 [Robux](https://roblox
 
 _Main page: [Self](Self.md)_
 
-### **The Legacy menu**
+### The Legacy menu
 
 The legacy menu upon wiping
 
@@ -63,7 +62,7 @@ The Captain, otherwise known as Captain Orlandeau, was previously located on the
 ## Trivia
 
 -   The music for this area is [The End.](Deepwoken_OST.md#the-end) by Naktigonis
-    -   This track also plays while under the effects of a Void Spire.
+    -   This track also plays while under the effects of a [Void Spire](Void_Spire.md).
 -   If you fall off one of the islands, you will be teleported back to spawn, falling down from above.
 -   You cannot M1 or use Mantras here, but you can use your weapon's critical or side-hand pistol (if you have one equipped), though it can't interact with the environment.
 -   You aren't supposed to die here, as fall damage and any form of PVP damage is disabled, starving also only drains the player's health down to 50%, and Boulder does not execute you, but it is possible to bleed out from starvation and loss of thirst, most easily achieved by food poisoning. Dying here will simply respawn you in the same server.

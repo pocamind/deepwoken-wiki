@@ -1,6 +1,6 @@
 ---
 title: Cerebral Requiem
-revid: 211365
+revid: 237898
 source: https://deepwoken.fandom.com/wiki/Cerebral_Requiem
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages without reason, StubPages, Locations]
@@ -19,7 +19,6 @@ LocationLCerebral RequiemLocationR
 Woven memories split and fray before you. This is where their story ends.
 
   
-
 **Cerebral Requiem** is a location in _Deepwoken_. It is a sub-location in [The Throne of Lies](The_Throne_of_Lies.md).
 
 ## Overview

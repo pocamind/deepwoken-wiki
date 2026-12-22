@@ -1,6 +1,6 @@
 ---
 title: Citadel Enclave
-revid: 231918
+revid: 237836
 source: https://deepwoken.fandom.com/wiki/Citadel_Enclave
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Locations]

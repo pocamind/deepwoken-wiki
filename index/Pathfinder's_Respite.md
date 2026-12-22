@@ -1,6 +1,6 @@
 ---
 title: "Pathfinder's Respite"
-revid: 229501
+revid: 237908
 source: https://deepwoken.fandom.com/wiki/Pathfinder's_Respite
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Locations, Locations in the Etrean Luminant]

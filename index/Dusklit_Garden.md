@@ -1,6 +1,6 @@
 ---
 title: Dusklit Garden
-revid: 169464
+revid: 237848
 source: https://deepwoken.fandom.com/wiki/Dusklit_Garden
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Locations]

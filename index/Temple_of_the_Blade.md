@@ -1,6 +1,6 @@
 ---
 title: Temple of the Blade
-revid: 228986
+revid: 237942
 source: https://deepwoken.fandom.com/wiki/Temple_of_the_Blade
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Etrean Luminant, Territory of The Vigil of Winds]
@@ -15,7 +15,6 @@ TERRITORY OF The Vigil of Winds
 A solemn sanctuary carved in the stone, where warriors hone the dancing steps of war.
 
   
-
 **Temple of the Blade** is a location in _Deepwoken_. It is a sub-location in the [Isle of Vigils](Isle_of_Vigils.md).
 
 ## Description

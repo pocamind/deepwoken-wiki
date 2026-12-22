@@ -1,6 +1,6 @@
 ---
 title: The Cerebral Spire
-revid: 228329
+revid: 237950
 source: https://deepwoken.fandom.com/wiki/The_Cerebral_Spire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages without reason, StubPages, Locations]
@@ -19,8 +19,7 @@ LocationLThe Cerebral SpireLocationR
 Your surroundings fold in on themselves, their absence forming the pillar that binds these memories together.
 
   
-
-The Cerebral Spire is a Location in _Deepwoken_. It is exclusive to the [Vow of Iron](Vow_of_Iron.md) gamemode.
+**The Cerebral Spire** is a Location in _Deepwoken_. It is exclusive to the [Vow of Iron](Vow_of_Iron.md) gamemode.
 
 ## Description
 

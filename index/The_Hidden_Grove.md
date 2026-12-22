@@ -1,6 +1,6 @@
 ---
 title: The Hidden Grove
-revid: 180760
+revid: 237971
 source: https://deepwoken.fandom.com/wiki/The_Hidden_Grove
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Locations, Locations in the Eastern Luminant]
@@ -15,8 +15,6 @@ LocationLThe hidden groveLocationR
 TERRITORY OF The Summer Company
 
   
-  
-
 **The Hidden Grove** was a location in _Deepwoken_. It was a small cave behind [Summer Isle](Summer_Isle.md).
 
 ## Overview
@@ -27,8 +25,6 @@ The Hidden Grove featured a waterfall and flower fountain. To activate the fount
 -   Summer: [Empyrean Lotus](Primordial_Lotuses.md#empyrean-lotus), [Hellfire Lotus](Primordial_Lotuses.md#hellfire-lotus).
 -   Autumn: [Skyvalor Lotus](Primordial_Lotuses.md#skyvalor-lotus), [Zephyr Lotus](Primordial_Lotuses.md#zephyr-lotus).
 -   Winter: [Brilliant Lotus](Primordial_Lotuses.md#brilliant-lotus), [Skyvalor Lotus](Primordial_Lotuses.md#skyvalor-lotus).
-
-  
 
 ## Trivia
 

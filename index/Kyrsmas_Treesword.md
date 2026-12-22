@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Treesword
-revid: 237760
+revid: 237812
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Treesword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Heavy Weapons, Event Item, Kyrsmas]

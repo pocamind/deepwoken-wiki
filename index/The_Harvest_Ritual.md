@@ -1,6 +1,6 @@
 ---
 title: The Harvest Ritual
-revid: 235717
+revid: 237970
 source: https://deepwoken.fandom.com/wiki/The_Harvest_Ritual
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Locations, Dungeons]
@@ -18,4 +18,4 @@ At Hallow's Tide, with reaping blade - o, Ardenstar, we call thy name!
 
 ## Description
 
-The Harvest Ritual is the arena where the players fight [The Harvestman](The_Harvestman.md).
+**The Harvest Ritual** is a location in _Deepwoken_. It is the arena where the players fight [The Harvestman](The_Harvestman.md).

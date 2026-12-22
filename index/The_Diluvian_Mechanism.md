@@ -1,6 +1,6 @@
 ---
 title: The Diluvian Mechanism
-revid: 236489
+revid: 237961
 source: https://deepwoken.fandom.com/wiki/The_Diluvian_Mechanism
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer, Dungeons, Layer 1]
@@ -79,7 +79,7 @@ While not required, things listed below can prove to make your experience much e
 -   [Stormseye](Stormseye.md) (15+)
 -   [Enchant Stones](Enchant_Stone.md) (25, 40+)
 -   [Enchant Grease](Enchant_Grease.md) (25, 40+)
--   [Authority Commander,](Authority_Commander.md) [Ignition Deepdelver](Ignition_Deepdelver.md) (40+)
+-   [Authority Commander](Authority_Commander.md), [Ignition Deepdelver](Ignition_Deepdelver.md) (40+)
 -   Relic Chests (Wave 25 & 50)
 -   [Railblade](Railblade.md), [Light's Final Toll](<Light's_Final_Toll.md>), [Gran Sudaruska](Gran_Sudaruska.md) and [Ignition Deepcrusher](Ignition_Deepcrusher.md) (40+)
 -   Guaranteed 2 Star Loot, Only Layer 2 Loot (40+)

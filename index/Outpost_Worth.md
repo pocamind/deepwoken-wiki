@@ -1,6 +1,6 @@
 ---
 title: Outpost Worth
-revid: 228048
+revid: 237905
 source: https://deepwoken.fandom.com/wiki/Outpost_Worth
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Stub pages without reason, StubPages, Locations, Locations in the Eastern Luminant, Territory of The Central Authority]
@@ -18,7 +18,6 @@ LocationLOutpost WorthLocationR
 
 TERRITORY OF The Central Authority
 
-  
   
 
 ## Description

@@ -1,6 +1,6 @@
 ---
 title: The City of the Drowned
-revid: 216283
+revid: 237953
 source: https://deepwoken.fandom.com/wiki/The_City_of_the_Drowned
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, Locations, Locations in the First Layer, Territory of Lost Celtor, Lawless Territory]
@@ -34,7 +34,7 @@ The city is patrolled by watchers that summon pairs of [Hollow Angel](Hollow_Ang
 
 -   [Raphael](Raphael.md), a mysterious [Celtor](Celtor.md) offering the player the **unfinished quest** to find "Morning".
 -   [Lucy](Lucy.md), a [Gremor](Gremor.md) NPC sprawled on the ground who appears to have a grudge against [The Divers](The_Divers.md). She may be slightly insane as she mentions "voices" talking to her.
--   [Petris](Petris.md), a middle-aged [Etrean](Etrean.md) in **The City of the Drowned**, right next to the Merchant Stalls where the static [Nautilodaunt](Nautilodaunt.md) spawns. Seemingly killed by [The Ferryman](The_Ferryman.md) after he thought the [Krulian](Krulian.md) would grant him gifts, free of charge. He also hints towards how to summon [The Ferryman](The_Ferryman.md).
+-   [Petris](Petris.md), a middle-aged [Etrean](Etrean.md) in The City of the Drowned, right next to the Merchant Stalls where the static [Nautilodaunt](Nautilodaunt.md) spawns. Seemingly killed by [The Ferryman](The_Ferryman.md) after he thought the [Krulian](Krulian.md) would grant him gifts, free of charge. He also hints towards how to summon [The Ferryman](The_Ferryman.md).
 -   [Jeremiah](Jeremiah.md), an NPC that is located in the [Varicosa District](Varicosa_District.md), you can trade [Deep Gems](Mantra_Modifiers.md) with him for random items.
 -   [Nostor](Nostor,_Master_of_Shadow.md), a spelltrainer who can help you acquire [Shadowcast](Shadowcast.md) or upgrade your existing Shadowcast Mantras.
 -   [Gild](Gild.md) is an old [Celtor](Celtor.md) that has been stuck in the depths ever since Celtor sank below the Tides.

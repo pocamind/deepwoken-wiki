@@ -1,6 +1,6 @@
 ---
 title: The Birdcage
-revid: 192896
+revid: 237948
 source: https://deepwoken.fandom.com/wiki/The_Birdcage
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]

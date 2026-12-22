@@ -1,6 +1,6 @@
 ---
 title: Glacial Remnant
-revid: 230308
+revid: 237866
 source: https://deepwoken.fandom.com/wiki/Glacial_Remnant
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Locations in the Etrean Luminant, Voidzones]

@@ -1,6 +1,6 @@
 ---
 title: Starfield Tundra
-revid: 217921
+revid: 237935
 source: https://deepwoken.fandom.com/wiki/Starfield_Tundra
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Locations in the Etrean Luminant, Voidzones]

@@ -1,6 +1,6 @@
 ---
 title: "Duke Erisia's Laboratory"
-revid: 184063
+revid: 237846
 source: https://deepwoken.fandom.com/wiki/Duke_Erisia's_Laboratory
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Stub pages without reason, StubPages, Locations, Dungeons, Locations in the Etrean Luminant]

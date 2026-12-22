@@ -1,6 +1,6 @@
 ---
 title: "Light's Causeway"
-revid: 213434
+revid: 237879
 source: https://deepwoken.fandom.com/wiki/Light's_Causeway
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer, Territory of The Divers, Lawless Territory]
@@ -16,7 +16,7 @@ In a narrow crook of the wastes, light beams out and offers respite to the Diver
 
   
 
-Light's Causeway is a location in Deepwoken. It is a sub-location of [Castle Light](Castle_Light.md).
+**Light's Causeway** is a location in Deepwoken. It is a sub-location of [Castle Light](Castle_Light.md).
 
 ## Overview
 

@@ -1,6 +1,6 @@
 ---
 title: "Path's Respite"
-revid: 208859
+revid: 237906
 source: https://deepwoken.fandom.com/wiki/Path's_Respite
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
@@ -17,7 +17,6 @@ LocationLPath's RespiteLocationR
 A rest stop carved out from the untamed wilds by a conglomerate of Pathfinder companies.
 
   
-
 **Path's Respite** is a location in _Deepwoken_. It is a sub-location found in [Lower Erisia](Lower_Erisia.md).
 
 ## Overview

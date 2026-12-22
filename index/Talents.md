@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237786
+revid: 238003
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -331,7 +331,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: 15 Strength, 35 Galebreathe  
         
-    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\] \[Flourish\] \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\] \[Flourish\] \[Suffocation\] \[Weapon Attack\]
 
 -   **Stifled Jump** \[Rare Talent\] - **[Suffocating](Status_Effects.md#suffocation)** now applies **[Dazed](Status_Effects.md#dazed)** if enemies jump. Suffocated PvE enemies now also get **[Sluggish](Status_Effects.md#sluggish)** when they are suffocated. (+2 Passive Agility)
     -   The Daze effect lasts for 1 second.
@@ -339,7 +339,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Suffocating Impact](#suffocating-impact)  
         
-    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\]
+    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\] \[Suffocation\]
 
 -   **Vacuum Punch** \[Common Talent\] - Your [Gale Punch](Galebreathe.md#gale-punch) pulls enemies in before you hit them.
     -   Gale Punch will now pull players towards the user during the windup of the Mantra. (Cannot be feinted)
@@ -497,7 +497,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Composite Path: Alloyblood](#composite-path-alloyblood), 65 Bloodrend, 65 Ironsing  
         
-    -   Tags: \[Bloodrend\] \[Ironsing\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Ironsing\] \[Blood Poison\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
 
 ### Amoran Seeker
 
@@ -616,7 +616,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Backhit\] \[Block\] \[Mantra\]
 
 -   **Arc Module: Leap** \[Oath Talent\] - In Arc Suit Holding Spacebar after double jumping propels you up for a short duration.
     -   Allows you to double jump while in [Arc Suit](Oath%253A_Arcwarder.md#arc-suit).
@@ -753,7 +753,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Etrean Siege Cuirass](Etrean_Siege_Cuirass.md)  
         
-    -   Tags: \[Fortitude\] \[Willpower\] \[+Posture\] \[+Sanity\]
+    -   Tags: \[Fortitude\] \[Willpower\] \[+Posture\] \[+Sanity\] \[Posture Recovery\]
 
 -   **Braced Collapse** \[Common Talent\] - After being block broken, the next attack to hit you deals reduced damage.
     -   After being block broken, reduce the next instance of damage by 20%. This has no cooldown.  
@@ -769,7 +769,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 5 Fortitude  
         
-    -   Tags: \[Fortitude\] \[+Posture\] \[Mobility\] \[Status Resistance\]
+    -   Tags: \[Fortitude\] \[+Posture\] \[Block\] \[Mobility\] \[Status Resistance\]
 
 -   **Perseverance** \[Common Talent\] - Reduces the duration you're [Ragdolled](Status_Effects.md#ragdoll) and **[Unconscious](Status_Effects.md#unconscious)** for by 25%. (+5 Sanity)
     -   This can stack with other Talents to reduce Unconscious time even further. (Ex. [Defiance](#defiance))  
@@ -1016,7 +1016,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 30 Bloodrend  
         
-    -   Tags: \[Bloodrend\] \[Debuff\] \[Mantra\]
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Mantra\]
 
 -   **Smell of Blood** \[Rare Talent\] - Enemies that touch your blood pools or are blockbroken by you are afflicted with **[Bloodscent](Status_Effects.md#bloodscent)** for 6s.
     -   Bloodscent shows your opponent's blood percentage or blood hemorrhage percentage in PvE as a red number, and their [Blood Poisoning](Status_Effects.md#blood-poisoning) percentage as a pink number.
@@ -1035,7 +1035,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: Obtained at 1 Bloodrend  
         
-    -   Tags: \[Common Talent\] \[Bloodrend\] \[Debuff\]
+    -   Tags: \[Common Talent\] \[Bloodrend\] \[Blood Poison\] \[Debuff\]
 
 -   **Adept Bloodrender** \[Mantra Level Talent\] - You can now obtain 1-star Bloodrender mantras.
     -   This Talent will be removed from you if you no longer meet its requirements.  
@@ -1143,7 +1143,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 40 Bloodrend, 40 Galebreathe  
         
-    -   Tags: \[Bloodrend\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Suffocation\]
 
 -   **Cold Blooded** \[Common Talent\] - [Chilled](Status_Effects.md#chill) enemies passively build up blood poison, alternatively when [crystals](Status_Effects.md#crystals) explode it'll apply blood poison. (DOES NOT STACK)
     -   Has a 0.5s cooldown.
@@ -1153,7 +1153,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 40 Bloodrend, 40 Frostdraw  
         
-    -   Tags: \[Bloodrend\] \[Frostdraw\] \[Debuff\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Frostdraw\] \[Blood Poison\] \[Debuff\] \[Multi-Attunement\]
 
 -   **Electrolyte** \[Common Talent\] - Hitting Bloodrend mantras while having [temporary health](Status_Effects.md#temporary-health) applies [Shocked](Status_Effects.md#shock) while removing a portion of temporary health.
     -   Applies a [Surge Rod](Status_Effects.md#surge-rod) instead if you have Surge Path: Unstable Capacitor.
@@ -1167,7 +1167,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: 40 Bloodrend, 40 Shadowcast  
         
-    -   Tags: \[Bloodrend\] \[Shadowcast\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Shadowcast\] \[Blood Poison\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Scorchblood** \[Common Talent\] - Guardbreaking your opponent using a bloodrend mantra causes a blood explosion, setting your opponent on fire and poisoning their blood.
     -   Deals 16.5 damage in an AoE on proc.
@@ -1175,7 +1175,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 40 Bloodrend, 40 Flamecharm  
         
-    -   Tags: \[Bloodrend\] \[Flamecharm\] \[Burn\] \[Debuff\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Flamecharm\] \[Blood Poison\] \[Burn\] \[Debuff\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\]
 
 ### Boundless Potential
 
@@ -1587,7 +1587,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 25 Strength, 40 Heavy Weapon, Use a [Greatsword](Greatswords.md)  
         
-    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greatsword\] \[Parry\]
+    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greatsword\] \[Parry\] \[Posture Recovery\]
 
 -   **Heavy Hitter** \[Common Talent\] - Heavy Weapons Your posture damage is increased by 5%.
     -   Only affects weapon attacks.  
@@ -1656,7 +1656,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 60 Galebreathe, 40 Shadowcast  
         
-    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\] \[Tempo\]
+    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\] \[Suffocation\] \[Tempo\]
 
 ### Critical Specialist
 
@@ -2054,7 +2054,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 15 Strength, 45 Agility  
         
-    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Dodge\]
+    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Dodge\] \[Posture Recovery\]
 
 -   **Strong Hold** \[Common Talent\] - Medium Weapons When above half health and two-handing, posture damage taken is reduced by 5%. (+1 Passive Agility)
     
@@ -2891,7 +2891,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
     
     -   Prerequisites: [Bear Trap](#bear-trap), 55 Medium Weapon, [Club](Clubs.md) equipped  
         
-    -   Tags: \[Strength\] \[Agility\] \[Medium Weapon\] \[Club\] \[Debuff\]
+    -   Tags: \[Strength\] \[Agility\] \[Medium Weapon\] \[Club\] \[Debuff\] \[Posture Resistance\]
 
 -   **Hammerfall** \[Common Talent\] - Clubs Aerial attacks do 25% more posture damage when blocked.
     
@@ -3085,7 +3085,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Mutual Exclusives: [Glass Path: Crystallization](#glass-path-crystallization)  
         
-    -   Tags: \[Frostdraw\] \[Debuff\] \[Scale-down\]
+    -   Tags: \[Frostdraw\] \[Block\] \[Debuff\] \[Scale-down\]
 
 ### Ignition Delver
 
@@ -3218,7 +3218,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   When you are hit at the start of combat, the player who hit you will be highlighted with a translucent red outline. This effect lasts 10 seconds.
     -   The angle at which you can be backhit, triggering "on backhit" effects, is reduced heavily.  
         
-    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Chrysid](Chrysid.md)\] \[Aspect\] \[Backhit\] \[Debuff\]
+    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Chrysid](Chrysid.md)\] \[Aspect\] \[Backhit\] \[Combat Tag\] \[Debuff\]
 
 -   **Teachings of the Edenkite**: [Drakkard](Drakkard.md) - Find your centre.
     -   Allows you to meditate, emitting a white aura and causing two white orbs to circle your head.
@@ -3366,7 +3366,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Inquisition Division](Authority_Ensign.md#inquisition-division), Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin  
         
-    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Backhit\] \[Debuff\]
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Backhit\] \[Debuff\] \[Posture Recovery\]
 
 -   **Tacet Minimization** \[Faction Talent\] - Focus your Tacet even further, allowing the radius at which you get spotted to become smaller temporarily.
     -   Grants a tool that decreases your Tacet bubble size to the minimum possible and grants 400% flat [Stealth](Stealth.md) for 10 seconds. 1 minute cooldown.
@@ -3761,7 +3761,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 20 Agility, 50 Galebreathe  
         
-    -   Tags: \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Dodge\] \[Mobility\]
+    -   Tags: \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Block\] \[Dodge\] \[Mobility\]
 
 -   **Cyclone Blade** \[Common Talent\] - After a successful Gale Dash you wrap your weapon in wind, causing your next Light attack to do +15% damage as bleed and have +10% chip damage. (+2 Passive Agility)
     -   Does not have a cooldown, lasts for 3s.
@@ -3886,7 +3886,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Silencer's Blade](#silencers-blade), 100 Galebreathe, 100 Weapon (100 Light // 100 Medium // 100 Heavy)  
         
-    -   Tags: \[Galebreathe\] \[Weapon\] \[Mantra\]
+    -   Tags: \[Galebreathe\] \[Weapon\] \[Debuff\] \[Mantra\] \[Speed Boost\] \[Suffocation\]
 
 ### Marauder
 
@@ -3894,7 +3894,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     
     -   Prerequisites: 20 Willpower  
         
-    -   Tags: \[Willpower\] \[+Health\] \[Posture Resistance\]
+    -   Tags: \[Willpower\] \[+Health\] \[Block\] \[Posture Resistance\]
 
 -   **Thresher Claws** \[Rare Talent\] - Grants +5% Weapon PEN. (+5% Weapon PEN)
     
@@ -4128,7 +4128,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Power](Power.md) 3  
         
-    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Knock\] \[Support\]
+    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Knock\] \[Posture Recovery\] \[Support\]
 
 -   **Pleeksty's Will** \[Quest Talent\] - You gain significantly more ether from consuming elemental ingredients.
     -   Consuming [Gale Stones](Gale_Stone.md), [Heartstars](Heartstar.md), [Dying Embers](Dying_Embers.md), [Spark Glands](Spark_Gland.md), and [Frigid Prisms](Frigid_Prism.md) gives significantly more Ether.
@@ -4161,7 +4161,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Power](Power.md) 3  
         
-    -   Tags: \[Knock\] \[Sustain\]
+    -   Tags: \[Knock\] \[Posture Recovery\] \[Sustain\]
 
 -   **Treefelling Blow** \[Quest Talent\] - You can collect lumber from the trees you fell with your fists. It's only natural.
     -   Allows you to gain [Wood](Wood.md) when you destroy trees with [Strong Left](Attunement-less.md#strong-left).  
@@ -4270,7 +4270,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Moving Fortress](#moving-fortress), 30 Strength, 20 Fortitude, [Shield](Shields.md) Equipped, any [Fist Style](Fists.md#styles) Talent  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[Fist\] \[Mobility\] \[Shield\]
+    -   Tags: \[Strength\] \[Fortitude\] \[Block\] \[Fist\] \[Mobility\] \[Shield\]
 
 -   **Fists of Fortitude** \[Rare Talent\] - Every 6 hits with your fists builds up a shield of endurance reducing incoming damage by 15%.
     -   On proc, gain a yellow bubble around your character for 10s, with a 70s CD once the buff ends.
@@ -4471,8 +4471,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 ### Prospector
 
 -   **Excavator** \[Quest Talent\] - Chance to receive two sets of ore when mining, mine ores a lot faster.
-    -   Stacks with [Rock Blaster](#rock-blaster) from the [Miner's Hardhat](<Miner's_Hardhat.md>) to have a chance for 4 [ores](Ores.md) per ore node mined.
-    -   On top of obtaining this Talent, you will also receive 3 Full Trainings as a quest reward.  
+    -   Stacks with [Rock Blaster](#rock-blaster) from the [Miner's Hardhat](<Miner's_Hardhat.md>) to have a chance for 4 [ores](Ores.md) per ore node mined.  
         
     -   Prerequisites: Turn in 5 [Pure Ores](Ores.md) at a [Blacksmith](Blacksmith.md)  
         
@@ -4500,16 +4499,17 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         -   At 90 combined investment (the minimum possible with [Shrine of Order](Deep_Shrines/Shrine_of_Order.md)), this has a 9.6s duration, which is shorter than [Manipulator](#manipulator)'s cooldown and is not long enough for you to be able to properly benefit from Rage Bait more than once per proc instance. It is not recommended to use this Talent at minimum investment.
         -   Has a 22.8s duration at 190 combined investment, and a 24s duration at 200 combined investment.
     -   Goes on cooldown when the Mantra is blocked, not when the Talent initially procs.
-    -   On proc, steam will visually come out of your opponent's head, and a sound effect will play.
-    -   Also procs on allies.  
+    -   Also procs on allies.
+    -   Red anger icons will appear around the affected target's head.  
         
     -   Prerequisites: [Manipulator](#manipulator), 40 Willpower, 90 Charisma  
         
-    -   Tags: \[Willpower\] \[Charisma\] \[Critical Attack\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
+    -   Tags: \[Willpower\] \[Charisma\] \[Block\] \[Critical Attack\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
 
 -   **Depressive State** \[Rare Talent\] - Activating [Rage Bait](#rage-bait) while your opponent has the enhanced charm from the [Guilt Trip](#guilt-trip) talent buffs your Rage Bait effect. Decrease your opponents damage multiplier hard cap from 50% to 5% while Rage Bait is active on them.
     -   You'll ideally want high Charisma and Willpower, as Rage Bait's duration, and Depressive State's by proxy, scales on those attributes.
-    -   Also procs on allies.  
+    -   Also procs on allies.
+    -   Turns Rage Bait's vfx purple.  
         
     -   Prerequisites: [Guilt Trip](#guilt-trip), [Rage Bait](#rage-bait), 90 Willpower, 90 Charisma
         -   Keep in mind that Guilt Trip requires 100 Charisma  
@@ -4980,7 +4980,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 15 Galebreathe, complete [Stratos](Stratos.md)' quest  
         
-    -   Tags: \[Galebreathe\] \[Mobility\] \[Tool\]
+    -   Tags: \[Galebreathe\] \[Mobility\] \[Tool\] \[Water\]
 
 ### Scoundrel
 
@@ -4991,7 +4991,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 25 Agility, and [Fists](Fists.md) weapon equipped  
         
-    -   Tags: \[Agility\] \[+Passive Agility\] \[Debuff\] \[Feint\] \[Fist\]
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Debuff\] \[Feint\] \[Fist\] \[Weapon Attack\]
 
 -   **Pocket Sand** \[Common Talent\] - Fist Feinting into an uppercut blinds, applies **[Stagger](Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](Status_Effects.md#dazed)** briefly. We're even now, right?
     -   30 second cooldown.
@@ -5060,132 +5060,203 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] \[Scale-down\]
 
-## Temporary
-
 ### Septicemia
 
--   _**Gruesome Harvest**_ \[Advanced Talent, Bloodrend\] - Landing Bloodrend mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] on opponents with over 70% blood poison will give you slight temporary health.
+-   **Gruesome Harvest** \[Advanced Talent\] - Landing Bloodrend mantras on opponents with over 70% blood poison will give you slight temporary health.
     -   Grants 15 flat [Temporary Health](Status_Effects.md#temporary-health) on proc.
-    -   Has a 2 second cooldown between procs.
-    -   Prerequisite: 85 Bloodrend
+    -   Has a 2 second cooldown between procs.  
+        
+    -   Prerequisites: 85 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Mantra\] \[Temporary Health\]
 
--   Hemolysis \[Common Talent, Strength, Bloodrend\] - Deal 20% more critical attack damage to opponents with over 25% blood poisoning.
-    -   Prerequisites: 40 Bloodrend, 25 Strength
+-   **Hemolysis** \[Common Talent\] - Deal 20% more critical attack damage to opponents with over 25% blood poisoning.
+    
+    -   Prerequisites: 25 Strength, 40 Bloodrend  
+        
+    -   Tags: \[Strength\] \[Bloodrend\] \[Blood Poison\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
 
--   Hemolytic Transfusion \[Common Talent, Bloodrend\] - Guardbreaking an enemy with a Bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] increases the amount of blood poison from the attack.
-    -   Prerequisite: 65 Bloodrend
+-   **Hemolytic Transfusion** \[Common Talent\] - Guardbreaking an enemy with a Bloodrend mantra increases the amount of blood poison from the attack.
+    
+    -   Prerequisites: 65 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Guardbreak\] \[Mantra\]
 
--   Juicy Snack \[Common Talent, Fortitude, Bloodrend\] - Eliminating enemies returns their amount of blood poison as health to you.
-    -   The conversion rate of Blood Poison to healing is 1:1.
-    -   Prerequisites: 60 Bloodrend, 20 Fortitude
+-   **Juicy Snack** \[Common Talent\] - Eliminating enemies returns their amount of blood poison as health to you.
+    -   The conversion rate of Blood Poison to healing is 1:1.  
+        
+    -   Prerequisites: 20 Fortitude, 60 Bloodrend  
+        
+    -   Tags: \[Fortitude\] \[Bloodrend\] \[Blood Poison\] \[Knock\] \[Sustain\]
 
--   _Panacea_ \[Rare Talent, Bloodrend\] - Hitting an enemy with a Bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] stops their blood poison from decaying briefly.
-    -   Lasts 7 seconds.
-    -   Prerequisite: 65 Bloodrend
+-   **Panacea** \[Rare Talent\] - Hitting an enemy with a Bloodrend mantra stops their blood poison from decaying briefly.
+    -   Lasts 7 seconds.  
+        
+    -   Prerequisites: 65 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Mantra\]
 
--   Tainted Ground \[Common Talent, Bloodrend\] - Enemies who stand in blood pools do not decay blood poison and gain 15% more blood poisoning.
-    -   Prerequisite: 30 Bloodrend
+-   **Tainted Ground** \[Common Talent\] - Enemies who stand in blood pools do not decay blood poison and gain 15% more blood poisoning.
+    
+    -   Prerequisites: 30 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\]
 
--   Vasculitis \[Common Talent, Intelligence, Bloodrend\] - Hitting your opponent while they have over 20% blood poisoning disables their deep gems for a brief duration while giving you **[Gem Enhancement](Status_Effects.md#gem-enhancement)** against PvE temporarily.
+-   **Vasculitis** \[Common Talent\] - Hitting your opponent while they have over 20% blood poisoning disables their deep gems for a brief duration while giving you **[Gem Enhancement](Status_Effects.md#gem-enhancement)** against PvE temporarily.
     -   On proc, your opponent will be unable to use their [Deep Gems](Deep_Gems.md) for 8 seconds.
-    -   Gem Enhancement increases the effectiveness of your Deep Gems in PvE.
-    -   Prerequisite: 40 Bloodrend, 35 Intelligence
+    -   Gem Enhancement increases the effectiveness of your Deep Gems in PvE.  
+        
+    -   Prerequisites: 35 Intelligence, 40 Bloodrend  
+        
+    -   Tags: \[Intelligence\] \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Deep Gem\]
 
 ### Shadowcaster
 
--   Shadowcaster \[Mantra Level Talent, Shadowcast\] - Grants you the ability to command shadows as a Shadowcaster.
-    -   Obtained at 1 Shadowcast
+-   **Shadowcaster** \[Mantra Level Talent\] - Grants you the ability to command shadows as a Shadowcaster.
+    
+    -   Prerequisites: Obtained at 1 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\]
 
--   Adept Shadowcaster \[Mantra Level Talent, Shadowcast\] - You can now obtain 1-star Leveled Shadowcaster Mantras.
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 20 Shadowcast
+-   **Adept Shadowcaster** \[Mantra Level Talent\] - You can now obtain 1-star Leveled Shadowcaster Mantras.
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 20 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\] \[Hard Requirements\]
 
--   Expert Shadowcaster \[Mantra Level Talent, Shadowcast\] - You can now obtain 2-star Leveled Shadowcaster Mantras.
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 30 Shadowcast
+-   **Expert Shadowcaster** \[Mantra Level Talent\] - You can now obtain 2-star Leveled Shadowcaster Mantras.
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 30 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\] \[Hard Requirements\]
 
--   Master Shadowcaster \[Mantra Level Talent, Shadowcast\] - You can now obtain 3-star Leveled Shadowcaster Mantras. (+5 Health)
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 50 Shadowcast
+-   **Master Shadowcaster** \[Mantra Level Talent\] - You can now obtain 3-star Leveled Shadowcaster Mantras. (+5 Health)
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 50 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\] \[+Health\] \[Hard Requirements\]
 
--   Blossoming Darkness \[Common Talent, Shadowcast\] - The more Ether you drain during Shadow Roar, the bigger it gets.
-    -   Prerequisites: [Shadow Roar](Shadowcast.md#shadow-roar) (Mantra), 40 Shadowcast
+-   **Blossoming Darkness** \[Common Talent\] - The more Ether you drain during Shadow Roar, the bigger it gets.
+    
+    -   Prerequisites: [Shadow Roar](Shadowcast.md#shadow-roar) (Mantra), 40 Shadowcast  
+        
+    -   Tags: \[Shadowcast\] \[Mantra\]
 
--   Fear the Dark \[Common Talent, Shadowcast\] - Enemies that run from you after being hit by your shadows will hang in place briefly.
+-   **Fear the Dark** \[Common Talent\] - Enemies that run from you after being hit by your shadows will hang in place briefly.
     -   After you land a Shadowcast Mantra, if your opponent attempts to distance themselves from you in the next 5 seconds, they will be locked in place for 1.5 seconds.
-    -   This does not apply hitstun.
-    -   Prerequisite: 50 Shadowcast
+    -   This does not apply hitstun.  
+        
+    -   Prerequisites: 50 Shadowcast  
+        
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Mantra\]
 
--   Lasting Sorrow \[Common Talent, Shadowcast\] - Shadows last longer on your opponent.
-    -   Doubles the proc window of Fear the Dark.
-    -   Prerequisite: 50 Shadowcast
+-   **Lasting Sorrow** \[Common Talent\] - Shadows last longer on your opponent.
+    -   Doubles the proc window of Fear the Dark.  
+        
+    -   Prerequisites: 50 Shadowcast  
+        
+    -   Tags: \[Shadowcast\]
 
--   _Shadow Travel_ \[Rare Talent, Shadowcast\] - Teleport to a location in exchange for Ether cost. Certain ranges will require a health sacrifice. Be careful as this technique can prove lethal to the user.
-    -   Deals 0.25 self damage damage per stud teleported. This **can** kill you if you don't have enough health to survive the teleport.
-    -   If your teleport distance is less than 300 studs, you will not take self damage.
+-   **Shadow Travel** \[Rare Talent\] - Teleport to a location in exchange for Ether cost. Certain ranges will require a health sacrifice. Be careful as this technique can prove lethal to the user.
+    -   Grants a Talent tool that allows you to turn into a shadow and fly towards your set cursor location. This will consume Ether and Health based on the distance travelled.
+    -   Deals 0.25 self damage damage per stud teleported. If your travel distance is less than 300 studs, you will not take damage however. This **can** kill you if you don't have enough health to survive the teleport. The self damage can be reduced through [Deepscorn Casque](Deepscorn_Casque.md)'s [Already Dead](#already-dead) Talent.
     -   Drains 100 Ether on use, with each stud travelled increasing this Ether cost by 0.2.
     -   The maximum distance you can travel is based on your Ether. Subtract your Ether by 100 and multiply the result by 5 to get the maximum amount of studs you can travel.
     -   Studs teleported calculations are directly based on your starting position (where you **casted** Shadow Travel) and your end position, meaning that height and length aren't calculated separately.
-    -   The Already Dead Talent from the [Deepscorn Casque](Deepscorn_Casque.md) halves the self damage taken from Shadow Travel.
-    -   Can teleport users to the roof of the depths, and wipe them due to fall damage.
-    -   Prerequisites: 75 Shadowcast, Dark God
+    -   Do not use this to teleport to the roof of [the Depths](The_Depths.md), you will die to fall damage.
+    -   During Shadow Travel, your hurtbox will remain at the cast location, meaning opponents can attack at the starting location to damage you during Shadow Travel, while you are unable to fight back or defend.
+    -   Shadow Travel can be used at the ritual circles at [Outpost Antumbra](Outpost_Antumbra.md), [Lost Celtor](Lost_Celtor.md), or next to [Silhuett](Silhuett.md) to enter [The Understrand](The_Understrand.md). The [Shadow's Flight](<Shadow's_Flight.md>) consumable can also be used for this.  
+        
+    -   Prerequisites: [Dark God](#dark-god), 75 Shadowcast  
+        
+    -   Tags: \[Shadowcast\] \[Mobility\] \[Tool\]
 
--   Sightless Still \[Common Talent, Shadowcast\] - The more a person is affected by your Shadowcast the more you obscure their vision. Block breaking an opponent obscures their vision even more and applies **[Ether Sunder](Status_Effects.md#ether-sunder)** to PvE
+-   **Sightless Still** \[Common Talent\] - The more a person is affected by your Shadowcast the more you obscure their vision. Block breaking an opponent obscures their vision even more and applies **[Ether Sunder](Status_Effects.md#ether-sunder)** to PvE
     -   The Ether Sunder status effect grants you 30% damage reduction against affected enemies' elemental attacks.
-    -   Prerequisite: 30 Shadowcast
-    -   This Talent was merged with the old Black Out Talent.
-    -   Mutual Exclusive: Singularity
+    -   This Talent was merged with the old [Black Out](Cut_Content.md#black-out) Talent.  
+        
+    -   Prerequisites: 30 Shadowcast  
+        
+    -   Mutual Exclusives: [Singularity](#singularity)  
+        
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Guardbreak\]
 
--   Singularity \[Common Talent, Shadowcast\] - Enemies will briefly hang in place immediately after being hit by a shadow move.
-    -   Also procs Shaky Block.
-    -   Prerequisite: 40 Shadowcast
-    -   Mutual Exclusive: Sightless Still
+-   **Singularity** \[Common Talent\] - Enemies will briefly hang in place immediately after being hit by a shadow move.
+    -   Also procs [Shaky Block](Combat_Mechanics.md#posture).  
+        
+    -   Prerequisites: 40 Shadowcast  
+        
+    -   Mutual Exclusives: [Sightless Still](#sightless-still)  
+        
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Mantra\]
 
 ### Shieldmaster
 
--   Knight's Rally \[Common Talent, Fortitude, Willpower\] - When using a shield, you ready your block more quickly after taking a hit. (+4 Sanity)
-    -   When holding out a shield (One-Handed Stance), being hit will inflict 5% less "shaky block", allowing the user to escape certain combos easier with their block.
-    -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield.
+-   **Knight's Rally** \[Common Talent\] - When using a shield, you ready your block more quickly after taking a hit. (+4 Sanity)
+    -   When holding out a shield (One-Handed Stance), being hit will inflict 5% less "shaky block", allowing the user to escape certain combos easier with their block.  
+        
+    -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[+Sanity\] \[Block\] \[Shaky Block\] \[Shield\]
 
--   Turtle Shell \[Common Talent, Fortitude\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
+-   **Turtle Shell** \[Common Talent\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
     -   Grants 12.5% damage reduction to attacks from the back.
     -   Turtle Shell is pretty inconsistent, as some attacks will bypass it entirely and deal their full damage. Ex: [Sightless Beam](Oath%253A_Blindseer.md#sightless-beam) and [Radiant Dawn](Oath%253A_Dawnwalker.md#radiant-dawn).
     -   Each time this Talent takes effect, white square particles will release from around the user.
-        -   This shares a visual effect with the [Arc Module: Guard](Oath%253A_Arcwarder.md#arc-module-guard) Talent.
-    -   Prerequisites: 50 Fortitude, Knight's Rally
+        -   This shares a visual effect with the [Arc Module: Guard](Oath%253A_Arcwarder.md#arc-module-guard) Talent.  
+            
+    -   Prerequisites: [Knight's Rally](#knights-rally), 50 Fortitude  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[Backhit\] \[Damage Resistance\] \[Shield\]
 
 ### Shock Therapy
 
--   Grounding Bolt \[Common Talent, Thundercall, Weapon\] - Your lightning strikes now apply **[Grounded](Status_Effects.md#grounded)**, uppercutting an opponent with this effect will strike them with a bolt of non-grounding lightning.
+-   **Grounding Bolt** \[Common Talent\] - Your lightning strikes now apply **[Grounded](Status_Effects.md#grounded)**, uppercutting an opponent with this effect will strike them with a bolt of non-grounding lightning.
     -   Makes the opponent unable to jump for 10 seconds via the Grounded status effect. This effect's duration resets upon subsequent eligible lightning strike hits.
         -   Eligible lighting strikes include: Storm Strikes from [Volt Draft](#volt-draft) and [Shock Trooper Specialist](#shock-trooper-specialist), [Storm](Storm.md)/[Stormbreaker](Stormbreaker.md) Enchants during the rain, the random lightning strikes from [Stormbreaker](Stormbreaker.md) Enchantment, [Scorched Peak](#scorched-peak), and [Fulgurite Formation](#fulgurite-formation).
     -   Grounding Bolt's lightning strikes deal 15 Thundercall damage. This has no cooldown.
-    -   Grounding Bolt's lightning strikes trigger by landing _any_ uppercut ability on a target who is affected by _any_ source of the Grounded status effect. This means non-basic attack uppercuts (such as certain Mantras or weapon criticals) can trigger this effect, and all abilities that apply Grounded or anti-jump (e.g. [Taunt](Attunement-less.md#taunt) or [Bear Trap](#bear-trap)) can allow you to trigger Grounding Bolt as well.
-    -   Prerequisites: 90 Thundercall, 90 Weapon (90 Light // 90 Medium // 90 Heavy)
+    -   Grounding Bolt's lightning strikes trigger by landing _any_ uppercut ability on a target who is affected by _any_ source of the Grounded status effect. This means non-basic attack uppercuts (such as certain Mantras or weapon criticals) can trigger this effect, and all abilities that apply Grounded or anti-jump (e.g. [Taunt](Attunement-less.md#taunt) or [Bear Trap](#bear-trap)) can allow you to trigger Grounding Bolt as well.  
+        
+    -   Prerequisites: 90 Thundercall, 90 Weapon (90 Light // 90 Medium // 90 Heavy)  
+        
+    -   Tags: \[Thundercall\] \[Weapon\] \[Debuff\] \[Uppercut\]
 
 ### Showboater
 
--   Unnecessary Theatrics \[Common Talent, Charisma\] - Deliver a one-liner on uppercuts, flourishes and critical attacks that charms your opponents briefly.
+-   **Unnecessary Theatrics** \[Common Talent\] - Deliver a one-liner on uppercuts, flourishes and critical attacks that charms your opponents briefly.
     -   Charms for 7 seconds.
     -   The Charm duration is reduced by 0.066 seconds per point of Charisma under 75, capping at 5.3 seconds at 50 Charisma.
-    -   Does not proc "Golden Tongue" Talent.
-    -   The cooldown indicator says that this Talent has a 10s CD, which is technically incorrect. There is no CD for the Charm application, but there is a 10s CD on the one-liners.
-    -   Prerequisites: Charismatic Cast, 75 Charisma
+    -   Does not proc [Golden Tongue](#golden-tongue) Talent.
+    -   The cooldown indicator says that this Talent has a 10s CD, which is technically incorrect. There is no CD for the Charm application, but there is a 10s CD on the one-liners.  
+        
+    -   Prerequisites: [Charismatic Cast](#charismatic-cast), 75 Charisma  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[Critical Attack\] \[Debuff\] \[Flourish\] \[Scale-down\] \[Uppercut\] \[Weapon Attack\]
 
 ### Silencer
 
--   _Silencer's Blade_ \[Rare Talent, Galebreathe\] - Meleeing a 'Suffocated' opponent will extend the duration of the Suffocation and grant a speed boost.
+-   **Silencer's Blade** \[Rare Talent\] - Meleeing a 'Suffocated' opponent will extend the duration of the Suffocation and grant a speed boost.
     -   Landing M1 attacks or criticals with the M1 tag on suffocated targets applies a new stack of suffocation that lasts 5 seconds.
     -   Grants an ~22.5% speed boost for 3 seconds.
-    -   [Bleed](Status_Effects.md#bleed) damage can proc this effect.
-    -   Prerequisites: 60 Galebreathe, [Power](Power.md) 10
+    -   [Bleed](Status_Effects.md#bleed) damage can proc this effect.  
+        
+    -   Prerequisites: 60 Galebreathe, [Power](Power.md) 10  
+        
+    -   Tags: \[Galebreathe\] \[Debuff\] \[M1 Tag\] \[Speed Boost\] \[Suffocation\] \[Weapon Attack\]
 
--   _**A World Without Song**_ \[Advanced Talent, Galebreathe\] - Every 3 hits with a Wind Mantra now procs **[Suffocating](Status_Effects.md#suffocation)**.
+-   **A World Without Song** \[Advanced Talent\] - Every 3 hits with a Wind Mantra now procs **[Suffocating](Status_Effects.md#suffocation)**.
     -   Requires 4 hits to proc if you have less than 75 Galebreathe.
     -   Requires 5 hits to proc if you have less than 40 Galebreathe.
-    -   Suffocation prevents the victim from casting Mantras and deals a small amount of damage over time.
-    -   Creates an Apparition on proc instead if you have Specter Path.
-    -   Prerequisites: 75 Galebreathe, Silencer's Blade
+    -   Creates an Apparition on proc instead if you have Specter Path.  
+        
+    -   Prerequisites: [Silencer's Blade](#silencers-blade), 75 Galebreathe  
+        
+    -   Tags: \[Galebreathe\] \[Debuff\] \[Mantra\] \[Scale-down\] \[Suffocation\]
+
+## Temporary
 
 ### Silentheart
 
@@ -5423,7 +5494,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
     -   Deals moderate Slash damage and posture damage per hit.
-    -   Prerequisites: \[\[Oath: Starkindred\], progress the Starkindred Oath; see [Oath: Starkindred](Oath%253A_Starkindred.md) for more information
+    -   Prerequisites: [Oath: Starkindred](Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](Oath%253A_Starkindred.md) for more information
 
 -   Ichor Imbuement \[Oath Talent, [Starkindred](Oath%253A_Starkindred.md)\] - Using a Starkindred mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.

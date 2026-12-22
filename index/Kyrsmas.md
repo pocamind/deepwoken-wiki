@@ -1,11 +1,10 @@
 ---
 title: Kyrsmas
-revid: 237801
+revid: 237817
 source: https://deepwoken.fandom.com/wiki/Kyrsmas
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: ["Non-canon articles", Event Only Content, Events]
+categories: [Event Only Content, Events]
 notices:
-  - "Heretical tomes... The content found within this article is considered non-canonical in regards to the wider Deepwoken universe."
   - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Kyrsmas Event."
 ---
 
@@ -24,9 +23,9 @@ This is [Deepwoken](Deepwoken.md)'s equivalent of [Christmas](https://en.wikiped
 
 The first version, 2023-2024, a Christmas tree with presents under it spawned randomly. All chest loot was also doubled.
 
-Due to developmental constraints, a downplayed version was released for 2024-2025. There were minimal changes, with only the central tree in Etris being changed to a Kyrsmas theme, and the release of the [Kyrsmas Hat](Kyrsmas_Hat.md) obtained exclusively from [Ethiron](Scion_of_Ethiron.md) and [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md). It also doubled the loot of all chests.
+Due to developmental constraints, a downplayed version was released for 2024-2025. There were minimal changes, with only the central tree in Etris being changed to a Kyrsmas theme, and the release of the [Kyrsmas Hat](Kyrsmas_Hat.md) obtained exclusively from [Scion of Ethiron](Scion_of_Ethiron.md) and [Chaser](Chaser,_Scholar_of_the_Crimson_Contract.md). It also doubled the loot of all chests.
 
-In 2026, the [Kyrsmas Hat](Kyrsmas_Hat.md) became additionally obtainable via the consumption of [Kyrsmas Gifts](Kyrsmas_Gift.md). There was also a lot of new items added that range from weapons, equipment, and even food:
+In 2026, the [Kyrsmas Hat](Kyrsmas_Hat.md) became additionally obtainable via the consumption of [Kyrsmas Gifts](Kyrsmas_Gift.md). There was also new items added such as [weapons](Weapons.md), [equipment](Equipment.md), and [food](Food.md):
 
 -   [Mint Piercer](Mint_Piercer.md)
 -   [Kyrsmas Miracle](Kyrsmas_Miracle.md)
@@ -37,7 +36,3 @@ In 2026, the [Kyrsmas Hat](Kyrsmas_Hat.md) became additionally obtainable via th
 -   [Kyrsan Gingerbread](Kyrsan_Gingerbread.md)
 
 Enemies dropped rare items more commonly and chests had rarer items be more common.
-
-## Trivia
-
--   Ho ho ho! Merry Kyrsmas!

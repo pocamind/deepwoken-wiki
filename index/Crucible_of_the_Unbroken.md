@@ -1,6 +1,6 @@
 ---
 title: Crucible of the Unbroken
-revid: 220145
+revid: 237839
 source: https://deepwoken.fandom.com/wiki/Crucible_of_the_Unbroken
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Stub pages without reason, StubPages, Locations, Chime of Conflict Arenas]

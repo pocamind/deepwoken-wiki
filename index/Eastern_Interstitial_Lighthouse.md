@@ -1,6 +1,6 @@
 ---
 title: Eastern Interstitial Lighthouse
-revid: 166698
+revid: 237849
 source: https://deepwoken.fandom.com/wiki/Eastern_Interstitial_Lighthouse
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant]

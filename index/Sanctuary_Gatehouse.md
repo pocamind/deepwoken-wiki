@@ -1,6 +1,6 @@
 ---
 title: Sanctuary Gatehouse
-revid: 188764
+revid: 237918
 source: https://deepwoken.fandom.com/wiki/Sanctuary_Gatehouse
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of the Second Layer]

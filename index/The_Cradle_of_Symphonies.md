@@ -1,6 +1,6 @@
 ---
 title: The Cradle of Symphonies
-revid: 219051
+revid: 237956
 source: https://deepwoken.fandom.com/wiki/The_Cradle_of_Symphonies
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Dungeons]

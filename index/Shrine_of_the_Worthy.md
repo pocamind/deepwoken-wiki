@@ -1,6 +1,6 @@
 ---
 title: Shrine of the Worthy
-revid: 201076
+revid: 237923
 source: https://deepwoken.fandom.com/wiki/Shrine_of_the_Worthy
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages without reason, StubPages, Locations]

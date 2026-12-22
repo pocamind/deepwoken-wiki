@@ -1,6 +1,6 @@
 ---
 title: Starfield Veldt
-revid: 216762
+revid: 237936
 source: https://deepwoken.fandom.com/wiki/Starfield_Veldt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Voidzones]
@@ -15,7 +15,6 @@ Voidzone
 The beauty of the Veldt, the Star Tree stands tall.
 
   
-
 **Starfield Veldt** is a location in _Deepwoken_. It is a [Voidzone](Voidzones.md) island found in the Eastern Luminant.
 
 ## Overview

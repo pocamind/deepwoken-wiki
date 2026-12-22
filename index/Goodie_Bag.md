@@ -1,11 +1,11 @@
 ---
 title: Goodie Bag
-revid: 237650
+revid: 237999
 source: https://deepwoken.fandom.com/wiki/Goodie_Bag
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Event Only Content, Relics, Items, Hallowtide]
 notices:
-  - "This page contains Event Exclusive Content Once Hallowtide ends, this item will be unobtainable from most sources. Additionally, once Kyrsmas starts, this item will not be able to be used."
+  - "This page contains Event Exclusive Content Once Hallowtide ends, this item will be unobtainable from most sources.This item can only be used from October 1st to December 21st."
 ---
 
 # Goodie Bag
@@ -102,6 +102,8 @@ Despite them being purchasable from [Traan Zakshun](Traan_Zakshun.md), they cann
 
 ## Trivia
 
+-   Goodie Bags can be opened during the month of October, even if Hallowtide has not started yet. Though keep in mind that the loot pool will not be updated with newly added Hallowtide content until after Hallowtide starts.
+-   Attempting to open a Goodie Bag outside of the October-December 21st window will prompt the message, "This seal is oathbound to it's \[_[sic](https://en.wikipedia.org/wiki/sic)_\] season of origin, it cannot be broken at this time."
 -   Attempting to open a Goodie Bag while in the [Fragments of Self](Fragments_of_Self.md) will prompt the message, "Yo. it's me, the little pumpkin on the goodie bag. Why open me here man? Not cool man, not cool."[\[1\]](#cite-note-1)
 
 ## References

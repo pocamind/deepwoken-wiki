@@ -1,6 +1,6 @@
 ---
 title: Outpost Antumbra
-revid: 226083
+revid: 237901
 source: https://deepwoken.fandom.com/wiki/Outpost_Antumbra
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Etrean Luminant, Territory of The Ministry]

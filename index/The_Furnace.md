@@ -1,6 +1,6 @@
 ---
 title: The Furnace
-revid: 213433
+revid: 237965
 source: https://deepwoken.fandom.com/wiki/The_Furnace
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant, Territory of The Summer Company, Lawless Territory]
@@ -15,8 +15,7 @@ LAWLESS TERRITORY OF The Summer Company
 Heat rises beneath the hall, exacerbating the exhaustion of conflict.
 
   
-
-**The Furnace** is a Location in _Deepwoken_. It is under the [Summer Isle](Summer_Isle.md) Castle.
+**The Furnace** is a location in _Deepwoken_. It is under the [Summer Isle](Summer_Isle.md) Castle.
 
 ## Description
 

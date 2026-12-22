@@ -1,6 +1,6 @@
 ---
 title: Port Merit
-revid: 230622
+revid: 237911
 source: https://deepwoken.fandom.com/wiki/Port_Merit
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant, Territory of The Central Authority]
@@ -15,7 +15,6 @@ TERRITORY OF The Central Authority
 A bustling hub of trade and entertainment situated on the margins of Fort Merit.
 
   
-
 **Port Merit** is a sub-location in _Deepwoken_. It is landmark on [Aratel Island](Aratel_Island.md) found in the [Aratel Sea](The_Aratel_Sea.md).
 
 ## Overview

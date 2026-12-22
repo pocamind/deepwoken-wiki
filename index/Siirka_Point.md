@@ -1,6 +1,6 @@
 ---
 title: Siirka Point
-revid: 221372
+revid: 237926
 source: https://deepwoken.fandom.com/wiki/Siirka_Point
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Locations in the Eastern Luminant]

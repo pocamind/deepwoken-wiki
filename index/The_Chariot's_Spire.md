@@ -1,6 +1,6 @@
 ---
 title: "The Chariot's Spire"
-revid: 213406
+revid: 237951
 source: https://deepwoken.fandom.com/wiki/The_Chariot's_Spire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Layer, Territory of The Ignition Union, Lawless Territory]
@@ -20,7 +20,7 @@ The indomitable tower sprawls into the vast depths below, welcoming all to its s
 
   
 
-The Chariot's Spire is an [Ignition Union](The_Ignition_Union.md) base within [Scyphozia](First_Layer.md). It is sparsely populated, and serves as a resupply point for Deepdelvers journeying into The [Eternal Gale](Second_Layer.md).
+**The Chariot's Spire** is an [Ignition Union](The_Ignition_Union.md) base within [Scyphozia](First_Layer.md). It is sparsely populated, and serves as a resupply point for Deepdelvers journeying into The [Eternal Gale](Second_Layer.md).
 
 ## Entrance Path
 

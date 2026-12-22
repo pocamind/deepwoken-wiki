@@ -1,6 +1,6 @@
 ---
 title: "Diver's Camp"
-revid: 199880
+revid: 237845
 source: https://deepwoken.fandom.com/wiki/Diver's_Camp
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Articles with conjectural titles, Locations, Locations in the First Layer]
@@ -12,7 +12,6 @@ notices:
 
 LocationLDiver's CampLocationR
 
-  
   
 
 ## Description

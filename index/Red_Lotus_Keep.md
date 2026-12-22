@@ -1,6 +1,6 @@
 ---
 title: Red Lotus Keep
-revid: 228340
+revid: 237915
 source: https://deepwoken.fandom.com/wiki/Red_Lotus_Keep
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Locations, Territory of Etrean Royalists]
@@ -47,7 +47,7 @@ You can purchase an additional [Etris Flask](Etris_Flask.md) at this location fo
 
 ## Trivia
 
-The roof of the towers for the front gate do not have collision. [\[1\]](#cite-note-1)
+The roof of the towers for the front gate do not have collision.[\[1\]](#cite-note-1)
 
 ## References
 

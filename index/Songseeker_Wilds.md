@@ -1,6 +1,6 @@
 ---
 title: Songseeker Wilds
-revid: 236596
+revid: 237928
 source: https://deepwoken.fandom.com/wiki/Songseeker_Wilds
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant]
@@ -14,7 +14,6 @@ In these ancient wilds, where the dedicated faithful seek mastery over the Song,
 
   
 
-  
 **Songseeker Wilds** is a Location in _Deepwoken._ It is a group of islands that can be found in [The Aratel Sea](The_Aratel_Sea.md).
 
 ## Overview

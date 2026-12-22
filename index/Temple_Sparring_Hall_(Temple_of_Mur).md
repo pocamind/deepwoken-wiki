@@ -1,6 +1,6 @@
 ---
 title: Temple Sparring Hall (Temple of Mur)
-revid: 229043
+revid: 237946
 source: https://deepwoken.fandom.com/wiki/Temple_Sparring_Hall_(Temple_of_Mur)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages without reason, StubPages, Locations, Territory of The Vigil of Winds, Lawless Territory, Dungeons]

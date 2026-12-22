@@ -1,6 +1,6 @@
 ---
 title: Saramaed Crossing
-revid: 220062
+revid: 237919
 source: https://deepwoken.fandom.com/wiki/Saramaed_Crossing
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant, Territory of The Ignition Union, Lawless Territory]

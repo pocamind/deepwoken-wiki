@@ -1,6 +1,6 @@
 ---
 title: The Indigo Citadel
-revid: 228332
+revid: 237973
 source: https://deepwoken.fandom.com/wiki/The_Indigo_Citadel
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Locations, Territory of Etrean Royalists]
@@ -19,8 +19,6 @@ TERRITORY OF Etrean Royalists
 Shrouded in ice and snow, the quiet stronghold of the valiant Clan Kobura rests, but does not sleep.
 
   
-
-The Indigo Citadel is an [Etrean Royalists](Etrean_Royalists.md) stronghold found in [Minityrsa](Minityrsa.md).
 
 ## Overview
 

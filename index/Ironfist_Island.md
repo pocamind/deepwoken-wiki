@@ -1,6 +1,6 @@
 ---
 title: Ironfist Island
-revid: 230394
+revid: 237871
 source: https://deepwoken.fandom.com/wiki/Ironfist_Island
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Stub pages without reason, StubPages, Locations]
@@ -13,7 +13,6 @@ notices:
 
 LocationLIronfist IslandLocationR
 
-  
   
 
 ## Description

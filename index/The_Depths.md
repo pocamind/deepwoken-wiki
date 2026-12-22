@@ -1,6 +1,6 @@
 ---
 title: The Depths
-revid: 234124
+revid: 237959
 source: https://deepwoken.fandom.com/wiki/The_Depths
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, The Depths]
@@ -52,7 +52,7 @@ A list of Whirlpool locations can be found at [Whirlpools](Whirlpools.md).
 
 ## Layers
 
-The Depths have an unspecified amount of layers[\[1\]](#cite-note-1), though you can reach only two in game: [The First Layer](First_Layer.md), aka Scyphozia, and [the Second Layer](Second_Layer.md), aka the Eternal Gale. There is also a Third Layer, aka the Vents, a lava covered hellscape where [Korilfiend](<Korilfiend,_the_Inferno's_Provenance.md>) resides, although this content has not been added to the game yet.
+The Depths have an unspecified amount of layers,[\[1\]](#cite-note-1) though you can reach only two in game: [The First Layer](First_Layer.md), aka Scyphozia, and [the Second Layer](Second_Layer.md), aka the Eternal Gale. There is also a Third Layer, aka the Vents, a lava covered hellscape where [Korilfiend](<Korilfiend,_the_Inferno's_Provenance.md>) resides, although this content has not been added to the game yet.
 
 Please visit their respective pages below by clicking on them for more information:
 

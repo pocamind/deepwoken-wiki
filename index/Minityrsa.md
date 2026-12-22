@@ -1,6 +1,6 @@
 ---
 title: Minityrsa
-revid: 215878
+revid: 237888
 source: https://deepwoken.fandom.com/wiki/Minityrsa
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, In progress without reason, InProgressPages, Locations, The Ministry, Locations in the Etrean Luminant]
@@ -21,7 +21,6 @@ LocationLMinityrsaLocationR
 Ocean water freezes against the stone, as if trying to climb onto the shore.
 
   
-
 **Minityrsa** is a location in _Deepwoken_. It is an island found in the [Etrean Luminant](Luminants.md).
 
 ## Descrption

@@ -1,6 +1,6 @@
 ---
 title: Deep Thresher Nest
-revid: 230597
+revid: 237841
 source: https://deepwoken.fandom.com/wiki/Deep_Thresher_Nest
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant, Voidzones]
@@ -15,7 +15,6 @@ Voidzone
 Tread carefully, for your footsteps disturb the low rumble of slumbering beasts.
 
   
-
 **The Deep Thresher Nest** is a location in _Deepwoken._ It is a [Voidzone](Voidzones.md) found in [Aratel Island](Aratel_Island.md).
 
 ## Overview

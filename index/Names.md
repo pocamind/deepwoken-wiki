@@ -1,6 +1,6 @@
 ---
 title: Names
-revid: 229086
+revid: 237916
 source: https://deepwoken.fandom.com/wiki/Names
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Character, Creation, Mechanics]
@@ -99,6 +99,8 @@ To change an active Name Accent, click your name on the character selection scre
 
   
 
+**A**
+
 -   Aaron
 -   Abdul
 -   Abdullah
@@ -116,6 +118,7 @@ To change an active Name Accent, click your name on the character selection scre
 -   Ahab
 -   Ahaz
 -   Ahmad
+-   Aladdin
 -   Alan
 -   Alaric
 -   Albion
@@ -148,6 +151,7 @@ To change an active Name Accent, click your name on the character selection scre
 -   Anthony
 -   Antonio
 -   Anubis
+-   Apollo
 -   Apollon
 -   Argalia
 -   Argus
@@ -162,40 +166,67 @@ To change an active Name Accent, click your name on the character selection scre
 -   Ash
 -   Asher
 -   Aspen
+-   Asphodel
 -   Astra
 -   Atlas
 -   Atreus
 -   August
 -   Augustus
 -   Avery
+-   Avira
 -   Axon
 -   Azel
+
+**B**
+
+-   Bailey
+-   Ballas
 -   Balthasar
 -   Banjo
+-   Baranabus
+-   Barnaby
+-   Barney
 -   Bartholomew
 -   Basil
+-   Ben
 -   Benjamin
 -   Beowulf
+-   Beran
 -   Berkut
 -   Bernard
 -   Billy
 -   Binah
+-   Bird
+-   Birk
 -   Blake
 -   Blue
+-   Bob
+-   Bobby
+-   Bobert
+-   Bobson
 -   Boyd
 -   Brad
+-   Bram
 -   Brandon
+-   Brass
+-   Brayden
 -   Brent
 -   Brian
 -   Briar
 -   Brick
+-   Bridget
+-   Bua
 -   Byron
+
+**C**
+
 -   Cadaver
 -   Cain
 -   Calar
 -   Caliban
 -   Cameron
 -   Carlos
+-   Carnelian
 -   Casey
 -   Caspian
 -   Cass
@@ -205,7 +236,9 @@ To change an active Name Accent, click your name on the character selection scre
 -   Chad
 -   Chance
 -   Charles
+-   Charlie
 -   Charlie (unintentionally listed twice)
+-   Chell
 -   Chert
 -   Chesed
 -   Chilchuck
@@ -213,6 +246,8 @@ To change an active Name Accent, click your name on the character selection scre
 -   Christopher
 -   Chuck
 -   Cicero
+-   Cinas
+-   Cinder
 -   Cinnabar
 -   Claudius
 -   Clay
@@ -224,7 +259,9 @@ To change an active Name Accent, click your name on the character selection scre
 -   Connor
 -   Conrad
 -   Cornelius
+-   Corundum
 -   Corvo
+-   Cosmo
 -   Cozen
 -   Creon
 -   Crona
@@ -232,11 +269,16 @@ To change an active Name Accent, click your name on the character selection scre
 -   Cygnet
 -   Cypress
 -   Cyrus
+
+**D**
+
 -   Daedalus
 -   Dalinar
 -   Damien
 -   Dani
 -   Daniel
+-   Daniel (unintentionally listed twice)
+-   Danny
 -   Danny (unintentionally listed twice)
 -   Dante
 -   Darnell
@@ -244,12 +286,20 @@ To change an active Name Accent, click your name on the character selection scre
 -   David
 -   Dawn
 -   Dean
+-   Deimos
 -   Demetrius
+-   Denis
+-   Denise
+-   Deniz
+-   Dennis
 -   Devin
+-   Devon
 -   Dex
+-   Dexter
 -   Diar
 -   Diego
 -   Dimitri
+-   Dinell
 -   Dinell (unintentionally listed twice)
 -   Diomedes
 -   Dior
@@ -258,15 +308,21 @@ To change an active Name Accent, click your name on the character selection scre
 -   Donovan
 -   Doug
 -   Dove
+-   Dracule
 -   Dragon
 -   Drake
 -   Drew
 -   Druid
 -   Duma
 -   Dust
+-   Dustin
 -   Dylan
+
+**E**
+
 -   Edgar
 -   Edward
+-   Efe
 -   Eisen
 -   Eli
 -   Elijah
@@ -281,24 +337,33 @@ To change an active Name Accent, click your name on the character selection scre
 -   Erik
 -   Esker
 -   Ethan
+-   Eugene
 -   Eula
 -   Evaine
 -   Ezekiel
+
+**F**
+
 -   Fabian
 -   Fahim
 -   Falco
 -   Falcon
+-   Falcon (unintentionally listed twice)
 -   Faris
 -   Faust
 -   Feldspar
 -   Felix
+-   Fera
 -   Ferdinand
 -   Ferguson
 -   Fern
 -   Feste
+-   Fimbulvetr
 -   Finch
 -   Finley
+-   Finn
 -   Fisher
+-   Fitz
 -   Fitz (unintentionally listed twice)
 -   Florian
 -   Fort
@@ -311,6 +376,9 @@ To change an active Name Accent, click your name on the character selection scre
 -   Fraser
 -   Frederick
 -   Fritz
+
+**G**
+
 -   Gabbro
 -   Gabriel
 -   Gael
@@ -319,18 +387,27 @@ To change an active Name Accent, click your name on the character selection scre
 -   Galahad
 -   Gale
 -   Gareth
+-   Garnet
+-   Gary
 -   Gaspard
 -   Gavin
 -   Gawain
 -   Gebura
--   Geese
 -   George
 -   Gerald
+-   Gerald (unintentionally listed twice)
 -   Gerard
+-   Geese
 -   Gideon
+-   Gil
+-   Gilbert
 -   Gino
+-   Gio
+-   Godfrey
+-   Godrick
 -   Gold
 -   Goni
+-   Gordon
 -   Graham
 -   Grangler
 -   Gravel
@@ -338,60 +415,82 @@ To change an active Name Accent, click your name on the character selection scre
 -   Green
 -   Gregor
 -   Griff
+-   Grigori
 -   Grim
 -   Grimhildr
 -   Grit
 -   Groose
 -   Guadalupe
 -   Gunther
+-   Gyre
+
+**H**
+
 -   Hal
 -   Halflight
+-   Ham
+-   Hama
 -   Hank
 -   Hans
 -   Harlequin
--   Harley
 -   Harold
 -   Harper
+-   Harley
 -   Harvey
+-   Hasnat
 -   Hassan
 -   Hayes
 -   Heathcliff
 -   Hector
 -   Hemlock
 -   Henry
+-   Herald
 -   Hermes
 -   Hero
 -   Heron
 -   Herta
 -   Hiroh
--   Hoid
 -   Hokma
+-   Hoid
 -   Hope
 -   Horace
 -   Horatio
 -   Horus
--   Hunter
+-   Houdini
+-   Hussain
 -   Hutch
+-   Hunter
+-   Hyde
 -   Hypnos
--   Ian
+
+**I**
+
 -   Ibrahim
--   Ifrit
 -   Ignacio
 -   Igor
+-   Ifrit
 -   Inari
+-   Incarnon
 -   Indra
 -   Inu
--   Iori
 -   Isaac
 -   Isaiah
 -   Ishmael
 -   Isma
 -   Ivan
+-   Ivy
 -   Izzy
+-   Ian
+-   Iori
+
+**J**
+
 -   Jack
 -   Jackdaw
 -   Jackie
 -   Jacob
+-   Jaden
+-   Jafar
 -   Jaleel
 -   Jalen
 -   Jamal
@@ -402,12 +501,18 @@ To change an active Name Accent, click your name on the character selection scre
 -   Jay
 -   Jean
 -   Jefe
+-   Jekyll
 -   Jerry
 -   Jesse
 -   Jessie
+-   Jinshi
 -   Joe
+-   Joel
 -   John
+-   Johnny
+-   Jonah
 -   Jonathan
+-   Jonny
 -   Jordan
 -   Joseph
 -   Joshua
@@ -416,17 +521,28 @@ To change an active Name Accent, click your name on the character selection scre
 -   Jovan
 -   Joy
 -   Juan
+-   Judah
+-   Judar
 -   Judas
+-   Jude
 -   Judeau
+-   Judith
 -   Julian
+-   Julio
 -   Julius
 -   Jupiter
 -   Justin
+
+**K**
+
 -   Kai
 -   Kaido
+-   Kairi
 -   Kaladin
 -   Kamina
 -   Kamren
+-   Kanna
+-   Kansas
 -   Kareem
 -   Karl
 -   Kay
@@ -435,31 +551,45 @@ To change an active Name Accent, click your name on the character selection scre
 -   Kelik
 -   Kelsier
 -   Kenin
+-   Kenjiro
 -   Kenny
 -   Kent
 -   Kestrel
 -   Kevin
+-   Kim
 -   Kirk
+-   Kitt
 -   Kliff
 -   Kronk
+-   Kuma
 -   Kyle
+
+**L**
+
 -   Laertes
 -   Laios
 -   Lamech
 -   Lamorak
 -   Lance
 -   Lancelot
+-   Lapis
 -   Larry
+-   Laurie
 -   Law
 -   Layle
+-   Leaf
+-   Lee
 -   Leif
 -   Leo
 -   Leon
 -   Leonardo
+-   Leshwi
 -   Levi
 -   Lewis
+-   Li
 -   Liam
 -   Link
+-   Lira
 -   Lloyd
 -   Loam
 -   Logan
@@ -469,27 +599,38 @@ To change an active Name Accent, click your name on the character selection scre
 -   Louie
 -   Lucas
 -   Lucius
--   Luigi
+-   Ludwig
+-   Luffy
 -   Lugh
+-   Luigi
 -   Luis
 -   Luka
 -   Luke
+-   Luna
 -   Luther
 -   Luthier
 -   Lyon
 -   Lyric
 -   Lysander
+-   Lysanderoth
+
+**M**
+
 -   Macready
 -   Madison
 -   Magpie
 -   Malachi
 -   Malcolm
 -   Malik
+-   Maliketh
+-   Mansour
 -   Maras
 -   Marcellus
 -   March
 -   Marco
 -   Marcoh
+-   Marcus
+-   Mari
 -   Mario
 -   Marius
 -   Mark
@@ -502,46 +643,71 @@ To change an active Name Accent, click your name on the character selection scre
 -   Max
 -   Maxos
 -   Maxwell
--   Meliodas
+-   Melodias
 -   Mephisto
 -   Mercutio
+-   Merlin
 -   Mezux
 -   Michael
 -   Midir
 -   Mike
 -   Minos
+-   Miso
+-   Miyabi
 -   Moash
+-   Moji
+-   Mojo
+-   Montgomery
 -   Montresor
+-   Moon
 -   Mordred
+-   Morpheus
+-   Morregan
+-   Morrigan
+-   Mossie
+-   Mossy
+-   Mozzi
+-   Mozzy
 -   Murphy
 -   Mycen
+
+**N**
+
+-   Nat
 -   Nate
 -   Nathan
 -   Neil
 -   Nemesis
+-   Neni
 -   Neo
 -   Nera
 -   Netzach
 -   Nicholas
 -   Nikaro
 -   Noah
+-   Nobunaga
 -   Noel
--   Nogo
 -   Nolan
+-   Nosfa
 -   Nova
 -   Nyx
+
+**O**
+
 -   Oberon
 -   Oberyn
 -   Oceiros
 -   Oda
 -   Odin
 -   Ogma
--   Ohma
 -   Ogrim
+-   Ohma
 -   Oki
 -   Olie
+-   Olimar
 -   Oliver
 -   Omar
+-   Onyx
 -   Ophir
 -   Ornstein
 -   Orpheus
@@ -552,6 +718,10 @@ To change an active Name Accent, click your name on the character selection scre
 -   Othniel
 -   Otto
 -   Owen
+-   Owl
+
+**P**
+
 -   Padparadscha
 -   Parhelion
 -   Parker
@@ -563,6 +733,7 @@ To change an active Name Accent, click your name on the character selection scre
 -   Payton
 -   Pebble
 -   Penn
+-   Pepin
 -   Percy
 -   Peter
 -   Philip
@@ -571,72 +742,103 @@ To change an active Name Accent, click your name on the character selection scre
 -   Pigeon
 -   Pike
 -   Pine
+-   Pippin
 -   Pollux
 -   Polonius
+-   Pot
 -   Price
 -   Prospero
 -   Puck
 -   Pyron
 -   Python
+
+**Q**
+
 -   Quail
 -   Quake
 -   Quan
 -   Quantum
 -   Quartz
 -   Quentin
+-   Quill
 -   Quince
 -   Quincy
+-   Quinn
 -   Quirrel
+
+**R**
+
+-   Raboniel
+-   Radahn
 -   Radovan
 -   Raheem
 -   Raigh
+-   Raime
 -   Rain
 -   Raj
 -   Rajul
+-   Ram
 -   Rama
 -   Rami
 -   Rasto
 -   Raven
 -   Ray
 -   Red
+-   Reg
+-   Reggie
+-   Regulus
 -   Reed
 -   Rein
+-   Reinhart
+-   Rem
 -   Remo
 -   Renarin
--   Rex
 -   Rey
 -   Reynaldo
+-   Rex
+-   Rhada
 -   Rhys
 -   Richard
 -   Rick
 -   Riley
 -   Rin
 -   Ripley
--   Reg
 -   River
 -   Rivers
 -   Robert
 -   Robin
 -   Roby
+-   Rohan
 -   Roland
 -   Rolf
 -   Romeo
 -   Romy
 -   Rook
+-   Rory
 -   Roux
 -   Rowan
 -   Roy
+-   Ruari
+-   Rui
+-   Rulin
 -   Rutile
 -   Ryan
 -   Ryu
+
+**S**
+
 -   Saber
+-   Sabo
 -   Saeko
 -   Sage
+-   Sam
+-   Sammy
 -   Samuel
 -   Samwise
 -   Sand
 -   Santiago
 -   Saul
+-   Scanlan
 -   Scar
 -   Scott
 -   Sean
@@ -649,10 +851,14 @@ To change an active Name Accent, click your name on the character selection scre
 -   Senshi
 -   Sergei
 -   Seth
+-   Shabriri
+-   Shahan
 -   Shale
 -   Shay
 -   Shem
+-   Shiki
 -   Shinon
+-   Shiro
 -   Shiva
 -   Shon
 -   Shu
@@ -680,56 +886,89 @@ To change an active Name Accent, click your name on the character selection scre
 -   Sophodon
 -   Sorin
 -   Sothe
+-   Soy
 -   Sparrow
 -   Spike
 -   Stanley
+-   Stark
 -   Starling
+-   Stefan
+-   Sten
 -   Stephen
+-   Steven
 -   Storm
 -   Strahd
 -   Subaru
+-   Sully
 -   Sun
+-   Susebron
 -   Sven
 -   Sydney
 -   Szeth
+
+**T**
+
+-   Tanner
+-   Taran
 -   Taylor
 -   Teft
 -   Teshin
 -   Tharson
+-   Theo
 -   Theomars
 -   Theseus
 -   Thistle
 -   Thomas
 -   Thoth
 -   Tien
+-   Tijn
+-   Tilly
 -   Tiphereth
 -   Tobias
 -   Tobin
+-   Tom
 -   Tomas
 -   Tony
 -   Travis
 -   Tre
 -   Tress
 -   Trevor
+-   Tristan
 -   Tristram
 -   Tybalt
 -   Tyler
 -   Tyron
+
+**U**
+
+-   Ulaam
 -   Ulrich
 -   Ulus
 -   Ulysses
 -   Uriel
 -   Usopp
+
+**V**
+
 -   Valbar
 -   Valentine
 -   Valerian
+-   Vamp
+-   Vasher
+-   Vax
 -   Vergil
+-   Vex
 -   Victor
 -   Vin
 -   Vincent
--   Vinney
 -   Vino
+-   Vinny
+-   Vis
+-   Vlad
 -   Vyke
+
+**W**
+
 -   Walid
 -   Wallace
 -   Walter
@@ -749,13 +988,26 @@ To change an active Name Accent, click your name on the character selection scre
 -   Worm
 -   Wormwood
 -   Wren
+-   Wukong
+-   Wyatt
+
+**X**
+
 -   Xavier
 -   Xavos
 -   Xiao
+
+**Y**
+
+-   Yae
 -   Yakub
+-   Yellow
 -   Yugo
 -   Yumi
 -   Yusuf
+
+**Z**
+
 -   Zach
 -   Zachary
 -   Zeiss
@@ -770,6 +1022,8 @@ To change an active Name Accent, click your name on the character selection scre
 **Feminine:**
 
   
+
+**A**
 
 -   Abigail
 -   Ace
@@ -792,6 +1046,7 @@ To change an active Name Accent, click your name on the character selection scre
 -   Alyx
 -   Amaros
 -   Amaryllis
+-   Amber
 -   Amelia
 -   Amelie
 -   Ami
@@ -826,25 +1081,42 @@ To change an active Name Accent, click your name on the character selection scre
 -   Audrey
 -   August
 -   Avery
+-   Avira
 -   Axon
 -   Ayra
 -   Azula
 -   Azura
+
+**B**
+
+-   Bailey
+-   Ballas
 -   Banjo
 -   Basil
 -   Beatrice
+-   Beran
 -   Berta
 -   Beth
 -   Binah
+-   Bird
 -   Blake
 -   Blue
+-   Brass
+-   Brianna
 -   Briar
 -   Brick
+-   Bridget
+-   Brienne
+-   Bua
 -   Byron
+
+**C**
+
 -   Cadaver
 -   Caitlyn
 -   Calar
 -   Cameron
+-   Carnelian
 -   Casey
 -   Cass
 -   Cassandra
@@ -858,41 +1130,65 @@ To change an active Name Accent, click your name on the character selection scre
 -   Chance
 -   Charlie
 -   Charlotte
+-   Chell
 -   Chert
+-   Cinas
+-   Cinder
 -   Cinnabar
 -   Claire
 -   Clay
 -   Connie
 -   Constance
+-   Corundum
+-   Cosmo
 -   Creon
 -   Crona
 -   Crow
 -   Cygnet
+-   Cyn
+-   Cynthia
 -   Cypress
+
+**D**
+
+-   Dahlia
 -   Daisy
 -   Dana
 -   Dani
+-   Daniel
 -   Danny
 -   Darcy
+-   Darlene
 -   Dash
 -   Dawn
 -   Deirdre
+-   Denis
+-   Denise
 -   Desdemona
 -   Devin
+-   Devon
 -   Diamond
 -   Diana
 -   Diane
 -   Diar
 -   Dinell
+-   Dogbert
 -   Dorothy
 -   Dove
 -   Drew
 -   Druid
+
+**E**
+
 -   Echidna
 -   Elaine
+-   Elena
 -   Eli
--   Eliiot
+-   Elizabeth
+-   Elliott
+-   Emerald
 -   Emery
+-   Emily
 -   Emma
 -   Envy
 -   Erica
@@ -908,15 +1204,22 @@ To change an active Name Accent, click your name on the character selection scre
 -   Eve
 -   Evelyn
 -   Evi
+
+**F**
+
 -   Falcon
 -   Falin
 -   Faris
 -   Faust
 -   Faye
 -   Feldspar
+-   Fera
+-   Fern
 -   Feste
+-   Fimbulvetr
 -   Finch
 -   Finley
+-   Finn
 -   Fisher
 -   Fitz
 -   Florence
@@ -928,16 +1231,22 @@ To change an active Name Accent, click your name on the character selection scre
 -   Franky
 -   Freya
 -   Frida
+-   Frieren
+
+**G**
+
 -   Gabbro
 -   Gabriella
 -   Gael
 -   Gaia
+-   Garnet
 -   Gebura
 -   Gemma
 -   Gertrude
 -   Giana
 -   Gideon
 -   Gillian
+-   Gio
 -   Giovanna
 -   Gloria
 -   Goni
@@ -953,10 +1262,17 @@ To change an active Name Accent, click your name on the character selection scre
 -   Guadalupe
 -   Gwen
 -   Gwyn
+-   Gyre
+
+**H**
+
+-   Halflight
+-   Hama
 -   Hannah
 -   Harlequin
 -   Harper
 -   Hattie
+-   Hayley
 -   Heather
 -   Helena
 -   Hemlock
@@ -967,156 +1283,272 @@ To change an active Name Accent, click your name on the character selection scre
 -   Hoid
 -   Holly
 -   Hope
+-   Hyde
+
+**I**
+
 -   Ifrit
 -   Incarnon
 -   Indra
--   Iori
+-   lori
 -   Iris
 -   Isabella
 -   Isma
+-   Ivy
 -   Izutsumi
 -   Izzy
+
+**J**
+
 -   Jackdaw
+-   Jackie
+-   Jaden
 -   Jamie
 -   Jane
 -   Jasnah
 -   Jasper
 -   Jay
+-   Jekyll
 -   Jemima
 -   Jennifer
 -   Jesse
 -   Jessie
 -   Joanna
+-   Joe
+-   Jordan
 -   Joy
 -   Juda
+-   Jude
+-   Judith
 -   Julian
 -   Juliet
 -   July
 -   June
 -   Jupiter
+
+**K**
+
 -   Kai
+-   Kairi
 -   Kamina
 -   Kamren
+-   Kanna
+-   Kansas
 -   Kareem
+-   Kaslana
 -   Katara
 -   Katarina
 -   Kate
+-   Kathleen
 -   Katie
 -   Kay
--   Kelia
+-   Kaya
+-   Keegan
+-   Keila
 -   Keiry
 -   Keith
 -   Kelsier
 -   Kenin
 -   Kestrel
 -   Kiara
+-   Kim
+-   Kitt
 -   Kiyoko
 -   Klara
--   Koyla
+-   Kolya
 -   Korra
 -   Kronk
+-   Krul
+
+**L**
+
 -   Lachesis
 -   Lagertha
 -   Lana
+-   Lapis
 -   Lara
 -   Laura
 -   Lauren
+-   Laurie
+-   Leaf
+-   Leah
+-   Lee
 -   Lena
+-   Leshwi
 -   Levi
--   Lillith
+-   Li
+-   Lilith
 -   Lily
 -   Link
+-   Lira
+-   Lizz
 -   Loam
 -   Lomberta
 -   Lorelai
+-   Loretta
+-   Lorian
 -   Lotte
 -   Lotus
 -   Louie
 -   Lucia
 -   Lucile
 -   Luka
+-   Luna
 -   Lydia
 -   Lyn
 -   Lyonesse
 -   Lyric
 -   Lysander
+-   Lysanderoth
+
+**M**
+
 -   Macready
 -   Madeline
 -   Madison
 -   Mae
 -   Magpie
+-   Maomao
+-   Maras
+-   Marceline
 -   March
 -   Marcille
 -   Margaret
 -   Maria
 -   Marie
 -   Marina
+-   Marlene
+-   Marta
 -   Martha
 -   Maude
 -   Maverick
+-   Max
 -   May
--   Meliodas
+-   Mei
+-   Melodias
+-   Melody
 -   Mephisto
 -   Mezux
 -   Mia
+-   Midir
 -   Mila
+-   Mira
 -   Miranda
 -   Misaka
+-   Miso
+-   Miyabi
+-   Mojo
 -   Molly
+-   Montgomery
+-   Moon
 -   Morgan
 -   Morgana
+-   Morgianna
+-   Morregan
 -   Morrigan
+-   Mossie
+-   Mossy
+-   Mozzi
+-   Mozzy
 -   Murphy
+
+**N**
+
+-   Nat
+-   Natalia
+-   Natalie
 -   Natasha
 -   Nemesis
+-   Neni
 -   Neo
 -   Nera
 -   Nia
 -   Nikaro
 -   Nina
+-   Nissa
 -   Noelle
 -   Norne
+-   Nosfa
 -   Nova
 -   November
 -   Nyme
 -   Nyx
+
+**O**
+
+-   Oceiros
+-   Octavia
 -   Oki
+-   Olga
 -   Olivia
 -   Olympe
+-   Onyx
 -   Ophelia
 -   Ophir
+-   Owl
+
+**P**
+
 -   Padparadscha
 -   Palla
 -   Pandora
--   Parker
--   Patricia
--   Penny
--   Percy
+-   Pebble
+-   Penn
+-   Pepin
 -   Persephone
--   Phoenix
 -   Phos
--   Pigeon
 -   Pike
+-   Pippin
+-   Polly
+-   Penelope
+-   Penny
 -   Pine
 -   Pollux
 -   Poppy
+-   Price
 -   Pyrrha
--   Quail
+
+**Q**
+
 -   Quartz
 -   Quince
--   Quincy
 -   Quinevere
+-   Quail
+-   Quil
+-   Quincy
 -   Quinn
+
+**P**
+
+-   Parker
+-   Patches
+-   Patricia
+-   Pax
+-   Payton
+-   Percy
+-   Phoenix
+-   Pigeon
+-   Pot
+-   Puck
+
+**R**
+
+-   Raboniel
+-   Raime
 -   Rachel
--   Raven
 -   Rain
+-   Ram
 -   Rama
+-   Raven
 -   Rebecca
 -   Red
--   Rem
 -   Reed
 -   Rein
+-   Rellana
+-   Rem
+-   Rennala
 -   Rex
+-   Rhada
 -   Rhys
 -   Riley
 -   Rin
@@ -1126,54 +1558,90 @@ To change an active Name Accent, click your name on the character selection scre
 -   Rivers
 -   Robin
 -   Rook
+-   Rory
 -   Rosa
 -   Rosaline
 -   Rose
+-   Rosie
 -   Roux
 -   Rowan
+-   Ruari
 -   Ruby
+-   Rui
+-   Rulin
 -   Rutile
 -   Ryan
+
+**S**
+
 -   Saber
 -   Sabrina
 -   Saeko
 -   Saffron
 -   Sage
+-   Sam
 -   Samantha
+-   Sammy
+-   Samsa
 -   Sand
 -   Sandra
+-   Sansa
 -   Sapphire
+-   Sara
 -   Sarah
 -   Sashenka
 -   Satu
+-   Seath
+-   Seb
+-   Seishin
 -   Selene
 -   Sera
+-   Serena
+-   Shabriri (unintentionally listed twice)
+-   Shabriri
+-   Shahan
+-   Shale
 -   Shallan
 -   Shay
 -   Shiki
+-   Shiro
 -   Shiva
 -   Sidura
 -   Silque
 -   Silt
 -   Silvia
+-   Skye
 -   Skylar
 -   Slate
 -   Sloan
+-   Snake
+-   Sol
+-   Solaire
 -   Solanum
 -   Solara
 -   Solveig
--   Sona
+-   Sonia
 -   Soot
 -   Sophie
 -   Sorin
+-   Soy
 -   Sparrow
 -   Spike
+-   Stark
 -   Starling
+-   Sten
 -   Storm
+-   Sully
 -   Summer
+-   Sun
 -   Susanna
+-   Sybil
 -   Sycorax
 -   Sydney
+-   Sylvia
+
+**T**
+
 -   Tabitha
 -   Taiga
 -   Taliah
@@ -1186,13 +1654,24 @@ To change an active Name Accent, click your name on the character selection scre
 -   Taylor
 -   Teresa
 -   Thalassa
+-   Thea
 -   Theodora
 -   Theresa
 -   Thistle
 -   Thoth
+-   Tiana
+-   Tilly
 -   Tiresia
+-   Titania
+-   Tom
 -   Tracey
 -   Tress
+-   Tress (unintentionally listed twice)
+-   Tristan
+
+**U**
+
+-   Ulaam
 -   Ulla
 -   Ulus
 -   Uma
@@ -1202,23 +1681,35 @@ To change an active Name Accent, click your name on the character selection scre
 -   Ursula
 -   Usha
 -   Usopp
+
+**V**
+
 -   Valda
 -   Valderrama
 -   Valencia
 -   Valentina
 -   Valerian
 -   Valerie
+-   Vamp
 -   Vanessa
+-   Vasher
+-   Vax
 -   Vega
 -   Vera
 -   Veronica
+-   Vex
 -   Victoria
 -   Vida
 -   Vin
 -   Vino
 -   Violet
+-   Vis
 -   Vivian
 -   Vyke
+
+**W**
+
+-   Wanda
 -   Wanderer
 -   Wane
 -   Wendelin
@@ -1230,16 +1721,31 @@ To change an active Name Accent, click your name on the character selection scre
 -   Winnie
 -   Winter
 -   Wisteria
+-   Worm
 -   Wormwood
 -   Wren
+-   Wukong
+-   Wyatt
+
+**X**
+
 -   Xena
 -   Xiao
+
+**Y**
+
+-   Yae
 -   Yakub
 -   Yana
 -   Yara
 -   Yasmin
+-   Yellow
+-   Yoko
 -   Yumi
 -   Yvette
+
+**Z**
+
 -   Zafirah
 -   Zemora
 -   Zena
@@ -1251,6 +1757,8 @@ To change an active Name Accent, click your name on the character selection scre
 **Neutral:**
 
   
+
+**A**
 
 -   Ace
 -   Agrippa
@@ -1277,60 +1785,108 @@ To change an active Name Accent, click your name on the character selection scre
 -   Atlas
 -   August
 -   Avery
+-   Avira
 -   Axon
+
+**B**
+
+-   Bailey
+-   Ballas
 -   Banjo
 -   Basil
+-   Beran
 -   Binah
+-   Bird
 -   Blake
 -   Blue
+-   Brass
 -   Briar
 -   Brick
+-   Bridget
+-   Bua
 -   Byron
+
+**C**
+
 -   Cadaver
 -   Calar
 -   Cameron
+-   Carnelian
 -   Casey
 -   Cass
 -   Cassidy
 -   Cassiopeia
 -   Chance
 -   Charlie
+-   Chell
 -   Chert
+-   Cinas
+-   Cinder
 -   Cinnabar
 -   Clay
+-   Corundum
+-   Cosmo
 -   Creon
 -   Crona
 -   Crow
 -   Cygnet
 -   Cypress
+
+**D**
+
 -   Dani
+-   Daniel
 -   Danny
 -   Dash
 -   Dawn
+-   Denis
+-   Denise
 -   Devin
+-   Devon
+-   Dia
+-   Dinell
+-   Dogbert
+-   Dove
 -   Drew
 -   Druid
+
+**E**
+
 -   Eli
 -   Elliott
 -   Emery
 -   Envy
 -   Esker
 -   Evaine
+
+**F**
+
+-   Falcon
 -   Faris
 -   Faust
 -   Feldspar
+-   Fera
+-   Fern
 -   Feste
+-   Fimbulvetr
 -   Finch
 -   Finley
+-   Finn
 -   Fisher
 -   Fitz
 -   Florian
+-   Fort
 -   Fox
 -   Franky
+
+**G**
+
 -   Gabbro
 -   Gael
+-   Garnet
 -   Gebura
 -   Gideon
+-   Gio
 -   Goni
 -   Gravel
 -   Gray
@@ -1339,6 +1895,12 @@ To change an active Name Accent, click your name on the character selection scre
 -   Grim
 -   Groose
 -   Guadalupe
+-   Gyre
+
+**H**
+
+-   Halflight
+-   Hama
 -   Harlequin
 -   Harper
 -   Hemlock
@@ -1347,82 +1909,167 @@ To change an active Name Accent, click your name on the character selection scre
 -   Herta
 -   Hoid
 -   Hope
+-   Hyde
+
+**I**
+
 -   Ifrit
+-   Incarnon
 -   Indra
 -   Iori
 -   Isma
+-   Ivy
 -   Izzy
+
+**J**
+
 -   Jackdaw
+-   Jackie
+-   Jaden
 -   Jamie
 -   Jasper
 -   Jay
+-   Jekyll
 -   Jesse
 -   Jessie
+-   Joe
+-   Jordan
 -   Joy
+-   Jude
+-   Judith
 -   Julian
 -   Jupiter
+
+**K**
+
 -   Kai
+-   Kairi
 -   Kamina
 -   Kamren
+-   Kanna
+-   Kansas
 -   Kareem
 -   Kay
+-   Keegan
 -   Keith
 -   Kelsier
 -   Kenin
 -   Kestrel
+-   Kim
+-   Kitt
 -   Kronk
+
+**L**
+
+-   Lapis
+-   Laurie
+-   Leaf
+-   Lee
+-   Leshwi
 -   Levi
+-   Li
 -   Link
+-   Lira
 -   Loam
+-   Lorian
 -   Lotus
 -   Louie
 -   Luka
+-   Luna
 -   Lyric
 -   Lysander
+-   Lysanderoth
+
+**M**
+
 -   Macready
 -   Madison
 -   Magpie
+-   Maras
 -   March
 -   Maverick
--   Melodias
+-   Max
+-   Meliodas
 -   Mephisto
 -   Mezux
+-   Midir
+-   Miso
+-   Miyabi
+-   Mojo
+-   Montgomery
+-   Moon
+-   Morregan
+-   Morrigan
+-   Mossie
+-   Mossy
+-   Mozzi
+-   Mozzy
 -   Murphy
+
+**N**
+
+-   Nat
 -   Nemesis
+-   Neni
 -   Neo
 -   Nera
 -   Nikaro
 -   Nosfa
 -   Nova
 -   Nyx
+
+**O**
+
+-   Oceiros
 -   Oki
+-   Onyx
 -   Ophir
+-   Owl
+
+**P**
+
 -   Padparadscha
 -   Parker
+-   Patches
 -   Pax
 -   Payton
 -   Pebble
 -   Penn
+-   Pepin
 -   Percy
 -   Phoenix
 -   Phos
 -   Pigeon
 -   Pike
 -   Pine
+-   Pippin
 -   Pollux
+-   Pot
 -   Price
 -   Puck
+
+**Q**
+
 -   Quail
 -   Quartz
 -   Quince
 -   Quincy
+-   Quinn
+
+**R**
+
+-   Raboniel
+-   Raime
 -   Rain
+-   Ram
 -   Rama
 -   Raven
 -   Red
 -   Reed
 -   Rein
+-   Rem
 -   Rex
+-   Rhada
 -   Rhys
 -   Riley
 -   Rin
@@ -1431,53 +2078,110 @@ To change an active Name Accent, click your name on the character selection scre
 -   Rivers
 -   Robin
 -   Rook
+-   Rory
 -   Roux
 -   Rowan
+-   Ruari
+-   Rui
+-   Rulin
 -   Rutile
 -   Ryan
+
+**S**
+
 -   Saber
 -   Saeko
 -   Sage
+-   Sam
+-   Sammy
 -   Sand
+-   Seath
+-   Seb
+-   Seishin
+-   Shabriri
+-   Shahan
 -   Shale
 -   Shay
+-   Shiki
+-   Shiro
 -   Shiva
 -   Silque
 -   Silt
 -   Skylar
 -   Slate
 -   Sloan
+-   Snake
+-   Sol
+-   Solaire
 -   Solanum
 -   Soot
 -   Sorin
 -   Soy
 -   Sparrow
 -   Spike
+-   Stark
 -   Starling
+-   Sten
 -   Storm
+-   Sully
+-   Sun
 -   Sydney
+
+**T**
+
 -   Taylor
 -   Thistle
 -   Thoth
+-   Tilly
+-   Tom
 -   Tress
+-   Tristan
+
+**U**
+
+-   Ulaam
 -   Ulus
 -   Uriel
 -   Usopp
+
+**V**
+
 -   Valerian
 -   Vamp
+-   Vasher
+-   Vax
+-   Vex
 -   Vin
 -   Vino
+-   Vis
 -   Vyke
+
+**W**
+
 -   Wanderer
 -   Wane
 -   Wilson
 -   Winter
 -   Wisteria
+-   Worm
 -   Wormwood
 -   Wren
+-   Wukong
+-   Wyatt
+
+**X**
+
 -   Xiao
+
+**Y**
+
+-   Yae
 -   Yakub
+-   Yellow
 -   Yumi
+
+**Z**
+
 -   Zena
 -   Zephon
 -   Zero
@@ -1575,6 +2279,9 @@ To change an active Name Accent, click your name on the character selection scre
 
   
 
+-   There are no Celestials ingame with last names.
+    
+
 **Celtor:**
 
   
@@ -1638,6 +2345,7 @@ To change an active Name Accent, click your name on the character selection scre
 -   Cindercrest
 -   Drakkengard
 -   Seethehardt
+    
 
 **Etrean:**
 
@@ -1720,10 +2428,12 @@ To change an active Name Accent, click your name on the character selection scre
 
   
 
--   Fording
--   Humbell
--   Huthering
--   Ruther
+-   The generic last name list is a fallback in case the "name script" fails.
+    -   Fording
+    -   Humbell
+    -   Huthering
+    -   Ruther
+        
 
 **Gremor:**
 
@@ -1761,6 +2471,9 @@ To change an active Name Accent, click your name on the character selection scre
 **Heliodar:**
 
   
+
+-   Heliodar's do not have last names.
+    
 
 **Khan:**
 
@@ -1809,6 +2522,8 @@ To change an active Name Accent, click your name on the character selection scre
   
 
 -   Spellhardt
+-   Ardenstar
+    
 
 **Tiran:**
 
@@ -1865,9 +2580,7 @@ To change an active Name Accent, click your name on the character selection scre
 
 ## Kyrsan Names
 
-Kyrsan names are the custom names that are given by [Erosius Amaltus Urivortus Alistus Casius Walistoshus](Erosius_Amaltus_Urivortus_Alistus_Casius_Walistoshus.md) after collecting the spear at the bottom of [Firfire Caverns](Firfire_Caverns.md). These names are randomly generated and are accountwide instead of per slot. They can also have different names depending on your dialogue choices with [Aeroaseluniris Oricalum Forentus](Aeroaseluniris_Oricalum_Forentus.md) if you didnt call him the right name. The amount of words you get in your kyrsan name seems to be based upon how old the slot was when it retrieved the spear.
-
-(This list is highly incomplete so please add any information if you have any)
+Kyrsan names are the custom names that are given by [Erosius Amaltus Urivortus Alistus Casius Walistoshus](Erosius_Amaltus_Urivortus_Alistus_Casius_Walistoshus.md) after collecting the spear at the bottom of [Firfire Caverns](Firfire_Caverns.md). These names are randomly generated and are accountwide instead of per slot. They can also have different names depending on your dialogue choices with [Aeroaseluniris Oricalum Forentus](Aeroaseluniris_Oricalum_Forentus.md) if you didnt call him the right name. The amount of words you get in your kyrsan name seems to be based upon how old the slot was when it retrieved the spear. (This list is highly incomplete so please add any information if you have any)
 
 -   Amogu
 -   Casius

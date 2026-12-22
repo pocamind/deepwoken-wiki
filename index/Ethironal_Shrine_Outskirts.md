@@ -1,6 +1,6 @@
 ---
 title: Ethironal Shrine Outskirts
-revid: 188742
+revid: 237852
 source: https://deepwoken.fandom.com/wiki/Ethironal_Shrine_Outskirts
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of the Second Layer]

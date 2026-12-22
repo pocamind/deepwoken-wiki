@@ -1,6 +1,6 @@
 ---
 title: Ethironal Shrine Sanctuary
-revid: 217918
+revid: 237853
 source: https://deepwoken.fandom.com/wiki/Ethironal_Shrine_Sanctuary
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of the Second Layer]

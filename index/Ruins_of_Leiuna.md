@@ -1,6 +1,6 @@
 ---
 title: Ruins of Leiuna
-revid: 230621
+revid: 237917
 source: https://deepwoken.fandom.com/wiki/Ruins_of_Leiuna
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Stub pages without reason, StubPages, Locations, World Event]

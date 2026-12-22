@@ -1,6 +1,6 @@
 ---
 title: "Cryptwaker's Ring"
-revid: 231693
+revid: 237855
 source: https://deepwoken.fandom.com/wiki/Cryptwaker's_Ring
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Rings, Equipment]
@@ -31,12 +31,10 @@ This content is not accessible outside of this gamemode.
 
 The **Cryptwaker's Ring** enhances your [Parasol's Blight](<Parasol's_Blight.md>) summons, saying to increase their health but only gives them 5% resistance and granting a chance for an allied [Bonekeeper](Bone_Keeper.md) to spawn when the enchantment procs.
 
-## Notes/trivia
+## Trivia
 
 -   The summoned [Bone Keeper](Bone_Keeper.md) can hit the summoner with crushing grab and femur throw, and is a way to balance it as stated by Arch\_Mage[\[1\]](#cite-note-1)
 
-  
-
-## Navigation
+## References
 
 1.  [↑](#cite-ref-1)

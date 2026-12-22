@@ -1,6 +1,6 @@
 ---
 title: "Erisor's Church"
-revid: 192892
+revid: 237851
 source: https://deepwoken.fandom.com/wiki/Erisor's_Church
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
@@ -17,7 +17,6 @@ LocationLErisor's ChurchLocationR
 Why does this name speak to me and why do I know it so well?
 
   
-
 **Erisor's Church** is a location in _Deepwoken_. It is a landmark found in [Lower Erisia](Lower_Erisia.md), perpendicular to the entrance of Towerstruck Lands.
 
 ## Overview

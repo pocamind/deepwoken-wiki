@@ -1,6 +1,6 @@
 ---
 title: First Layer
-revid: 229623
+revid: 237861
 source: https://deepwoken.fandom.com/wiki/First_Layer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer, The Depths, Layer 1]
@@ -65,7 +65,7 @@ The main and preferred method to escape is by the [Depths Trial](Cathedral_of_th
 
 ### Wishing to Yun'Shul
 
-**This method can only be done once per character**. This alternative method is limited to players with a [Resonance](Resonance.md) and an eligible [Wish](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md#wishes>) or an [Idol of Yun'Shul](<Idol_of_Yun'Shul.md>). Talk to [Yun'Shul](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and select the wish "**The trials ahead of me fill me with trepidation, I wish to escape this place.**" This method skips the trial altogether, but will only work in the **First Layer**. You can also achieve this with the use of an [Idol of Yun'Shul](<Idol_of_Yun'Shul.md>) relic by selecting the wish "**Release me from the depths**", which does not require a [Resonance](Resonance.md) nor a [Wish](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md#wishes>) from [Yun'Shul](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md#wishes>).
+**This method can only be done once per character**. This alternative method is limited to players with a [Resonance](Resonance.md) and an eligible [Wish](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md#wishes>) or an [Idol of Yun'Shul](<Idol_of_Yun'Shul.md>). Talk to [Yun'Shul](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and select the wish "**The trials ahead of me fill me with trepidation, I wish to escape this place.**" This method skips the trial altogether, but will only work in the First Layer. You can also achieve this with the use of an [Idol of Yun'Shul](<Idol_of_Yun'Shul.md>) relic by selecting the wish "**Release me from the depths**", which does not require a [Resonance](Resonance.md) nor a [Wish](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md#wishes>) from [Yun'Shul](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md#wishes>).
 
 Wishing to escape the Depths can only be done once per method, per character. For example, if you've already escaped the Depths by using an [Idol of Yun'Shul](<Idol_of_Yun'Shul.md>), then you will only be able to wish your way out again if you speak to the [Shrine of Yun'Shul](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) itself, and once both options have been exhausted, you will need to escape through the [Cathedral of the Interstice](Cathedral_of_the_Interstice.md).
 
@@ -125,7 +125,7 @@ Once you have spoken with [Surge](Surge.md), [The Nestmind](The_Nestmind.md) - a
 -   Void Feathers drop from corrupted [Deep Owls](Deep_Owl.md) in The Depths, although they can also rarely drop from the normal variants as well.
 -   This quest is **very** tedious and dangerous, so it is recommended you come with a group or to otherwise be prepared.
 
-## **Scyphozia** Loot Table
+## Scyphozia Loot Table
 
 _The first layer of the depths, where most souls go to die, holding more reliable high-end loot then most other places._
 

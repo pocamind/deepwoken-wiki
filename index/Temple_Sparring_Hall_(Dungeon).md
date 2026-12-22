@@ -1,6 +1,6 @@
 ---
 title: Temple Sparring Hall (Dungeon)
-revid: 229042
+revid: 237945
 source: https://deepwoken.fandom.com/wiki/Temple_Sparring_Hall_(Dungeon)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, In progress without reason, InProgressPages, Locations, Locations in the Etrean Luminant, Territory of The Vigil of Winds, Lawless Territory, Dungeons]

@@ -1,6 +1,6 @@
 ---
 title: The Pit
-revid: 201757
+revid: 237978
 source: https://deepwoken.fandom.com/wiki/The_Pit
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Non-canon articles", Event Only Content, Stub pages without reason, StubPages, Locations]

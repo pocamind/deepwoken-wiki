@@ -1,6 +1,6 @@
 ---
 title: Songseeker Temple
-revid: 199870
+revid: 237927
 source: https://deepwoken.fandom.com/wiki/Songseeker_Temple
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant]

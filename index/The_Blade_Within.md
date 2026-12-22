@@ -1,6 +1,6 @@
 ---
 title: The Blade Within
-revid: 194245
+revid: 237949
 source: https://deepwoken.fandom.com/wiki/The_Blade_Within
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Dungeons]

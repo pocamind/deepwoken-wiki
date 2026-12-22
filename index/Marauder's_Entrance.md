@@ -1,6 +1,6 @@
 ---
 title: "Marauder's Entrance"
-revid: 213181
+revid: 237882
 source: https://deepwoken.fandom.com/wiki/Marauder's_Entrance
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer]
@@ -13,7 +13,6 @@ LocationLMarauder's EntranceLocationR
 Hewn into rock, the ritual mechanism shudders. Scattered papers and schemes flit by in the current.
 
   
-
 **Marauder's Entrance** is a location in the [First Layer](First_Layer.md) of [The Depths](The_Depths.md). It is one of the starting locations for the [Deepbound](Deepbound.md) origin.
 
 ## Overview

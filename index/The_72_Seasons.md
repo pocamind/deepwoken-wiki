@@ -1,6 +1,6 @@
 ---
 title: The 72 Seasons
-revid: 186341
+revid: 237947
 source: https://deepwoken.fandom.com/wiki/The_72_Seasons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Non-canon articles", Event Only Content, Locations, Events]

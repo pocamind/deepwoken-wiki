@@ -1,6 +1,6 @@
 ---
 title: Isle of Vigils
-revid: 230464
+revid: 237874
 source: https://deepwoken.fandom.com/wiki/Isle_of_Vigils
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Etrean Luminant, Territory of The Vigil of Winds]
@@ -15,7 +15,6 @@ TERRITORY OF The Vigil of Winds
 A solemn sanctuary carved in stone, where warriors hone the dancing steps of war.
 
   
-
 **Isle of Vigils** is a starting location in _Deepwoken_. It is a settlement found in [The Etrean Sea](The_Etrean_Sea.md).
 
 ## Overview

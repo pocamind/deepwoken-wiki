@@ -1,6 +1,6 @@
 ---
 title: Monastery of Mur
-revid: 230439
+revid: 237889
 source: https://deepwoken.fandom.com/wiki/Monastery_of_Mur
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Eastern Luminant, Voidzones]

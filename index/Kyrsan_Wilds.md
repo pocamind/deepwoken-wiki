@@ -1,6 +1,6 @@
 ---
 title: Kyrsan Wilds
-revid: 188755
+revid: 237878
 source: https://deepwoken.fandom.com/wiki/Kyrsan_Wilds
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Second Floor of the Second Layer]

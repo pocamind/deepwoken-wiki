@@ -1,6 +1,6 @@
 ---
 title: New Kyrsan Arterial Rail
-revid: 188761
+revid: 237899
 source: https://deepwoken.fandom.com/wiki/New_Kyrsan_Arterial_Rail
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Chime of Conflict Arenas]
@@ -15,8 +15,6 @@ This content is not accessible outside of this gamemode.
 LocationLKyrsan RailwaysLocationR
 
   
-  
-
 **Kyrsan Railways** is a location in _Deepwoken_. It is one of the unique and randomly selected arenas exclusive to the 1v1 [Chime of Conflict](Chime_of_Conflict.md) gamemode.
 
 ## Description

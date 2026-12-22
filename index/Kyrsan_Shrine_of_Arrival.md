@@ -1,6 +1,6 @@
 ---
 title: Kyrsan Shrine of Arrival
-revid: 188754
+revid: 237877
 source: https://deepwoken.fandom.com/wiki/Kyrsan_Shrine_of_Arrival
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Second Floor of the Second Layer]

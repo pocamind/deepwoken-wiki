@@ -1,6 +1,6 @@
 ---
 title: Firfire
-revid: 188745
+revid: 237858
 source: https://deepwoken.fandom.com/wiki/Firfire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of the Second Layer]

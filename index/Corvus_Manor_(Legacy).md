@@ -1,6 +1,6 @@
 ---
 title: Corvus Manor (Legacy)
-revid: 232679
+revid: 237838
 source: https://deepwoken.fandom.com/wiki/Corvus_Manor_(Legacy)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Stub pages without reason, StubPages, Locations]
@@ -13,7 +13,6 @@ notices:
 
 LocationLCorvus ManorLocationR
 
-  
   
 
 ## Description

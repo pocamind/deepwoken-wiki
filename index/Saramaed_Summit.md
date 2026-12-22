@@ -1,6 +1,6 @@
 ---
 title: Saramaed Summit
-revid: 219203
+revid: 237921
 source: https://deepwoken.fandom.com/wiki/Saramaed_Summit
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Voidzones, Locations in the Eastern Luminant]
@@ -21,7 +21,6 @@ Voidzone
 The air itself feels as if it were becoming ash, as the embers around you radiate heat.
 
   
-
 **Saramaed Summit** is a location in _Deepwoken_. It is a [Voidzone](Voidzones.md) area found in the East Luminant.
 
 ## Overview

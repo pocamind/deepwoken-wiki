@@ -1,6 +1,6 @@
 ---
 title: Shrine of Winter
-revid: 173057
+revid: 237924
 source: https://deepwoken.fandom.com/wiki/Shrine_of_Winter
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Locations]

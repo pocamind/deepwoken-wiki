@@ -1,12 +1,12 @@
 ---
-title: Celestial
-revid: 194266
-source: https://deepwoken.fandom.com/wiki/Celestial
+title: Celestial (Derelict Highchurch)
+revid: 238005
+source: https://deepwoken.fandom.com/wiki/Celestial_(Derelict_Highchurch)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Sapient species]
 ---
 
-# Celestial
+# Celestial (Derelict Highchurch)
 
 | Celestial | |
 |---|---|

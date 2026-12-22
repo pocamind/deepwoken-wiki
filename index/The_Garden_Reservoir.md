@@ -1,6 +1,6 @@
 ---
 title: The Garden Reservoir
-revid: 232007
+revid: 237966
 source: https://deepwoken.fandom.com/wiki/The_Garden_Reservoir
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]

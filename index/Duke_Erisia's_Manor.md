@@ -1,6 +1,6 @@
 ---
 title: "Duke Erisia's Manor"
-revid: 211128
+revid: 237847
 source: https://deepwoken.fandom.com/wiki/Duke_Erisia's_Manor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]

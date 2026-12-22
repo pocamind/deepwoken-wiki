@@ -1,6 +1,6 @@
 ---
 title: Markor
-revid: 229971
+revid: 237883
 source: https://deepwoken.fandom.com/wiki/Markor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Content not present in-game", Stub pages without reason, StubPages, Locations in the Central Luminant, Locations, Territory of The Central Authority]
@@ -16,7 +16,7 @@ E.G. a character mentioned in a book doesn't exist as an interactible NPC.
 
 ## Description
 
-**Markor** is a savannah region in [the Central Luminant](Luminants.md#the-central-luminant), the homeland of [Felinor](Felinor.md),[\[1\]](#cite-note-studies-1) and currently a territory conquered by [the Central Authority](The_Central_Authority.md).[\[2\]](#cite-note-scimitardesc-2)
+Markor is a savannah region in [the Central Luminant](Luminants.md#the-central-luminant), the homeland of [Felinor](Felinor.md),[\[1\]](#cite-note-studies-1) and currently a territory conquered by [the Central Authority](The_Central_Authority.md).[\[2\]](#cite-note-scimitardesc-2)
 
 Along with the [Felinor](Felinor.md) originating from here, Markor is also the origin of [scimitars](Scimitar.md) and similar blades.[\[2\]](#cite-note-scimitardesc-2) The Sea Highways also come from here, made by a company of [Thundercallers](Thundercall.md), known as [the Golden Link](The_Golden_Link.md).
 
