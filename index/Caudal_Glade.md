@@ -1,6 +1,6 @@
 ---
 title: Caudal Glade
-revid: 229906
+revid: 237734
 source: https://deepwoken.fandom.com/wiki/Caudal_Glade
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Locations in the Etrean Luminant]

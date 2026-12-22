@@ -1,9 +1,9 @@
 ---
 title: Mint Piercer
-revid: 237684
+revid: 237686
 source: https://deepwoken.fandom.com/wiki/Mint_Piercer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Event Only Content, Weapons, "Weapons with Multi-Hit Criticals", Light Weapons, Event Item, Kyrsmas]
+categories: [Event Only Content, Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Light Weapons, Event Item, Kyrsmas]
 notices:
   - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---
@@ -40,3 +40,9 @@ notices:
 ## Description
 
 The **Mint Piercer** is a rapier shaped as a sharp candycane.
+
+## Critical
+
+Mint Piercer uses the default Rapier critical, thrusting the weapon 4 times. Each hit has a scaled damage multiplier of **0.7x**. It has a cooldown of **3 seconds**.
+
+This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents.md) and [Enchantment](Enchantments.md) effects.

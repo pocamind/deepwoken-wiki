@@ -1,6 +1,6 @@
 ---
 title: Cathedral of the Interstice
-revid: 235772
+revid: 237732
 source: https://deepwoken.fandom.com/wiki/Cathedral_of_the_Interstice
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer, Territory of Lost Celtor]
@@ -95,7 +95,7 @@ Though, weirdly enough, in contradiction to the previous paragraph, a Power 1 [D
 
 ### Tips on Survival
 
-Note that leaving through the main menu or closing roblox while you are inside the **Cathedral of the Interstice** will always place you outside of the gate on the East side of the map.
+Note that leaving through the main menu or closing roblox while you are inside the Cathedral of the Interstice will always place you outside of the gate on the East side of the map.
 
 -   You can climb the walls of the Trial and stand on one of the ceiling chains before the Trial starts, effectively giving you breathing room and allowing you to make sure of which enemy that you're going to fight.
 -   Once the Trial starts, you will automatically be put into a [PvE Combat Tag](Combat_Tag.md#pve-and-pvp) for 10 minutes.
@@ -104,7 +104,7 @@ Note that leaving through the main menu or closing roblox while you are inside t
 -   In regards to other players: be wary of everyone.
     -   Players can wait near or above the elevator leading to the Trial, jumping down to backstab or sneak attack you.
     -   Players who are seemingly harmless may possess modifiers that add to your **Difficulty Score**, causing you to die to a Trial much stronger than your current strength. It is best not to enter the elevator with a random player, unless you are sure that they do not have any modifiers.
-    -   There are also cases of players using the [Disguise](Attunement-less.md#disguise) Mantra, or [Murmur: Tacet](Murmur%253A_Tacet.md) to discreetly enter the Trial with another player while possessing modifiers that make the Trial much harder. Note that real [barrels](Barrel.md) will despawn prior to reaching the top, so any barrels that remains is a player using [Disguise](Attunement-less.md#disguise). This can also be counteracted by having the [Blindseer](Oath%253A_Blindseer.md) Oath.
+    -   There are also cases of players using the [Disguise](Attunement-less.md#disguise) Mantra, or [Murmur: Tacet](Murmur%253A_Tacet.md) to discreetly enter the Trial with another player while possessing modifiers that make the Trial much harder. Note that real [Barrels](Barrel.md) will despawn prior to reaching the top, so any Barrel that remains is a player using [Disguise](Attunement-less.md#disguise). This can also be counteracted by having the [Blindseer](Oath%253A_Blindseer.md) [Oath](Oaths.md).
 
 ## Trivia
 

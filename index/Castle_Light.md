@@ -1,6 +1,6 @@
 ---
 title: Castle Light
-revid: 213911
+revid: 237730
 source: https://deepwoken.fandom.com/wiki/Castle_Light
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer, Territory of The Divers]
@@ -15,7 +15,6 @@ TERRITORY OF The Divers
 A hidden operating base for the Divers of the First Layer, where many apprentices come to learn the harsh reality of the Depths.
 
   
-
 **Castle Light** is a location belonging to [The Divers](The_Divers.md). It is a sub-location in the [Celtor Wastes](Celtor_Wastes.md). It is a starting location for those using the [Deepbound](Deepbound.md) origin.
 
 ## Overview

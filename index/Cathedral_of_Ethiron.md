@@ -1,6 +1,6 @@
 ---
 title: Cathedral of Ethiron
-revid: 183510
+revid: 237731
 source: https://deepwoken.fandom.com/wiki/Cathedral_of_Ethiron
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Floor of the Second Layer]

@@ -1,6 +1,6 @@
 ---
 title: Spearmint Shield
-revid: 237560
+revid: 237711
 source: https://deepwoken.fandom.com/wiki/Spearmint_Shield
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Shields, Event Item, Kyrsmas, Offhand]
@@ -20,19 +20,19 @@ notices:
 | rarity | Legendary |
 | selling price | 50 |
 | weight | 2 |
-| bankable | ? |
-| droppable | ? |
+| bankable | Yes, (it costs 1 to unbank) |
+| droppable | No |
 | enchantable | No |
 | pass down | Yes |
-| obtainment | Any Blacksmith if you have the '23 Hallowtide Medal [7 Knowledge ], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag |
+| obtainment | Kyrsmas Gift |
 | description | "A waste of mints" was Klaris' first response to looking upon this delicious shield when a few Diver recruits presented it alongside the Mint Piercer. The following day those same Divers were tasked with janitorial work outside the Castle Light gate. |
 
 ## Description
 
-Requiring 50 Fortitude to equip, this mint-themed [shield](Weapons.md#offhands) grants the user 7 additional posture.
+Requiring 50 Fortitude to equip, this [mint](https://en.wikipedia.org/wiki/Mint)\-themed [shield](Weapons.md#offhands) grants the user 7 additional posture.
 
 The **Max Posture Bonus** stat can be increased with **Weight** Quality Stars.
 
 ## Trivia
 
--   It is identical to the [Ethiron Curseshield](Ethiron_Curseshield.md) in both stats and requirements, with the only difference being its appearance.
+-   It is identical to the [Ethiron Curseshield](Ethiron_Curseshield.md), and [Gourdguard](Gourdguard.md) in both stats and requirements, with the only difference being its appearance.

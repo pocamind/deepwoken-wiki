@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237681
+revid: 237697
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -2314,7 +2314,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 -   **Meteor Impact** \[Common Talent\] - Aerial moves you land will follow up into a devastating slam. This is also possible when you yourself gets hit by an aerial move.
     -   Deals 10 flat damage on top of your weapon's scaled damage, dealt fully as Flamecharm damage.
     -   Meteor Impact's damage can be buffed via damage modifiers, but does not scale on your Flamecharm investment.
-    -   Meteor impact is used by light attacking after using some Mantras that end with both user and victim suspended in air, including: [Rising Flame](Flamecharm.md#rising-flame), [Flame Leap](Flamecharm.md#flame-leap), [Rising Frost](Frostdraw.md#rising-frost), [Rising Wind](Galebreathe.md#rising-wind), [Lightning Impact](Thundercall.md#lightning-impact), [Flashfire Sweep](Hybrid_Abilities.md#flashfire-sweep) and [Saintsworn's](Oath%253A_Saintsworn.md) Galebreathe Blade of Saints. There may be more that do, but simply aren't documented yet.
+    -   Meteor impact is used by light attacking after using some Mantras that end with both user and victim suspended in air, including: [Rising Flame](Flamecharm.md#rising-flame), [Flame Leap](Flamecharm.md#flame-leap) (without [Reversal Spark](Mantra_Modifiers.md#sparks)), [Rising Frost](Frostdraw.md#rising-frost), [Rising Wind](Galebreathe.md#rising-wind), [Lightning Impact](Thundercall.md#lightning-impact), [Flashfire Sweep](Hybrid_Abilities.md#flashfire-sweep) and [Saintsworn's](Oath%253A_Saintsworn.md) Galebreathe Blade of Saints. There may be more that do, but simply aren't documented yet.
         -   [Rising Thunder](Thundercall.md#rising-thunder) can also activate it, but only if the initial grab guard breaks, which is very unlikely.
     -   Some Mantras, despite leaving both players in the air, **can't** activate Meteor Impact, such as [Celestial Assault](Oath%253A_Starkindred.md#celestial-assault), or [Skyshatter Kick](Attunement-less.md#skyshatter-kick) (Round Spark).  
         
@@ -5228,7 +5228,8 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 -   **Blizzard Path: Snowdrifter** \[Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
     -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
-    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.
+    -   Changes your [Galebreathe](Galebreathe.md) color to light blue. This affects most Mantras and attuned weapons.  
         
     -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
         

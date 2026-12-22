@@ -1,6 +1,6 @@
 ---
 title: Paralytic Dust
-revid: 229148
+revid: 237696
 source: https://deepwoken.fandom.com/wiki/Paralytic_Dust
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Resonances]
@@ -47,7 +47,7 @@ If Paralytic Dust is Corrupted, it will apply **[Blindness](Status_Effects.md#bl
 -   Using this on a player who is currently using [Cap Artist](Talents.md#cap-artist) will force them to get up, allowing them to move while under the effects of Paralytic Dust.
 -   Because Wither damage is based on scaled damage (or is flat), applying Wither can effectively bypass the 90% damage reduction. This makes the [Umbrite Witherblade](Umbrite_Witherblade.md) critical especially deadly against Sleeping targets.
 -   The healing from the self-cast variant is affected by [Anti-Heal](Status_Effects.md#anti-heal), but cannot be stolen by the [Saint Jay](Talents.md#saint-jay) or [All Above, Gods Below](Talents.md#all-above-gods-below) Talents.
--   [Perseverance](Talents.md#perseverance) reduces the time the Paralysis status effect duration to 3.33 seconds, this means if you use the self cast variant and your opponent doesn't have the talent you can have priority over them.
+-   [Perseverance](Talents.md#perseverance) reduces the time the Paralysis status effect duration to 3.33 seconds, this means if you use the self cast variant and your opponent doesn't have the talent you can become actionable before them.
 
 ## Trivia
 

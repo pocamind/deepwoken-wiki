@@ -1,6 +1,6 @@
 ---
 title: Cascabel Bay
-revid: 221333
+revid: 237729
 source: https://deepwoken.fandom.com/wiki/Cascabel_Bay
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Locations in the Eastern Luminant, Territory of The Central Authority]

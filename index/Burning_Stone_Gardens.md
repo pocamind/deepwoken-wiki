@@ -1,6 +1,6 @@
 ---
 title: Burning Stone Gardens
-revid: 227638
+revid: 237727
 source: https://deepwoken.fandom.com/wiki/Burning_Stone_Gardens
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
@@ -17,8 +17,7 @@ LocationLBurning Stone GardensLocationR
 Acid runs along the stones, giving way to a forest guarded by immortal giants.
 
   
-
-**Burning Stone Gardens** is a location in _Deepwoken._ It is a sub-location in [The Garden Reservoir](The_Garden_Reservoir.md) located in [Upper Erisia](Upper_Erisia.md).
+**Burning Stone Gardens** is a location. It is a sub-location in [The Garden Reservoir](The_Garden_Reservoir.md) located in [Upper Erisia](Upper_Erisia.md).
 
 ## Overview
 

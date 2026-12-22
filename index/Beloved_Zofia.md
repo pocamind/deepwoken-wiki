@@ -1,6 +1,6 @@
 ---
 title: Beloved Zofia
-revid: 235752
+revid: 237714
 source: https://deepwoken.fandom.com/wiki/Beloved_Zofia
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant, Voidzones]

@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Miracle
-revid: 237568
+revid: 237693
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Miracle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Clubs, Event Item, Kyrsmas, Medium Weapons]
@@ -21,13 +21,14 @@ notices:
 | range | 8 Sweep |
 | swing speed | 0.96x |
 | attack duration | 0.6s |
+| penetration | 15% |
 | chip damage | 5% |
 | stances | 1 Handed (Dual wield) |
 | rarity | Legendary |
 | selling price | 50 |
 | weight | 2 |
-| bankable | ? |
-| droppable | ? |
+| bankable | Yes |
+| droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |
 | obtainment | Kyrsmas Gift |

@@ -1,6 +1,6 @@
 ---
 title: Gourdguard
-revid: 236512
+revid: 237712
 source: https://deepwoken.fandom.com/wiki/Gourdguard
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Shields, Event Item, Hallowtide, Offhand]
@@ -35,4 +35,4 @@ The **Max Posture Bonus** stat can be increased with **Weight** Quality Stars.
 
 ## Trivia
 
--   It is identical to the [Ethiron Curseshield](Ethiron_Curseshield.md) in both stats and requirements, with the only difference being its appearance.
+-   It is identical to the [Ethiron Curseshield](Ethiron_Curseshield.md), and [Spearmint Shield](Spearmint_Shield.md) in both stats and requirements, with the only difference being its appearance.

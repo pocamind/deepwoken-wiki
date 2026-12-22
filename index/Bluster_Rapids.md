@@ -1,6 +1,6 @@
 ---
 title: Bluster Rapids
-revid: 228293
+revid: 237715
 source: https://deepwoken.fandom.com/wiki/Bluster_Rapids
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages without reason, StubPages, Locations]

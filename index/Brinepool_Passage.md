@@ -1,6 +1,6 @@
 ---
 title: Brinepool Passage
-revid: 166609
+revid: 237726
 source: https://deepwoken.fandom.com/wiki/Brinepool_Passage
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer]

@@ -1,6 +1,6 @@
 ---
 title: The Long Tong of the Law
-revid: 234871
+revid: 237725
 source: https://deepwoken.fandom.com/wiki/The_Long_Tong_of_the_Law
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Heavy Weapons, Spears, "Core-Attribute based weapons"]
@@ -45,7 +45,7 @@ The Long Tong of The Law can be upgraded with the [Chef's Toque](<Chef's_Toque.m
 
 After a short windup, the user lunges forward, impaling the target and then slamming them onto the ground, applying Knockdown. All 3 hits of this critical are parriable (even after being hit by the grab), while the first is also blockable and dodgeable.
 
-This critical is shared with the [Crescent Cleaver](Crescent_Cleaver.md) and [Kyrscleave](Kyrscleave.md).
+This critical is shared with the [Kyrsmas Treesword](Kyrsmas_Treesword.md), the [Crescent Cleaver](Crescent_Cleaver.md) and [Kyrscleave](Kyrscleave.md).
 
 This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents.md) and [Enchantment](Enchantments.md) effects.
 

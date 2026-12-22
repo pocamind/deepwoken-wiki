@@ -1,6 +1,6 @@
 ---
 title: Flamecharm
-revid: 237291
+revid: 237687
 source: https://deepwoken.fandom.com/wiki/Flamecharm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -939,6 +939,7 @@ Fire [ResistanceFlamecharm](Flamecharm.md) + [Burn](Status_Effects.md#burn)
 -   Has 5 base damage regardless of Mantra level, with 2.75 Flamecharm scaling.
 -   This variant negates fall damage for a small duration after casting it. It can also be used in midair, but expect fall damage upon use.
 -   This variant gets replaced with it's base variant when used in water.
+-   This variant cannot proc [Meteor Impact](Talents.md#meteor-impact).
 
 -   Deals 10 posture damage.
 -   Drops carried players/NPCs when used.

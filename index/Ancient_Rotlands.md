@@ -1,6 +1,6 @@
 ---
 title: Ancient Rotlands
-revid: 231441
+revid: 237713
 source: https://deepwoken.fandom.com/wiki/Ancient_Rotlands
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Voidzones]
@@ -17,7 +17,6 @@ Voidzone
 The scent of decay suffocates this murky land, once the home of a fallen Celestial.
 
   
-
 **Ancient Rotlands** is a location in Deepwoken. It is a [Voidzone](Voidzones.md) area found in the [Eastern Luminant](Luminants.md).
 
 ## Overview
@@ -44,7 +43,7 @@ The Ancient Rotlands is a **[Voidzone](Voidzones.md)**, meaning you will be sent
 
 ## Trivia
 
--   Previously, there were two large, pulsating, fleshy masses dubbed "brains" by the community in the Rotlands that caused the player to rapidly gain [Insanity](Insanity.md) when within their radius. Running out of sanity while near one would cause the player's head to explode. They were removed due to its nonsensical placement and function lorewise[\[1\]](#cite-note-1).
+-   Previously, there were two large, pulsating, fleshy masses dubbed "brains" by the community in the Rotlands that caused the player to rapidly gain [Insanity](Insanity.md) when within their radius. Running out of sanity while near one would cause the player's head to explode. They were removed due to its nonsensical placement and function lorewise.[\[1\]](#cite-note-1)
 
 ## References
 

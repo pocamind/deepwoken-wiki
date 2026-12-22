@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Treesword
-revid: 237675
+revid: 237710
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Treesword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Heavy Weapons, Event Item, Kyrsmas]
@@ -17,7 +17,7 @@ notices:
 | requirements | STR: 10, HVY: 60 |
 | damage | 24 + 3.6 BLD |
 | scaling | HVY: 9.5 |
-| posture damage | 9.4 |
+| posture damage | 9 |
 | range | 9 Sweep |
 | swing speed | 0.77x |
 | attack duration | 0.9s |
@@ -26,7 +26,7 @@ notices:
 | selling price | 50 |
 | weight | 2 |
 | bankable | No |
-| droppable | Yes |
+| droppable | No |
 | enchantable | Yes |
 | pass down | No |
 | obtainment | Kyrsmas Gift |
@@ -34,7 +34,7 @@ notices:
 
 ## Description
 
-The **Kyrsmas Treesword** is a large tree shaped greatsword exclusive to the Kyrsmas holiday.
+The **Kyrsmas Treesword** is a large [tree](https://en.wikipedia.org/wiki/Tree) shaped greatsword exclusive to the Kyrsmas holiday.
 
 ## Critical
 

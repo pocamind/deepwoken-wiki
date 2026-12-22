@@ -1,6 +1,6 @@
 ---
 title: Primal Vesperian
-revid: 237481
+revid: 237735
 source: https://deepwoken.fandom.com/wiki/Primal_Vesperian
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Aspects, Exclusive Aspects, Developer Spec]
@@ -66,7 +66,7 @@ Primal Vesperians are the remnants of a branch of the [Vesperians](Vesperian.md)
 ### Known Variants
 
 -   Nuttoons gained this after winning first place prize in the first Deepwoken artist contest, where they chose to have their own custom [Vesperian](Vesperian.md) variant as their cosmetic, along with the custom name 'Stag Acrossus.'
--   This variant of [Vesperian](Vesperian.md) is unobtainable as of now.
+-   This variant of Vesperian is unobtainable as of now.
 -   Has similar traits to [Ganymede](Ganymede.md), the eyes & hair, perhaps due to their heritage.
     
 

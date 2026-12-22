@@ -1,6 +1,6 @@
 ---
 title: Hybrid Abilities
-revid: 237638
+revid: 237701
 source: https://deepwoken.fandom.com/wiki/Hybrid_Abilities
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras, Character, Attunement, Mechanics]
@@ -377,6 +377,7 @@ Wind [ResistanceGalebreathe](Galebreathe.md) + Ice [ResistanceFrostdraw](Frostdr
 
 -   The down-slam is parryable.
 -   Has an upgraded variant at 3 snowflakes that does a down-slam during block input to apply a weak freeze.
+-   Procs Meteor Impact.
 
  |
 | 
@@ -1123,7 +1124,8 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 -   **Blizzard Path: Snowdrifter** \[Snowdrifter • Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
     -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
-    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.
+    -   Changes your [Galebreathe](Galebreathe.md) color to light blue. This affects most Mantras and attuned weapons.  
         
     -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
         
@@ -1207,7 +1209,8 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 -   **Blizzard Path: Snowdrifter** \[Snowdrifter • Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
     -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
-    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.
+    -   Changes your [Galebreathe](Galebreathe.md) color to light blue. This affects most Mantras and attuned weapons.  
         
     -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
         
@@ -1516,3 +1519,4 @@ When wearing all equipment in the set, you gain the Shock Trooper Specialist Tal
 -   The Specialist Set were the first equipment items to require hybrid attunements to be used.
 -   Upon its release, Permafrost Prison was incredibly powerful and had to be quickly nerfed, causing it to be one of the quickest and harshest nerfs towards any Mantra in Deepwoken history.
 -   [Bloodrend](Bloodrend.md), seconded only to [Thundercall](Thundercall.md), has the most Hybrid Mantras due to both of its hybrid Attunement Paths having 3 unique Mantras each.
+-   **Blizzard Path: Snowdrifter** could possibly be a reference to the [Snow Cultist](https://pilgrammed-rblx.fandom.com/wiki/Snow_Cultist) from [Pilgrammed](https://pilgrammed-rblx.fandom.com/wiki/Pilgrammed_Wiki) due to its similarities, involving much with spinning, and snow/ice.
