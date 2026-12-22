@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 237697
+revid: 237786
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -2101,7 +2101,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
 -   **Nullifying Clarity** \[Common Talent\] - Deal 10% more damage to enemies with elemental status effects, but remove the status on hit.
     -   Procs if you land an M1 on a target who is affected by any of the following status effects: [Burn](Status_Effects.md#burn), [Chill](Status_Effects.md#chill), [Shock](Status_Effects.md#shock), [Winded](Status_Effects.md#winded), [Suffocation](Status_Effects.md#suffocation), and [Fear the Dark](Status_Effects.md#fear-the-dark) (from [Fear the Dark](#fear-the-dark) and [Night Terror](#night-terror)).
     -   Applied before [Immolation](#immolation) in proc order, allowing you to reapply your burn on the same hit.
-    -   Applies Burn Imminity when extinguishing burn.
+    -   Applies Burn Immunity when extinguishing burn.
     -   Does not work with Critical Attacks.
     -   Players who are using [One With Flame](#one-with-flame) gain full immunity to this Talent during their [Flame Within](#flame-within); their Flame Within cannot be extinguished, and no damage buff will be applied.  
         
@@ -4917,101 +4917,150 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Tags: \[[Saltchemist](Oath%253A_Saltchemist.md)\] \[Potion\] \[Tool\]
 
-## Temporary
-
 ### Sanguine Wager
 
--   Enhanced Flow \[Common Talent, Bloodrend, Weapon\] - Refine your Rush Hour, allowing you to now also gain temp health whenever you hit a player while using Rush Hour. You now also take less damage from Rush Hour.
-    -   When you land basic attacks during Rush Hour, gain [Temporary Health](Status_Effects.md#temporary-health) equal to 30% of your weapon's scaled damage (unaffected by damage modifiers or resistances).
-        -   This cannot give more than 50 Temporary Health in one instance.
-    -   This reduces Rush Hour's self damage by 22%, from 4.5 damage per tick to 3.5 damage per tick.
-    -   Despite what the description states, this Talent still procs when hitting monsters or other non-player enemies.
-    -   Combining Enhanced Flow and Already Dead will reduce the self damage taken from Rush Hour by 39%.
-    -   Prerequisites: 90 Bloodrend, 90 Weapon (90 Light // 90 Medium // 90 Heavy), Rush Hour
+-   **Enhanced Flow** \[Common Talent\] - Refine your [Rush Hour](#rush-hour), allowing you to now also gain temp health whenever you hit a player while using Rush Hour. You now also take less damage from Rush Hour.
+    -   When you land basic attacks during [Rush Hour](#rush-hour), gain [Temporary Health](Status_Effects.md#temporary-health) equal to 30% of your weapon's scaled damage (unaffected by damage modifiers or resistances).
+    -   This cannot give more than 50 Temporary Health in one instance.
+    -   This reduces Rush Hour's health drain by 22%, from 4.5 health drain per tick to 3.5 per tick. This stacks with [Already Dead](#already-dead) from the [Deepscorn Casque](Deepscorn_Casque.md), reducing the health drain by 39%, or down to 2.75 health drained per tick when combined.
+    -   Despite what the description states, this Talent still procs when hitting monsters or other non-player enemies.  
+        
+    -   Prerequisites: [Rush Hour](#rush-hour), 90 Bloodrend, 90 Weapon (90 Light // 90 Medium // 90 Heavy)  
+        
+    -   Tags: \[Bloodrend\] \[Weapon\] \[Status Resistance\] \[Temporary Health\] \[Weapon Attack\]
 
--   Torture Mastery \[Common Talent, Bloodrend, Weapon\] - Landing a critical on opponents applies 15 seconds of Torture Mastery. Heal any chip damage off players who have Torture Mastery on them. This duration is doubled if you have Rush Hour on.
-    -   On proc, all chip damage you deal will be converted into healing.
-    -   The conversion of chip damage to healing is 1:1.
-    -   Prerequisites: 100 Bloodrend, 100 Weapon (100 Light // 100 Medium // 100 Heavy)
+-   **Torture Mastery** \[Common Talent\] - Landing a critical on opponents applies 15 seconds of Torture Mastery. Heal any chip damage off players who have Torture Mastery on them. This duration is doubled if you have Rush Hour on.
+    -   On proc, _all_ chip damage you deal, from any source, will be converted into healing with a **1:1** conversion rate.  
+        
+    -   Prerequisites: 100 Bloodrend, 100 Weapon (100 Light // 100 Medium // 100 Heavy)  
+        
+    -   Tags: \[Bloodrend\] \[Weapon\] \[Chip Damage\] \[Critical Attack\] \[Sustain\]
 
 ### Sapper
 
--   Dark Receiver \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
-    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when landing Shadowcast moves.
-    -   Prerequisites: Static Link, 40 Thundercall, 40 Shadowcast
+-   **Dark Receiver** \[Common Talent\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
+    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when triggering Shadowcast ether drain.  
+        
+    -   Prerequisites: [Static Link](#static-link), 40 Shadowcast, 40 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Shadowcast\] \[Thundercall\] \[Multi-Attunement\] \[Static Link\]
 
 ### Scarlet Donor
 
--   Blood Bank \[Common Talent, Charisma, Bloodrend\] - Consuming 'Charm' now gives slight temporary health.
-    -   Procs when you proc Donation Drive or Manipulator.
+-   **Blood Bank** \[Common Talent\] - Consuming 'Charm' now gives slight temporary health.
+    -   Procs when you proc [Donation Drive](#donation-drive) or [Manipulator](#manipulator).
     -   Grants 25 flat temporary health.
-    -   Has an indirect 10 second cooldown due to it relying on Manipulator.
-    -   Prerequisites: 80 Bloodrend, 40 Charisma, Manipulator
+    -   Has an indirect 10 second cooldown due to it relying on Manipulator.  
+        
+    -   Prerequisites: [Manipulator](#manipulator), 40 Charisma, 80 Bloodrend  
+        
+    -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\] \[Temporary Health\]
 
--   Donation Drive \[Common Talent, Charisma, Bloodrend\] - Consuming 'Charm' on an opponent replenishes some blood. Additionally, you can also activate this effect and Manipulator through blockbreaking with a Bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Donation Drive** \[Common Talent\] - Consuming 'Charm' on an opponent replenishes some blood. Additionally, you can also activate this effect and Manipulator through blockbreaking with a Bloodrend mantra.
     -   Restores around 2/3rds of a bar of blood on proc.
     -   Donation Drive's cooldown scales on your Charisma investment, having an 8 second cooldown at 60 Charisma and gaining 0.1s for every point in Charisma below 60.
-    -   Donation Drive has a 8.5 second cooldown at 55 Charisma, and a maximum cooldown of 10.5 seconds at 35 Charisma.
-    -   Prerequisites: 50 Bloodrend, 55 Charisma, Manipulator
+        -   Donation Drive has a 8.5 second cooldown at 55 Charisma, and a maximum cooldown of 10.5 seconds at 35 Charisma.
+    -   To reiterate, guardbreaking with a Bloodrend Mantra will cause [Manipulator](#manipulator) to proc, consuming [Charm](Status_Effects.md#charm) and applying a +20% damage modifier to that hit.  
+        
+    -   Prerequisites: [Manipulator](#manipulator), 55 Charisma, 50 Bloodrend  
+        
+    -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\] \[Guardbreak\] \[Investment Scaling\] \[Mantra\] \[Scale-down\]
 
--   Sharing is Caring \[Common Talent, Charisma, Bloodrend\] - **[Charmed](Status_Effects.md#charm)** on opponents also slightly increases your blood drain against them.
-    -   Prerequisites: 50 Bloodrend, 30 Charisma, Charismatic Cast
+-   **Sharing is Caring** \[Common Talent\] - **[Charmed](Status_Effects.md#charm)** on opponents also slightly increases your blood drain against them.
+    
+    -   Prerequisites: [Charismatic Cast](#charismatic-cast), 30 Charisma, 50 Bloodrend  
+        
+    -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\]
 
 ### Scholar of the Cloud
 
--   _Windwaker_ \[Quest Talent, Galebreathe\] - Call upon a gust of wind to propel your boat even faster. (Around 5x faster than normal.)
-    -   60 second cooldown.
-    -   The ability can be used as long as the player is standing on a boat, even if not in control.
-    -   Сannot be used in combat.
-    -   Prerequisites: 15 Galebreathe, [Stratos](Stratos.md)' quest.
+-   **Windwaker** \[Quest Talent\] - Call upon a gust of wind to propel your boat even faster.
+    -   Grants a tool that gives your boat a massive (around 5x) speed boost for a few seconds. This can only be used while standing on a boat, even if you aren't piloting it, and while you are not in combat.
+    -   60 second cooldown.  
+        
+    -   Prerequisites: 15 Galebreathe, complete [Stratos](Stratos.md)' quest  
+        
+    -   Tags: \[Galebreathe\] \[Mobility\] \[Tool\]
 
 ### Scoundrel
 
--   _Dirty Boxing_ \[Rare Talent, Agility\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](Status_Effects.md#sluggish)**. (+1 Passive Agility)
+-   **Dirty Boxing** \[Rare Talent\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](Status_Effects.md#sluggish)**. (+1 Passive Agility)
     -   8 second cooldown.
     -   This Talent also works with [Jus Karita](Jus_Karita.md).
-    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.
-    -   Prerequisites: Any [Fist style](Fists.md) or Kick style equipped, 25 Agility
+    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.  
+        
+    -   Prerequisites: 25 Agility, and [Fists](Fists.md) weapon equipped  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Debuff\] \[Feint\] \[Fist\]
 
--   Pocket Sand \[Common Talent, Strength, Light Weapon\] - Fist Feinting into an uppercut blinds, applies **[Stagger](Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](Status_Effects.md#dazed)** briefly. We're even now, right?
+-   **Pocket Sand** \[Common Talent\] - Fist Feinting into an uppercut blinds, applies **[Stagger](Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](Status_Effects.md#dazed)** briefly. We're even now, right?
     -   30 second cooldown.
     -   Procs through Block/Parry/Dodge, and applies to all uppercut Mantras (ex: Rising Flame).
     -   The Stagger status effect makes your opponent take 33% more posture damage.
-    -   This Talent does not work with [Jus Karita](Jus_Karita.md).
-    -   Prerequisites: 35 Light Weapon, 20 Strength
+    -   This Talent **does not** work with [Jus Karita](Jus_Karita.md).  
+        
+    -   Prerequisites: 20 Strength, 35 Light Weapon  
+        
+    -   Tags: \[Strength\] \[Light Weapon\] \[Debuff\] \[Feint\] \[Fist\] \[Uppercut\] \[Weapon Attack\]
 
 ### Scrapsinger
 
--   Gilded Path: Scrapsinger \[Common Talent, Ironsing\] - Flourishing an enemy consumes any rods they have and siphons their armor to you per rod.
-    -   Your Ironsing Mantras/abilities, Ironsing legendary weapons, and Metal Rods are now yellow.
-    -   Prerequisite: 35 Ironsing
-    -   Mutual Exclusive: [Composite Path: Alloyblood](#composite-path-alloyblood)
+-   **Gilded Path: Scrapsinger** \[Common Talent\] - Flourishing an enemy consumes any rods they have and siphons their armor to you per rod.
+    -   Your Ironsing Mantras/abilities, most Ironsing attuned weapons, and Metal Rods are now yellow.
+    -   Flourishing an opponent consumes all rods you've applied to them, stealing their armor durability for yourself in turn.  
+        
+    -   Prerequisites: 35 Ironsing  
+        
+    -   Mutual Exclusives: [Composite Path: Alloyblood](#composite-path-alloyblood)  
+        
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Attunement Path\] \[Flourish\]
 
--   Artisan's Blade \[Common Talent, Ironsing\] - Activating Scrapsinger forges a metal blade behind you for every 2 rods you consume. Metal blades will fire at a target upon landing an ironsing or metal infused attack.
-    -   Each Artisan Blade has 8 Base damage with 5 Ironsing scaling; simplified formula as follows: 8 × (1 + 0.005 × Ironsing investment). They deal 4.5 posture damage each if blocked. Their damage cannot be modified.
-    -   Has a 6.47x PvE damage multiplier.
-    -   Artisan's blade have windup of 1.2s.
-    -   Parrying Artisan's blade gives brief Auto Parry frames.
+-   **Artisan's Blade** \[Common Talent\] - Activating Scrapsinger forges a metal blade behind you for every 2 rods you consume. Metal blades will fire at a target upon landing an ironsing or metal infused attack.
+    -   Each Artisan Blade has 8 Base damage with 5 Ironsing scaling; simplified formula as follows: 8 × (1 + 5/1000 × Ironsing investment). They deal 4.5 posture damage each if blocked. Their damage cannot be buffed via damage modifiers.
+    -   This ability has a PvE damage multiplier of 6x (up to 6.48x with the Mob Damage [Echo Upgrade](Echoes.md#upgrades-unlocks-and-modifiers)) at Power 20.
+    -   At base, you can only gain up to two Artisan Blades per Scrapsinger proc, but having [Rending Needle: Impaler](#rending-needle-impaler) or [Rending Needle: Jailer](#rending-needle-jailer) will increase this amount to five, as these Talents increase the Rod cap from five to ten.
+    -   Artisan's Blades each have an independant 20 second duration, and have a windup of 1.2s when firing.
+    -   Parrying Artisan's Blade gives brief Auto Parry frames.
     -   Pulling rods normally also procs this Talent.
-    -   Artisan Blades have an individual 20 second duration.
-    -   "Metal infused attack" refers to any attack that deals Ironsing damage.
-    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), 45 Ironsing
+    -   "Metal infused attack" refers to any attack that deals Ironsing damage.  
+        
+    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), 45 Ironsing  
+        
+    -   Tags: \[Ironsing\]
 
--   _Masterwork_ \[Rare Talent, Ironsing\] - Successful hits from Artisan's Blades will proc metal rods and deal 50% more damage.
-    -   Increases Artisan's Blades damage by 1.5x, additionally Artisan's Blades will apply 1 rod per each hit.
-    -   Prerequisites: [Artisan's Blade](#artisans-blade), 60 Ironsing
+-   **Masterwork** \[Rare Talent\] - Successful hits from Artisan's Blades will proc metal rods and deal 50% more damage.
+    -   Increases Artisan's Blades damage by 1.5x, additionally Artisan's Blades will now apply 1 rod per each hit.  
+        
+    -   Prerequisites: [Artisan's Blade](#artisans-blade), 60 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[Damage Buff\] \[Debuff\]
 
--   Refine and Reuse \[Common Talent, Ironsing\] - Consuming rods with Scrapsinger reduces incoming PEN against you for 14 seconds. Each rod reduces PEN by 5% multiplicatively.
-    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), 45 Ironsing
+-   **Refine and Reuse** \[Common Talent\] - Consuming rods with Scrapsinger reduces incoming PEN against you for 14 seconds. Each rod reduces PEN by 5% multiplicatively.
+    -   This is calculated with the following formula: 0.95^R = PEN resistance, with R being the quantity of Rods consumed.
+    -   Combines multiplicatively with other sources of PEN resistance.
+    -   Each rod has an individual duration.  
+        
+    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), 45 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[PEN\]
 
--   Songs Unforged \[Common Talent, Ironsing\] - Your weapon criticals will now activate scrapsinger.
-    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), 50 Ironsing
+-   **Songs Unforged** \[Common Talent\] - Your weapon criticals will now activate scrapsinger.
+    
+    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), 50 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[Critical Attack\] \[Weapon Attack\]
 
--   _**Reshape and Remold**_ \[Advanced Talent, Ironsing\] - Successful procs of Scrapsinger will increase the amount of armor damage your opponent takes. After hitting 10 stacks, the opponent will take +5% damage until the stacks drop below 10.
+-   **Reshape and Remold** \[Advanced Talent\] - Successful procs of Scrapsinger will increase the amount of armor damage your opponent takes. After hitting 10 stacks, the opponent will take +5% damage until the stacks drop below 10.
     -   Increases the armor **drain** effect of your rods by 25%, from 2% drain to 2.5%.
     -   The effectiveness of the increased armor drain scales down if you have less than 70 Ironsing.
-    -   Your Scrapsinger proc vfx is changed after obtaining this Talent.
-    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), [Artisan's Blade](#artisans-blade), [Masterwork](#masterwork), [Refine and Reuse](#refine-and-reuse),[Songs Unforged](#songs-unforged), 70 Ironsing
+    -   The "take +5% damage" effect applies a +5% damage buff onto incoming attacks on the target.
+    -   Your Scrapsinger proc vfx is changed after obtaining this Talent.  
+        
+    -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), [Artisan's Blade](#artisans-blade), [Masterwork](#masterwork), [Refine and Reuse](#refine-and-reuse),[Songs Unforged](#songs-unforged), 70 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] \[Scale-down\]
+
+## Temporary
 
 ### Septicemia
 
@@ -5227,7 +5276,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 ### Snowdrifter
 
 -   **Blizzard Path: Snowdrifter** \[Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
-    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed behind your character as literal Snowflake icons.
     -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.
     -   Changes your [Galebreathe](Galebreathe.md) color to light blue. This affects most Mantras and attuned weapons.  
         
@@ -5238,19 +5287,26 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Attunement Path\] \[Dodge\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Biting Crosswind** \[Common Talent\] - Ice mantras leave enemies [Winded](Status_Effects.md#winded).
-    
+    -   Frostdraw Mantras apply [Winded](Status_Effects.md#winded) for 2 seconds when landed.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
         
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Coupe** \[Common Talent\] - At max [Snowflakes](Status_Effects.md#snowflake), your M1s build [Haunted Gale](#haunted-gale) stacks.
-    
+    -   While you have 5 Snowflakes, all light attacks you land grant 1 Haunted Gale stack each.
+    -   Procs on Criticals with the M1 tag.
+    -   _Does not'_ allow your basic attacks to summon the Haunted Gale ghosts themselves.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), [Haunted Gale](#haunted-gale), 40 Frostdraw, 40 Galebreathe  
         
-    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\] \[Weapon Attack\]
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[M1 Tag\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Entrechat** \[Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](Status_Effects.md#suffocation) them.
-    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation for 2 seconds to targets you roll through. This has an 8 second cooldown.
+    -   Allows you to cancel Mantras that cannot be feinted normally, such as [Eclipse Kick](Shadowcast.md#eclipse-kick). However, these Mantras will go on their full cooldown when canceled.
+        -   Mantras that can normally be feinted will not go on cooldown when canceled via Entrechat.
+    -   Does not place your Mantra feint on cooldown when used.  
         
     -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
         
@@ -5264,7 +5320,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Multi-Attunement\]
 
 -   **Phantasmic Duet** \[Common Talent\] - [Haunted Gale](#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
-    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, not when the [Haunted](Status_Effects.md#haunted) status is gained.  
         
     -   Prerequisites: [Blizzard Path: Snowdrifter](#blizzard-path-snowdrifter), [Freezing Wight](#freezing-wight), 50 Frostdraw, 50 Galebreathe  
         

@@ -1,6 +1,6 @@
 ---
 title: The Ferryman
-revid: 237459
+revid: 237789
 source: https://deepwoken.fandom.com/wiki/The_Ferryman
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [NPCs, Humanoid Bosses, Bosses, Voiced Characters]
@@ -446,6 +446,7 @@ Additionally, The Ferryman used to have a dialogue for beating him under a certa
 -   Arch\_Mage has stated that the Ferryman is probably [bisexual](https://en.wikipedia.org/wiki/Bisexuality).[\[2\]](#cite-note-2)
 -   Starting the Ferryman fight in a season then having the season change will give you the reward of the new season, so if you started the fight in Winter and the season changed to Spring mid-fight, you would get 1 Knowledge, instead of a Krulian Knife.
 -   The Ferryman's clones can drop [Soul Orbs](Soul_Orb.md) which give you an investment point.
+-   The Ferryman is likely a [Deepwoken](Deepwoken.md), signified by the coloring of his [Thundercall](Thundercall.md) attacks.
 -   The Ferryman appears to have an interest towards the culture of Lumen as he has appeared in the [Metallica promotional event](<Metallica_x_Deepwoken_'72_Seasons'_Listening_Party.md>) to see the appeal of it.
     -   The Ferryman has also hosted the [Yesterwynde Tavern](Yesterwynde_Tavern.md) in the [Nightwish promotional event](Nightwish_x_Deepwoken_Promotional_Event.md), where a quest could be done to obtain exclusive instrument skins.
 -   The Ferryman is voiced by [redpetal](https://www.youtube.com/@redpetalYT) (previously known as DemStormz).

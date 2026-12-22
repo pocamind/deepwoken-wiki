@@ -1,6 +1,6 @@
 ---
 title: Mystic
-revid: 231761
+revid: 237757
 source: https://deepwoken.fandom.com/wiki/Mystic
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Chrysid NPCs, Cut Content, Humanoids with Unobtainable Outfits]
@@ -279,6 +279,7 @@ Note that you could have only gotten prompts for Mantra types that you are eligi
 
 -   Mystics used to have unique dialogue for most Talent trees in the game, but due to this system overall being quite confusing and requiring a third party website most of the time, these were removed and were replaced with simply the Talent category's name. These can be found on the [Cut Content](Cut_Content.md#mystic) page.
 -   If you lack the 20 Note fee, the Mystic would state: "No money, friend? How ever will I feed myself?"
+-   With Mystics' removal in the February 16th, 2025 update, [any and all Mystics](Ms_Stick.md) were forced to get actual jobs.
 -   When you are at a campfire, hovering over classes in your Talent list in-game shows you the Mystic prompt for it.
 -   Mystics were almost exclusively [Chrysid](Chrysid.md). Seemingly due to their connection with spirituality and religion, however there is one non-Chrysid mystic, being the one in [Saramaed Hollow](Saramaed_Hollow.md) who is a [Vesperian](Vesperian.md). Strangely, this Mystic had the [Chrysid](Chrysid.md) antennae.
 -   The Mystic uses the following outfits made by SirAndrove2:

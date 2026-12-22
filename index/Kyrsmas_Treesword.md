@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Treesword
-revid: 237710
+revid: 237760
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Treesword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Heavy Weapons, Event Item, Kyrsmas]
@@ -21,16 +21,20 @@ notices:
 | range | 9 Sweep |
 | swing speed | 0.77x |
 | attack duration | 0.9s |
+| m.equip | Yes |
+| m.extract | Yes |
+| m.crit | Crescent Cleaver |
+| m.compatible | Greatswords |
 | stances | 2 Handed, 1 Handed (≥40 HVY) |
 | rarity | Legendary |
 | selling price | 50 |
 | weight | 2 |
-| bankable | No |
+| bankable | Yes |
 | droppable | No |
 | enchantable | Yes |
-| pass down | No |
+| pass down | Yes |
 | obtainment | Kyrsmas Gift |
-| description | Who thought it wood be a good idea to attach parts of a tree to a greatsword? |
+| description | Who thought it wood [sic] be a good idea to attach parts of a tree to a greatsword? |
 
 ## Description
 

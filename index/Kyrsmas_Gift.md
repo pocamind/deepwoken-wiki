@@ -1,11 +1,12 @@
 ---
 title: Kyrsmas Gift
-revid: 237646
+revid: 237803
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Gift
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pathfinder Exclusive, Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
+categories: [Pathfinder Exclusive, Event Only Content, OutdatedPages, Items, Tools, Relics, Kyrsmas, Event Item]
 notices:
   - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
+  - This page may contain incorrect information. Coal amount is not confirmed.
 ---
 
 # Kyrsmas Gift
@@ -28,6 +29,19 @@ notices:
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
 
+  
+
 ## Description
 
 The **Kyrsmas Gift** is a consumable [Relic](Relics.md) that on use will grant the user 1 to 5 Kyrsmas-related items.
+
+Possible items:
+
+-   [Mint Piercer](Mint_Piercer.md)
+-   [Kyrsmas Miracle](Kyrsmas_Miracle.md)
+-   [Kyrsmas Treesword](Kyrsmas_Treesword.md)
+-   [Spearmint Shield](Spearmint_Shield.md)
+-   [Kyrsmas Hat](Kyrsmas_Hat.md)
+-   [Deep Gem Gummies](Deep_Gem_Gummies.md)
+-   [Kyrsan Gingerbread](Kyrsan_Gingerbread.md)
+-   [Coal](Ores.md#coal) 1-3

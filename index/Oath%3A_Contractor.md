@@ -1,6 +1,6 @@
 ---
 title: "Oath: Contractor"
-revid: 236319
+revid: 237787
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Contractor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths, The Ministry]
@@ -29,16 +29,16 @@ The Oath allows you to manipulate the Puppet Strings of [Zi'eer](The_Lord_Regent
 
 ## Obtainment
 
-1.  Get neutral or positive reputation with [The Ministry](The_Ministry.md). You can check your reputation by using the Factions tab in your inventory. Only neutral reputation is required to obtain the oath.
+1.  _IMPORTANT NOTICE_: It has been confirmed by Aswqe that you need EVERY SINGLE prerequisite before talking to Regent. For example, forgetting to obtain sufficient reputation with The Ministry and going to speak with the Lord Regent will SOFTLOCK you out of obtaining the oath; **YOU CANT GET IT ON THE SAME SLOT UNLESS YOU WIPE** - MAKE SURE TO SPEAK WITH THE LORD REGENT AFTER OBTAINING EVERY SINGLE PREREQUISITE.
+2.  Get neutral or positive reputation with [The Ministry](The_Ministry.md). You can check your reputation by using the Factions tab in your inventory. Only neutral reputation is required to obtain the oath.
     -   You can either get this through helping out [the Ministry](The_Ministry.md) out in [Summer Isle](Summer_Isle.md). A good way to do this is to knock and carry one [Ministry Scout](Ministry_Scout.md), waiting for the nomads to kill the other.
         -   You must help the Ministry 5 times (assuming you are starting with base Ministry reputation) at [Summer Isle](Summer_Isle.md) for them to not see worth fighting you anymore.
         -   It is also advised to avoid killing [Ministry Scouts](Ministry_Scout.md) if you're looking to acquire this Oath, in order to keep your reputation with ministry as neutral as possible.
     -   You can also get this by trading [Knowledge](Knowledge.md) with [Soothsayer](Soothsayer.md) (require at least 10 Knowledge to have neutral reputation with [The Ministry](The_Ministry.md)) This method can get you reputation much faster than most methods.
-2.  Start the [Duke Erisia](Duke_Ishamon_Erisia.md) questline. Proceed to get kill credit for the Duke.
-3.  Make a deal with 4 separate [Deep Shrines](Deep_Shrines.md). Remember, 4 DIFFERENT shrines, not the same one 4 times. Any Shrine except the **Shrines of** **Mastery (Attributes option) and Order** work, including those in [The Depths](The_Depths.md).
-4.  Unlock your [Resonance](Resonance.md).
-5.  Go to the Depths and talk to [Yun'Shul's shrine](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>). Ask it for a wish and then pick "What happened to this place?" (Requires [Soulbreaker](Oath%253A_Soulbreaker.md) Req's to be fulfilled to get the option)
-6.  _IMPORTANT NOTICE_: It has been confirmed by Aswqe that you need EVERY SINGLE prerequisite before talking to Regent. For example, forgetting to obtain sufficient reputation with The Ministry and going to speak with the Lord Regent will SOFTLOCK you out of obtaining the oath; you can't forget a requirement and go back to get it - MAKE SURE TO SPEAK WITH THE LORD REGENT AFTER OBTAINING EVERY SINGLE PREREQUISITE.
+3.  Start the [Duke Erisia](Duke_Ishamon_Erisia.md) questline. Proceed to get kill credit for the Duke.
+4.  Make a deal with 4 separate [Deep Shrines](Deep_Shrines.md). Remember, 4 DIFFERENT shrines, not the same one 4 times. Any Shrine except the **Shrines of** **Mastery (Attributes option) and Order** work, including those in [The Depths](The_Depths.md).
+5.  Unlock your [Resonance](Resonance.md).
+6.  Go to the Depths and talk to [Yun'Shul's shrine](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>). Ask it for a wish and then pick "What happened to this place?" (Requires [Soulbreaker](Oath%253A_Soulbreaker.md) Req's to be fulfilled to get the option)
 7.  Go back to Regent and select "No, but I know of your true nature. I know you intend to repeat what happened in Celtor by drowning Etris." When he asks "...are you here to stop me?...", afterwards select "No, I came to join you." then, finish the dialogue and you will obtain the Oath **(Choosing the "Yes, I did." dialogue will kill you, but not softlock you.)**
 
 _For a more in-depth walkthrough, consider watching [this video](https://youtu.be/ZNPA1u1I-WI) or consider using [this guide](https://docs.google.com/presentation/d/1S5p4sBCiRxKeBhj_WYiugtzEIl-ZuTL_YMuPqfQZRkU/edit?usp=sharing)._

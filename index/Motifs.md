@@ -1,6 +1,6 @@
 ---
 title: Motifs
-revid: 236517
+revid: 237741
 source: https://deepwoken.fandom.com/wiki/Motifs
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -40,28 +40,30 @@ There are a few specific weapons that can equip Motifs despite them not being Mo
 
 Full list of Motif-able weapons
 
+Note: The respective Motif may also be extracted from the [Alloyed](Pluripotent_Alloy.md) variants of the below weapons. However, do note that the Critical visual does not change based on which specific eligible weapon/weapon variant was turned into a Motif; [Crescent Cleaver](Crescent_Cleaver.md), [Alloyed Crescent Cleaver](Crescent_Cleaver.md), and [Kyrscleave](Kyrscleave.md) all produce the same Motif with no statistical or visual differences for instance. This is important for the [scaling inherit](#scaling-inherit) mechanic, detailed below.
+
 | Weapon you can get a Motif from | Critical visual (important for [scaling inherit](#scaling-inherit)) | What weapon classes the Motif works on |
 | --- | --- | --- |
 | [Nemit's Sickle](<Nemit's_Sickle.md>) | [Nemit's Sickle](<Nemit's_Sickle.md>) | Daggers |
-| [Whaling Knife](Whaling_Knife.md) / [Alloyed Whaling Knife](Whaling_Knife.md) | [Whaling Knife](Whaling_Knife.md) | Daggers |
+| [Whaling Knife](Whaling_Knife.md) | [Whaling Knife](Whaling_Knife.md) | Daggers |
 | [The Flippers of Fate](The_Flippers_of_Fate.md) / [Warden Ceremonial Sword](Warden_Ceremonial_Sword.md) | [Warden Ceremonial Sword](Warden_Ceremonial_Sword.md) | Swords, Clubs, Twinblades, Spears, Staves, Bows |
 | [Serpent's Edge](<Serpent's_Edge.md>) | [Serpent's Edge](<Serpent's_Edge.md>) | Swords, Spears |
-| [Cavalry Saber](Cavalry_Saber.md) / [Alloyed Cavalry Saber](Cavalry_Saber.md) / [Officer Saber](Officer_Saber.md) / [Alloyed Officer Saber](Officer_Saber.md) | [Officer Saber](Officer_Saber.md) | Swords |
-| [Shotel](Shotel.md) / [Alloyed Shotel](Shotel.md) | [Shotel](Shotel.md) | Swords, Clubs, Twinblades, Spears, Staves, Bows |
-| [Trident Spear](Trident_Spear.md) / [Alloyed Trident Spear](Trident_Spear.md) / [Golden Swordfish](Golden_Swordfish.md) | [Trident Spear](Trident_Spear.md) | Spears |
-| [Kyrscleave](Kyrscleave.md) / [Crescent Cleaver](Crescent_Cleaver.md) / [Alloyed Crescent Cleaver](Crescent_Cleaver.md) / [The Long Tong of the Law](The_Long_Tong_of_the_Law.md) | [Crescent Cleaver](Crescent_Cleaver.md) | Greatswords |
+| [Cavalry Saber](Cavalry_Saber.md) / [Officer Saber](Officer_Saber.md) | [Officer Saber](Officer_Saber.md) | Swords |
+| [Shotel](Shotel.md) | [Shotel](Shotel.md) | Swords, Clubs, Twinblades, Spears, Staves, Bows |
+| [Trident Spear](Trident_Spear.md) / [Golden Swordfish](Golden_Swordfish.md) | [Trident Spear](Trident_Spear.md) | Spears |
+| [Kyrscleave](Kyrscleave.md) / [Crescent Cleaver](Crescent_Cleaver.md) / [The Long Tong of the Law](The_Long_Tong_of_the_Law.md) / [Kyrsmas Treesword](Kyrsmas_Treesword.md) | [Crescent Cleaver](Crescent_Cleaver.md) | Greatswords |
 | [Kanabo](Kanabo.md) | [Kanabo](Kanabo.md) | Greathammers |
-| [Halberd](Halberd.md) / [Alloyed Halberd](Halberd.md) | [Halberd](Halberd.md) | Greataxes, Spears |
+| [Halberd](Halberd.md) | [Halberd](Halberd.md) | Greataxes, Spears |
 | Any weapon in the respective weapon class with a default critical attack  
   
 Excludes Fists, Pistols, Rifles, and Greatcannons | **Light Weapons**:  
-Dagger: [Stiletto](Stiletto.md), Fists: N/A, Pistol: N/A, Rapier: [Apprentice Rapier](Apprentice_Rapier.md)
+Dagger: [Stiletto](Stiletto.md), Rapier: [Apprentice Rapier](Apprentice_Rapier.md)
 **Medium Weapons**:  
-Sword: [Sword](<Sword_(weapon).md>), Spear: [Iron Spear](Iron_Spear.md), Staff: [Wooden Staff](Wooden_Staff.md), Club: [Mace](Mace.md), Rifle: N/A, Twinblade: [Scalesplitter](Scalesplitter.md), Bow: N/A  
+Sword: [Sword](<Sword_(weapon).md>), Spear: [Iron Spear](Iron_Spear.md), Staff: [Wooden Staff](Wooden_Staff.md), Club: [Mace](Mace.md), Twinblade: [Scalesplitter](Scalesplitter.md)  
 **Heavy Weapons**:  
-Greataxe: [Battleaxe](Battleaxe.md), Greatsword: [Soulwrought Greatsword](Crazy_Slots.md#weapons), Greathammer: [Pale Morning](Pale_Morning.md), Greatcannon: N/A
+Greataxe: [Battleaxe](Battleaxe.md), Greatsword: [Soulwrought Greatsword](Crazy_Slots.md#weapons), Greathammer: [Pale Morning](Pale_Morning.md)
 
- | The weapon class the Motif-ed weapon belongs to
+ | All: The weapon class the Motif-ed weapon belongs to
 
   
   

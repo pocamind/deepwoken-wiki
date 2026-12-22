@@ -1,6 +1,6 @@
 ---
 title: Combat Mechanics
-revid: 236931
+revid: 237764
 source: https://deepwoken.fandom.com/wiki/Combat_Mechanics
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -250,17 +250,18 @@ _When fighting, while dealing damage is important, reducing their posture can al
 </tr>
 <tr>
   <th>Parrying</th>
-  <td><figure><figcaption></figcaption></figure><p>Pressing the <kbd><abbr>F</abbr></kbd> key causes your character to enter a stance of deflection for a moment. Enemies hitting you during this timeframe have their attacks parried, causing them to be momentarily stunned and dealing posture damage to them, as well as reducing your own posture. It should be noted that whether your tap or hold <kbd><abbr>F</abbr></kbd> doesn't matter, as it will result in a parry at the beginning of the button press regardless.</p>
-  <p>Successful parries gives your character 0.3 seconds of auto-parry in which all incoming attacks are parried automatically. Parrying also resets its cooldown so that you may parry immediately again. <i><b>It's also possible to attack during it's auto-parry frames, but this is difficult to do safely.</b></i> Parrying will cancel all attacks (except for some monster attacks), as well as the damage for that attack, even if they come from behind your character. <i><b>However, this is not the case for Blocking (see below).</b></i></p>
+  <td><figure><figcaption></figcaption></figure><p>Pressing the <kbd><abbr>F</abbr></kbd> key causes your character to enter a stance of deflection for <b>0.3s</b>. Enemies hitting you during this timeframe have their attacks parried, causing them to be momentarily stunned and dealing posture damage to them, as well as reducing your own posture. It should be noted that whether your tap or hold <kbd><abbr>F</abbr></kbd> doesn't matter, as it will result in a parry at the beginning of the button press regardless.</p>
+  <p>Once you start a parry, you get put in <b>0.675s</b> endlag (including your parry window, or a 0.375s window of vulnerability). Do note, this form of endlag only stops you from attacking, so you can still start blocking while in it, and a successful parry removes it completely. This is done to prevent you from attacking back if you "whiff" a parry.</p>
+  <p>Successful parries gives your character <b>0.3</b> seconds of auto-parry in which all incoming attacks are parried automatically. Parrying also resets its cooldown so that you may parry immediately again. <i><b>It's also possible to attack during it's auto-parry frames, but this is difficult to do safely.</b></i> Parrying will cancel all attacks (except for some monster attacks), as well as the damage for that attack, even if they come from behind your character. <i><b>However, this is not the case for Blocking (see below).</b></i></p>
   <p><i>Parrying has a 1.2 second cooldown. If you miss your parry, you may hold</i> <kbd><abbr>F</abbr></kbd> <i>to Block and nullify/reduce any imminent damage you would otherwise take for missing the parry.</i></p>
   <p>Parrying physical attacks like Mantras or M1s will completely interrupt your opponents action, even if the animation continues. So, without their action getting in the way of their parry, they are able to parry whatever move you throw out next. This does not apply to all Mantras however, especially projectile based ones. You may alternatively attempt to roll their Mantra which MAY have an 100% chance of an M1 if you throw it out quick enough.</p>
   <p><i>Whilst Blocking and Parrying share the same hotkey</i> (<kbd><abbr>F</abbr></kbd>)<i>, you'll perform a parry instead of a block if a parryable attack hits you during parry frames. You can know when you're currently in a state of parry frames by taking note of your character's distinct stance and hearing a subtle "whoosh" sound immediately after pressing</i> <kbd><abbr>F</abbr></kbd>.</p></td>
 </tr>
 <tr>
   <th>Blocking</th>
-  <td><figure><figcaption></figcaption></figure><p>By holding the <kbd><abbr>F</abbr></kbd> key after this stance of deflection has worn off, your character will hold their defensive stance and brace for incoming attacks, increasing your posture rather than lowering your health if you were hit during the block. The blocker can act slightly before the attacker, but not as much as if they parried. <i><b>Remember, letting your posture exceed its maximum hold will result in you being block-broken.</b></i></p>
+  <td><figure><figcaption></figcaption></figure><p>By holding the <kbd><abbr>F</abbr></kbd> key after this stance of deflection has worn off, your character will hold their defensive stance and brace for incoming attacks, increasing your posture rather than lowering your health if you were hit during the block. The blocker does not receive any form of endlag upon stopping their block, however that does not mean they have priority. <i><b>Remember, letting your posture exceed its maximum hold will result in you being block-broken.</b></i></p>
   <p>If you are hit, your block will be disabled and you will instead be forced to parry. You may also Vent by pressing <kbd><abbr>G</abbr></kbd> if you have enough Tempo.</p>
-  <p>If you attempt to parry immediately after getting hit, you will be put in <b>shaky block</b>. Shaky block is a form of hitstun that prevents blocking. The duration of your shaky block is based on the duration of the hitstun (0.9s at base, but this can be increased in a few ways) and your weapon's swing speed. If your weapon has above 1x swingspeed, your shaky block duration will be reduced proportionately to your swingspeed amount over 1x, capping at -20% with 1.2x swingspeed. Shaky block is indicated by your arms shaking and you covering your head and your posture bar having a red highlight.</p>
+  <p>If you attempt to parry immediately after getting hit OR get hit behind your block (if you're already blocking), you will be put in <b>shaky block</b>. Shaky block is a form of hitstun that prevents blocking. The duration of your shaky block is based on the remaining hitstun duration (0.9s at base, but this can be increased in a few ways. If you try blocking halfway into it, you only have half of shaky block stun) and your weapon's swing speed. If your weapon has above 1x swingspeed, your shaky block duration will be reduced proportionately to your swingspeed amount over 1x, capping at -20% with 1.2x swingspeed. Shaky block is indicated by your arms shaking and you covering your head and your posture bar having a red highlight.</p>
   <p><i>Against most attacks, blocking only prevents attacks in front of your character. Some attacks have the 360° block property however, allowing them to be blocked from all angles.</i></p></td>
 </tr>
 <tr>
@@ -274,11 +275,11 @@ _When fighting, while dealing damage is important, reducing their posture can al
 </tr>
 <tr>
   <th>Feinting</th>
-  <td>Right-clicking- or otherwise using <kbd><abbr>M2</abbr></kbd>- during the moment your character pulls their weapon/arm back for a swing will allow you to fake-out the opponent with a <i>Feint</i>. You can also hold the button down which will feint your M1 as soon as possible and allows you to attack again even sooner more easily.
+  <td>Right-clicking- or otherwise using <kbd><abbr>M2</abbr></kbd>- during the moment your character pulls their weapon/arm back for a swing will allow you to fake-out the opponent with a <i>Feint</i>. You can also hold the button down which will buffer your M1 feint to start as soon as possible and allows you to attack again even sooner more easily. Regardless of whether you tap or hold your Feint key, the game imposes a forced 0.2s buffer from the start of your M1 before your attack is actually feinted. Mantra feints, however, do not have this.
   <ul>
     <li>You may feint <i>Running Attacks</i> and <i>Uppercuts</i> (see below) by using a Mantra just before you strike.</li>
     <li>You may feint Mantras by using <kbd><abbr>M2</abbr></kbd> during a cast.</li>
-    <li>You may feint a swing into a Mantra by casting a Mantra during the moment your character pulls their weapon/arm back.</li>
+    <li>You may feint a swing into a Mantra by casting it at any time during an M1 (both before and after the hitbox), this technique is commonly referred to as "Greycasting"/"Graycasting" and can reduce/remove the endlag entirely from your M1, allowing for quicker combos.</li>
   </ul><p>This allows you to play mind games with your adversary, and is very essential for mid-high level combat. For example, feinting can bait them to block- disabling their ability to parry and instead forcing them to roll. When they roll, you can follow through their roll and attack them through it.</p>
   <p>The strongest way to use feints is to use them without a pattern or rhythm. People can learn the way your feints work, and turn your feints from a tool into a downfall by swinging at you when they know you will feint.</p>
   <ul>

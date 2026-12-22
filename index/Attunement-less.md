@@ -1,6 +1,6 @@
 ---
 title: "Attunement-less"
-revid: 237484
+revid: 237785
 source: https://deepwoken.fandom.com/wiki/Attunement-less
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -1539,7 +1539,7 @@ Blunt ResistanceBlunt
 
  | 
 
-30 Light Weapon, [Jus Karita](Talents.md#jus-karita) Talent
+20 Light Weapon, [Jus Karita](Talents.md#jus-karita) Talent
 
  |
 | 
@@ -1578,7 +1578,7 @@ Blunt ResistanceBlunt
 
  | 
 
-30 Light Weapon, [Jus Karita](Talents.md#jus-karita) Talent
+20 Light Weapon, [Jus Karita](Talents.md#jus-karita) Talent
 
  |
 | 

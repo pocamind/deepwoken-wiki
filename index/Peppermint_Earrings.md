@@ -1,6 +1,6 @@
 ---
 title: Peppermint Earrings
-revid: 237676
+revid: 237782
 source: https://deepwoken.fandom.com/wiki/Peppermint_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Event Only Content, Equipment, Ears, Kyrsmas, Event Item]

@@ -1,6 +1,6 @@
 ---
 title: Saramaed Hollow
-revid: 235563
+revid: 237758
 source: https://deepwoken.fandom.com/wiki/Saramaed_Hollow
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Dungeons, Locations, Locations in the Eastern Luminant]
@@ -169,7 +169,8 @@ Good luck, and happy deepdelving!
 ## Trivia
 
 -   This is the first source of [Pluripotent Alloy](Pluripotent_Alloy.md) outside of bosses.
--   Saramed allegedly awards you [Resonance progression](Resonance.md) but **this is not confirmed** and needs testing
+-   Saramed allegedly awards you [Resonance progression](Resonance.md) but **this is not confirmed** and needs testing.
+-   Magma Guard & Flow are almost entirely negligible; DvM and Monster Armor pips no longer function themselves, with the exception of the innate pips on the [Pathfinder Elite](Pathfinder_Elite.md) and [Megalodaunt Coat](Megalodaunt_Coat.md) Arms Equipment.
 -   There is a rare chance for the drill to bring you to 666m, this is visual, as the layer will still act as your first delve, being 800m.
 -   The more people you have, the more fuel you need to continue to progress.
     -   1 person: 5 fuel ores

@@ -1,9 +1,9 @@
 ---
 title: Weapons
-revid: 237550
+revid: 237762
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages where template include size is exceeded, Weapons, Character, Mechanics]
+categories: [Weapons]
 ---
 
 # Weapons
@@ -2049,7 +2049,7 @@ All weapons within the game have the chance of being found with or without diffe
   <td>60 MED</td>
   <td>21</td>
   <td>MED: 6</td>
-  <td>5%</td>
+  <td>15%</td>
   <td>5%</td>
   <td>7.5</td>
   <td>8</td>
@@ -8145,7 +8145,7 @@ Pistols
   <td>60 MED</td>
   <td>21</td>
   <td>MED: 6</td>
-  <td>5%</td>
+  <td>15%</td>
   <td>5%</td>
   <td>7.5</td>
   <td>8</td>
@@ -9834,7 +9834,7 @@ Clubs
   <td>60 MED</td>
   <td>21</td>
   <td>MED: 6</td>
-  <td>5%</td>
+  <td>15%</td>
   <td>5%</td>
   <td>7.5</td>
   <td>8</td>
@@ -14860,8 +14860,14 @@ Pressing Y will change your stance, changing the way you wield your weapon.
 -   **Chip Damage:** A percentage of your weapon's scaled damage that goes through block. E.g. 20% chip with 30 damage = 6 damage to blocking opponents. Chip damage is not affected by PEN, and cannot receive most damage modifiers and cannot receive PEN. Attacks that guardbreak do not deal their chip damage. If an attack has more than 100% Chip, it will deal more raw damage.
 -   **Scaling:** Attribute scaling for weapons.
 -   **Weight:** Posture damage dealt. Weapons deal 10% more posture damage when two-handed.
--   **Range:** Horizontal reach of a weapon (not counted by studs).
--   **Swing Speed:** Speed of basic weapon attacks (M1s), in reference to the default [Sword](<Sword_(weapon).md>) swing speed of 1x.
+-   **Range:** The reach of a weapon.
+    -   Weapon range comes in 2 forms: **Sweep** (most melees), and **Lunge** (piercing weapons, such as rapiers and spears, and also bows)
+    -   Both **Sweep** and **Lunge** have a "rectangular" hitbox, with the difference between the two being how they're calculated. **Sweep** first does a spherical check around the attacker, and then calculates a rectangle inside said sphere, from the attacker's root to the edges of said sphere. Due to this, the horizontal reach of sweep scales with your range. **Lunge** on the other hand seems to have a set width.
+    -   The formula for forward range on a weapon is: Range in studs \= 3 + Range {\\displaystyle {\\text{Range in studs}}=3+{\\text{Range}}} {\\displaystyle {\\text{Range in studs}}=3+{\\text{Range}}} (+ 0.1 studs if Lunge)
+-   **Swing Speed:** Speed multiplier of basic weapon attacks (M1s), in reference to the default [Sword](<Sword_(weapon).md>) swing speed of 1x.
+    -   Flourishes have a set 1x swing speed and 0.1s endlag, regardless of the weapon's swing speed. Weapon endlag is counted towards the flourish (e.g. 0.1 + 0.05s from Chorus of Agonies = 0.15s)
+    -   Aerial attacks follow your weapon's swing speed.
+    -   Uppercuts have a set 0.95x swing speed, regardless of the weapon's swing speed. Weapon endlag seems to still affect them.
 -   **Endlag:** Additional lingering duration after a basic weapon attack (Self-stun after M1s). All weapons have endlag, these weapons have additional endlag.
 -   **Scaled Damage:** Weapon damage dealt with full attribute scaling (100 points in each scaled attribute). This does not account for damage stars or [Proficiency](Traits.md#proficiency). Weapons that scale on 4 or more attributes will assume 330 point investment with optimal stats to maximize damage.
 -   Specific weapon terminology: These terms only apply to specific weapons
@@ -18600,7 +18606,7 @@ For more in-depth info about the weapon class, see [Clubs](Clubs.md).
   <td>60 MED</td>
   <td>21</td>
   <td>MED: 6</td>
-  <td>5%</td>
+  <td>15%</td>
   <td>5%</td>
   <td>7.5</td>
   <td>8</td>
@@ -19932,7 +19938,7 @@ Uniquely, uppercuts from Bows send the target upwards at a 45 degree angle, whil
   <td>60 MED</td>
   <td>21</td>
   <td>MED: 6</td>
-  <td>5%</td>
+  <td>15%</td>
   <td>5%</td>
   <td>7.5</td>
   <td>8</td>
@@ -26788,7 +26794,7 @@ Every player-obtainable weapon, excluding offhands.
   <td>60 MED</td>
   <td>21</td>
   <td>MED: 6</td>
-  <td>5%</td>
+  <td>15%</td>
   <td>5%</td>
   <td>7.5</td>
   <td>8</td>
@@ -29694,6 +29700,16 @@ The formula to calculate the damage of a weapon including bleed is:
 
 B l e e d D a m a g e \= S c a l e d D a m a g e × 1.15 {\\displaystyle BleedDamage=ScaledDamage\\times 1.15} {\\displaystyle BleedDamage=ScaledDamage\\times 1.15}
 
+### Swing Speed
+
+Swing speed in Deepwoken is calculated as a multiplier of the base values. However, the game does not provide a number for when the hitbox frame appears, and the display stat of attack duration is also incorrect.
+
+The base formula for swing speed is as follows:
+
+AttackWindup \= 0.475 SwingSpeed {\\displaystyle {\\text{AttackWindup}}={\\frac {0.475}{\\text{SwingSpeed}}}} {\\displaystyle {\\text{AttackWindup}}={\\frac {0.475}{\\text{SwingSpeed}}}}, where 'AttackWindup' is the time it takes for your m1 to actually land
+
+AttackDuration \= 0.7 SwingSpeed + Endlag {\\displaystyle {\\text{AttackDuration}}={\\frac {0.7}{\\text{SwingSpeed}}}+{\\text{Endlag}}} {\\displaystyle {\\text{AttackDuration}}={\\frac {0.7}{\\text{SwingSpeed}}}+{\\text{Endlag}}}, where 'AttackDuration' is the time it takes from start to finish, before another M1 can start
+
 ### Miscellaneous
 
 If you do not meet the requirements of your weapon, you will be inflicted with a damage debuff, the formula is as follows:
@@ -29731,9 +29747,10 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
     -   On the other hand, a few weapons require investment into an Attribute that they do not scale with. These are: most heavy weapons that require Strength and [Cursed Flames](Cursed_Flames.md).
 -   The critical attacks of the [First Light](First_Light.md), [Formless Shard](Formless_Shard.md), [Hero Blades](Hero_Blades.md), [Ignition Deepcrusher](Ignition_Deepcrusher.md), [Iron Requiem](Iron_Requiem.md), [Krulian Knife](Krulian_Knife.md), [Kyrsieger](Kyrsieger.md), [Markor's Inheritor](<Markor's_Inheritor.md>), [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), and [Stoneheart](Stoneheart.md) are mechanically different from all others, having a separate base damage value from the weapons they're tied to.
     -   The First Light, Hero Blades, Ignition Deepcrusher, Iron Requiem, Krulian Knife, and Saintsblade criticals additionally have separate investment scaling from their equipped weapon.
-    -   The Formless Shard, Kyrseiger, Sovereign Bangle, and Stoneheart criticals deal flat damage with no investment scaling.
+    -   The Formless Shard, Kyrsieger, Sovereign Bangle, and Stoneheart criticals deal flat damage with no investment scaling.
 -   The [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), [Metal Greatsword](Metal_Greatsword.md), [Handcuffs](Handcuffs.md), and [Formless Shard](Formless_Shard.md) are the only weapons to lack a scaling stat. To make up for this, Saintsblade, Metal Greatsword, and Sovereign Bangle have very high base damage; Formless Shard and Handcuffs on the other hand...
     -   The above weapons are also the only weapons in the game that do not naturally benefit from [Proficiency](Traits.md#proficiency)'s weapon scaling increase buff. Scaling Rings will still benefit from your Proficiency even on these weapons, however.
 -   Medium has both the highest individual weapon count, as well as the highest amount of weapon categories, out of all three weapon stats.
-
-Template:Nav
+-   Despite the base (1x) SwingSpeed attack duration displaying as 0.6s, it is actually 0.7s; This means that the game either has a hidden extra endlag added on M1s, or it is not calculated correctly
+-   Your own hurtbox (the one that counts you as a target) is affected by animations, meaning that, when attacking, an enemy's range against you is technically increased. This also somewhat makes some weapons worse to use compared to others.
+-   Lunge used to be shorter in front compared to Sweep range, slowly going from 1+ to 1 to 0.25 studs shorter, and eventually 0.1 studs longer than sweep on the same number value. It was supposedly "fixed" a grand total of 3 times, on the following updates: 25th of August 2023, 15th of December 2023, and 1st of November 2025, with a 4th update on the 15th of December 2026 increasing most spears' range by +0.5, and shadow-patching the range bug on top of it.
