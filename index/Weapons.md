@@ -1,6 +1,6 @@
 ---
 title: Weapons
-revid: 238110
+revid: 238293
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons]
@@ -29755,3 +29755,4 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
 -   Despite the base (1x) SwingSpeed attack duration displaying as 0.6s, it is actually 0.7s; This means that the game either has a hidden extra endlag added on M1s, or it is not calculated correctly
 -   Your own hurtbox (the one that counts you as a target) is affected by animations, meaning that, when attacking, an enemy's range against you is technically increased. This also somewhat makes some weapons worse to use compared to others.
 -   Lunge used to be shorter in front compared to Sweep range, slowly going from 1+ to 1 to 0.25 studs shorter, and eventually 0.1 studs longer than sweep on the same number value. It was supposedly "fixed" a grand total of 3 times, on the following updates: 25th of August 2023, 15th of December 2023, and 1st of November 2025, with a 4th update on the 15th of December 2026 increasing most spears' range by +0.5, and shadow-patching the range bug on top of it.
+-   Your M1's hitbox can actually get delayed by how far you are from your target, for some reason. Notably, an 8 range sword can swing up to 0.1s later if you hit a target near the edge of your hitbox
