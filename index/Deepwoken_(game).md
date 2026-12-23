@@ -1,14 +1,18 @@
 ---
 title: Deepwoken (game)
-revid: 237492
+revid: 238176
 source: https://deepwoken.fandom.com/wiki/Deepwoken_(game)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Deepwoken]
-notices:
-  - "This page is currently being worked on. This page might not wholly reflect every facets existing in Deepwoken, its impact, or its drawn inspirations."
 ---
 
 # Deepwoken (game)
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page might not wholly reflect every facets existing in Deepwoken, its impact, or its drawn inspirations.
 
 _[Deepwoken](https://www.roblox.com/games/4111023553)_ is an open world, roguelite, soulslike, action RPG developed and published by [Monad Studios East](https://www.roblox.com/communities/5212858) (formerly known as Vows by the Sea and Deepwoken Staff), a subdivision of Monad Studios, on the _Roblox_ platform. The game serves as a spiritual antithesis to their previous project, _[Rogue Lineage](https://www.roblox.com/games/3016661674/Rogue-Lineage)_. Unlike most games on the platform, _Deepwoken_ is not free-to-play and costs 400 [Robux](https://roblox.fandom.com/wiki/Robux) to purchase.
 
@@ -51,13 +55,6 @@ On the 25th of July, 2025, raguza released documents detailing Deepwoken info, w
 In the 2022 Roblox Innovation Awards, Deepwoken was nominated in the Best Creative Direction and Best New Experience categories. The game won the award for Best New Experience.
 
 Two years later, in the 2024 Roblox Innovation Awards, the game was nominated in Best Action/RPG category. In 2025, it was nominated for Best Action Experience, but lost to _Blox Fruit_. In 2026, it was nominated for both Best Action Game and Best RPG Game, but lost to _Jujutsu Shenanigans_ and _Piggy: Intercity_ respectively.
-
-## Gallery
-
-### Trailers
-
--   [Deepwoken Trailer 2024](https://www.youtube.com/watch?v=kkERJc-Qe4o)
--   [Deepwoken Iron Vow Trailer](https://www.youtube.com/watch?v=sF8ZLO9dcHY)
 
 ## Version History
 

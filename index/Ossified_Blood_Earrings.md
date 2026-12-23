@@ -1,9 +1,9 @@
 ---
 title: Ossified Blood Earrings
-revid: 226017
+revid: 238133
 source: https://deepwoken.fandom.com/wiki/Ossified_Blood_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pathfinder Exclusive, Equipment, Earrings, Craftable, Equipment with Talents, Equipment with Exclusive Talents]
+categories: [Pathfinder Exclusive, Equipment, Craftable, Equipment with Talents, Equipment with Exclusive Talents]
 ---
 
 # Ossified Blood Earrings

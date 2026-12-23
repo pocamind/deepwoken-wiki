@@ -1,11 +1,9 @@
 ---
 title: Amethyst Pendant Earrings
-revid: 229367
+revid: 238136
 source: https://deepwoken.fandom.com/wiki/Amethyst_Pendant_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with loot table reason, InProgressPages, Equipment, Ears, Earrings]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
+categories: [In progress with loot table reason, InProgressPages, Equipment, Ears]
 ---
 
 # Amethyst Pendant Earrings
@@ -25,6 +23,12 @@ notices:
 | pass down | Yes |
 | obtainment | Chests from:, The Ferryman, Fishing |
 | description | ... |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 ## Description
 

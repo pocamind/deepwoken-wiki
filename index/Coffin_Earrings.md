@@ -1,9 +1,9 @@
 ---
 title: Coffin Earrings
-revid: 235507
+revid: 238135
 source: https://deepwoken.fandom.com/wiki/Coffin_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Event Only Content, Equipment, Ears, Earrings, Hallowtide, Event Item]
+categories: [Event Only Content, Equipment, Ears, Hallowtide, Event Item]
 notices:
   - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---

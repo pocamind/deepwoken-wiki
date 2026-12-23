@@ -1,6 +1,6 @@
 ---
 title: "Ringing Scholar's Garb"
-revid: 234927
+revid: 238261
 source: https://deepwoken.fandom.com/wiki/Ringing_Scholar's_Garb
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Master Outfits, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
@@ -41,7 +41,7 @@ This Outfit has 2400 durability and grants +25% Physical resistance ResistancePh
 
 -   Because related resistances from non-[Equipment](Equipment.md) stat sources are combined multiplicatively, and not additively, the total resistances are: 25% Physical ResistancePhysical, 47.5% Ironsing [ResistanceIronsing](Ironsing.md), 44% Shadowcast [ResistanceShadowcast](Shadowcast.md), 30% Elemental [ResistanceBloodrend](Bloodrend.md) [ResistanceFlamecharm](Flamecharm.md) [ResistanceFrostdraw](Frostdraw.md) [ResistanceGalebreathe](Galebreathe.md) [ResistanceThundercall](Thundercall.md).
 
-The [Lose Your Mind](Talents.md#lose-your-mind) Talent grants a damage buff that scales on how high your current Sanity is. This Talent scales non-linearly on your Sanity, capping at +15% damage at maximum Sanity.
+The [Lose Your Mind](Talents.md#lose-your-mind) Talent grants a damage buff that scales on how low your current Sanity is. This Talent scales non-linearly on your Sanity, capping at +15% damage at 0% Sanity.
 
 ## Trivia
 

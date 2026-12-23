@@ -1,9 +1,9 @@
 ---
 title: Navaen War Chief
-revid: 232879
+revid: 238163
 source: https://deepwoken.fandom.com/wiki/Navaen_War_Chief
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Master Outfits, Outfits, The Children of Navae, Outfits with Talents, Outfits with Exclusive Talents]
+categories: [Master Outfits, Outfits, The Children of Navae, Outfits with Talents, Outfits with Exclusive Talents, Outfits of The Children of Navae]
 ---
 
 # Navaen War Chief

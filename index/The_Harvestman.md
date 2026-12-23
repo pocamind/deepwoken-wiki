@@ -1,9 +1,9 @@
 ---
 title: The Harvestman
-revid: 236565
+revid: 238122
 source: https://deepwoken.fandom.com/wiki/The_Harvestman
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Event Only Content, Bosses, Hallowtide]
+categories: [Event Only Content, Bosses, Hallowtide, "Non-humanoid Bosses"]
 notices:
   - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---

@@ -1,6 +1,6 @@
 ---
 title: Brasidas Spellhardt
-revid: 237808
+revid: 238104
 source: https://deepwoken.fandom.com/wiki/Brasidas_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Lightborn NPCs, Event Only Content, NPCs, NPCs located in The Floating Keep, Members of the Spellhardt family, Hallowtide]
@@ -17,7 +17,7 @@ notices:
 | location | The Floating Keep |
 | family | Spellhardt family, Lysander Spellhardt (elder brother) |
 
-> ## Description
+## Description
 
 Brasidas Spellhardt is [Lightborn](Lightborn.md) found within [The Floating Keep](The_Floating_Keep.md). He is the Treasurer and [Antiquarian](Antiquarian.md) for the Keep and [Spellhardt family](Spellhardt_family.md).
 

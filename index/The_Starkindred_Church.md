@@ -1,6 +1,6 @@
 ---
 title: The Starkindred Church
-revid: 238070
+revid: 238289
 source: https://deepwoken.fandom.com/wiki/The_Starkindred_Church
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Factions, The Starkindred Church, Religious groups]
@@ -29,8 +29,6 @@ The Starkindred Church possesses power and influence that rivals [The Hundred Le
 
 The Starkindred Church captured [Raudra](Raudra,_the_Winged_Lion.md) when he was young, tortured him and ran their sick and twisted experiments on him, leading to [Raudra](Raudra,_the_Winged_Lion.md) taking the [Starkindred Oath](Oath%253A_Starkindred.md) and bending it according to his own will.[\[2\]](#cite-note-2)
 
-[\[3\]](#cite-note-3)
-
 The Starkindred Church has found many [Celestials](Celestial.md) in a state alike the one at the [Derelict Highchurch](Derelict_Highchurch.md), and by the words of [Samael](Samael.md), they believe it to be a form of "self-imposed martyrdom".
 
 ## Notable Members
@@ -47,4 +45,3 @@ The Starkindred Church has found many [Celestials](Celestial.md) in a state alik
 1.  [↑](#cite-ref-1) [Samael](Samael.md)
 2.  [↑](#cite-ref-2) NPC dialogue: [Raudra, the Winged Lion](Raudra,_the_Winged_Lion.md)  
     _The only way I could; I adapted. I commanded the Ichor, bent it to my will, made it my own. I forged my Oath, then and there - following my words, not theirs._
-3.  [↑](#cite-ref-3) [Raudra, The Winged Tiger](Raudra,_the_Winged_Lion.md)

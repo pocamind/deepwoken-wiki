@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Gift
-revid: 237809
+revid: 238178
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Gift
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
@@ -36,9 +36,12 @@ The **Kyrsmas Gift** is a consumable [Relic](Relics.md) that on use will grant t
   <td><b>Miscellaneous</b></td>
   <td>
   <ul>
-    <li><b><a href="Kyrsmas.md">Kyrsmas</a> exclusive</b>:
+    <li><b>Non-<a href="Kyrsmas.md">Kyrsmas</a> items</b>:
   <ul>
     <li><a href="Items.md">Items</a>: 1-3 <a href="Ores.md#coal">Coal</a></li>
+  </ul></li>
+    <li><b><a href="Kyrsmas.md">Kyrsmas</a> exclusive</b>:
+  <ul>
     <li><a href="Food.md">Food</a>: <a href="Deep_Gem_Gummies.md">Deep Gem Gummies</a>, <a href="Kyrsan_Gingerbread.md">Kyrsan Gingerbread</a></li>
   </ul></li>
   </ul></td>

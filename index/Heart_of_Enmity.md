@@ -1,9 +1,9 @@
 ---
 title: Heart of Enmity
-revid: 236197
+revid: 238119
 source: https://deepwoken.fandom.com/wiki/Heart_of_Enmity
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pathfinder Exclusive, Bosses, Voiced Characters]
+categories: [Pathfinder Exclusive, Bosses, Voiced Characters, "Non-humanoid Bosses"]
 ---
 
 # Heart of Enmity

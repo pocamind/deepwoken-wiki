@@ -1,9 +1,9 @@
 ---
 title: The Doom of Caeranthil
-revid: 236682
+revid: 238117
 source: https://deepwoken.fandom.com/wiki/The_Doom_of_Caeranthil
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Disaster, Monsters, Bosses, Events]
+categories: [Disaster, Monsters, Bosses, Events, "Non-humanoid Bosses"]
 ---
 
 # The Doom of Caeranthil

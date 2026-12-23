@@ -1,6 +1,6 @@
 ---
 title: "Worldshaper's Laurel"
-revid: 222597
+revid: 238184
 source: https://deepwoken.fandom.com/wiki/Worldshaper's_Laurel
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Exclusive, Equipment, Head, Ornaments, Hats]

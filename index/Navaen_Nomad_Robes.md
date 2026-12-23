@@ -1,11 +1,9 @@
 ---
 title: Navaen Nomad Robes
-revid: 236471
+revid: 238164
 source: https://deepwoken.fandom.com/wiki/Navaen_Nomad_Robes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, The Children of Navae, Outfits with Talents, Outfits with Exclusive Talents]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
+categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, The Children of Navae, Outfits with Talents, Outfits with Exclusive Talents, Outfits of The Children of Navae]
 ---
 
 # Navaen Nomad Robes
@@ -25,6 +23,12 @@ notices:
 | obtainment | Nomad camp at Etris, Sold by Traan Zakshun in the Salvaged Stock for 200 , Sold by Nyanna for 200 Chests from:, Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Moon's Eyrie, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs |
 | selling_price | 10 |
 | weight | 1 |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 **Navaen Nomad Robes** is an Adept [Outfit](Outfits.md) in _Deepwoken_.
 

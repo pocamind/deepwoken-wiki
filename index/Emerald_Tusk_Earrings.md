@@ -1,9 +1,9 @@
 ---
 title: Emerald Tusk Earrings
-revid: 236961
+revid: 238134
 source: https://deepwoken.fandom.com/wiki/Emerald_Tusk_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Equipment, Ears, Earrings]
+categories: [Equipment, Ears]
 ---
 
 # Emerald Tusk Earrings

@@ -1,9 +1,9 @@
 ---
 title: "Primadon, Titan of the East"
-revid: 228529
+revid: 238115
 source: https://deepwoken.fandom.com/wiki/Primadon%2C_Titan_of_the_East
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Monsters, Bosses]
+categories: [Monsters, Bosses, "Non-humanoid Bosses"]
 ---
 
 # Primadon, Titan of the East
