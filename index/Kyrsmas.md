@@ -1,11 +1,12 @@
 ---
 title: Kyrsmas
-revid: 237817
+revid: 238057
 source: https://deepwoken.fandom.com/wiki/Kyrsmas
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Event Only Content, Events]
+categories: [Event Only Content, Stub pages with reason, StubPages, Events]
 notices:
   - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Kyrsmas Event."
+  - "This page is a stub. It requires further information, or has little to no information. Missing blue 2023 present photoMissing environments of previous years"
 ---
 
 # Kyrsmas
@@ -36,3 +37,7 @@ In 2026, the [Kyrsmas Hat](Kyrsmas_Hat.md) became additionally obtainable via th
 -   [Kyrsan Gingerbread](Kyrsan_Gingerbread.md)
 
 Enemies dropped rare items more commonly and chests had rarer items be more common.
+
+## Trivia
+
+-   There was a small update somewhere in 2022 that reskinned the center [Etris](Etris.md) tree to a Christmas tree. There is no update log of this.

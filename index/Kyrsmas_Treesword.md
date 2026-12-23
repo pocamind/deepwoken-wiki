@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Treesword
-revid: 237812
+revid: 238107
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Treesword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Heavy Weapons, Event Item, Kyrsmas]
@@ -38,7 +38,7 @@ notices:
 
 ## Description
 
-The **Kyrsmas Treesword** is a large [tree](https://en.wikipedia.org/wiki/Tree) shaped greatsword exclusive to the Kyrsmas holiday.
+The **Kyrsmas Treesword** is a large tree shaped greatsword exclusive to the Kyrsmas holiday.
 
 ## Critical
 

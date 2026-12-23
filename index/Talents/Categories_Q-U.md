@@ -502,222 +502,342 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Sanguine Wager
 
--   Enhanced Flow \[Common Talent, Bloodrend, Weapon\] - Refine your Rush Hour, allowing you to now also gain temp health whenever you hit a player while using Rush Hour. You now also take less damage from Rush Hour.
-    -   When you land basic attacks during Rush Hour, gain [Temporary Health](../Status_Effects.md#temporary-health) equal to 30% of your weapon's scaled damage (unaffected by damage modifiers or resistances).
-        -   This cannot give more than 50 Temporary Health in one instance.
-    -   This reduces Rush Hour's self damage by 22%, from 4.5 damage per tick to 3.5 damage per tick.
-    -   Despite what the description states, this Talent still procs when hitting monsters or other non-player enemies.
-    -   Combining Enhanced Flow and Already Dead will reduce the self damage taken from Rush Hour by 39%.
-    -   Prerequisites: 90 Bloodrend, 90 Weapon (90 Light // 90 Medium // 90 Heavy), Rush Hour
+-   **Enhanced Flow** \[Common Talent\] - Refine your [Rush Hour](../Talents.md#rush-hour), allowing you to now also gain temp health whenever you hit a player while using Rush Hour. You now also take less damage from Rush Hour.
+    -   When you land basic attacks during [Rush Hour](../Talents.md#rush-hour), gain [Temporary Health](../Status_Effects.md#temporary-health) equal to 30% of your weapon's scaled damage (unaffected by damage modifiers or resistances).
+    -   This cannot give more than 50 Temporary Health in one instance.
+    -   This reduces Rush Hour's health drain by 22%, from 4.5 health drain per tick to 3.5 per tick. This stacks with [Already Dead](../Talents.md#already-dead) from the [Deepscorn Casque](../Deepscorn_Casque.md), reducing the health drain by 39%, or down to 2.75 health drained per tick when combined.
+    -   Despite what the description states, this Talent still procs when hitting monsters or other non-player enemies.  
+        
+    -   Prerequisites: [Rush Hour](../Talents.md#rush-hour), 90 Bloodrend, 90 Weapon (90 Light // 90 Medium // 90 Heavy)  
+        
+    -   Tags: \[Bloodrend\] \[Weapon\] \[Status Resistance\] \[Temporary Health\] \[Weapon Attack\]
 
--   Torture Mastery \[Common Talent, Bloodrend, Weapon\] - Landing a critical on opponents applies 15 seconds of Torture Mastery. Heal any chip damage off players who have Torture Mastery on them. This duration is doubled if you have Rush Hour on.
-    -   On proc, all chip damage you deal will be converted into healing.
-    -   The conversion of chip damage to healing is 1:1.
-    -   Prerequisites: 100 Bloodrend, 100 Weapon (100 Light // 100 Medium // 100 Heavy)
+-   **Torture Mastery** \[Common Talent\] - Landing a critical on opponents applies 15 seconds of Torture Mastery. Heal any chip damage off players who have Torture Mastery on them. This duration is doubled if you have Rush Hour on.
+    -   On proc, _all_ chip damage you deal, from any source, will be converted into healing with a **1:1** conversion rate.  
+        
+    -   Prerequisites: 100 Bloodrend, 100 Weapon (100 Light // 100 Medium // 100 Heavy)  
+        
+    -   Tags: \[Bloodrend\] \[Weapon\] \[Chip Damage\] \[Critical Attack\] \[Sustain\]
 
 ### Sapper
 
--   Dark Receiver \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
-    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when landing Shadowcast moves.
-    -   Prerequisites: Static Link, 40 Thundercall, 40 Shadowcast
+-   **Dark Receiver** \[Common Talent\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
+    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when triggering Shadowcast ether drain.  
+        
+    -   Prerequisites: [Static Link](../Talents.md#static-link), 40 Shadowcast, 40 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Shadowcast\] \[Thundercall\] \[Multi-Attunement\] \[Static Link\]
 
 ### Scarlet Donor
 
--   Blood Bank \[Common Talent, Charisma, Bloodrend\] - Consuming 'Charm' now gives slight temporary health.
-    -   Procs when you proc Donation Drive or Manipulator.
+-   **Blood Bank** \[Common Talent\] - Consuming 'Charm' now gives slight temporary health.
+    -   Procs when you proc [Donation Drive](../Talents.md#donation-drive) or [Manipulator](../Talents.md#manipulator).
     -   Grants 25 flat temporary health.
-    -   Has an indirect 10 second cooldown due to it relying on Manipulator.
-    -   Prerequisites: 80 Bloodrend, 40 Charisma, Manipulator
+    -   Has an indirect 10 second cooldown due to it relying on Manipulator.  
+        
+    -   Prerequisites: [Manipulator](../Talents.md#manipulator), 40 Charisma, 80 Bloodrend  
+        
+    -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\] \[Temporary Health\]
 
--   Donation Drive \[Common Talent, Charisma, Bloodrend\] - Consuming 'Charm' on an opponent replenishes some blood. Additionally, you can also activate this effect and Manipulator through blockbreaking with a Bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Donation Drive** \[Common Talent\] - Consuming 'Charm' on an opponent replenishes some blood. Additionally, you can also activate this effect and Manipulator through blockbreaking with a Bloodrend mantra.
     -   Restores around 2/3rds of a bar of blood on proc.
     -   Donation Drive's cooldown scales on your Charisma investment, having an 8 second cooldown at 60 Charisma and gaining 0.1s for every point in Charisma below 60.
-    -   Donation Drive has a 8.5 second cooldown at 55 Charisma, and a maximum cooldown of 10.5 seconds at 35 Charisma.
-    -   Prerequisites: 50 Bloodrend, 55 Charisma, Manipulator
+        -   Donation Drive has a 8.5 second cooldown at 55 Charisma, and a maximum cooldown of 10.5 seconds at 35 Charisma.
+    -   To reiterate, guardbreaking with a Bloodrend Mantra will cause [Manipulator](../Talents.md#manipulator) to proc, consuming [Charm](../Status_Effects.md#charm) and applying a +20% damage modifier to that hit.  
+        
+    -   Prerequisites: [Manipulator](../Talents.md#manipulator), 55 Charisma, 50 Bloodrend  
+        
+    -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\] \[Guardbreak\] \[Investment Scaling\] \[Mantra\] \[Scale-down\]
 
--   Sharing is Caring \[Common Talent, Charisma, Bloodrend\] - **[Charmed](../Status_Effects.md#charm)** on opponents also slightly increases your blood drain against them.
-    -   Prerequisites: 50 Bloodrend, 30 Charisma, Charismatic Cast
+-   **Sharing is Caring** \[Common Talent\] - **[Charmed](../Status_Effects.md#charm)** on opponents also slightly increases your blood drain against them.
+    
+    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 30 Charisma, 50 Bloodrend  
+        
+    -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\]
 
 ### Scholar of the Cloud
 
--   _Windwaker_ \[Quest Talent, Galebreathe\] - Call upon a gust of wind to propel your boat even faster. (Around 5x faster than normal.)
-    -   60 second cooldown.
-    -   The ability can be used as long as the player is standing on a boat, even if not in control.
-    -   Сannot be used in combat.
-    -   Prerequisites: 15 Galebreathe, [Stratos](../Stratos.md)' quest.
+-   **Windwaker** \[Quest Talent\] - Call upon a gust of wind to propel your boat even faster.
+    -   Grants a tool that gives your boat a massive (around 5x) speed boost for a few seconds. This can only be used while standing on a boat, even if you aren't piloting it, and while you are not in combat.
+    -   60 second cooldown.  
+        
+    -   Prerequisites: 15 Galebreathe, complete [Stratos](../Stratos.md)' quest  
+        
+    -   Tags: \[Galebreathe\] \[Mobility\] \[Tool\] \[Water\]
 
 ### Scoundrel
 
--   _Dirty Boxing_ \[Rare Talent, Agility\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](../Status_Effects.md#sluggish)**. (+1 Passive Agility)
+-   **Dirty Boxing** \[Rare Talent\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](../Status_Effects.md#sluggish)**. (+1 Passive Agility)
     -   8 second cooldown.
     -   This Talent also works with [Jus Karita](../Jus_Karita.md).
-    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.
-    -   Prerequisites: Any [Fist style](../Fists.md) or Kick style equipped, 25 Agility
+    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.  
+        
+    -   Prerequisites: 25 Agility, and [Fists](../Fists.md) weapon equipped  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Debuff\] \[Feint\] \[Fist\] \[Weapon Attack\]
 
--   Pocket Sand \[Common Talent, Strength, Light Weapon\] - Fist Feinting into an uppercut blinds, applies **[Stagger](../Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](../Status_Effects.md#dazed)** briefly. We're even now, right?
+-   **Pocket Sand** \[Common Talent\] - Fist Feinting into an uppercut blinds, applies **[Stagger](../Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](../Status_Effects.md#dazed)** briefly. We're even now, right?
     -   30 second cooldown.
     -   Procs through Block/Parry/Dodge, and applies to all uppercut Mantras (ex: Rising Flame).
     -   The Stagger status effect makes your opponent take 33% more posture damage.
-    -   This Talent does not work with [Jus Karita](../Jus_Karita.md).
-    -   Prerequisites: 35 Light Weapon, 20 Strength
+    -   This Talent **does not** work with [Jus Karita](../Jus_Karita.md).  
+        
+    -   Prerequisites: 20 Strength, 35 Light Weapon  
+        
+    -   Tags: \[Strength\] \[Light Weapon\] \[Debuff\] \[Feint\] \[Fist\] \[Uppercut\] \[Weapon Attack\]
 
 ### Scrapsinger
 
--   Gilded Path: Scrapsinger \[Common Talent, Ironsing\] - Flourishing an enemy consumes any rods they have and siphons their armor to you per rod.
-    -   Your Ironsing Mantras/abilities, Ironsing legendary weapons, and Metal Rods are now yellow.
-    -   Prerequisite: 35 Ironsing
-    -   Mutual Exclusive: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)
+-   **Gilded Path: Scrapsinger** \[Common Talent\] - Flourishing an enemy consumes any rods they have and siphons their armor to you per rod.
+    -   Your Ironsing Mantras/abilities, most Ironsing attuned weapons, and Metal Rods are now yellow.
+    -   Flourishing an opponent consumes all rods you've applied to them, stealing their armor durability for yourself in turn.  
+        
+    -   Prerequisites: 35 Ironsing  
+        
+    -   Mutual Exclusives: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)  
+        
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Attunement Path\] \[Flourish\]
 
--   Artisan's Blade \[Common Talent, Ironsing\] - Activating Scrapsinger forges a metal blade behind you for every 2 rods you consume. Metal blades will fire at a target upon landing an ironsing or metal infused attack.
-    -   Each Artisan Blade has 8 Base damage with 5 Ironsing scaling; simplified formula as follows: 8 × (1 + 0.005 × Ironsing investment). They deal 4.5 posture damage each if blocked. Their damage cannot be modified.
-    -   Has a 6.47x PvE damage multiplier.
-    -   Artisan's blade have windup of 1.2s.
-    -   Parrying Artisan's blade gives brief Auto Parry frames.
+-   **Artisan's Blade** \[Common Talent\] - Activating Scrapsinger forges a metal blade behind you for every 2 rods you consume. Metal blades will fire at a target upon landing an ironsing or metal infused attack.
+    -   Each Artisan Blade has 8 Base damage with 5 Ironsing scaling; simplified formula as follows: 8 × (1 + 5/1000 × Ironsing investment). They deal 4.5 posture damage each if blocked. Their damage cannot be buffed via damage modifiers.
+    -   This ability has a PvE damage multiplier of 6x (up to 6.48x with the Mob Damage [Echo Upgrade](../Echoes.md#upgrades-unlocks-and-modifiers)) at Power 20.
+    -   At base, you can only gain up to two Artisan Blades per Scrapsinger proc, but having [Rending Needle: Impaler](../Talents.md#rending-needle-impaler) or [Rending Needle: Jailer](../Talents.md#rending-needle-jailer) will increase this amount to five, as these Talents increase the Rod cap from five to ten.
+    -   Artisan's Blades each have an independant 20 second duration, and have a windup of 1.2s when firing.
+    -   Parrying Artisan's Blade gives brief Auto Parry frames.
     -   Pulling rods normally also procs this Talent.
-    -   Artisan Blades have an individual 20 second duration.
-    -   "Metal infused attack" refers to any attack that deals Ironsing damage.
-    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), 45 Ironsing
+    -   "Metal infused attack" refers to any attack that deals Ironsing damage.  
+        
+    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), 45 Ironsing  
+        
+    -   Tags: \[Ironsing\]
 
--   _Masterwork_ \[Rare Talent, Ironsing\] - Successful hits from Artisan's Blades will proc metal rods and deal 50% more damage.
-    -   Increases Artisan's Blades damage by 1.5x, additionally Artisan's Blades will apply 1 rod per each hit.
-    -   Prerequisites: [Artisan's Blade](../Talents.md#artisans-blade), 60 Ironsing
+-   **Masterwork** \[Rare Talent\] - Successful hits from Artisan's Blades will proc metal rods and deal 50% more damage.
+    -   Increases Artisan's Blades damage by 1.5x, additionally Artisan's Blades will now apply 1 rod per each hit.  
+        
+    -   Prerequisites: [Artisan's Blade](../Talents.md#artisans-blade), 60 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[Damage Buff\] \[Debuff\]
 
--   Refine and Reuse \[Common Talent, Ironsing\] - Consuming rods with Scrapsinger reduces incoming PEN against you for 14 seconds. Each rod reduces PEN by 5% multiplicatively.
-    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), 45 Ironsing
+-   **Refine and Reuse** \[Common Talent\] - Consuming rods with Scrapsinger reduces incoming PEN against you for 14 seconds. Each rod reduces PEN by 5% multiplicatively.
+    -   This is calculated with the following formula: 0.95^R = PEN resistance, with R being the quantity of Rods consumed.
+    -   Combines multiplicatively with other sources of PEN resistance.
+    -   Each rod has an individual duration.  
+        
+    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), 45 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[PEN\]
 
--   Songs Unforged \[Common Talent, Ironsing\] - Your weapon criticals will now activate scrapsinger.
-    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), 50 Ironsing
+-   **Songs Unforged** \[Common Talent\] - Your weapon criticals will now activate scrapsinger.
+    
+    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), 50 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[Critical Attack\] \[Weapon Attack\]
 
--   _**Reshape and Remold**_ \[Advanced Talent, Ironsing\] - Successful procs of Scrapsinger will increase the amount of armor damage your opponent takes. After hitting 10 stacks, the opponent will take +5% damage until the stacks drop below 10.
+-   **Reshape and Remold** \[Advanced Talent\] - Successful procs of Scrapsinger will increase the amount of armor damage your opponent takes. After hitting 10 stacks, the opponent will take +5% damage until the stacks drop below 10.
     -   Increases the armor **drain** effect of your rods by 25%, from 2% drain to 2.5%.
     -   The effectiveness of the increased armor drain scales down if you have less than 70 Ironsing.
-    -   Your Scrapsinger proc vfx is changed after obtaining this Talent.
-    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), [Artisan's Blade](../Talents.md#artisans-blade), [Masterwork](../Talents.md#masterwork), [Refine and Reuse](../Talents.md#refine-and-reuse),[Songs Unforged](../Talents.md#songs-unforged), 70 Ironsing
+    -   The "take +5% damage" effect applies a +5% damage buff onto incoming attacks on the target.
+    -   Your Scrapsinger proc vfx is changed after obtaining this Talent.  
+        
+    -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), [Artisan's Blade](../Talents.md#artisans-blade), [Masterwork](../Talents.md#masterwork), [Refine and Reuse](../Talents.md#refine-and-reuse),[Songs Unforged](../Talents.md#songs-unforged), 70 Ironsing  
+        
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] \[Scale-down\]
 
 ### Septicemia
 
--   _**Gruesome Harvest**_ \[Advanced Talent, Bloodrend\] - Landing Bloodrend mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] on opponents with over 70% blood poison will give you slight temporary health.
+-   **Gruesome Harvest** \[Advanced Talent\] - Landing Bloodrend mantras on opponents with over 70% blood poison will give you slight temporary health.
     -   Grants 15 flat [Temporary Health](../Status_Effects.md#temporary-health) on proc.
-    -   Has a 2 second cooldown between procs.
-    -   Prerequisite: 85 Bloodrend
+    -   Has a 2 second cooldown between procs.  
+        
+    -   Prerequisites: 85 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Mantra\] \[Temporary Health\]
 
--   Hemolysis \[Common Talent, Strength, Bloodrend\] - Deal 20% more critical attack damage to opponents with over 25% blood poisoning.
-    -   Prerequisites: 40 Bloodrend, 25 Strength
+-   **Hemolysis** \[Common Talent\] - Deal 20% more critical attack damage to opponents with over 25% blood poisoning.
+    
+    -   Prerequisites: 25 Strength, 40 Bloodrend  
+        
+    -   Tags: \[Strength\] \[Bloodrend\] \[Blood Poison\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
 
--   Hemolytic Transfusion \[Common Talent, Bloodrend\] - Guardbreaking an enemy with a Bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] increases the amount of blood poison from the attack.
-    -   Prerequisite: 65 Bloodrend
+-   **Hemolytic Transfusion** \[Common Talent\] - Guardbreaking an enemy with a Bloodrend mantra increases the amount of blood poison from the attack.
+    
+    -   Prerequisites: 65 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Guardbreak\] \[Mantra\]
 
--   Juicy Snack \[Common Talent, Fortitude, Bloodrend\] - Eliminating enemies returns their amount of blood poison as health to you.
-    -   The conversion rate of Blood Poison to healing is 1:1.
-    -   Prerequisites: 60 Bloodrend, 20 Fortitude
+-   **Juicy Snack** \[Common Talent\] - Eliminating enemies returns their amount of blood poison as health to you.
+    -   The conversion rate of Blood Poison to healing is 1:1.  
+        
+    -   Prerequisites: 20 Fortitude, 60 Bloodrend  
+        
+    -   Tags: \[Fortitude\] \[Bloodrend\] \[Blood Poison\] \[Knock\] \[Sustain\]
 
--   _Panacea_ \[Rare Talent, Bloodrend\] - Hitting an enemy with a Bloodrend mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] stops their blood poison from decaying briefly.
-    -   Lasts 7 seconds.
-    -   Prerequisite: 65 Bloodrend
+-   **Panacea** \[Rare Talent\] - Hitting an enemy with a Bloodrend mantra stops their blood poison from decaying briefly.
+    -   Lasts 7 seconds.  
+        
+    -   Prerequisites: 65 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Mantra\]
 
--   Tainted Ground \[Common Talent, Bloodrend\] - Enemies who stand in blood pools do not decay blood poison and gain 15% more blood poisoning.
-    -   Prerequisite: 30 Bloodrend
+-   **Tainted Ground** \[Common Talent\] - Enemies who stand in blood pools do not decay blood poison and gain 15% more blood poisoning.
+    
+    -   Prerequisites: 30 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Blood Poison\]
 
--   Vasculitis \[Common Talent, Intelligence, Bloodrend\] - Hitting your opponent while they have over 20% blood poisoning disables their deep gems for a brief duration while giving you **[Gem Enhancement](../Status_Effects.md#gem-enhancement)** against PvE temporarily.
+-   **Vasculitis** \[Common Talent\] - Hitting your opponent while they have over 20% blood poisoning disables their deep gems for a brief duration while giving you **[Gem Enhancement](../Status_Effects.md#gem-enhancement)** against PvE temporarily.
     -   On proc, your opponent will be unable to use their [Deep Gems](../Deep_Gems.md) for 8 seconds.
-    -   Gem Enhancement increases the effectiveness of your Deep Gems in PvE.
-    -   Prerequisite: 40 Bloodrend, 35 Intelligence
+    -   Gem Enhancement increases the effectiveness of your Deep Gems in PvE.  
+        
+    -   Prerequisites: 35 Intelligence, 40 Bloodrend  
+        
+    -   Tags: \[Intelligence\] \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Deep Gem\]
 
 ### Shadowcaster
 
--   Shadowcaster \[Mantra Level Talent, Shadowcast\] - Grants you the ability to command shadows as a Shadowcaster.
-    -   Obtained at 1 Shadowcast
+-   **Shadowcaster** \[Mantra Level Talent\] - Grants you the ability to command shadows as a Shadowcaster.
+    
+    -   Prerequisites: Obtained at 1 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\]
 
--   Adept Shadowcaster \[Mantra Level Talent, Shadowcast\] - You can now obtain 1-star Leveled Shadowcaster Mantras.
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 20 Shadowcast
+-   **Adept Shadowcaster** \[Mantra Level Talent\] - You can now obtain 1-star Leveled Shadowcaster Mantras.
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 20 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\] \[Hard Requirements\]
 
--   Expert Shadowcaster \[Mantra Level Talent, Shadowcast\] - You can now obtain 2-star Leveled Shadowcaster Mantras.
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 30 Shadowcast
+-   **Expert Shadowcaster** \[Mantra Level Talent\] - You can now obtain 2-star Leveled Shadowcaster Mantras.
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 30 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\] \[Hard Requirements\]
 
--   Master Shadowcaster \[Mantra Level Talent, Shadowcast\] - You can now obtain 3-star Leveled Shadowcaster Mantras. (+5 Health)
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 50 Shadowcast
+-   **Master Shadowcaster** \[Mantra Level Talent\] - You can now obtain 3-star Leveled Shadowcaster Mantras. (+5 Health)
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 50 Shadowcast  
+        
+    -   Tags: \[Common Talent\] \[Shadowcast\] \[+Health\] \[Hard Requirements\]
 
--   Blossoming Darkness \[Common Talent, Shadowcast\] - The more Ether you drain during Shadow Roar, the bigger it gets.
-    -   Prerequisites: [Shadow Roar](../Shadowcast.md#shadow-roar) (Mantra), 40 Shadowcast
+-   **Blossoming Darkness** \[Common Talent\] - The more Ether you drain during Shadow Roar, the bigger it gets.
+    
+    -   Prerequisites: [Shadow Roar](../Shadowcast.md#shadow-roar) (Mantra), 40 Shadowcast  
+        
+    -   Tags: \[Shadowcast\] \[Mantra\]
 
--   Fear the Dark \[Common Talent, Shadowcast\] - Enemies that run from you after being hit by your shadows will hang in place briefly.
+-   **Fear the Dark** \[Common Talent\] - Enemies that run from you after being hit by your shadows will hang in place briefly.
     -   After you land a Shadowcast Mantra, if your opponent attempts to distance themselves from you in the next 5 seconds, they will be locked in place for 1.5 seconds.
-    -   This does not apply hitstun.
-    -   Prerequisite: 50 Shadowcast
+    -   This does not apply hitstun.  
+        
+    -   Prerequisites: 50 Shadowcast  
+        
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Mantra\]
 
--   Lasting Sorrow \[Common Talent, Shadowcast\] - Shadows last longer on your opponent.
-    -   Doubles the proc window of Fear the Dark.
-    -   Prerequisite: 50 Shadowcast
+-   **Lasting Sorrow** \[Common Talent\] - Shadows last longer on your opponent.
+    -   Doubles the proc window of Fear the Dark.  
+        
+    -   Prerequisites: 50 Shadowcast  
+        
+    -   Tags: \[Shadowcast\]
 
--   _Shadow Travel_ \[Rare Talent, Shadowcast\] - Teleport to a location in exchange for Ether cost. Certain ranges will require a health sacrifice. Be careful as this technique can prove lethal to the user.
-    -   Deals 0.25 self damage damage per stud teleported. This **can** kill you if you don't have enough health to survive the teleport.
-    -   If your teleport distance is less than 300 studs, you will not take self damage.
+-   **Shadow Travel** \[Rare Talent\] - Teleport to a location in exchange for Ether cost. Certain ranges will require a health sacrifice. Be careful as this technique can prove lethal to the user.
+    -   Grants a Talent tool that allows you to turn into a shadow and fly towards your set cursor location. This will consume Ether and Health based on the distance travelled.
+    -   Deals 0.25 self damage damage per stud teleported. If your travel distance is less than 300 studs, you will not take damage however. This **can** kill you if you don't have enough health to survive the teleport. The self damage can be reduced through [Deepscorn Casque](../Deepscorn_Casque.md)'s [Already Dead](../Talents.md#already-dead) Talent.
     -   Drains 100 Ether on use, with each stud travelled increasing this Ether cost by 0.2.
     -   The maximum distance you can travel is based on your Ether. Subtract your Ether by 100 and multiply the result by 5 to get the maximum amount of studs you can travel.
     -   Studs teleported calculations are directly based on your starting position (where you **casted** Shadow Travel) and your end position, meaning that height and length aren't calculated separately.
-    -   The Already Dead Talent from the [Deepscorn Casque](../Deepscorn_Casque.md) halves the self damage taken from Shadow Travel.
-    -   Can teleport users to the roof of the depths, and wipe them due to fall damage.
-    -   Prerequisites: 75 Shadowcast, Dark God
+    -   Do not use this to teleport to the roof of [the Depths](../The_Depths.md), you will die to fall damage.
+    -   During Shadow Travel, your hurtbox will remain at the cast location, meaning opponents can attack at the starting location to damage you during Shadow Travel, while you are unable to fight back or defend.
+    -   Shadow Travel can be used at the ritual circles at [Outpost Antumbra](../Outpost_Antumbra.md), [Lost Celtor](../Lost_Celtor.md), or next to [Silhuett](../Silhuett.md) to enter [The Understrand](../The_Understrand.md). The [Shadow's Flight](<../Shadow's_Flight.md>) consumable can also be used for this.  
+        
+    -   Prerequisites: [Dark God](../Talents.md#dark-god), 75 Shadowcast  
+        
+    -   Tags: \[Shadowcast\] \[Mobility\] \[Tool\]
 
--   Sightless Still \[Common Talent, Shadowcast\] - The more a person is affected by your Shadowcast the more you obscure their vision. Block breaking an opponent obscures their vision even more and applies **[Ether Sunder](../Status_Effects.md#ether-sunder)** to PvE
+-   **Sightless Still** \[Common Talent\] - The more a person is affected by your Shadowcast the more you obscure their vision. Block breaking an opponent obscures their vision even more and applies **[Ether Sunder](../Status_Effects.md#ether-sunder)** to PvE
     -   The Ether Sunder status effect grants you 30% damage reduction against affected enemies' elemental attacks.
-    -   Prerequisite: 30 Shadowcast
-    -   This Talent was merged with the old Black Out Talent.
-    -   Mutual Exclusive: Singularity
+    -   This Talent was merged with the old [Black Out](../Cut_Content.md#black-out) Talent.  
+        
+    -   Prerequisites: 30 Shadowcast  
+        
+    -   Mutual Exclusives: [Singularity](../Talents.md#singularity)  
+        
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Guardbreak\]
 
--   Singularity \[Common Talent, Shadowcast\] - Enemies will briefly hang in place immediately after being hit by a shadow move.
-    -   Also procs Shaky Block.
-    -   Prerequisite: 40 Shadowcast
-    -   Mutual Exclusive: Sightless Still
+-   **Singularity** \[Common Talent\] - Enemies will briefly hang in place immediately after being hit by a shadow move.
+    -   Also procs [Shaky Block](../Combat_Mechanics.md#posture).  
+        
+    -   Prerequisites: 40 Shadowcast  
+        
+    -   Mutual Exclusives: [Sightless Still](../Talents.md#sightless-still)  
+        
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Mantra\]
 
 ### Shieldmaster
 
--   Knight's Rally \[Common Talent, Fortitude, Willpower\] - When using a shield, you ready your block more quickly after taking a hit. (+4 Sanity)
-    -   When holding out a shield (One-Handed Stance), being hit will inflict 5% less "shaky block", allowing the user to escape certain combos easier with their block.
-    -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield.
+-   **Knight's Rally** \[Common Talent\] - When using a shield, you ready your block more quickly after taking a hit. (+4 Sanity)
+    -   When holding out a shield (One-Handed Stance), being hit will inflict 5% less "shaky block", allowing the user to escape certain combos easier with their block.  
+        
+    -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[+Sanity\] \[Block\] \[Shaky Block\] \[Shield\]
 
--   Turtle Shell \[Common Talent, Fortitude\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
+-   **Turtle Shell** \[Common Talent\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
     -   Grants 12.5% damage reduction to attacks from the back.
     -   Turtle Shell is pretty inconsistent, as some attacks will bypass it entirely and deal their full damage. Ex: [Sightless Beam](../Oath%253A_Blindseer.md#sightless-beam) and [Radiant Dawn](../Oath%253A_Dawnwalker.md#radiant-dawn).
     -   Each time this Talent takes effect, white square particles will release from around the user.
-        -   This shares a visual effect with the [Arc Module: Guard](../Oath%253A_Arcwarder.md#arc-module-guard) Talent.
-    -   Prerequisites: 50 Fortitude, Knight's Rally
+        -   This shares a visual effect with the [Arc Module: Guard](../Oath%253A_Arcwarder.md#arc-module-guard) Talent.  
+            
+    -   Prerequisites: [Knight's Rally](../Talents.md#knights-rally), 50 Fortitude  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[Backhit\] \[Damage Resistance\] \[Shield\]
 
 ### Shock Therapy
 
--   Grounding Bolt \[Common Talent, Thundercall, Weapon\] - Your lightning strikes now apply **[Grounded](../Status_Effects.md#grounded)**, uppercutting an opponent with this effect will strike them with a bolt of non-grounding lightning.
+-   **Grounding Bolt** \[Common Talent\] - Your lightning strikes now apply **[Grounded](../Status_Effects.md#grounded)**, uppercutting an opponent with this effect will strike them with a bolt of non-grounding lightning.
     -   Makes the opponent unable to jump for 10 seconds via the Grounded status effect. This effect's duration resets upon subsequent eligible lightning strike hits.
         -   Eligible lighting strikes include: Storm Strikes from [Volt Draft](../Talents.md#volt-draft) and [Shock Trooper Specialist](../Talents.md#shock-trooper-specialist), [Storm](../Storm.md)/[Stormbreaker](../Stormbreaker.md) Enchants during the rain, the random lightning strikes from [Stormbreaker](../Stormbreaker.md) Enchantment, [Scorched Peak](../Talents.md#scorched-peak), and [Fulgurite Formation](../Talents.md#fulgurite-formation).
     -   Grounding Bolt's lightning strikes deal 15 Thundercall damage. This has no cooldown.
-    -   Grounding Bolt's lightning strikes trigger by landing _any_ uppercut ability on a target who is affected by _any_ source of the Grounded status effect. This means non-basic attack uppercuts (such as certain Mantras or weapon criticals) can trigger this effect, and all abilities that apply Grounded or anti-jump (e.g. [Taunt](../Attunement-less.md#taunt) or [Bear Trap](../Talents.md#bear-trap)) can allow you to trigger Grounding Bolt as well.
-    -   Prerequisites: 90 Thundercall, 90 Weapon (90 Light // 90 Medium // 90 Heavy)
+    -   Grounding Bolt's lightning strikes trigger by landing _any_ uppercut ability on a target who is affected by _any_ source of the Grounded status effect. This means non-basic attack uppercuts (such as certain Mantras or weapon criticals) can trigger this effect, and all abilities that apply Grounded or anti-jump (e.g. [Taunt](../Attunement-less.md#taunt) or [Bear Trap](../Talents.md#bear-trap)) can allow you to trigger Grounding Bolt as well.  
+        
+    -   Prerequisites: 90 Thundercall, 90 Weapon (90 Light // 90 Medium // 90 Heavy)  
+        
+    -   Tags: \[Thundercall\] \[Weapon\] \[Debuff\] \[Uppercut\]
 
 ### Showboater
 
--   Unnecessary Theatrics \[Common Talent, Charisma\] - Deliver a one-liner on uppercuts, flourishes and critical attacks that charms your opponents briefly.
+-   **Unnecessary Theatrics** \[Common Talent\] - Deliver a one-liner on uppercuts, flourishes and critical attacks that charms your opponents briefly.
     -   Charms for 7 seconds.
     -   The Charm duration is reduced by 0.066 seconds per point of Charisma under 75, capping at 5.3 seconds at 50 Charisma.
-    -   Does not proc "Golden Tongue" Talent.
-    -   The cooldown indicator says that this Talent has a 10s CD, which is technically incorrect. There is no CD for the Charm application, but there is a 10s CD on the one-liners.
-    -   Prerequisites: Charismatic Cast, 75 Charisma
+    -   Does not proc [Golden Tongue](../Talents.md#golden-tongue) Talent.
+    -   The cooldown indicator says that this Talent has a 10s CD, which is technically incorrect. There is no CD for the Charm application, but there is a 10s CD on the one-liners.  
+        
+    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 75 Charisma  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[Critical Attack\] \[Debuff\] \[Flourish\] \[Scale-down\] \[Uppercut\] \[Weapon Attack\]
 
 ### Silencer
 
--   _Silencer's Blade_ \[Rare Talent, Galebreathe\] - Meleeing a 'Suffocated' opponent will extend the duration of the Suffocation and grant a speed boost.
+-   **Silencer's Blade** \[Rare Talent\] - Meleeing a 'Suffocated' opponent will extend the duration of the Suffocation and grant a speed boost.
     -   Landing M1 attacks or criticals with the M1 tag on suffocated targets applies a new stack of suffocation that lasts 5 seconds.
     -   Grants an ~22.5% speed boost for 3 seconds.
-    -   [Bleed](../Status_Effects.md#bleed) damage can proc this effect.
-    -   Prerequisites: 60 Galebreathe, [Power](../Power.md) 10
+    -   [Bleed](../Status_Effects.md#bleed) damage can proc this effect.  
+        
+    -   Prerequisites: 60 Galebreathe, [Power](../Power.md) 10  
+        
+    -   Tags: \[Galebreathe\] \[Debuff\] \[M1 Tag\] \[Speed Boost\] \[Suffocation\] \[Weapon Attack\]
 
--   _**A World Without Song**_ \[Advanced Talent, Galebreathe\] - Every 3 hits with a Wind Mantra now procs **[Suffocating](../Status_Effects.md#suffocation)**.
+-   **A World Without Song** \[Advanced Talent\] - Every 3 hits with a Wind Mantra now procs **[Suffocating](../Status_Effects.md#suffocation)**.
     -   Requires 4 hits to proc if you have less than 75 Galebreathe.
     -   Requires 5 hits to proc if you have less than 40 Galebreathe.
-    -   Suffocation prevents the victim from casting Mantras and deals a small amount of damage over time.
-    -   Creates an Apparition on proc instead if you have Specter Path.
-    -   Prerequisites: 75 Galebreathe, Silencer's Blade
+    -   Creates an Apparition on proc instead if you have Specter Path.  
+        
+    -   Prerequisites: [Silencer's Blade](../Talents.md#silencers-blade), 75 Galebreathe  
+        
+    -   Tags: \[Galebreathe\] \[Debuff\] \[Mantra\] \[Scale-down\] \[Suffocation\]
 
 ### Silentheart
 
@@ -808,8 +928,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Snowdrifter
 
 -   **Blizzard Path: Snowdrifter** \[Common Talent\] - Landing a Gale mantra on a [Chilled](../Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](../Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
-    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
-    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.  
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed behind your character as literal Snowflake icons.
+    -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.
+    -   Changes your [Galebreathe](../Galebreathe.md) color to light blue. This affects most Mantras and attuned weapons.  
         
     -   Prerequisites: 40 Frostdraw, 40 Galebreathe  
         
@@ -818,19 +939,26 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Attunement Path\] \[Dodge\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Biting Crosswind** \[Common Talent\] - Ice mantras leave enemies [Winded](../Status_Effects.md#winded).
-    
+    -   Frostdraw Mantras apply [Winded](../Status_Effects.md#winded) for 2 seconds when landed.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
         
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Coupe** \[Common Talent\] - At max [Snowflakes](../Status_Effects.md#snowflake), your M1s build [Haunted Gale](../Talents.md#haunted-gale) stacks.
-    
+    -   While you have 5 Snowflakes, all light attacks you land grant 1 Haunted Gale stack each.
+    -   Procs on Criticals with the M1 tag.
+    -   _Does not'_ allow your basic attacks to summon the Haunted Gale ghosts themselves.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), [Haunted Gale](../Talents.md#haunted-gale), 40 Frostdraw, 40 Galebreathe  
         
-    -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\] \[Weapon Attack\]
+    -   Tags: \[Frostdraw\] \[Galebreathe\] \[M1 Tag\] \[Multi-Attunement\] \[Weapon Attack\]
 
 -   **Entrechat** \[Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](../Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](../Status_Effects.md#suffocation) them.
-    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation for 2 seconds to targets you roll through. This has an 8 second cooldown.
+    -   Allows you to cancel Mantras that cannot be feinted normally, such as [Eclipse Kick](../Shadowcast.md#eclipse-kick). However, these Mantras will go on their full cooldown when canceled.
+        -   Mantras that can normally be feinted will not go on cooldown when canceled via Entrechat.
+    -   Does not place your Mantra feint on cooldown when used.  
         
     -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
         
@@ -844,9 +972,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Debuff\] \[Multi-Attunement\]
 
 -   **Phantasmic Duet** \[Common Talent\] - [Haunted Gale](../Talents.md#haunted-gale) procs grant 2 [Snowflakes](../Status_Effects.md#snowflake).
-    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](../Status_Effects.md#haunted) status is gained.  
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, not when the [Haunted](../Status_Effects.md#haunted) status is gained.  
         
-    -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), [Haunted Gale](../Talents.md#haunted-gale), 50 Frostdraw, 50 Galebreathe  
+    -   Prerequisites: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), [Freezing Wight](../Talents.md#freezing-wight), 50 Frostdraw, 50 Galebreathe  
         
     -   Tags: \[Frostdraw\] \[Galebreathe\] \[Multi-Attunement\]
 
@@ -947,7 +1075,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
     -   Deals moderate Slash damage and posture damage per hit.
-    -   Prerequisites: \[\[Oath: Starkindred\], progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
+    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
 
 -   Ichor Imbuement \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Using a Starkindred mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.

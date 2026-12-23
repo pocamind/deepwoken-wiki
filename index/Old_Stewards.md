@@ -6,7 +6,6 @@ license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Pages requiring a cleanup, Old Stewards]
 notices:
   - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
 ---
 
 # Old Stewards
@@ -16,6 +15,12 @@ notices:
 | subunits | Society of Luminance |
 | territory | Adrofalis' laboratory |
 | goals | Preserve & research knowledge of the Old World, Prevent knowledge of the Old World from falling into the wrong hands |
+
+MopMan
+
+_**This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards.**_
+
+Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!  
 
 The Old Stewards are a secret organization who preserve and research knowledge of Old World before the Tides.[\[1\]](#cite-note-1) The group has had several, now defunct, precursor organizations, including the Society of Luminance.[\[2\]](#cite-note-2)
 

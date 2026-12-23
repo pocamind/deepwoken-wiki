@@ -433,7 +433,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: [Bear Trap](../Talents.md#bear-trap), 55 Medium Weapon, [Club](../Clubs.md) equipped  
         
-    -   Tags: \[Strength\] \[Agility\] \[Medium Weapon\] \[Club\] \[Debuff\]
+    -   Tags: \[Strength\] \[Agility\] \[Medium Weapon\] \[Club\] \[Debuff\] \[Posture Resistance\]
 
 -   **Hammerfall** \[Common Talent\] - Clubs Aerial attacks do 25% more posture damage when blocked.
     
@@ -482,9 +482,8 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   On use, this reduces your [Sanity](../Insanity.md). If your Sanity is above or at 80%, it gets set to 65%. If your sanity is below 80%, lose 15% Sanity instead.
     -   This automatically activates [Shared Misery](../Talents.md#shared-misery) and [Piercing Will](../Talents.md#piercing-will) for 15 seconds. [Lose Your Mind](../Talents.md#lose-your-mind) also begins to scale, due to your Sanity being less than 70%.
     -   A speech bubble appears on use that says a quote from a set list. This speech bubble is green, with yellow text and a unique font. You can reproduce this effect with any message by writing "££" at the start.
-    -   Heretic's Sutra has a base windup of 0.4s and a base cooldown of 24 seconds at 30 Willpower. For every point in Willpower above 30, the windup is reduced by 0.00429 seconds.
+    -   Heretic's Sutra has a base windup of 0.4s and a base cooldown of 24 seconds at 30 Willpower. For every point in Willpower above 30, the windup is reduced by 0.00429 seconds and the cooldown is reduced by 0.085 seconds.
         -   Has a windup of 0.186 seconds at 80 Willpower, a maximum windup of 0.293 seconds at 55 Willpower, and a minimum windup of 0.1 seconds at 100 Willpower.
-    -   Heretic's Sutra has a base cooldown of 24 seconds at 30 Willpower. For every point in Willpower above 30, the cooldown is reduced by 0.085s.
         -   Has a cooldown of 19.71 seconds at 80 Willpower, a maximum cooldown of 21.86 seconds at 55 Willpower, and a minimum cooldown of 18 seconds at 100 Willpower.  
             
     -   Prerequisites: 80 Willpower, have had tier 1 insanity (shivering), and talk to [Kasen](../Kasen.md), located in [Layer 2 Floor 1](../Second_Layer/The_Ethironal_Shrine.md)  
@@ -628,7 +627,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Mutual Exclusives: [Glass Path: Crystallization](../Talents.md#glass-path-crystallization)  
         
-    -   Tags: \[Frostdraw\] \[Debuff\] \[Scale-down\]
+    -   Tags: \[Frostdraw\] \[Block\] \[Debuff\] \[Scale-down\]
 
 ### Ignition Delver
 
@@ -761,7 +760,7 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
     -   When you are hit at the start of combat, the player who hit you will be highlighted with a translucent red outline. This effect lasts 10 seconds.
     -   The angle at which you can be backhit, triggering "on backhit" effects, is reduced heavily.  
         
-    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Chrysid](../Chrysid.md)\] \[Aspect\] \[Backhit\] \[Debuff\]
+    -   Tags: \[Innate • Race Talent\] \[Common Talent\] \[[Chrysid](../Chrysid.md)\] \[Aspect\] \[Backhit\] \[Combat Tag\] \[Debuff\]
 
 -   **Teachings of the Edenkite**: [Drakkard](../Drakkard.md) - Find your centre.
     -   Allows you to meditate, emitting a white aura and causing two white orbs to circle your head.
@@ -909,7 +908,7 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
         
     -   Prerequisites: [Inquisition Division](../Authority_Ensign.md#inquisition-division), Promotion reward from the [Authority Ensign](../Authority_Ensign.md) Origin  
         
-    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Backhit\] \[Debuff\]
+    -   Tags: \[[Authority Ensign](../Authority_Ensign.md)\] \[Backhit\] \[Debuff\] \[Posture Recovery\]
 
 -   **Tacet Minimization** \[Faction Talent\] - Focus your Tacet even further, allowing the radius at which you get spotted to become smaller temporarily.
     -   Grants a tool that decreases your Tacet bubble size to the minimum possible and grants 400% flat [Stealth](../Stealth.md) for 10 seconds. 1 minute cooldown.

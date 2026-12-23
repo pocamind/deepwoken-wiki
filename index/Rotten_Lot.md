@@ -6,7 +6,6 @@ license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Pages requiring a cleanup]
 notices:
   - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
 ---
 
 # Rotten Lot
@@ -16,6 +15,12 @@ notices:
 | leader | Cap'n Orlandeau |
 | goals | Improve their crew members’ lives |
 | dissolved | 1271 CE[1] |
+
+MopMan
+
+_**This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards.**_
+
+Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!  
 
 The Rotten Lot is a pirate crew. Not much is known about them, but they are said to travel with crew members who want to improve their lives.[\[2\]](#cite-note-2) Their boat is [The Scoundrel’s Bounty](<The_Scoundrel's_Bounty.md>) and their captain is [Captain Orlandeau](<Cap'n_Orlandeau.md>). However this changed when, on a voyage to Etrea, their boat was attacked by [The Central Authority](The_Central_Authority.md) and capsized[\[3\]](#cite-note-3), leading to the deaths and disappearances of most of the crew — including the Captain.
 

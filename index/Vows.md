@@ -4,11 +4,15 @@ revid: 237549
 source: https://deepwoken.fandom.com/wiki/Vows
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, Mechanics, Talents, Character]
-notices:
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
 ---
 
 # Vows
+
+MopMan
+
+_**This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards.**_
+
+Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!  
 
 Two players making a Vow of Mastery (courtesy of [Tank Fish](https://www.youtube.com/@TankFish69))
 

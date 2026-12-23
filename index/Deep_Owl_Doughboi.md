@@ -4,14 +4,18 @@ revid: 231800
 source: https://deepwoken.fandom.com/wiki/Deep_Owl_Doughboi
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content, Merchandise]
-notices:
-  - "This page contains Promotional Content This page contains content that involves promotional material, such as partnerships and merchandise."
 ---
 
 # Deep Owl Doughboi
 
 | Deep Owl Doughboi | |
 |---|---|
+
+Sharko Plush 1
+
+**This page contains Promotional Content.**
+
+This page contains content that involves promotional material, such as partnerships and merchandise.
 
 ## Description
 

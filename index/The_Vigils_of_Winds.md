@@ -4,8 +4,6 @@ revid: 229251
 source: https://deepwoken.fandom.com/wiki/The_Vigils_of_Winds
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, Factions, Etrea]
-notices:
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
 ---
 
 # The Vigils of Winds
@@ -14,6 +12,12 @@ notices:
 |---|---|
 | territory | Isle of Vigils |
 | reorganized | Between 1233 CE[1] and 1271 CE[2][3], reintegrated into Etrea |
+
+MopMan
+
+_**This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards.**_
+
+Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!  
 
 “ A solemn sanctuary carved in stone, where warriors hone the dancing steps of war. ”
 

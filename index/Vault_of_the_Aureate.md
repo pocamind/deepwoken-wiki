@@ -1,6 +1,6 @@
 ---
 title: Vault of the Aureate
-revid: 228331
+revid: 238023
 source: https://deepwoken.fandom.com/wiki/Vault_of_the_Aureate
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages without reason, StubPages, Locations, Dungeons]

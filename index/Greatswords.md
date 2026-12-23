@@ -260,7 +260,7 @@ Greatswords uses the default Greatsword critical, an overhead swing. It has a sc
   <td>9</td>
   <td>9</td>
   <td>0.77x<br>
-  <div>0.8s Attack Duration</div></td>
+  <div>0.9s Attack Duration</div></td>
   <td>41.1<br>
   <div>(<a href="Status_Effects.md#bleed">+6.2 BLD</a>)</div></td>
   <td><b>✗</b></td>

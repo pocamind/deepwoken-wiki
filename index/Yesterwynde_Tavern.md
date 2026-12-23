@@ -1,6 +1,6 @@
 ---
 title: Yesterwynde Tavern
-revid: 191701
+revid: 238032
 source: https://deepwoken.fandom.com/wiki/Yesterwynde_Tavern
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Non-canon articles", Event Only Content, Locations, Events]
@@ -48,7 +48,7 @@ There are two doors within, one to the Ferryman's left and the other to his righ
 
 While he was setting up the tavern gateways, he lost **three** of his records along the way. In which he says "One lurks over the machinery threaded through the caldera of a volcano, another lies within a nestled spot of nature within a frozen waste, and the final record can be found in a land lost to time, yet familiar all the same."
 
-Which can be deducted as the [Saramaed Summit](Saramaed_Summit.md)[\[1\]](#cite-note-1), [Minityrsa](Minityrsa.md)[\[2\]](#cite-note-2), and [Erisia](Erisia.md)[\[3\]](#cite-note-3), respectively.
+Which can be deducted as the [Saramaed Summit](Saramaed_Summit.md),[\[1\]](#cite-note-1) [Minityrsa](Minityrsa.md),[\[2\]](#cite-note-2) and [Erisia](Erisia.md),[\[3\]](#cite-note-3) respectively.
 
 ### Dialogue
 

@@ -1,6 +1,6 @@
 ---
 title: The Understrand
-revid: 234167
+revid: 238013
 source: https://deepwoken.fandom.com/wiki/The_Understrand
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant, Locations in the First Layer, Territory of The Ministry, Lawless Territory]
@@ -20,7 +20,7 @@ A sprawling network of hidden passages utilised by the Ministry in their covert 
 
   
 
-The Understrand is a sub-location. It is a network of tunnels used by [The Ministry](The_Ministry.md).
+**The Understrand** is a sub-location. It is a network of tunnels used by [The Ministry](The_Ministry.md).
 
 ## Overview
 

@@ -1,6 +1,6 @@
 ---
 title: Charged Parasol Part
-revid: 236740
+revid: 238073
 source: https://deepwoken.fandom.com/wiki/Charged_Parasol_Part
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
@@ -12,6 +12,7 @@ categories: [Pathfinder Exclusive, Items, Drops, Ingredients]
 |---|---|
 | value | N/A |
 | weight | N/A |
+| stack | x10 |
 | type | Ingredient |
 | rarity | Common |
 | bankable | Yes |

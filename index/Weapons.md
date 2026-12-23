@@ -1,6 +1,6 @@
 ---
 title: Weapons
-revid: 237762
+revid: 238110
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons]
@@ -14864,6 +14864,7 @@ Pressing Y will change your stance, changing the way you wield your weapon.
     -   Weapon range comes in 2 forms: **Sweep** (most melees), and **Lunge** (piercing weapons, such as rapiers and spears, and also bows)
     -   Both **Sweep** and **Lunge** have a "rectangular" hitbox, with the difference between the two being how they're calculated. **Sweep** first does a spherical check around the attacker, and then calculates a rectangle inside said sphere, from the attacker's root to the edges of said sphere. Due to this, the horizontal reach of sweep scales with your range. **Lunge** on the other hand seems to have a set width.
     -   The formula for forward range on a weapon is: Range in studs \= 3 + Range {\\displaystyle {\\text{Range in studs}}=3+{\\text{Range}}} {\\displaystyle {\\text{Range in studs}}=3+{\\text{Range}}} (+ 0.1 studs if Lunge)
+    -   When M1ing 2+ targets, your hitbox is reduced by 1.5 studs (~1.75 if Lunge).
 -   **Swing Speed:** Speed multiplier of basic weapon attacks (M1s), in reference to the default [Sword](<Sword_(weapon).md>) swing speed of 1x.
     -   Flourishes have a set 1x swing speed and 0.1s endlag, regardless of the weapon's swing speed. Weapon endlag is counted towards the flourish (e.g. 0.1 + 0.05s from Chorus of Agonies = 0.15s)
     -   Aerial attacks follow your weapon's swing speed.

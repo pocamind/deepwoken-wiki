@@ -21,7 +21,7 @@ E.G. a character mentioned in a book doesn't exist as an interactible NPC.
 
 ## Descriptions
 
-Not to be confused with [Raeva Ferash Kenestos](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) (the Kyrsgarde Champion), Raeva is a [Celestial](Celestials.md), specifically a one that presided over [Constellia](Constellia.md) before [Kaide](Kaide,_the_Drowned_Light.md) came to rule the city.[\[1\]](#cite-note-0-1)
+Not to be confused with [Raeva Ferash Kenestos](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) (the Kyrsgarde Champion), Raeva is a [Celestial](Celestial.md), specifically a one that presided over [Constellia](Constellia.md) before [Kaide](Kaide,_the_Drowned_Light.md) came to rule the city.[\[1\]](#cite-note-0-1)
 
 Their appearance is described as an "Essence named light" by the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa's_Star.md>), overall being blinding yet beautiful.[\[2\]](#cite-note-1-2)
 
@@ -29,7 +29,7 @@ Raeva managed to break free the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa'
 
 ## Trivia
 
--   [Kaide](Kaide,_the_Drowned_Light.md) thought to himself Raeva fled like the rest of [Celestials](Celestials.md), however after hearing about [Raeva Ferash Kenestos](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) (the Kyrsgarde Champion) from the [Pathfinder](Pathfinder.md), he starts to doubt himself about that fact, making it seem like at least one [Celestial](Celestials.md) stayed during the siege on [Constellia](Constellia.md).[\[1\]](#cite-note-0-1)
+-   [Kaide](Kaide,_the_Drowned_Light.md) thought to himself Raeva fled like the rest of [Celestials](Celestial.md), however after hearing about [Raeva Ferash Kenestos](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) (the Kyrsgarde Champion) from the [Pathfinder](Pathfinder.md), he starts to doubt himself about that fact, making it seem like at least one [Celestial](Celestial.md) stayed during the siege on [Constellia](Constellia.md).[\[1\]](#cite-note-0-1)
 
 ## References
 

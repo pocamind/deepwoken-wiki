@@ -4,14 +4,18 @@ revid: 231799
 source: https://deepwoken.fandom.com/wiki/Dangerous_Depths_Pin_Pack
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content, Merchandise]
-notices:
-  - "This page contains Promotional Content This page contains content that involves promotional material, such as partnerships and merchandise."
 ---
 
 # Dangerous Depths Pin Pack
 
 | Dangerous Depths Pin Pack | |
 |---|---|
+
+Sharko Plush 1
+
+**This page contains Promotional Content.**
+
+This page contains content that involves promotional material, such as partnerships and merchandise.
 
 ## Description
 

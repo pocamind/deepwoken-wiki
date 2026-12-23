@@ -1,6 +1,6 @@
 ---
 title: The Vat
-revid: 218138
+revid: 238017
 source: https://deepwoken.fandom.com/wiki/The_Vat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the First Layer, Dungeons, The Depths]

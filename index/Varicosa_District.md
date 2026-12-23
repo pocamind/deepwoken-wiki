@@ -1,6 +1,6 @@
 ---
 title: Varicosa District
-revid: 229416
+revid: 238022
 source: https://deepwoken.fandom.com/wiki/Varicosa_District
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the First Layer, Territory of Lost Celtor, Lawless Territory]

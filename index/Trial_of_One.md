@@ -1,6 +1,6 @@
 ---
 title: Trial of One
-revid: 213185
+revid: 238020
 source: https://deepwoken.fandom.com/wiki/Trial_of_One
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Dungeons, Locations in the Etrean Luminant, Locations]
@@ -13,7 +13,6 @@ LocationLTrial of OneLocationR
 And now, a road that only one may walk...
 
   
-
 The **Trial of One** is a location in _Deepwoken_. It is currently one of the two wave-based [dungeons](Dungeons.md) in Deepwoken, the other being [The Diluvian Mechanism](The_Diluvian_Mechanism.md).
 
 ## Overview

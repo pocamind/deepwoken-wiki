@@ -1,6 +1,6 @@
 ---
 title: Voidheart
-revid: 237512
+revid: 238027
 source: https://deepwoken.fandom.com/wiki/Voidheart
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Lawless Territory, The Knives of Eylis]
@@ -78,4 +78,4 @@ A map can be found at [Maps#Voidheart (Dreamspace)](Maps.md#voidheart-dreamspace
     -   The chess board is 100% accurate to real chess, it's just that the pieces have been replaced by Deepwoken monsters.
 -   It is very common to get attacked in the Voidheart, even though it is seen as dishonorable to do so.
     -   There used to be guards within the Voidheart that would teleport in when a player was attacked. They were very buggy however, causing a memory leak/server crash that resulted in them getting removed.
--   There used to be an area dislocated from the rest of the Voidheart called the \[Dusklit Garden\]\]. It used to be where the Blacksmith resides but it has now since been removed.
+-   There used to be an area dislocated from the rest of the Voidheart called the [Dusklit Garden](Dusklit_Garden.md). It used to be where the Blacksmith resides but it has now since been removed.

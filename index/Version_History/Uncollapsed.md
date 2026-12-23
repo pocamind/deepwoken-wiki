@@ -94,6 +94,14 @@ Starting from December 21st, 2025, the game version of the latest patch for an u
 **Info**  
 📰 Drowned Favours have been reset. This means that any builds that you previously used a Drowned Favour on will be able to be revived with a Drowned Favour once again.
 
+### _**Patch 3.2.29a; pv\_DEC\_21\_20:32a**_
+
+**Hotchanges**  
+🩹 Fixed chest spawns in Vow of Iron  
+🩹 Fixed Blizzard Path not recoloring Gale  
+⏬ Decreased the size of Jet Kick's hitbox by 30%  
+⚖️ Shadow Travel's windup is now significantly longer if you're in combat
+
 ## **December 15th, 2026; pv\_DEC\_15\_01:39a**
 
 **Animation, VFX, & Model Reworks**  

@@ -4,8 +4,6 @@ revid: 221365
 source: https://deepwoken.fandom.com/wiki/Ilji
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Game-adjacent articles", Pages requiring a cleanup, Individuals with He/him pronouns]
-notices:
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
 ---
 
 # Ilji
@@ -19,6 +17,12 @@ Variants: [Sophon](Sophon.md)
 **Game-adjacent article**  
 This game content bears more significance to _Deepwoken'_s world than to the game.  
 Thus, this article focuses on that.
+
+MopMan
+
+_**This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards.**_
+
+Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!  
 
 “ We were eachother's closest rivals in the way of the sword. We both trained to best eachother constantly. ”
 

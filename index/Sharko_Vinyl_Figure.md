@@ -4,14 +4,18 @@ revid: 231805
 source: https://deepwoken.fandom.com/wiki/Sharko_Vinyl_Figure
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content, Merchandise]
-notices:
-  - "This page contains Promotional Content This page contains content that involves promotional material, such as partnerships and merchandise."
 ---
 
 # Sharko Vinyl Figure
 
 | Sharko Vinyl Figure | |
 |---|---|
+
+Sharko Plush 1
+
+**This page contains Promotional Content.**
+
+This page contains content that involves promotional material, such as partnerships and merchandise.
 
 ## Description
 

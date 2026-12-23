@@ -6,7 +6,6 @@ license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Promotional Content]
 notices:
   - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
-  - "This page contains Promotional Content This page contains content that involves promotional material, such as partnerships and merchandise."
 ---
 
 # The Makeship Marketplace x Deepwoken
@@ -14,6 +13,12 @@ notices:
 | The Makeship Marketplace x Deepwoken | |
 |---|---|
 | type | Promotional Event |
+
+Sharko Plush 1
+
+**This page contains Promotional Content.**
+
+This page contains content that involves promotional material, such as partnerships and merchandise.
 
 ## Description
 

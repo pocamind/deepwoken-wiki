@@ -1,9 +1,9 @@
 ---
 title: True Heart of Enmity
-revid: 231062
+revid: 238116
 source: https://deepwoken.fandom.com/wiki/True_Heart_of_Enmity
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Vow of Iron Exclusive, Bosses, Voiced Characters]
+categories: [Vow of Iron Exclusive, Bosses, Voiced Characters, "Non-humanoid Bosses"]
 ---
 
 # True Heart of Enmity

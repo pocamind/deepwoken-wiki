@@ -1,6 +1,6 @@
 ---
 title: Viridian Sanctuary Ruins
-revid: 220149
+revid: 238025
 source: https://deepwoken.fandom.com/wiki/Viridian_Sanctuary_Ruins
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages without reason, StubPages, Locations, Clan Mofisu, Territory of Etrean Royalists]

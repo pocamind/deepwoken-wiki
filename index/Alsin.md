@@ -1,6 +1,6 @@
 ---
 title: Alsin
-revid: 235727
+revid: 238042
 source: https://deepwoken.fandom.com/wiki/Alsin
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Content not present in-game", Stub pages without reason, StubPages, The Heavens, Celestials]
@@ -37,6 +37,8 @@ As [The Justicar](The_Justicar.md) are taught to interpret The Path in their own
 -   There might as well be no right path, which makes [the Justicar](The_Justicar.md)'s way of living a lie.
 -   Every path may be the right path, which makes any [Justicar](The_Justicar.md)'s way of living the truth.
 -   Some paths may be the right path, which makes [Justicar](The_Justicar.md)'s way of living occasionally a lie and occasionally the truth.
+-   Currently the only [Celestial](Celestial.md), except the [crucified Celestial](<Celestial_(Derelict_Highchurch).md>) to have an appearance in game.
+-   Alsin's glyph [Gatherhand](Gatherhand.md) text translates to "We stand beneath their light"
 
 ## References
 

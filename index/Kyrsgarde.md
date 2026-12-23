@@ -1,6 +1,6 @@
 ---
 title: Kyrsgarde
-revid: 237504
+revid: 238038
 source: https://deepwoken.fandom.com/wiki/Kyrsgarde
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Sapient species]
@@ -10,7 +10,8 @@ categories: [Sapient species]
 
 | Kyrsgarde | |
 |---|---|
-| name | Kyrsgade, Kyrsan |
+| name | Kyrsgade |
+| othernames | Kyrsan |
 | habitat | Second Layer |
 
 _This might have not been the page you were looking for, if you were looking for a different page, view the [disambiguation](<Kyrsgarde_(disambiguation).md>)._

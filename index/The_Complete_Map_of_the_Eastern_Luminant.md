@@ -4,14 +4,18 @@ revid: 236625
 source: https://deepwoken.fandom.com/wiki/The_Complete_Map_of_the_Eastern_Luminant
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content]
-notices:
-  - "This page contains Promotional Content This page contains content that involves promotional material, such as partnerships and merchandise."
 ---
 
 # The Complete Map of the Eastern Luminant
 
 | The Complete Map of the Eastern Luminant | |
 |---|---|
+
+Sharko Plush 1
+
+**This page contains Promotional Content.**
+
+This page contains content that involves promotional material, such as partnerships and merchandise.
 
 ## Description
 

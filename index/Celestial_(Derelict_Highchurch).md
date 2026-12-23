@@ -1,6 +1,6 @@
 ---
 title: Celestial (Derelict Highchurch)
-revid: 238005
+revid: 238101
 source: https://deepwoken.fandom.com/wiki/Celestial_(Derelict_Highchurch)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Sapient species]
@@ -11,21 +11,19 @@ categories: [Sapient species]
 | Celestial | |
 |---|---|
 
-“ Every flickering light in the sky. All along, they were the ruins of long dead civilisations. A skeleton of shimmering pearl stretching out across the night sky. You remember the stories told of the Celestials. The people of the stars. It's said that they first came to us with the Canticlysm, drawn from the Heavens by the Song. ”
+“ Alas. Such a miracle is beyond mortal hands. We believe that there will come a time when their wounds heal. And when they rise, we will stand at their side to face the Deep once more. ”
 
-― Celestial Telescope
-
-_The stars call you back..._
+― Samael
 
 ## Description
 
-The People of [the Stars](Stars.md), so to speak. They are not to be confused with [Lightborns](Lightborn.md), their descendants. The Celestials evacuated to the Luminants from the stars during an event known as the '[Heavensfall](Heavensfall.md)' - the reason for their mass descent is currently unknown. The siege of [Constellia](Constellia.md), a city in the heavens known as the Celestials' Last Gift, happened around 77 years after the 'Heavensfall'. Constellia ultimately fell at the hands of invading [Kyrsgarde](Kyrsgarde.md), sent under [Ethiron's](<Ethiron,_The_Maelstrom's_Eye.md>) will.
+The appearence of the tortured Celestial appears to be of a humanoid-alike, pale figure with four arms, visible bones, lacking a belly and a drill-shaped replacement of legs. The appearance, as well as the cross it is crucified on is resembling the [Suncross](Suncross.md). Although considering the fact it is breathing, it is logical to assume they have a respiratory organ of some sort.
 
-Known Celestials include [Navae](The_Children_of_Navae.md), [Alsin](Alsin.md), and [Zhatarn](Zhatarn.md), the former two having become religious figures in modern times. [The Starkindred Church](The_Starkindred_Church.md) gain their powers from drinking the ichor of Celestials. Their appearances seem to vary wildly, with the crucified Celestial being a large, mannequin-like figure with four arms and no features. This Celestial in particular intentionally resembles the [Suncross](Suncross.md), Deepwoken's sun.
+The tortured Celestial was stolen upon it's descent into the [Ancient Rotlands](Ancient_Rotlands.md) by the Starkindred Faith in order to "preserve" it as much as they can.[\[1\]](#cite-note-0-1) However, from what it seems, the Starkindred Faith had opened the coccoon forcefully, before the Celestial could hatch out of it safely. This is implied by the strings inside the coccoon, leaking Ichor and obviously the fact of crucification of the Celestial itself.
+
+According to [Samael](Samael.md), many Celestials have been found in a state alike this one.[\[1\]](#cite-note-0-1)
 
 ## Dialogue
-
-This dialogue is from the Celestial located in the [Derelict Highchurch](Derelict_Highchurch.md).
 
 <table>
 <tbody>
@@ -43,7 +41,8 @@ This dialogue is from the Celestial located in the [Derelict Highchurch](Derelic
 
 ## Trivia
 
--   Celestials are referenced by the Celestial Telescope in [Greathive Aratel](Greathive_Aratel.md#observatory).
 -   Inspiration for the crucified celestial in the [Derelict Highchurch](Derelict_Highchurch.md) was drawn from Lilith from Evangelion; both are large crucified beings, their blood being collected and used.
--   Additionally a "Celestial Race" was planned, however it never made it out of the testing phase of Deepwoken.
--   The [Kyrsans](Kyrsgarde.md)' siege of [Constellia](Constellia.md) was not the cause of the Celestials' mass descent - the siege actually occurred long after the Celestials had vacated the city.
+
+## References
+
+1.  ↑ [1.0](#cite-ref-0-1-0) [1.1](#cite-ref-0-1-1) NPC dialogue: [Samael](Samael.md)

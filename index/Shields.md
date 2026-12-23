@@ -20,16 +20,20 @@ Certain Talents, most notably the aptly named [Shieldbreaker](Talents.md#shieldb
 
 _This section is transcluded from [Talents § Shieldmaster](Talents.md#shieldmaster). To change it, please edit the transcluded page._
 
--   Knight's Rally \[Common Talent, Fortitude, Willpower\] - When using a shield, you ready your block more quickly after taking a hit. (+4 Sanity)
-    -   When holding out a shield (One-Handed Stance), being hit will inflict 5% less "shaky block", allowing the user to escape certain combos easier with their block.
-    -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield.
+-   **Knight's Rally** \[• Common Talent\] - When using a shield, you ready your block more quickly after taking a hit. (+4 Sanity)
+    -   When holding out a shield (One-Handed Stance), being hit will inflict 5% less "shaky block", allowing the user to escape certain combos easier with their block.  
+        
+    -   Prerequisites: 30 Fortitude, 10 Willpower, Use a Shield  
+        
 
--   Turtle Shell \[Common Talent, Fortitude\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
+-   **Turtle Shell** \[• Common Talent\] - If your shield is on your back, take reduced backstab damage and negate Spine Cutter.
     -   Grants 12.5% damage reduction to attacks from the back.
     -   Turtle Shell is pretty inconsistent, as some attacks will bypass it entirely and deal their full damage. Ex: [Sightless Beam](Oath%253A_Blindseer.md#sightless-beam) and [Radiant Dawn](Oath%253A_Dawnwalker.md#radiant-dawn).
     -   Each time this Talent takes effect, white square particles will release from around the user.
-        -   This shares a visual effect with the [Arc Module: Guard](Oath%253A_Arcwarder.md#arc-module-guard) Talent.
-    -   Prerequisites: 50 Fortitude, Knight's Rally
+        -   This shares a visual effect with the [Arc Module: Guard](Oath%253A_Arcwarder.md#arc-module-guard) Talent.  
+            
+    -   Prerequisites: [Knight's Rally](Talents.md#knights-rally), 50 Fortitude  
+        
 
 -   **Captain Etrea** \[Navaen Nomad • Common Talent\] - Fists Moving while blocking with a shield no longer slows you down.
     -   Works with [Jus Karita](Jus_Karita.md).

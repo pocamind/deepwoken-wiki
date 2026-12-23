@@ -5,13 +5,18 @@ source: https://deepwoken.fandom.com/wiki/Moonseye
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, In progress without reason, InProgressPages, Natural phenomena]
 notices:
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
   - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Moonseye
 
 _This page is about the celestial object and its symbolism. For other uses, see [Moon (disambiguation)](<Moon_(disambiguation).md>)._
+
+MopMan
+
+_**This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards.**_
+
+Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!  
 
 “ AH! ALL SO CLEAR! THE MOONSEYE! NOT A REFLECTION, NO - ITS OWN LIGHT! NO WONDER IT IS SO COVETED! ”
 

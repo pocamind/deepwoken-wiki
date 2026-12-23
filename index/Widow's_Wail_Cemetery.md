@@ -1,6 +1,6 @@
 ---
 title: "Widow's Wail Cemetery"
-revid: 235543
+revid: 238030
 source: https://deepwoken.fandom.com/wiki/Widow's_Wail_Cemetery
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Locations, Hallowtide, Dungeons]
@@ -92,8 +92,8 @@ When the trial is active, you cannot teleport into the Widow's Wail Cemetery. No
 
 ### Rewards
 
--   Most [Hallowtide Weapons](Hallowtide.md#description)
--   Most [Hallowtide Equipment](Hallowtide.md#description)
+-   Most [Hallowtide](Hallowtide.md) Weapons
+-   Most [Hallowtide](Hallowtide.md) Equipment
 -   [Umbral Obsidian](Umbral_Obsidian.md)
 -   [Mantra Modifiers](Mantra_Modifiers.md)
 -   [Deep Gems](Deep_Gems.md)

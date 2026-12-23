@@ -94,18 +94,22 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Prerequisites: Any [Fist Style](Fists.md#styles)  
         
 
--   _Dirty Boxing_ \[Rare Talent, Agility\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](Status_Effects.md#sluggish)**. (+1 Passive Agility)
+-   **Dirty Boxing** \[Scoundrel • Rare Talent\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](Status_Effects.md#sluggish)**. (+1 Passive Agility)
     -   8 second cooldown.
     -   This Talent also works with [Jus Karita](Jus_Karita.md).
-    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.
-    -   Prerequisites: Any **Fist style** or Kick style equipped, 25 Agility
+    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.  
+        
+    -   Prerequisites: 25 Agility, and **Fists** weapon equipped  
+        
 
--   Pocket Sand \[Common Talent, Strength, Light Weapon\] - Fist Feinting into an uppercut blinds, applies **[Stagger](Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](Status_Effects.md#dazed)** briefly. We're even now, right?
+-   **Pocket Sand** \[Scoundrel • Common Talent\] - Fist Feinting into an uppercut blinds, applies **[Stagger](Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](Status_Effects.md#dazed)** briefly. We're even now, right?
     -   30 second cooldown.
     -   Procs through Block/Parry/Dodge, and applies to all uppercut Mantras (ex: Rising Flame).
     -   The Stagger status effect makes your opponent take 33% more posture damage.
-    -   This Talent does not work with [Jus Karita](Jus_Karita.md).
-    -   Prerequisites: 35 Light Weapon, 20 Strength
+    -   This Talent **does not** work with [Jus Karita](Jus_Karita.md).  
+        
+    -   Prerequisites: 20 Strength, 35 Light Weapon  
+        
 
 -   **Captain Etrea** \[Navaen Nomad • Common Talent\] - Fists Moving while blocking with a shield no longer slows you down.
     -   Works with [Jus Karita](Jus_Karita.md).

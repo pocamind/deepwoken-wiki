@@ -885,6 +885,7 @@ Fire [ResistanceFlamecharm](../Flamecharm.md) + [Burn](../Status_Effects.md#burn
 -   Has 5 base damage regardless of Mantra level, with 2.75 Flamecharm scaling.
 -   This variant negates fall damage for a small duration after casting it. It can also be used in midair, but expect fall damage upon use.
 -   This variant gets replaced with it's base variant when used in water.
+-   This variant cannot proc [Meteor Impact](../Talents.md#meteor-impact).
 
 -   Deals 10 posture damage.
 -   Drops carried players/NPCs when used.
@@ -6741,6 +6742,8 @@ N/A
 
 ## [Hybrid Mantras](../Hybrid_Abilities.md)
 
+### Combat Mantras
+
 | 
 **Name**
 
@@ -7025,6 +7028,84 @@ Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Iro
  |
 | 
 
+**Frigid Embrace** (☆☆☆)
+
+**Combat Mantra**
+
+_Drag a distant enemy into your grasp, then strike them._
+
+ | 
+
+## Frigid Embrace (☆☆☆)
+
+  
+**Combat Mantra**  
+_Drag a distant enemy into your grasp, then strike them._
+
+ |
+| 
+
+75 Ether [IconEther](../Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   Has an upgraded variant at 3 snowflakes that applies a weak freeze.
+
+ |
+| 
+
+**Rime Rising** (☆☆☆)
+
+**Combat Mantra**
+
+_Seize your enemy and carry them skyward. Press F to kick them down._
+
+ | 
+
+## Rime Rising (☆☆☆)
+
+  
+**Combat Mantra**  
+_Seize your enemy and carry them skyward. Press F to kick them down._
+
+ |
+| 
+
+60 Ether [IconEther](../Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   The down-slam is parryable.
+-   Has an upgraded variant at 3 snowflakes that does a down-slam during block input to apply a weak freeze.
+-   Procs Meteor Impact.
+
+ |
+| 
+
 **Iron Tether** (★★☆)
 
 **Combat Mantra**
@@ -7152,6 +7233,77 @@ Fire [ResistanceFlamecharm](../Flamecharm.md) + Blunt ResistanceBlunt (Uppercut)
 -   Procs Meteor Impact.
 
  |
+
+### Mobility Mantras
+
+| 
+**Name**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+**Requirements**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+  
+**Requirements**
+
+ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 
+
+**Pirouette** (☆☆☆)
+
+**Mobility Mantra**
+
+_Glide forward on a trail of ice, chilling the enemy you strike._
+
+ | 
+
+## Pirouette (☆☆☆)
+
+  
+**Mobility Mantra**  
+_Glide forward on a trail of ice, chilling the enemy you strike._
+
+ |
+| 
+
+60 Ether [IconEther](../Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   Has an upgraded variant at 3 snowflakes that applies [Bottom Freeze](../Talents.md#bottom-freeze).
+
+ |
 | 
 
 **Tempest Blitz** (★★☆)
@@ -7190,6 +7342,77 @@ Wind [ResistanceGalebreathe](../Galebreathe.md) + Lightning [ResistanceThunderca
 -   Can be feinted to end early.
 -   Inflicts Shock and Winded.
 -   Compatible with Surge Path and Specter Path.
+
+ |
+
+### Support Mantras
+
+| 
+**Name**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+**Requirements**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+  
+**Requirements**
+
+ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 
+
+**Numbing Adagio** (☆☆☆)
+
+**Support Mantra**
+
+_Cover the ground in ice, chilling nearby enemies._
+
+ | 
+
+## Numbing Adagio (☆☆☆)
+
+  
+**Support Mantra**  
+_Cover the ground in ice, chilling nearby enemies._
+
+ |
+| 
+
+70 Ether [IconEther](../Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
+([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
+
+ |
+| 
+
+**Effect:**
+
+-   Has an upgraded variant at 5 snowflakes that applies [Bottom Freeze](../Talents.md#bottom-freeze), seemingly does no damage but is incredibly fast.
 
  |
 
@@ -8760,7 +8983,7 @@ Blunt ResistanceBlunt
 
  | 
 
-30 Light Weapon, [Jus Karita](../Talents.md#jus-karita) Talent
+20 Light Weapon, [Jus Karita](../Talents.md#jus-karita) Talent
 
  |
 | 
@@ -8799,7 +9022,7 @@ Blunt ResistanceBlunt
 
  | 
 
-30 Light Weapon, [Jus Karita](../Talents.md#jus-karita) Talent
+20 Light Weapon, [Jus Karita](../Talents.md#jus-karita) Talent
 
  |
 | 

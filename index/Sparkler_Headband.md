@@ -1,6 +1,6 @@
 ---
 title: Sparkler Headband
-revid: 237621
+revid: 238097
 source: https://deepwoken.fandom.com/wiki/Sparkler_Headband
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Equipment, Head, Event Item, Kyrsmas]
@@ -19,7 +19,7 @@ notices:
 | weight | 1 |
 | innate stats | +12 Health , +1 Posture , +1 Legendary Pip |
 | innate talent | N/A |
-| bankable | ? |
+| bankable | Yes |
 | droppable | Yes |
 | enchantable | Yes |
 | pass down | Yes |

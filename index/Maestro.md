@@ -1,9 +1,9 @@
 ---
 title: Maestro
-revid: 204780
+revid: 238059
 source: https://deepwoken.fandom.com/wiki/Maestro
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Positions, Etrea]
+categories: ["Game-adjacent articles", Positions, Etrea]
 ---
 
 # Maestro
@@ -12,6 +12,12 @@ categories: [Positions, Etrea]
 |---|---|
 | government | Etrea |
 | organization | The Vigils |
+
+_This page is about the title of Maestro. For other uses, see [Maestro Evengarde Rest](Maestro_Evengarde_Rest.md)._
+
+**Game-adjacent article**  
+This game content bears more significance to _Deepwoken'_s world than to the game.  
+Thus, this article focuses on that.
 
 ## Description
 

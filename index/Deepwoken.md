@@ -4,8 +4,6 @@ revid: 216649
 source: https://deepwoken.fandom.com/wiki/Deepwoken
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, Terminology]
-notices:
-  - "This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards. Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!"
 ---
 
 # Deepwoken
@@ -13,6 +11,12 @@ notices:
 _Not to be confused with the name of the game, [Deepwoken](<Deepwoken_(game).md>)._
 
 _See also the in-game glossary entry for [Deepwoken](Glossary.md#deepwoken)._
+
+MopMan
+
+_**This page, by declaration of the Inquisition, is of insufficient quality and requires a cleanup to better meet the Wiki's quality standards.**_
+
+Help improve this article by improving formatting, spelling and the general layout. Within this dark a blazing light!  
 
   
 

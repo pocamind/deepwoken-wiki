@@ -1,6 +1,6 @@
 ---
 title: Tomb of the Nameless Warrior
-revid: 234018
+revid: 238018
 source: https://deepwoken.fandom.com/wiki/Tomb_of_the_Nameless_Warrior
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant]
@@ -15,8 +15,6 @@ This content is not accessible outside of this gamemode.
 LocationLTomb of the Nameless warriorLocationR
 
   
-  
-
 **Tomb of the Nameless Warrior** is a location in _Deepwoken_. It is a landmark below the [Burning Stone Gardens](Burning_Stone_Gardens.md) found in [Upper Erisia](Upper_Erisia.md).
 
 ## Overview

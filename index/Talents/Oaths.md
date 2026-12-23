@@ -195,7 +195,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Block\] \[Mantra\]
 
 -   **Arc Module: Leap** \[Arcwarder • Oath Talent\] - In Arc Suit Holding Spacebar after double jumping propels you up for a short duration.
     -   Allows you to double jump while in [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit).
@@ -848,7 +848,7 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
     -   Deals moderate Slash damage and posture damage per hit.
-    -   Prerequisites: \[\[Oath: Starkindred\], progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
+    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
 
 -   Ichor Imbuement \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Using a Starkindred mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.

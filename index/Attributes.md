@@ -1,6 +1,6 @@
 ---
 title: Attributes
-revid: 236250
+revid: 238071
 source: https://deepwoken.fandom.com/wiki/Attributes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attributes, Character, Mechanics]
@@ -77,7 +77,9 @@ Body **(BDY)** and Mind **(MND)** are categories for the Core Attributes. Talent
 ### Agility (AGL)
 
 -   Sleight of Hand and Nimbleness. _Increases **Parkour** and **[Stealth](Stealth.md)** slightly per point._[\[1\]](#cite-note-1) This Attribute falls under the Body category.
-    -   Increase climbing height, slide speed, slide distance, roll distance and the potency of speed bonuses from parkour.
+    -   Increase climbing height, slide speed, slide distance, ~roll distance~ and the potency of speed bonuses from parkour.
+    -   Contrary to popular belief, roll distance is not actually increased with agility, nor passive agility; instead being a variable ~16 stud distance. Funnily enough, lowering your FPS will result in your rolls going farther (although the downsides outweigh the benefits).
+    -   Your walking speed is not affected by agility/passive agility.
         -   **Your mobility is affected by your health, reducing speed/maneuverability the lower your health gets**.
             -   _This can be mitigated with the [Endurance Runner](Talents.md#endurance-runner) Talent._
     -   Adds 0.2% [Stealth](Stealth.md) to your character for every Agility point.

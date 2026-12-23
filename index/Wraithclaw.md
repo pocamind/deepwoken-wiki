@@ -1,6 +1,6 @@
 ---
 title: Wraithclaw
-revid: 237774
+revid: 238108
 source: https://deepwoken.fandom.com/wiki/Wraithclaw
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Talents, Criticals with M1 tag, Legendary Weapons, "Attunement-based Weapons", Fists, Light Weapons, Weapons with multiple Criticals]
@@ -83,3 +83,5 @@ These criticals have the M1 tag, allowing them to proc M1-exclusive [Talent](Tal
 ## References
 
 1.  [↑](#cite-ref-1)
+
+{{History))

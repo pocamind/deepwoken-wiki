@@ -327,7 +327,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: 15 Strength, 35 Galebreathe  
         
-    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\] \[Flourish\] \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\] \[Flourish\] \[Suffocation\] \[Weapon Attack\]
 
 -   **Stifled Jump** \[Rare Talent\] - **[Suffocating](../Status_Effects.md#suffocation)** now applies **[Dazed](../Status_Effects.md#dazed)** if enemies jump. Suffocated PvE enemies now also get **[Sluggish](../Status_Effects.md#sluggish)** when they are suffocated. (+2 Passive Agility)
     -   The Daze effect lasts for 1 second.
@@ -335,7 +335,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Suffocating Impact](../Talents.md#suffocating-impact)  
         
-    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\]
+    -   Tags: \[Strength\] \[Galebreathe\] \[+Passive Agility\] \[Debuff\] \[Suffocation\]
 
 -   **Vacuum Punch** \[Common Talent\] - Your [Gale Punch](../Galebreathe.md#gale-punch) pulls enemies in before you hit them.
     -   Gale Punch will now pull players towards the user during the windup of the Mantra. (Cannot be feinted)
@@ -493,7 +493,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 65 Bloodrend, 65 Ironsing  
         
-    -   Tags: \[Bloodrend\] \[Ironsing\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Ironsing\] \[Blood Poison\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
 
 ### Amoran Seeker
 
@@ -612,7 +612,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Mantra\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Block\] \[Mantra\]
 
 -   **Arc Module: Leap** \[Oath Talent\] - In Arc Suit Holding Spacebar after double jumping propels you up for a short duration.
     -   Allows you to double jump while in [Arc Suit](../Oath%253A_Arcwarder.md#arc-suit).
@@ -749,7 +749,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Etrean Siege Cuirass](../Etrean_Siege_Cuirass.md)  
         
-    -   Tags: \[Fortitude\] \[Willpower\] \[+Posture\] \[+Sanity\]
+    -   Tags: \[Fortitude\] \[Willpower\] \[+Posture\] \[+Sanity\] \[Posture Recovery\]
 
 -   **Braced Collapse** \[Common Talent\] - After being block broken, the next attack to hit you deals reduced damage.
     -   After being block broken, reduce the next instance of damage by 20%. This has no cooldown.  
@@ -765,7 +765,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 5 Fortitude  
         
-    -   Tags: \[Fortitude\] \[+Posture\] \[Mobility\] \[Status Resistance\]
+    -   Tags: \[Fortitude\] \[+Posture\] \[Block\] \[Mobility\] \[Status Resistance\]
 
 -   **Perseverance** \[Common Talent\] - Reduces the duration you're [Ragdolled](../Status_Effects.md#ragdoll) and **[Unconscious](../Status_Effects.md#unconscious)** for by 25%. (+5 Sanity)
     -   This can stack with other Talents to reduce Unconscious time even further. (Ex. [Defiance](../Talents.md#defiance))  
@@ -1012,7 +1012,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 30 Bloodrend  
         
-    -   Tags: \[Bloodrend\] \[Debuff\] \[Mantra\]
+    -   Tags: \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Mantra\]
 
 -   **Smell of Blood** \[Rare Talent\] - Enemies that touch your blood pools or are blockbroken by you are afflicted with **[Bloodscent](../Status_Effects.md#bloodscent)** for 6s.
     -   Bloodscent shows your opponent's blood percentage or blood hemorrhage percentage in PvE as a red number, and their [Blood Poisoning](../Status_Effects.md#blood-poisoning) percentage as a pink number.
@@ -1031,7 +1031,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: Obtained at 1 Bloodrend  
         
-    -   Tags: \[Common Talent\] \[Bloodrend\] \[Debuff\]
+    -   Tags: \[Common Talent\] \[Bloodrend\] \[Blood Poison\] \[Debuff\]
 
 -   **Adept Bloodrender** \[Mantra Level Talent\] - You can now obtain 1-star Bloodrender mantras.
     -   This Talent will be removed from you if you no longer meet its requirements.  
@@ -1139,7 +1139,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 40 Bloodrend, 40 Galebreathe  
         
-    -   Tags: \[Bloodrend\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Galebreathe\] \[Debuff\] \[Mantra\] \[Multi-Attunement\] \[Suffocation\]
 
 -   **Cold Blooded** \[Common Talent\] - [Chilled](../Status_Effects.md#chill) enemies passively build up blood poison, alternatively when [crystals](../Status_Effects.md#crystals) explode it'll apply blood poison. (DOES NOT STACK)
     -   Has a 0.5s cooldown.
@@ -1149,7 +1149,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 40 Bloodrend, 40 Frostdraw  
         
-    -   Tags: \[Bloodrend\] \[Frostdraw\] \[Debuff\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Frostdraw\] \[Blood Poison\] \[Debuff\] \[Multi-Attunement\]
 
 -   **Electrolyte** \[Common Talent\] - Hitting Bloodrend mantras while having [temporary health](../Status_Effects.md#temporary-health) applies [Shocked](../Status_Effects.md#shock) while removing a portion of temporary health.
     -   Applies a [Surge Rod](../Status_Effects.md#surge-rod) instead if you have Surge Path: Unstable Capacitor.
@@ -1163,7 +1163,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: 40 Bloodrend, 40 Shadowcast  
         
-    -   Tags: \[Bloodrend\] \[Shadowcast\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Shadowcast\] \[Blood Poison\] \[Mantra\] \[Multi-Attunement\]
 
 -   **Scorchblood** \[Common Talent\] - Guardbreaking your opponent using a bloodrend mantra causes a blood explosion, setting your opponent on fire and poisoning their blood.
     -   Deals 16.5 damage in an AoE on proc.
@@ -1171,7 +1171,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 40 Bloodrend, 40 Flamecharm  
         
-    -   Tags: \[Bloodrend\] \[Flamecharm\] \[Burn\] \[Debuff\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Bloodrend\] \[Flamecharm\] \[Blood Poison\] \[Burn\] \[Debuff\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\]
 
 ### Boundless Potential
 
@@ -1571,7 +1571,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 25 Strength, 40 Heavy Weapon, Use a [Greatsword](../Greatswords.md)  
         
-    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greatsword\] \[Parry\]
+    -   Tags: \[Strength\] \[Heavy Weapon\] \[+Posture\] \[Greatsword\] \[Parry\] \[Posture Recovery\]
 
 -   **Heavy Hitter** \[Common Talent\] - Heavy Weapons Your posture damage is increased by 5%.
     -   Only affects weapon attacks.  
@@ -1640,7 +1640,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 60 Galebreathe, 40 Shadowcast  
         
-    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\] \[Tempo\]
+    -   Tags: \[Galebreathe\] \[Shadowcast\] \[Debuff\] \[Ether Proselyte\] \[Guardbreak\] \[Mantra\] \[Multi-Attunement\] \[Suffocation\] \[Tempo\]
 
 ### Critical Specialist
 
@@ -2038,7 +2038,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
         
     -   Prerequisites: 15 Strength, 45 Agility  
         
-    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Dodge\]
+    -   Tags: \[Strength\] \[Agility\] \[+Passive Agility\] \[Dodge\] \[Posture Recovery\]
 
 -   **Strong Hold** \[Common Talent\] - Medium Weapons When above half health and two-handing, posture damage taken is reduced by 5%. (+1 Passive Agility)
     
@@ -2085,7 +2085,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 -   **Nullifying Clarity** \[Common Talent\] - Deal 10% more damage to enemies with elemental status effects, but remove the status on hit.
     -   Procs if you land an M1 on a target who is affected by any of the following status effects: [Burn](../Status_Effects.md#burn), [Chill](../Status_Effects.md#chill), [Shock](../Status_Effects.md#shock), [Winded](../Status_Effects.md#winded), [Suffocation](../Status_Effects.md#suffocation), and [Fear the Dark](../Status_Effects.md#fear-the-dark) (from [Fear the Dark](../Talents.md#fear-the-dark) and [Night Terror](../Talents.md#night-terror)).
     -   Applied before [Immolation](../Talents.md#immolation) in proc order, allowing you to reapply your burn on the same hit.
-    -   Applies Burn Imminity when extinguishing burn.
+    -   Applies Burn Immunity when extinguishing burn.
     -   Does not work with Critical Attacks.
     -   Players who are using [One With Flame](../Talents.md#one-with-flame) gain full immunity to this Talent during their [Flame Within](../Talents.md#flame-within); their Flame Within cannot be extinguished, and no damage buff will be applied.  
         
@@ -2298,7 +2298,7 @@ These Talents [Unbound](../Attributes_Unbound.md) their respective attributes, i
 -   **Meteor Impact** \[Common Talent\] - Aerial moves you land will follow up into a devastating slam. This is also possible when you yourself gets hit by an aerial move.
     -   Deals 10 flat damage on top of your weapon's scaled damage, dealt fully as Flamecharm damage.
     -   Meteor Impact's damage can be buffed via damage modifiers, but does not scale on your Flamecharm investment.
-    -   Meteor impact is used by light attacking after using some Mantras that end with both user and victim suspended in air, including: [Rising Flame](../Flamecharm.md#rising-flame), [Flame Leap](../Flamecharm.md#flame-leap), [Rising Frost](../Frostdraw.md#rising-frost), [Rising Wind](../Galebreathe.md#rising-wind), [Lightning Impact](../Thundercall.md#lightning-impact), [Flashfire Sweep](../Hybrid_Abilities.md#flashfire-sweep) and [Saintsworn's](../Oath%253A_Saintsworn.md) Galebreathe Blade of Saints. There may be more that do, but simply aren't documented yet.
+    -   Meteor impact is used by light attacking after using some Mantras that end with both user and victim suspended in air, including: [Rising Flame](../Flamecharm.md#rising-flame), [Flame Leap](../Flamecharm.md#flame-leap) (without [Reversal Spark](../Mantra_Modifiers.md#sparks)), [Rising Frost](../Frostdraw.md#rising-frost), [Rising Wind](../Galebreathe.md#rising-wind), [Lightning Impact](../Thundercall.md#lightning-impact), [Flashfire Sweep](../Hybrid_Abilities.md#flashfire-sweep) and [Saintsworn's](../Oath%253A_Saintsworn.md) Galebreathe Blade of Saints. There may be more that do, but simply aren't documented yet.
         -   [Rising Thunder](../Thundercall.md#rising-thunder) can also activate it, but only if the initial grab guard breaks, which is very unlikely.
     -   Some Mantras, despite leaving both players in the air, **can't** activate Meteor Impact, such as [Celestial Assault](../Oath%253A_Starkindred.md#celestial-assault), or [Skyshatter Kick](../Attunement-less.md#skyshatter-kick) (Round Spark).  
         

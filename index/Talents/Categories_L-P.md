@@ -285,7 +285,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 20 Agility, 50 Galebreathe  
         
-    -   Tags: \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Dodge\] \[Mobility\]
+    -   Tags: \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Block\] \[Dodge\] \[Mobility\]
 
 -   **Cyclone Blade** \[Common Talent\] - After a successful Gale Dash you wrap your weapon in wind, causing your next Light attack to do +15% damage as bleed and have +10% chip damage. (+2 Passive Agility)
     -   Does not have a cooldown, lasts for 3s.
@@ -408,7 +408,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     
     -   Prerequisites: 20 Willpower  
         
-    -   Tags: \[Willpower\] \[+Health\] \[Posture Resistance\]
+    -   Tags: \[Willpower\] \[+Health\] \[Block\] \[Posture Resistance\]
 
 -   **Thresher Claws** \[Rare Talent\] - Grants +5% Weapon PEN. (+5% Weapon PEN)
     
@@ -424,7 +424,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Silencer's Blade](../Talents.md#silencers-blade), 100 Galebreathe, 100 Weapon (100 Light // 100 Medium // 100 Heavy)  
         
-    -   Tags: \[Galebreathe\] \[Weapon\] \[Mantra\]
+    -   Tags: \[Galebreathe\] \[Weapon\] \[Debuff\] \[Mantra\] \[Speed Boost\] \[Suffocation\]
 
 ### Marksman
 
@@ -652,7 +652,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](../Power.md) 3  
         
-    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Knock\] \[Support\]
+    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Knock\] \[Posture Recovery\] \[Support\]
 
 -   **Pleeksty's Will** \[Quest Talent\] - You gain significantly more ether from consuming elemental ingredients.
     -   Consuming [Gale Stones](../Gale_Stone.md), [Heartstars](../Heartstar.md), [Dying Embers](../Dying_Embers.md), [Spark Glands](../Spark_Gland.md), and [Frigid Prisms](../Frigid_Prism.md) gives significantly more Ether.
@@ -685,7 +685,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](../Power.md) 3  
         
-    -   Tags: \[Knock\] \[Sustain\]
+    -   Tags: \[Knock\] \[Posture Recovery\] \[Sustain\]
 
 -   **Treefelling Blow** \[Quest Talent\] - You can collect lumber from the trees you fell with your fists. It's only natural.
     -   Allows you to gain [Wood](../Wood.md) when you destroy trees with [Strong Left](../Attunement-less.md#strong-left).  
@@ -794,7 +794,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Moving Fortress](../Talents.md#moving-fortress), 30 Strength, 20 Fortitude, [Shield](../Shields.md) Equipped, any [Fist Style](../Fists.md#styles) Talent  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[Fist\] \[Mobility\] \[Shield\]
+    -   Tags: \[Strength\] \[Fortitude\] \[Block\] \[Fist\] \[Mobility\] \[Shield\]
 
 -   **Fists of Fortitude** \[Rare Talent\] - Every 6 hits with your fists builds up a shield of endurance reducing incoming damage by 15%.
     -   On proc, gain a yellow bubble around your character for 10s, with a 70s CD once the buff ends.
@@ -995,8 +995,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Prospector
 
 -   **Excavator** \[Quest Talent\] - Chance to receive two sets of ore when mining, mine ores a lot faster.
-    -   Stacks with [Rock Blaster](../Talents.md#rock-blaster) from the [Miner's Hardhat](<../Miner's_Hardhat.md>) to have a chance for 4 [ores](../Ores.md) per ore node mined.
-    -   On top of obtaining this Talent, you will also receive 3 Full Trainings as a quest reward.  
+    -   Stacks with [Rock Blaster](../Talents.md#rock-blaster) from the [Miner's Hardhat](<../Miner's_Hardhat.md>) to have a chance for 4 [ores](../Ores.md) per ore node mined.  
         
     -   Prerequisites: Turn in 5 [Pure Ores](../Ores.md) at a [Blacksmith](../Blacksmith.md)  
         
@@ -1063,16 +1062,17 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         -   At 90 combined investment (the minimum possible with [Shrine of Order](../Deep_Shrines/Shrine_of_Order.md)), this has a 9.6s duration, which is shorter than [Manipulator](../Talents.md#manipulator)'s cooldown and is not long enough for you to be able to properly benefit from Rage Bait more than once per proc instance. It is not recommended to use this Talent at minimum investment.
         -   Has a 22.8s duration at 190 combined investment, and a 24s duration at 200 combined investment.
     -   Goes on cooldown when the Mantra is blocked, not when the Talent initially procs.
-    -   On proc, steam will visually come out of your opponent's head, and a sound effect will play.
-    -   Also procs on allies.  
+    -   Also procs on allies.
+    -   Red anger icons will appear around the affected target's head.  
         
     -   Prerequisites: [Manipulator](../Talents.md#manipulator), 40 Willpower, 90 Charisma  
         
-    -   Tags: \[Willpower\] \[Charisma\] \[Critical Attack\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
+    -   Tags: \[Willpower\] \[Charisma\] \[Block\] \[Critical Attack\] \[Debuff\] \[Investment Scaling\] \[Mantra\] \[Scale-down\] \[Weapon Attack\]
 
 -   **Depressive State** \[Rare Talent\] - Activating [Rage Bait](../Talents.md#rage-bait) while your opponent has the enhanced charm from the [Guilt Trip](../Talents.md#guilt-trip) talent buffs your Rage Bait effect. Decrease your opponents damage multiplier hard cap from 50% to 5% while Rage Bait is active on them.
     -   You'll ideally want high Charisma and Willpower, as Rage Bait's duration, and Depressive State's by proxy, scales on those attributes.
-    -   Also procs on allies.  
+    -   Also procs on allies.
+    -   Turns Rage Bait's vfx purple.  
         
     -   Prerequisites: [Guilt Trip](../Talents.md#guilt-trip), [Rage Bait](../Talents.md#rage-bait), 90 Willpower, 90 Charisma
         -   Keep in mind that Guilt Trip requires 100 Charisma  

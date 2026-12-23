@@ -4,14 +4,18 @@ revid: 236694
 source: https://deepwoken.fandom.com/wiki/Brainsucker_Plushie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Promotional Content]
-notices:
-  - "This page contains Promotional Content This page contains content that involves promotional material, such as partnerships and merchandise."
 ---
 
 # Brainsucker Plushie
 
 | Brainsucker Plushie | |
 |---|---|
+
+Sharko Plush 1
+
+**This page contains Promotional Content.**
+
+This page contains content that involves promotional material, such as partnerships and merchandise.
 
 ## Description
 

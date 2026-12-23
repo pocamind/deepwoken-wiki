@@ -1123,7 +1123,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Blizzard Path: Snowdrifter** \[Snowdrifter • Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
-    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed behind your character as literal Snowflake icons.
     -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.
     -   Changes your [Galebreathe](Galebreathe.md) color to light blue. This affects most Mantras and attuned weapons.  
         
@@ -1133,17 +1133,24 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Biting Crosswind** \[Snowdrifter • Common Talent\] - Ice mantras leave enemies [Winded](Status_Effects.md#winded).
-    
+    -   Frostdraw Mantras apply [Winded](Status_Effects.md#winded) for 2 seconds when landed.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
         
 
 -   **Coupe** \[Snowdrifter • Common Talent\] - At max [Snowflakes](Status_Effects.md#snowflake), your M1s build [Haunted Gale](Talents.md#haunted-gale) stacks.
-    
+    -   While you have 5 Snowflakes, all light attacks you land grant 1 Haunted Gale stack each.
+    -   Procs on Criticals with the M1 tag.
+    -   _Does not'_ allow your basic attacks to summon the Haunted Gale ghosts themselves.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 40 Frostdraw, 40 Galebreathe  
         
 
 -   **Entrechat** \[Snowdrifter • Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](Status_Effects.md#suffocation) them.
-    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation for 2 seconds to targets you roll through. This has an 8 second cooldown.
+    -   Allows you to cancel Mantras that cannot be feinted normally, such as [Eclipse Kick](Shadowcast.md#eclipse-kick). However, these Mantras will go on their full cooldown when canceled.
+        -   Mantras that can normally be feinted will not go on cooldown when canceled via Entrechat.
+    -   Does not place your Mantra feint on cooldown when used.  
         
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
         
@@ -1155,7 +1162,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Phantasmic Duet** \[Snowdrifter • Common Talent\] - [Haunted Gale](Talents.md#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
-    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, not when the [Haunted](Status_Effects.md#haunted) status is gained.  
         
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Freezing Wight](Talents.md#freezing-wight), 50 Frostdraw, 50 Galebreathe  
         
@@ -1208,7 +1215,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Blizzard Path: Snowdrifter** \[Snowdrifter • Common Talent\] - Landing a Gale mantra on a [Chilled](Status_Effects.md#chill) enemy or dodging an attack grants a [Snowflake](Status_Effects.md#snowflake) (max 5). Snowflakes empower your hybrid mantras. Your dodges become twirls.
-    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed above your head as literal Snowflake icons.
+    -   Upon dodging an attack, spin in a circle with a blue vfx and gain 1 Snowflake stack. Your quantity of Snowflake stacks are displayed behind your character as literal Snowflake icons.
     -   Each of the Snowdrifter Mantras are empowered at different amounts of Snowflake stacks, and consume all Snowflake stacks whenever the empowered version of the Mantra is used.
     -   Changes your [Galebreathe](Galebreathe.md) color to light blue. This affects most Mantras and attuned weapons.  
         
@@ -1218,17 +1225,24 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Biting Crosswind** \[Snowdrifter • Common Talent\] - Ice mantras leave enemies [Winded](Status_Effects.md#winded).
-    
+    -   Frostdraw Mantras apply [Winded](Status_Effects.md#winded) for 2 seconds when landed.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 45 Frostdraw, 45 Galebreathe  
         
 
 -   **Coupe** \[Snowdrifter • Common Talent\] - At max [Snowflakes](Status_Effects.md#snowflake), your M1s build [Haunted Gale](Talents.md#haunted-gale) stacks.
-    
+    -   While you have 5 Snowflakes, all light attacks you land grant 1 Haunted Gale stack each.
+    -   Procs on Criticals with the M1 tag.
+    -   _Does not'_ allow your basic attacks to summon the Haunted Gale ghosts themselves.  
+        
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Haunted Gale](Talents.md#haunted-gale), 40 Frostdraw, 40 Galebreathe  
         
 
 -   **Entrechat** \[Snowdrifter • Common Talent\] - Dodge early in a mantra cast to cancel it into a quick dash, spending 1 [Snowflake](Status_Effects.md#snowflake). Dashing through an enemy briefly [Suffocates](Status_Effects.md#suffocation) them.
-    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation to targets you roll through.  
+    -   At the cost of 1 Snowflake stack, you can now dodge to feint Mantras. In doing so, transform your dodge roll into a dash that applies Suffocation for 2 seconds to targets you roll through. This has an 8 second cooldown.
+    -   Allows you to cancel Mantras that cannot be feinted normally, such as [Eclipse Kick](Shadowcast.md#eclipse-kick). However, these Mantras will go on their full cooldown when canceled.
+        -   Mantras that can normally be feinted will not go on cooldown when canceled via Entrechat.
+    -   Does not place your Mantra feint on cooldown when used.  
         
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), 40 Frostdraw, 60 Galebreathe  
         
@@ -1240,7 +1254,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Phantasmic Duet** \[Snowdrifter • Common Talent\] - [Haunted Gale](Talents.md#haunted-gale) procs grant 2 [Snowflakes](Status_Effects.md#snowflake).
-    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, now when the [Haunted](Status_Effects.md#haunted) status is gained.  
+    -   Procs whenever a Haunted Gale ghost is triggered and attacks your target, not when the [Haunted](Status_Effects.md#haunted) status is gained.  
         
     -   Prerequisites: [Blizzard Path: Snowdrifter](Talents.md#blizzard-path-snowdrifter), [Freezing Wight](Talents.md#freezing-wight), 50 Frostdraw, 50 Galebreathe  
         
@@ -1387,9 +1401,11 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 **Thundercall:**
 
--   Dark Receiver \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
-    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when landing Shadowcast moves.
-    -   Prerequisites: Static Link, 40 Thundercall, 40 Shadowcast
+-   **Dark Receiver** \[Sapper • Common Talent\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
+    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when triggering Shadowcast ether drain.  
+        
+    -   Prerequisites: [Static Link](Talents.md#static-link), 40 Shadowcast, 40 Thundercall  
+        
 
 -   Battery Sapper \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - If your Human Battery targets have Ether, it will drain their Ether to help pay for your Mantras.
     
@@ -1456,9 +1472,11 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 
 **Shadowcast:**
 
--   Dark Receiver \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
-    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when landing Shadowcast moves.
-    -   Prerequisites: Static Link, 40 Thundercall, 40 Shadowcast
+-   **Dark Receiver** \[Sapper • Common Talent\] - Shadow moves will also steal Ether from those you are Static Linked tethered to.
+    -   Deal 4.5x Ether steal against linked targets. Additionally, drain Ether from all linked targets equally when triggering Shadowcast ether drain.  
+        
+    -   Prerequisites: [Static Link](Talents.md#static-link), 40 Shadowcast, 40 Thundercall  
+        
 
 -   Battery Sapper \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - If your Human Battery targets have Ether, it will drain their Ether to help pay for your Mantras.
     

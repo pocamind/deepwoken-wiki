@@ -1,6 +1,6 @@
 ---
 title: "Oath: Contractor"
-revid: 237787
+revid: 238109
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Contractor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths, The Ministry]
@@ -29,19 +29,25 @@ The Oath allows you to manipulate the Puppet Strings of [Zi'eer](The_Lord_Regent
 
 ## Obtainment
 
-1.  _IMPORTANT NOTICE_: It has been confirmed by Aswqe that you need EVERY SINGLE prerequisite before talking to Regent. For example, forgetting to obtain sufficient reputation with The Ministry and going to speak with the Lord Regent will SOFTLOCK you out of obtaining the oath; **YOU CANT GET IT ON THE SAME SLOT UNLESS YOU WIPE** - MAKE SURE TO SPEAK WITH THE LORD REGENT AFTER OBTAINING EVERY SINGLE PREREQUISITE.
-2.  Get neutral or positive reputation with [The Ministry](The_Ministry.md). You can check your reputation by using the Factions tab in your inventory. Only neutral reputation is required to obtain the oath.
-    -   You can either get this through helping out [the Ministry](The_Ministry.md) out in [Summer Isle](Summer_Isle.md). A good way to do this is to knock and carry one [Ministry Scout](Ministry_Scout.md), waiting for the nomads to kill the other.
-        -   You must help the Ministry 5 times (assuming you are starting with base Ministry reputation) at [Summer Isle](Summer_Isle.md) for them to not see worth fighting you anymore.
-        -   It is also advised to avoid killing [Ministry Scouts](Ministry_Scout.md) if you're looking to acquire this Oath, in order to keep your reputation with ministry as neutral as possible.
-    -   You can also get this by trading [Knowledge](Knowledge.md) with [Soothsayer](Soothsayer.md) (require at least 10 Knowledge to have neutral reputation with [The Ministry](The_Ministry.md)) This method can get you reputation much faster than most methods.
-3.  Start the [Duke Erisia](Duke_Ishamon_Erisia.md) questline. Proceed to get kill credit for the Duke.
-4.  Make a deal with 4 separate [Deep Shrines](Deep_Shrines.md). Remember, 4 DIFFERENT shrines, not the same one 4 times. Any Shrine except the **Shrines of** **Mastery (Attributes option) and Order** work, including those in [The Depths](The_Depths.md).
-5.  Unlock your [Resonance](Resonance.md).
-6.  Go to the Depths and talk to [Yun'Shul's shrine](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>). Ask it for a wish and then pick "What happened to this place?" (Requires [Soulbreaker](Oath%253A_Soulbreaker.md) Req's to be fulfilled to get the option)
-7.  Go back to Regent and select "No, but I know of your true nature. I know you intend to repeat what happened in Celtor by drowning Etris." When he asks "...are you here to stop me?...", afterwards select "No, I came to join you." then, finish the dialogue and you will obtain the Oath **(Choosing the "Yes, I did." dialogue will kill you, but not softlock you.)**
+IMPORTANT NOTICE: You MUST obtain EVERY SINGLE prerequisite before speaking to the Lord Regent. Speaking to the Lord Regent without fulfilling all prerequisites will softlock you out of obtaining the Oath on that slot. For example, failing to obtain neutral Reputation with [The Ministry](The_Ministry.md) before speaking to him will prevent you from obtaining the Oath unless you wipe your character. Make absolutely sure that every prerequisite below has been completed before entering the Lord Regent's room.
 
-_For a more in-depth walkthrough, consider watching [this video](https://youtu.be/ZNPA1u1I-WI) or consider using [this guide](https://docs.google.com/presentation/d/1S5p4sBCiRxKeBhj_WYiugtzEIl-ZuTL_YMuPqfQZRkU/edit?usp=sharing)._
+-   Obtain neutral or positive reputation with [The Ministry](The_Ministry.md). You can check your reputation through the Factions tab in your inventory. Only neutral reputation is required.
+    -   One way to obtain reputation is by helping the Ministry at [Summer Isle](Summer_Isle.md). A recommended method is to knock and carry away one [Ministry Scout](Ministry_Scout.md), allowing the nomads to kill the remaining scout.
+    -   Assuming you start with default Ministry reputation, you must help the Ministry 5 times at Summer Isle to reach neutral reputation.
+    -   Avoid killing [Ministry Scouts](Ministry_Scout.md), as doing so will decrease your reputation with the Ministry.
+-   Alternatively, you can trade [Knowledge](Knowledge.md) with the [Soothsayer](Soothsayer.md). At least 10 Knowledge is required to reach neutral reputation with the Ministry through this method. This is generally a faster way to obtain the required reputation.
+-   Start the [Duke Erisia](Duke_Ishamon_Erisia.md) questline and obtain kill credit for defeating Duke Erisia.
+-   Make deals with 4 different [Deep Shrines](Deep_Shrines.md). You cannot use the same shrine multiple times to fulfill this requirement. Any shrine counts except the [Shrine of Ego](Deep_Shrines/Shrine_of_Ego.md) and [Shrine of Order](Deep_Shrines/Shrine_of_Order.md). This includes shrines located in [The Depths](The_Depths.md).
+-   Unlock your [Resonance](Resonance.md).
+-   Travel to [The Depths](The_Depths.md) and interact with the [Shrine of Yun'Shul, Keeper of Hearts](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>). Ask it for a wish and select "What happened to this place?"
+
+After completing all the prerequisites above, return to the Lord Regent and select the following dialogue options:
+
+-   When asked about his true nature, select "No, but I know of your true nature. I know you intend to repeat what happened in Celtor by drowning Etris."
+-   When he asks "...Are you here to stop me?...", select "No, I came to join you."
+-   Finish the remaining dialogue to obtain the Oath. Do not select "Yes, I did.", as this will cause the Lord Regent to kill you, although it will not softlock your character.
+
+_For a more in-depth walkthrough, consider watching [this video](https://youtu.be/ZNPA1u1I-WI) or using [this guide](https://docs.google.com/presentation/d/1S5p4sBCiRxKeBhj_WYiugtzEIl-ZuTL_YMuPqfQZRkU/edit?usp=sharing)._
 
 _Contractor **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---oath-removal) it, as [Lord Regent](The_Lord_Regent.md) will instantly kill you if you enter his room._
 

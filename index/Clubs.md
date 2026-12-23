@@ -149,7 +149,7 @@ Clubs uses the default Club critical, an overhead swing. It has a scaled damage 
   <td>60 MED</td>
   <td>21</td>
   <td>MED: 6</td>
-  <td>5%</td>
+  <td>15%</td>
   <td>5%</td>
   <td>7.5</td>
   <td>8</td>
