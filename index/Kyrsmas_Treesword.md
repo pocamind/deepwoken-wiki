@@ -1,11 +1,9 @@
 ---
 title: Kyrsmas Treesword
-revid: 238107
+revid: 238323
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Treesword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Heavy Weapons, Event Item, Kyrsmas]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---
 
 # Kyrsmas Treesword
@@ -35,6 +33,12 @@ notices:
 | pass down | Yes |
 | obtainment | Kyrsmas Gift |
 | description | Who thought it wood [sic] be a good idea to attach parts of a tree to a greatsword? |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
 
 ## Description
 

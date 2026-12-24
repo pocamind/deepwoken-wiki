@@ -1,11 +1,9 @@
 ---
 title: Mint Piercer
-revid: 237810
+revid: 238319
 source: https://deepwoken.fandom.com/wiki/Mint_Piercer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Light Weapons, Event Item, Kyrsmas]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---
 
 # Mint Piercer
@@ -36,6 +34,12 @@ notices:
 | pass down | Yes |
 | obtainment | Kyrsmas Gift |
 | description | A joke created by some of the Divers who 'celebrate' Kyrsmas at Castle Light. Needless to say, Klaris was not impressed. |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
 
 ## Description
 

@@ -1,6 +1,6 @@
 ---
 title: "Chests & Sacks"
-revid: 238295
+revid: 238327
 source: https://deepwoken.fandom.com/wiki/Chests_%26_Sacks
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, Mechanics]
@@ -90,13 +90,13 @@ Carriable sacks (similar to the Summer Company's gunpowder boxes) can spawn arou
 
 Loot inside a chest or player sack is shown with different colors depending on their rarity, ranging from common to enchanted:
 
--   General items such as [Consumables](Food.md), [Gems](Treasures.md), [Mantra Modifiers](Mantra_Modifiers.md), [Elemental Ingredients](Attunements.md), etc. are colored as dark green.
--   Uncommon items are colored as pastel yellow.
--   Rare items are colored as red. Though despite being rare, they're very common in The Depths and Hive
--   Legendary Gear, [Schematics](Outfits.md) or [Equipment](Equipment.md) are colored as bright cyan.
--   Mythical Items such as Legendary [Weapons](Weapons.md), [Enchant Stones](Enchant_Stone.md)/[Grease](Enchant_Grease.md), and some [Equipment](Equipment.md) are colored as bright purple.
--   Unique items are colored as deep magenta.
--   Relics are colored as a bright green.
--   Enchanted items are colored as white.
+-   **Common** items such as [Consumables](Food.md), [Gems](Treasures.md), [Mantra Modifiers](Mantra_Modifiers.md), [Elemental Ingredients](Attunements.md), etc. are colored as dark green in chests, with a light grey outline in the inventory. Items that do not have a rarity, and therefore cannot be sold, will also visually be listed as common.
+-   **Uncommon** items are colored as pastel yellow.
+-   **Rare** items are colored as red.
+-   **Legendary** items such as [Master Schematics](Outfits.md) or [Equipment](Equipment.md) are colored as bright cyan in chests, with a more turquoise-colored outline in the inventory.
+-   **Mythical** items such as Legendary [Weapons](Weapons.md), [Enchant Stones](Enchant_Stone.md)/[Grease](Enchant_Grease.md), and some [Equipment](Equipment.md) are colored as bright purple in chests, with a much softer purple outline in the inventory.
+-   **Unique** items are colored as deep magenta in chests, with a pink outline in the inventory.
+-   **Relics** are colored as a bright green in chests, with a green-yellow outline in the inventory.
+-   **Enchanted** items are colored as white in chests, with a light pink outline in the inventory.
 
-It is sorted from Unique to Common.
+Generally speaking, item rarities have no implications on how rare an item may be, or its overall usefulness or effectiveness, and with the exception of Relic and Unique items, it is most commonly an arbitrarily applied categorization that affects nothing but the default sell price of items.
