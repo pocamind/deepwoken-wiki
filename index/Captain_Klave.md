@@ -4,8 +4,6 @@ revid: 225460
 source: https://deepwoken.fandom.com/wiki/Captain_Klave
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, In progress without reason, InProgressPages, Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant, Military personnel of The Central Authority, Individuals with unspecified pronouns]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Captain Klave
@@ -16,6 +14,12 @@ notices:
 | aspect | Canor |
 | location | Outpost Virtue |
 | affiliation | The Central Authority |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

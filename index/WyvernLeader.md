@@ -4,8 +4,6 @@ revid: 225181
 source: https://deepwoken.fandom.com/wiki/WyvernLeader
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Exclusive Outfits, Outfits]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # WyvernLeader
@@ -19,6 +17,12 @@ notices:
 | resistances | ???? |
 | selling_price | 10 |
 | weight | 1 |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 **WyvernLeader** is a Unique (Spec/Mod) [Outfit](Outfits.md) in _Deepwoken_.
 

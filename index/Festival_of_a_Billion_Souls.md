@@ -4,8 +4,6 @@ revid: 177028
 source: https://deepwoken.fandom.com/wiki/Festival_of_a_Billion_Souls
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Events, Deepwoken]
-notices:
-  - This page contains Event Exclusive Content This event will only likely be ran once.
 ---
 
 # Festival of a Billion Souls
@@ -16,6 +14,12 @@ notices:
 | date2 | September 27th, 2024 - October 4th, 2024 |
 | effects | A unique party hat was given out, along with 4x chest sizes |
 | type | Celebration Update |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This event will only likely be ran once.
 
 ## Description
 

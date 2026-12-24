@@ -4,8 +4,6 @@ revid: 229372
 source: https://deepwoken.fandom.com/wiki/Assassin's_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, In progress with loot table reason, InProgressPages, Equipment, Arms, Cloaks, Equipment with Talents, "Equipment with Non-exclusive Talents"]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Assassin's Cloak
@@ -28,6 +26,12 @@ notices:
 | pass down | Yes |
 | obtainment | Aelita, The Ferryman (Winter), Cloaked Assassins (direct drop), Carnival of Hearts |
 | description | ... |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 Assassin Set
 

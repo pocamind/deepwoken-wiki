@@ -4,11 +4,15 @@ revid: 237943
 source: https://deepwoken.fandom.com/wiki/Temple_Sparring_Hall
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Locations in the Etrean Luminant, Territory of The Vigil of Winds, Lawless Territory]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Temple Sparring Hall
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 LocationLTemple Sparring HallLocationR
 

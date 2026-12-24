@@ -4,8 +4,6 @@ revid: 235546
 source: https://deepwoken.fandom.com/wiki/Nocturnal_Gem
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Event Only Content, Treasures, Mantras, Deep Gems, Event Item, Hallowtide, Relics]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Nocturnal Gem
@@ -26,6 +24,12 @@ notices:
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 ## Description
 

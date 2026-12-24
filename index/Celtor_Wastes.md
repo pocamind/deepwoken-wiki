@@ -4,11 +4,15 @@ revid: 230307
 source: https://deepwoken.fandom.com/wiki/Celtor_Wastes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Celtor Wastes
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 LocationLCeltor WastesLocationR
 
@@ -58,7 +62,7 @@ Below is a list of potential items that can spawn in chests in Celtor Wastes.
   <td>
   <ul>
     <li><b>Starter</b>: <a href="Eager_Tradesman.md">Eager Tradesman</a>, <a href="Hired_Mercenary.md">Hired Mercenary</a>, <a href="Pathfinder_Sorcerer.md">Pathfinder Sorcerer</a>, <a href="Merchant_Robes.md">Merchant Robes</a>, <a href="Scholar.md">Scholar</a></li>
-    <li><b>Adept</b>: <a href="11th_Legion_Plate.md">11th Legion Plate</a>, <a href="Authority_Peacekeeper_Armor.md">Authority Peacekeeper Armor</a>, <a href="Carefree_Garments.md">Carefree Garments</a>, <a href="Diver_Apprentice_Robes.md">Diver Apprentice Robes</a>, <a href="Ignition_Union_Uniform.md">Ignition Union Uniform</a>, <a href="Keeper.md">Keeper</a>, <a href="Pathfinder_Thaumaturge.md">Pathfinder Thaumaturge</a></li>
+    <li><b>Adept</b>: <a href="11th_Legion_Plate.md">11th Legion Plate</a>, <a href="Authority_Peacekeeper_Armor.md">Authority Peacekeeper Armor</a>, <a href="Carefree_Garments.md">Carefree Garments</a>, <a href="Diver_Apprentice_Robes.md">Diver Apprentice Robes</a>, <a href="Ignition_Union_Uniform.md">Ignition Union Uniform</a>, <a href="Keeper.md">Keeper</a>, <a href="Thaumaturge.md">Pathfinder Thaumaturge</a></li>
     <li><b>Expert</b>: <a href="Authority_Captain_Uniform.md">Authority Captain Uniform</a>, <a href="Cerulean_Gown.md">Cerulean Gown</a>, <a href="Cloak_of_Winds.md">Cloak of Winds</a>, <a href="Diver_Journeyman_Robes.md">Diver Journeyman Robes</a>, <a href="Etrean_Guard.md">Etrean Guard</a>, <a href="Hive_Drone.md">Hive Drone</a>, <a href="Ignition_Trailblazer.md">Ignition Trailblazer</a>, <a href="Martial_Artist.md">Martial Artist</a>, <a href="Seamstress's_Attire.md">Seamstress's Attire</a>, <a href="Troublemaker's_Overcoat.md">Troublemaker's Overcoat</a>, <a href="Varicosan_Finery.md">Varicosan Finery</a>, <a href="Whaler_Coat.md">Whaler Coat</a></li>
     <li><b>Master</b>: <a href="Black_Diver.md"><font>Black Diver</font></a>, <a href="Navaen_War_Chief.md"><font>Navaen War Chief</font></a>, <a href="Prophet's_Cloak.md"><font>Prophet's Cloak</font></a></li>
   </ul></td>

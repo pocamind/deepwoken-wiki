@@ -4,8 +4,6 @@ revid: 224932
 source: https://deepwoken.fandom.com/wiki/Sentinel_Augustus
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adret NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, In progress without reason, InProgressPages, NPCs, NPCs located in the Eastern Luminant, Military personnel of The Central Authority]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Sentinel Augustus
@@ -23,6 +21,12 @@ notices:
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 ## Description
 

@@ -4,11 +4,15 @@ revid: 220377
 source: https://deepwoken.fandom.com/wiki/Attribute_Trees
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [OutdatedPages]
-notices:
-  - This page may contain incorrect information. Please wait for an updated version to release.
 ---
 
 # Attribute Trees
+
+Inprogress-temp
+
+**This page may contain incorrect information.**
+
+Please wait for an updated version to release.
 
 Talent Trees documented so far in [Talents](Talents.md): 71/200  
 This page is organized to see Talents generally, allowing you to pick them out with minimal details. [Talents](Talents.md) provides extended information on the topic of Talents.

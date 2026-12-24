@@ -4,8 +4,6 @@ revid: 191052
 source: https://deepwoken.fandom.com/wiki/The_Great_Sharko_Rumbling
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Non-canon articles", Pages requiring a cleanup, Events]
-notices:
-  - "Heretical tomes... The content found within this article is considered non-canonical in regards to the wider Deepwoken universe."
 ---
 
 # The Great Sharko Rumbling
@@ -16,6 +14,12 @@ notices:
 | date2 | March 12th 2022 9:21PM EST |
 | effects | Treasure chests doubled for three days |
 | type | Bug Compensation |
+
+Strange...
+
+**Heretical tomes...**
+
+The content found within this article is considered non-canonical in regards to the wider _Deepwoken_ universe.
 
 MopMan
 

@@ -1,11 +1,9 @@
 ---
 title: Kyrsmas
-revid: 238186
+revid: 238346
 source: https://deepwoken.fandom.com/wiki/Kyrsmas
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Stub pages with reason, StubPages, Events]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Kyrsmas Event."
 ---
 
 # Kyrsmas
@@ -16,6 +14,12 @@ notices:
 | date2 | 12/22/2023-1/5/2024, 12/24/2024-1/4/2025, 12/20/2026-?? |
 | effects | Chests are converted into Christmas "Kyrsmas" Presents, increase the items that are found inside, and the size physically increases., Islands like Etris and Erisia are decorated festively. |
 | type | Christmas Update |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the **Kyrsmas** Event.
 
 Inprogress-temp
 

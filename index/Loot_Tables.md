@@ -4,12 +4,21 @@ revid: 236195
 source: https://deepwoken.fandom.com/wiki/Loot_Tables
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages, Stub pages without reason, StubPages]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Loot Tables
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 # Location Loot Tables
 

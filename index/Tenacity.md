@@ -3,9 +3,7 @@ title: Tenacity
 revid: 236237
 source: https://deepwoken.fandom.com/wiki/Tenacity
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Named Weapons, Weapons with Talents, Shields, Offhand]
-notices:
-  - "Vaulted All 'Named' weapons were removed from lootpools. Any existing copies have had their stats and Talents reverted to their non named counterpart, solely existing as cosmetic variants that remain unenchantable and degrade upon death."
+categories: [Vaulted Content, Weapons, Named Weapons, Weapons with Talents, Shields, Offhand]
 ---
 
 # Tenacity
@@ -31,6 +29,10 @@ notices:
 | description | Hewn from the Doom's own scale, this shield was produced under commission by the Summer Company, its schematics devised by the intrepid Cpt. Greene. By utilising the creature's own hide, it was theorised that it might bear some resistance to its scorching breath. When put to the test, it succeeded with flying colours, shielding the Pathfinder who bore it from the beast's relentless onslaught. Alas, had they followed Greene's suggestion and payed double the price to strap another on the wielder's back, it may have protected its wielder from both rows of teeth. |
 
 Variants: [Old World Greatshield](Old_World_Greatshield.md)
+
+_**Vaulted**_
+
+All 'Named' weapons were removed from lootpools. Any existing copies have had their stats and Talents reverted to their non named counterpart, solely existing as cosmetic variants that remain unenchantable and degrade upon death.
 
 ## Description
 

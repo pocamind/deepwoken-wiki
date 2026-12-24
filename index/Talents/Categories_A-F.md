@@ -4,8 +4,6 @@ revid: 237017
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_A-F
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Talents, Skills, Mechanics]
-notices:
-  - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
 
 # Talents/Categories A-F
@@ -21,6 +19,12 @@ Sub-Pages
 Variants: [Talents/Categories G-K](Categories_G-K.md) · [Talents/Categories L-P](Categories_L-P.md) · [Talents/Categories Q-U](Categories_Q-U.md) · [Talents/Categories V-Z](Categories_V-Z.md)
 
 Variants: [Talents/Oaths](Oaths.md) · [Talents/Equipment](Equipment.md)
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page is currently undergoing changes. Please be patient.
 
 **The information on this page has been _transcluded_ from [Talents](../Talents.md). To change it, edit that page.**
 
@@ -671,7 +675,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 20 Agility  
         
-    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Authority Peacekeeper Armor](../Authority_Peacekeeper_Armor.md), [Diver Journeyman Robes](../Diver_Journeyman_Robes.md), [Hive Adjudicator](../Hive_Adjudicator.md), [Hive Drone](../Hive_Drone.md), [Pathfinder Sorcerer](../Pathfinder_Sorcerer.md), [Pathfinder Thaumaturge](../Pathfinder_Thaumaturge.md), [Shadow Hunter](../Shadow_Hunter.md), [Steel Plate](../Steel_Plate.md), [Assassin's Cloak](<../Assassin's_Cloak.md>), [Hive Scourge Cuirass](../Hive_Scourge_Cuirass.md), and [Tracker's Boots](<../Tracker's_Boots.md>)  
+    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Authority Peacekeeper Armor](../Authority_Peacekeeper_Armor.md), [Diver Journeyman Robes](../Diver_Journeyman_Robes.md), [Hive Adjudicator](../Hive_Adjudicator.md), [Hive Drone](../Hive_Drone.md), [Pathfinder Sorcerer](../Pathfinder_Sorcerer.md), [Shadow Hunter](../Shadow_Hunter.md), [Steel Plate](../Steel_Plate.md), [Thaumaturge](../Thaumaturge.md), [Assassin's Cloak](<../Assassin's_Cloak.md>), [Hive Scourge Cuirass](../Hive_Scourge_Cuirass.md), and [Tracker's Boots](<../Tracker's_Boots.md>)  
         
     -   Tags: \[Agility\] \[+Passive Agility\]
 

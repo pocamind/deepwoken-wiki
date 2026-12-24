@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Gift
-revid: 238337
+revid: 238382
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Gift
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
@@ -71,6 +71,7 @@ The **Kyrsmas Gift** is a consumable [Relic](Relics.md) that on use will grant t
   <ul>
     <li><b><a href="Equipment.md#head">Head Equipment</a></b>: <a href="Kyrsmas_Hat.md">Kyrsmas Hat</a></li>
     <li><b><a href="Equipment.md#head">Head Equipment</a></b>: <a href="Sparkler_Headband.md">Sparkler Headband</a></li>
+    <li><b>Ear Equipment</b>: <a href="Peppermint_Earrings.md">Peppermint Earrings</a></li>
   </ul></li>
   </ul></td>
 </tr>

@@ -4,11 +4,15 @@ revid: 235352
 source: https://deepwoken.fandom.com/wiki/Random_Encounters
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [OutdatedPages, Mechanics]
-notices:
-  - This page may contain incorrect information. Please wait for an updated version to release.
 ---
 
 # Random Encounters
+
+Inprogress-temp
+
+**This page may contain incorrect information.**
+
+Please wait for an updated version to release.
 
 ## Description
 

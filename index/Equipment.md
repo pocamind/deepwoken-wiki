@@ -4,12 +4,23 @@ revid: 235178
 source: https://deepwoken.fandom.com/wiki/Equipment
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, In progress with reason, InProgressPages, Equipment, In progress with VOI reason]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. There is little information about Vow of Iron-exclusive equipments. Please help us improve the page through editing, or wait for an updated version of the page to release."
-  - "This page is currently being worked on. This page is currently in-progress, as a lot of the equipment texture changes and new styles have yet to be docummented by the wiki. Please be patient as this page undergoes changes."
 ---
 
 # Equipment
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+There is little information about [Vow of Iron](Vow_of_Iron.md)\-exclusive equipments. Please help us improve the page through editing, or wait for an updated version of the page to release.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page is currently in-progress, as a lot of the equipment texture changes and new styles have yet to be docummented by the wiki. Please be patient as this page undergoes changes.
+
+  
 
 _**FOREWORD**: **An up-to-date spreadsheet with the maximum amount of each stat each equipment can get can be found [\[here\]](https://docs.google.com/spreadsheets/d/1aELC50v4668ss5ShtI2RkshCQCOScH-ljFma_7o_NcY/edit?usp=drivesdk)**_
 

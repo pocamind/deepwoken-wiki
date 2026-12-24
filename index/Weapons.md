@@ -1,6 +1,6 @@
 ---
 title: Weapons
-revid: 238293
+revid: 238380
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons]
@@ -14863,7 +14863,7 @@ Pressing Y will change your stance, changing the way you wield your weapon.
 -   **Range:** The reach of a weapon.
     -   Weapon range comes in 2 forms: **Sweep** (most melees), and **Lunge** (piercing weapons, such as rapiers and spears, and also bows)
     -   Both **Sweep** and **Lunge** have a "rectangular" hitbox, with the difference between the two being how they're calculated. **Sweep** first does a spherical check around the attacker, and then calculates a rectangle inside said sphere, from the attacker's root to the edges of said sphere. Due to this, the horizontal reach of sweep scales with your range. **Lunge** on the other hand seems to have a set width.
-    -   The formula for forward range on a weapon is: Range in studs \= 3 + Range {\\displaystyle {\\text{Range in studs}}=3+{\\text{Range}}} {\\displaystyle {\\text{Range in studs}}=3+{\\text{Range}}} (+ 0.1 studs if Lunge)
+    -   The formula for forward range on a weapon is: Range in studs \= 3.25 + Range {\\displaystyle {\\text{Range in studs}}=3.25+{\\text{Range}}} {\\displaystyle {\\text{Range in studs}}=3.25+{\\text{Range}}} (+ 0.1 studs if Lunge)
     -   When M1ing 2+ targets, your hitbox is reduced by 1.5 studs (~1.75 if Lunge).
 -   **Swing Speed:** Speed multiplier of basic weapon attacks (M1s), in reference to the default [Sword](<Sword_(weapon).md>) swing speed of 1x.
     -   Flourishes have a set 1x swing speed and 0.1s endlag, regardless of the weapon's swing speed. Weapon endlag is counted towards the flourish (e.g. 0.1 + 0.05s from Chorus of Agonies = 0.15s)
@@ -29739,7 +29739,7 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
     -   Range: [Darksteel Cleaver](Darksteel_Cleaver.md) (13)
     -   Swing speed: [Infected](Infected.md) (1.3x)
     -   Quantity of unique criticals: [Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>) (5)
--   Both of the Rifle Basic Attacks have the same range.
+-   ~Both of the Rifle Basic Attacks have the same range.~ The "Shot" attack of rifles are 1 stud shorter (tested on Iron Blunderbuss)
 -   Rifles are the only weapon type that have four basic m1s before a flourish.
 -   Twinblades lack a flourish when two handed, making them the only weapon class to lack a flourish... sometimes.
 -   [Ysley's Pyre Keeper](<Ysley's_Pyre_Keeper.md>) is the only weapon to have varying scaling stats for its individual basic attacks; its Greatsword light attacks have HVY + FLM scaling, while it's Dagger attacks have LHT + FLM scaling.
@@ -29752,7 +29752,9 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
 -   The [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), [Metal Greatsword](Metal_Greatsword.md), [Handcuffs](Handcuffs.md), and [Formless Shard](Formless_Shard.md) are the only weapons to lack a scaling stat. To make up for this, Saintsblade, Metal Greatsword, and Sovereign Bangle have very high base damage; Formless Shard and Handcuffs on the other hand...
     -   The above weapons are also the only weapons in the game that do not naturally benefit from [Proficiency](Traits.md#proficiency)'s weapon scaling increase buff. Scaling Rings will still benefit from your Proficiency even on these weapons, however.
 -   Medium has both the highest individual weapon count, as well as the highest amount of weapon categories, out of all three weapon stats.
--   Despite the base (1x) SwingSpeed attack duration displaying as 0.6s, it is actually 0.7s; This means that the game either has a hidden extra endlag added on M1s, or it is not calculated correctly
+-   Despite the base (1x) SwingSpeed attack duration displaying as 0.6s, it is actually 0.7s; This means that the game either has a hidden extra endlag added on M1s, or it is not calculated correctly.
 -   Your own hurtbox (the one that counts you as a target) is affected by animations, meaning that, when attacking, an enemy's range against you is technically increased. This also somewhat makes some weapons worse to use compared to others.
 -   Lunge used to be shorter in front compared to Sweep range, slowly going from 1+ to 1 to 0.25 studs shorter, and eventually 0.1 studs longer than sweep on the same number value. It was supposedly "fixed" a grand total of 3 times, on the following updates: 25th of August 2023, 15th of December 2023, and 1st of November 2025, with a 4th update on the 15th of December 2026 increasing most spears' range by +0.5, and shadow-patching the range bug on top of it.
--   Your M1's hitbox can actually get delayed by how far you are from your target, for some reason. Notably, an 8 range sword can swing up to 0.1s later if you hit a target near the edge of your hitbox
+-   Your M1's hitbox can actually get delayed by how far you are from your target, for some reason. Notably, an 8 range sword can swing up to 0.1s later if you hit a target near the edge of your hitbox.
+-   The "Shot" attack (from rifles and dual guns) can increase in range by 0.25 studs if you tilt your camera slightly left/right from your target, instead of directly looking at them. This is most likely a bug. Additionally, calculating shot range is way different from sweep/lunge, as there is a (moderately low) chance of your shooting M1s to be longer, even by looking directly at your opponent.
+-   The flourish range on dual guns changes depending on either the weapon's range or the weapon itself. Through testing, a dragoon (11 range) had a flourish range of 12 studs, whereas a repeater (12 range) had a flourish range of 10 studs.

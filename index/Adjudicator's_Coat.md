@@ -4,8 +4,6 @@ revid: 235876
 source: https://deepwoken.fandom.com/wiki/Adjudicator's_Coat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, In progress with loot table reason, InProgressPages, Equipment, Arms, Coats, Equipment with Talents, "Equipment with Non-exclusive Talents"]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Adjudicator's Coat
@@ -26,6 +24,12 @@ notices:
 | pass down | Yes |
 | obtainment | Chests from:, Authority Captain vs Legion Captain event, Etrean Guardmaster event, Faction Ambushes (The Central Authority) |
 | description | ... |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 ## Description
 

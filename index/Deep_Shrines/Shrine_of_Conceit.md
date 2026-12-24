@@ -4,8 +4,6 @@ revid: 231768
 source: https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Conceit
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, NPCs]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Deep Shrines/Shrine of Conceit
@@ -13,6 +11,12 @@ notices:
 | Shrine of Conceit | |
 |---|---|
 | location | Temple of Hearts, Saramaed Summit |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 “ DELVE INTO YOUR LONG FORGOTTEN PAST. WHAT POSSIBILITIES HAVE YOU SHED? ”
 

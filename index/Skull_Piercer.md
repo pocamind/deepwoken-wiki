@@ -4,8 +4,6 @@ revid: 237230
 source: https://deepwoken.fandom.com/wiki/Skull_Piercer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Rapiers, Event Item, Hallowtide, Light Weapons]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Skull Piercer
@@ -36,6 +34,14 @@ notices:
 | pass down | Yes |
 | obtainment | Any Blacksmith if you have the '22 Hallowtide Medal [7 Knowledge ], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
 | description | Upon holding the blade, it feels as if the skulls adorning it are warm, somehow. What is this, truly? |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

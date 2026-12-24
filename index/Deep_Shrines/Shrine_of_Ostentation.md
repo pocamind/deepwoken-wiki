@@ -4,8 +4,6 @@ revid: 231766
 source: https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Ostentation
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, NPCs]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Deep Shrines/Shrine of Ostentation
@@ -13,6 +11,12 @@ notices:
 | Shrine of Ostentation | |
 |---|---|
 | location | Ancient Rotlands |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 “ THE TERMS ARE AS FOLLOWS: YIELD AN OFFERING, AND I SHALL TURN FORTUNE OVER. ”
 

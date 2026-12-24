@@ -4,8 +4,6 @@ revid: 234261
 source: https://deepwoken.fandom.com/wiki/Blacksteel_Pauldrons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with loot table reason, InProgressPages, Equipment, Arms, Pauldrons]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Blacksteel Pauldrons
@@ -27,6 +25,12 @@ notices:
 | pass down | Yes |
 | obtainment | Chests from:, Duke Ishamon Erisia, Lodestar Bounty jobDrops from:, Blacksteel Pirates and Blacksteel Pirate Captains |
 | description | ... |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 Blacksteel Set
 

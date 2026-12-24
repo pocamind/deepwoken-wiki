@@ -4,8 +4,6 @@ revid: 229419
 source: https://deepwoken.fandom.com/wiki/Blackleaf_Helm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with loot table reason, InProgressPages, Equipment, Head, Helmets, Equipment with Talents, "Equipment with Non-exclusive Talents"]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Blackleaf Helm
@@ -25,6 +23,12 @@ notices:
 | pass down | Yes |
 | obtainment | Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Duke Ishamon Erisia, Lodestar Bounty job, Gold Plate Turn-ins |
 | description | ... |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 ## Description
 

@@ -4,11 +4,15 @@ revid: 237837
 source: https://deepwoken.fandom.com/wiki/Corvus_Manor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Locations, Hallowtide]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Corvus Manor
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 LocationLCorvus ManorLocationR
 

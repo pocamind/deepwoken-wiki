@@ -4,8 +4,6 @@ revid: 217304
 source: https://deepwoken.fandom.com/wiki/Ordergeddon
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Events]
-notices:
-  - "This page contains Event Exclusive Content This event requires having a character that used the Shrine of Order at any point before Ordergeddon, and can theoretically be run forever."
 ---
 
 # Ordergeddon
@@ -16,6 +14,12 @@ notices:
 | date2 | September 6th, 2025+ |
 | effects | A unique Pendant of Order, any build that has used Shrine of Order prior has had a flaw removed |
 | type | Celebration Update |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This event requires having a character that used the Shrine of Order at any point before Ordergeddon, and can theoretically be run forever.
 
 ## Description
 

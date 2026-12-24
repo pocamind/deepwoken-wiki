@@ -4,8 +4,6 @@ revid: 229422
 source: https://deepwoken.fandom.com/wiki/Blindfold
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, In progress with loot table reason, InProgressPages, Equipment, Face, Equipment with Talents, Equipment with Exclusive Talents]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Blindfold
@@ -26,6 +24,12 @@ notices:
 | pass down | Yes |
 | obtainment | Artifact Turn-ins (Etrean Luminant), Brainsucker Sea Event, Erisia, Low-tier Faction Ambushes (Bandits), Island Sea Events, Isle of Vigils, Jobs:, Authority Patrol (both Luminants), Erisia jobs, Mudskipper Attack (Depths event), Minityrsa |
 | description | A tightly wound blindfold to hide the horrors of the world from your waking eyes. |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 ## Description
 

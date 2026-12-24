@@ -4,8 +4,6 @@ revid: 235561
 source: https://deepwoken.fandom.com/wiki/Hallowtide_Mask
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Items, Hallowtide, Event Item]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Hallowtide Mask
@@ -18,6 +16,12 @@ notices:
 | pass down | No |
 | desc | It's crude... But maybe that adds to the scare-factor? |
 | obtainment | Lysander Spellhardt |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 ## Description
 

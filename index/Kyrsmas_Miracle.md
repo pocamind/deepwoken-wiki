@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Miracle
-revid: 238334
+revid: 238376
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Miracle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Clubs, Event Item, Kyrsmas, Medium Weapons]
@@ -13,7 +13,7 @@ categories: [Event Only Content, Weapons, Clubs, Event Item, Kyrsmas, Medium Wea
 | type | Club |
 | damage type | Slash |
 | requirements | 60 MED |
-| damage | 21 |
+| damage | 21 + 3.15 BLD |
 | scaling | MED: 6 |
 | posture damage | 7.5 |
 | range | 8 Sweep |

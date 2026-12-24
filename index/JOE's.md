@@ -4,8 +4,6 @@ revid: 231778
 source: https://deepwoken.fandom.com/wiki/JOE's
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Enchantments, Weapon Enchantments, Exclusive, Critical Attack Enchantments]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # JOE's
@@ -17,6 +15,12 @@ notices:
 | pass down | No |
 | desc | It stands for Judicator's Original Enchantment. An enchant that was supposed to be only for the strongest of monster slayers. No one knows what happened to the original Judicator who made this enchant. |
 | obtainment | Win certain events held by the developer Agamatsu |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

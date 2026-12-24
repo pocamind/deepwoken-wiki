@@ -4,8 +4,6 @@ revid: 237546
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_Q-U
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
-notices:
-  - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
 
 # Talents/Categories Q-U
@@ -21,6 +19,12 @@ Sub-Pages
 Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories G-K](Categories_G-K.md) · [Talents/Categories L-P](Categories_L-P.md) · [Talents/Categories V-Z](Categories_V-Z.md)
 
 Variants: [Talents/Oaths](Oaths.md) · [Talents/Equipment](Equipment.md)
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page is currently undergoing changes. Please be patient.
 
 **The information on this page has been _transcluded_ from [Talents](../Talents.md). To change it, edit that page.**
 
@@ -841,89 +845,134 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Silentheart
 
--   [**Oath: Silentheart**](../Oath%253A_Silentheart.md) - You vow to reject the Words of the Song, denying yourself of mantras in pursuit of your own path to true strength, no matter the cost. You can wield weapons with 25 points below their usual requirements. (+2 Posture, +10 Health, +5% PEN)
+-   **Oath: Silentheart** \[Oath Talent\] - You [vow](../Glossary.md#vows) to reject the Words of the Song, denying yourself of mantras in pursuit of your own path to true strength, no matter the cost. You can wield weapons with 25 points below their usual requirements. (+10 Health, +2 Posture, +5% PEN)
     -   Reduces the **weapon (LHT, MED, HVY)** requirement of all weapons by 25 points. This stacks with [Khan](../Khan.md)'s [Versatile](../Talents.md#versatile) Talent, individually affecting every eligible requirement (e.g. [Wyrmtooth](../Wyrmtooth.md)'s requirements are reduced to 35 MED 15 HVY).
     -   You can no longer cast Mantras nor gain Attunements. However, you can still obtain Mantras in the case that you want to use them for deals with [Deep Shrines](../Deep_Shrines.md) (primarily [Shrine of Division](../Deep_Shrines/Shrine_of_Division.md)).
     -   You can no longer equip "elemental weapons."
-    -   For more information, view [Oath: Silentheart](../Oath%253A_Silentheart.md).
-    -   Prerequisites: 25 Strength, 25 Agility // 25 Charisma, combined 75 weapon invest (HVY + MED + LHT ≥ 75), be attunement-less, get gripped by any attunement user, go to the [Beloved Zofia](../Beloved_Zofia.md) and talk to [The Dreadstar](../The_Dreadstar.md).
+    -   For more information, view [Oath: Silentheart](../Oath%253A_Silentheart.md).  
+        
+    -   Prerequisites: 25 Strength, 25 Agility // 25 Charisma, combined 75 weapon invest (HVY + MED + LHT ≥ 75), be attunement-less, get gripped by any attunement user, go to the [Beloved Zofia](../Beloved_Zofia.md) and talk to [The Dreadstar](../The_Dreadstar.md)  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Strength\] \[Agility\] \[Charisma\] \[Light Weapon\] \[Medium Weapon\] \[Heavy Weapon\] \[+Health\] \[+Posture\] \[+PEN\]
 
--   Ankle Cutter \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - You can now do a special ground slash while sliding, applying a temporary speed debuff to those hit, and applying **[Grounded](../Status_Effects.md#grounded)**.
+-   **Ankle Cutter** \[Oath Talent\] - You can now do a special ground slash while sliding, applying a temporary speed debuff to those hit, and applying **[Grounded](../Status_Effects.md#grounded)**.
     -   The Grounded status prevents jumping.
     -   Deals fixed damage with innate bleed.
-    -   Attack speed scales on your weapon's swingspeed stat.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Attack speed scales on your weapon's swingspeed stat.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Bleed\] \[Debuff\] \[Weapon Attack\]
 
--   Dread Fighter \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Parrying and getting hit by mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now give you stacks of **[Dread](../Status_Effects.md#dread)**. Each stack lasts for 15 seconds.
-    -   Stacks of dread are represented as a halo that grows from your chest. Each stack makes the halo larger and adds 5% Mantra resistance. Stacks up to 5 times for 25% Mantra resistance.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+-   **Dread Fighter** \[Oath Talent\] - Parrying and getting hit by mantras now give you stacks of **[Dread](../Status_Effects.md#dread)**. Each stack lasts for 15 seconds.
+    -   Stacks of dread are represented as a halo that grows from your chest. Each stack makes the halo larger and adds 5% Mantra resistance. Stacks up to 5 times for 25% Mantra resistance.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Damage Resistance\] \[Mantra\] \[Parry\]
 
--   Flow State \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Enter a moment of extreme focus in which you can change the windup of your special attacks with the correct timing.
+-   **Flow State** \[Oath Talent\] - Enter a moment of extreme focus in which you can change the windup of your special attacks with the correct timing.
     -   Grants a Talent tool that when used just before using a Silentheart move, it will modify the base behavior of the move.
     -   Increases the damage of most Silentheart moves.
     -   Mayhem variants autogrip when buffed with Flow State.
     -   Often lowers the windup of your Silentheart abilities.
-    -   Active for 2 seconds. 15s CD, landing a Flow State-enhanced Silentheart ability refreshes Flow State's cooldown.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Active for 2 seconds. 15s CD, landing a Flow State-enhanced Silentheart ability refreshes Flow State's cooldown.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Tool\]
 
--   Mayhem \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Initiate a special dash attack by pressing M1 during the start of your dodge.
+-   **Mayhem** \[Oath Talent\] - Initiate a special dash attack by pressing M1 during the start of your dodge.
     -   Movesets and damage differ depending on the weapon type; Light, Medium, or Heavy.
+    -   The damage of this ability scales on your respective weapon investment stat (e.g. Light Weapon if youre using a Light Weapon).
     -   11s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
     -   Capable of auto-gripping with Flow State active.
-    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Dodge\] \[Investment Scaling\] \[Weapon Attack\]
 
--   Merciless Blade \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Increases your Execution speed by 40%.
-    -   Reduces the animation duration for Executing down to 1.8 seconds (from 3).
-    -   Prerequisite: [Oath: Silentheart](../Oath%253A_Silentheart.md)
+-   **Merciless Blade** \[Oath Talent\] - Increases your Execution speed by 40%.
+    -   Reduces the animation duration for Executing down to 1.8 seconds (from 3).  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md)  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Grip\]
 
--   Relentless Hunt \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - M1 while doing an Aerial Attack to initiate a special gap closer attack.
+-   **Relentless Hunt** \[Oath Talent\] - M1 while doing an Aerial Attack to initiate a special gap closer attack.
     -   Movesets differ depending on the weapon type; Light, Medium, or Heavy.
+    -   The damage of this ability scales on your respective weapon investment stat (e.g. Light Weapon if youre using a Light Weapon).
     -   11s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
     -   Has faster windup with Flow State active. Useful for mixups.
     -   Movesets and damage differ depending on weapon type; Light, Medium, or Heavy.
-    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Aerial Attack\] \[Investment Scaling\] \[Weapon Attack\]
 
--   Rising Star \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Press Ctrl + M2 to activate a special uppercut attack.
+-   **Rising Star** \[Oath Talent\] - Press Ctrl + M2 to activate a special uppercut attack.
     -   Procs all "on uppercut" Talents.
     -   Movesets and damage differ depending on the weapon type; Light, Medium, or Heavy.
+    -   The damage of this ability scales on your respective weapon investment stat (e.g. Light Weapon if youre using a Light Weapon).
     -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   12s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   12s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Investment Scaling\] \[Uppercut\] \[Weapon Attack\]
 
--   Silent Cascade \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Landing physical attacks on an opponent charges up your Silent Cascade, a devastating barrage that can be released with Ctrl + M2.
+-   **Silent Cascade** \[Oath Talent\] - Landing physical attacks on an opponent charges up your Silent Cascade, a devastating barrage that can be released with Ctrl + M2.
     -   Landing 8 weapon attacks or Silentheart abilities will grant the Silent Cascade status effect for 30 seconds.
-    -   Your next uppercut while you have the Silent Cascade status effect will perform the Silent Cascade attack.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Your next uppercut while you have the Silent Cascade status effect will perform the Silent Cascade attack.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Uppercut\]
 
--   True Vantage \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - [Venting](../Combat_Mechanics.md#tempo) makes you invisible briefly, as well as boosting your speed.
-    -   Changes your Vent color to align with your Oath Cosmetic color. Can be [dyed](../Dye_Packet.md).
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+-   **True Vantage** \[Oath Talent\] - [Venting](../Combat_Mechanics.md#tempo) makes you invisible briefly, as well as boosting your speed.
+    -   Changes your Vent color to align with your Oath Cosmetic color. Can be [dyed](../Dye_Packet.md).  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Speed Boost\] \[Vent\]
 
--   Unmatched Dexterity \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Press X to Quick Swap between weapons within your toolbar.
-    -   Selects a random weapon on your hotbar to equip.
+-   **Unmatched Dexterity** \[Oath Talent\] - Press X to Quick Swap between weapons within your toolbar.
+    -   On use, your current weapon is swapped with a random weapon on your hatbar that you meet the requirements of.
     -   Works on offhand weapons.
     -   This Talent passively allows Silenthearts to manually swap equipment and weapons while in danger as well.
-    -   Notably, the [Curse of the No Life King](../Curse_of_the_No_Life_King.md) and [Curse of Void](../Curse_of_Void.md) curse effects of having a **[Cursed](../Status_Effects.md#cursed)** (stained) healthbar have their durations extended for 60 seconds upon taking damage. This means you cannot avoid being sent to [the Depths](../The_Depths.md) by swapping swapping to a non-cursed weapon just before being knocked Unconscious.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Notably, the [Curse of the No Life King](../Curse_of_the_No_Life_King.md) and [Curse of Void](../Curse_of_Void.md) curse effects of having a **[Cursed](../Status_Effects.md#cursed)** (stained) healthbar have their durations extended for 60 seconds upon taking damage. This means you cannot avoid being sent to [the Depths](../The_Depths.md) by swapping swapping to a non-cursed weapon just before being knocked Unconscious.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\]
 
--   Vengeful Pursuit \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Your running attacks that don't hit send out a special mid-range crescent projectile that slows on hit. Tracks onto those with their backs turned to you.
+-   **Vengeful Pursuit** \[Oath Talent\] - Your running attacks that don't hit send out a special mid-range crescent projectile that slows on hit. Tracks onto those with their backs turned to you.
     -   8 second cooldown.
-    -   Base damage and scaling depend on your current weapon's type; Light, Medium, or Heavy.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Base damage and scaling depend on your current weapon's type; Light, Medium, or Heavy. Has Strength scaling.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Debuff\] \[Investment Scaling\] \[Running Attack\] \[Weapon Attack\]
 
 ### Silvertongue
 
--   _Golden Tongue_ \[Rare Talent, Charisma\] - Typing or using a gesture gives a random buff to you and those around you. (60 second cooldown)
+-   **Golden Tongue** \[Rare Talent\] - Typing or using a gesture gives a random buff to you and those around you. (60 second cooldown)
     -   Sending a message in chat or using an emote will proc this Talent.
     -   Can either restore 30% of max ether or grant 10% damage reduction for 30 seconds. The damage reduction effect does not stack with [Reinforce](../Attunement-less.md#reinforce).
     -   The buff is random for each person affected.
-    -   Has a 70 second cooldown at 0 Charisma, with every point of Charisma reducing its cooldown by 0.25 seconds. This has a 66.25 second cooldown at 15 Charisma, 60 second cooldown at 40 Charisma, and 45 second cooldown at 100 Charisma.
-    -   Prerequisite: 40 Charisma
+    -   Has a 70 second cooldown at 0 Charisma, with every point of Charisma reducing its cooldown by 0.25 seconds. This has a 66.25 second cooldown at 15 Charisma, 60 second cooldown at 40 Charisma, and 45 second cooldown at 100 Charisma.  
+        
+    -   Prerequisites: 40 Charisma  
+        
+    -   Tags: \[Charisma\] \[Damage Resistance\] \[Investment Scaling\] \[Scale-down\] \[Support\]
 
--   Snake Oil \[Common Talent, Charisma\] - Gain 40% more Notes from selling items. This is getting downright criminal. But I'm just a talent description, I can't stop you.
-    -   Prerequisite: 30 Charisma
+-   **Snake Oil** \[Common Talent\] - Gain 40% more Notes from selling items. This is getting downright criminal. But I'm just a talent description, I can't stop you.
+    
+    -   Prerequisites: 30 Charisma  
+        
+    -   Tags: \[Charisma\] \[Economy\]
 
 ### Snowdrifter
 
@@ -980,189 +1029,275 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Songmaster
 
--   _**Absolute Pitch**_ \[Advanced Talent, Intelligence\] - You can cast Ritual Mantras instantly.
+-   **Absolute Pitch** \[Advanced Talent\] - You can cast Ritual Mantras instantly.
     -   Removes the ritual cast on all ritual cast Mantras.
-    -   If you have less than 100 Intelligence, the number of ritual keys will be halved instead, rounding up if necessary.
-    -   Prerequisite: 100 Intelligence
+    -   If you have less than 100 Intelligence, the number of ritual keys will be halved instead, rounding up if necessary.  
+        
+    -   Prerequisites: 100 Intelligence  
+        
+    -   Tags: \[Intelligence\] \[Mantra\] \[Scale-down\]
 
--   _**Ether Overdrive**_ \[Advanced Talent, Intelligence\] - Gain 5% extra PEN and remove the cap on your PEN. Go beyond your limits.
+-   **Ether Overdrive** \[Advanced Talent\] - Gain 5% extra PEN and remove the cap on your PEN. Go beyond your limits.
     -   The additional 5% PEN scales with your Intelligence, only granting the full +5% PEN at 90 Intelligence.
-    -   This removes the 50% Mantra PEN cap.
-    -   Prerequisite: 90 Intelligence
+    -   This removes the 50% Mantra PEN cap.  
+        
+    -   Prerequisites: 90 Intelligence  
+        
+    -   Tags: \[Intelligence\] \[PEN\] \[Scale-down\]
 
 ### Soulbreaker
 
--   [**Oath: Soulbreaker**](../Oath%253A_Soulbreaker.md) - The sum of your fragments is greater than the whole. Though your very being is splintered and threatening to drift apart, every shard of you Vows to remain One. Your Oath is a solvent that joins all of your distinct selves into the gestalt you (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
+-   **Oath: Soulbreaker** \[Oath Talent\] - The sum of your fragments is greater than the whole. Though your very being is splintered and threatening to drift apart, every shard of you [Vows](../Glossary.md#vows) to remain One. Your Oath is a solvent that joins all of your distinct selves into the gestalt you. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
     -   Gives your [Murmur: Ardour](../Murmur%253A_Ardour.md) a new visual effect; a crackling purple lightning visual on your weapon. Additionally your Ardour will provide a 5% damage buff to light attacks and criticals with the M1 tag instead of the base 2.5%.
-    -   Upon obtaining this Oath, you will additionally gain the other two Murmurs you did not have, [Ardour Scream](../Talents.md#ardour-scream), and [Spotter](../Talents.md#spotter) for free. Keep in mind that Spotter cannot be used without its prerequisite Talent, [Callout](../Talents.md#callout).
-    -   For more information, view [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md).
+    -   Upon obtaining this Oath, you will additionally gain the other two [Murmurs](../Murmur.md) you did not have, [Ardour Scream](../Talents.md#ardour-scream), and [Spotter](../Talents.md#spotter) for free. Keep in mind that Spotter cannot be used without its prerequisite Talent, [Callout](../Talents.md#callout).
+    -   For more information, view [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md).  
+        
     -   Prerequisites: Combined 50 Charisma/Willpower total (CHA + WLL ≥ 50), and any [Murmur](../Murmur.md). The rest of the requirements depends on the obtainment method.
         -   **Yunshul method**: Additional requirements: very high Ally reputation with [Etris](../Etris.md), a [Resonance](../Resonance.md), and have a Yun'shul Wish. **Obtainment method**: Step 1: Talk to [Theadre](../Theadre.md) about The King being a God. Step 2: Talk to [Bookkeeper Andros](../Bookkeeper_Andros.md) about The King's Ardour. Step 3: Go to [Yun'shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and unlock it "For now I am one, but I wish to be three."
-        -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<../Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](../Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<../Sinner's_Ash.md>) in [Duke Erisia's Manor](<../Duke_Erisia's_Manor.md>) before you get teleported out.
+        -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<../Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](../Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<../Sinner's_Ash.md>) in [Duke Erisia's Manor](<../Duke_Erisia's_Manor.md>) before you get teleported out.  
+            
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] \[Rhythm\] \[Tacet\]
 
--   Soul Infusion \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
+-   **Soul Infusion** \[Oath Talent\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
     -   Reduces Ardour Scream's minimum Ether to cast from 100% ether to 40%. It will still drain all of your Ether however.
     -   You automatically use Ardour Scream for free upon finishing an execution.
-    -   Grants a unique visual and sound effect to your Ardour Scream and massively increases its range.
-    -   Purple lightning particles are left on knocked players after the secondary effect of this Talent procs.
-    -   You perform grips much faster and have a unique grip animation. The grip animation approximately takes 1.8 seconds to complete, which is even faster than using [Reaper](../Blood_Scourge.md).
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
+    -   Grants a unique visual and sound effect to your Ardour Scream and massively increases its range. Additionally, the color of your Ardour Scream will now align with your Oath Cosmetic's [dye](../Dye_Packet.md).
+    -   Purple lightning particles are left on Unconscious humanoids after the secondary effect of this Talent procs.
+    -   You perform manual executions much faster and have a unique execution animation. The grip animation approximately takes 1.8 seconds to complete, which is even faster than using [Blood Scourge](../Blood_Scourge.md).  
+        
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information  
+        
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Ardour\] \[Debuff\] \[Grip\]
 
--   Formless \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Teleport to a location within your Tacet bubble. Receive a slight speed boost when activating Tacet.
+-   **Formless** \[Oath Talent\] - Teleport to a location within your Tacet bubble. Receive a slight speed boost when activating Tacet.
     -   Grants a Talent tool that activates Formless on cast. After an animation and a fairly long delay, you will teleport to your cursor's location. Cannot teleport yourself outside of the range of your Tacet bubble.
     -   Formless can only be used during Tacet, and will end your Tacet upon successful teleport.
-    -   Formless costs 50 Ether and has a 5 second cooldown.
+    -   Formless' tool costs 50 Ether and has a 5 second cooldown.
     -   Because Formless' maximum teleportation distance is determined by the size of your Tacet bubble, having low or even negative [stealth](../Stealth.md) is a viable option.
     -   The speed boost granted upon activating Tacet lasts 2.5 seconds and is retained upon exiting Tacet.
-    -   Outside of Tacet's innate cooldown, the speed boost for activating it has no cooldown.
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
+    -   Outside of Tacet's innate cooldown, the speed boost for activating it has no cooldown.  
+        
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information  
+        
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Speed Boost\] \[Tacet\] \[Tool\]
 
--   Heart Reverb \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Those picked up by your Rhythm are marked for 8 seconds. Whenever an opponent dodges your attack, detect their rhythm and vigor. You can use Rhythm while standing.
+-   **Heart Reverb** \[Oath Talent\] - Those picked up by your Rhythm are marked for 8 seconds. Whenever an opponent dodges your attack, detect their rhythm and vigor. You can use Rhythm while standing.
     -   After activating Rhythm, it won't deactivate unless manually toggled or if you get hit.
     -   If your Rhythm detects a player who's performing an action, it will put a red highlight on them for 8 seconds. 3 second cooldown. This highlight can be seen through walls and can detect players from very far away, even further than your Rhythm range.
-    -   When someone would dodge through one of your attacks, their health and posture will be shown in text as a percentage.
-    -   Unlike base Rhythm, the visual HP and posture percentages works on players with the Not a Scratch Talent.
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
+    -   When someone would dodge through one of your attacks, their current health and posture percentage will be shown next to their character.
+    -   Unlike base Rhythm, the visual HP and posture percentages works on players with the [Not a Scratch](../Talents.md#not-a-scratch) Talent.  
+        
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information  
+        
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Dodge\] \[Rhythm\]
 
 ### Soul Converter
 
--   Bloodiron Spirit \[Common Talent\] - You regain some Armor upon killing enemies. (+5 Health)
-    -   Any kill gives you 2.5% of your total armor durability.
+-   **Bloodiron Spirit** \[Rare Talent\] - You regain some Armor upon killing enemies. (+5 Health)
+    -   Any kill restores 2.5% of your total armor durability.
     -   Also restores Natural Armor durability on kill.
-    -   Stacks with [Bloodiron Ring](../Bloodiron_Ring.md), which has the same effect.
+    -   Stacks with [Bloodiron Ring](../Bloodiron_Ring.md), which has the same effect.  
+        
+    -   Prerequisites: None  
+        
+    -   Tags: \[+Health\] \[Armor Durability\] \[Grip\]
 
 ### Specter
 
--   Haunted Path: Specter \[Common Talent, Galebreathe\] - Build up spectral energy by performing successful dodges and landing Wind mantras. Your abilities no longer suffocate enemies.
-    -   Turns your [Galebreathe](../Galebreathe.md) white ([Curved Blade of Winds](../Curved_Blade_of_Winds.md), [Wraithclaw](../Wraithclaw.md), Mantras, [Winded](../Status_Effects.md#winded), etc.).
+-   **Haunted Path: Specter** \[Common Talent\] - Build up spectral energy by performing successful dodges and landing Wind mantras. Your abilities no longer suffocate enemies.
+    -   Turns your [Galebreathe](../Galebreathe.md) white (Attuned weapons, Mantras, [Winded](../Status_Effects.md#winded), etc.).
     -   Increases the potency of the [Winded](../Status_Effects.md#winded) effect from a 5% swing speed reduction to 15%.
+    -   You gain a meter called "Spectral Gauge" above your Posture on your UI. This meter will fill as you land Galebreathe Mantras and dodge attacks. This meter is a resource for [Phantom Step](../Talents.md#phantom-step).
     -   Any Talent that **requires** you to have suffocated an enemy beforehand to activate, such as [Silencer's Song](../Talents.md#silencers-song) or [Stifled Jump](../Talents.md#stifled-jump), will be unable to, making them not worth taking.
-    -   Any Talent or Mantra that **applies** suffocation will have the status effect replaced with a Haunted Phantom.
-    -   Prerequisites: [Haunted Gale](../Talents.md#haunted-gale), 50 Galebreathe
-    -   Mutual exclusives: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)
+    -   Any Talent or Mantra that **applies** suffocation will have the status effect replaced with a Haunted Phantom.  
+        
+    -   Prerequisites: [Haunted Gale](../Talents.md#haunted-gale), 50 Galebreathe  
+        
+    -   Mutual Exclusives: [Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
+        
+    -   Tags: \[Galebreathe\] \[Attunement Path\] \[Dodge\] \[Mantra\]
 
--   Apparitions \[Common Talent, Galebreathe\] - Your Haunted Phantoms become Apparitions that apply **[Winded](../Status_Effects.md#winded)** on hit. Apparitions cannot be parried if you are in **[Phantom Step](../Status_Effects.md#phantom-step)**.
+-   **Apparitions** \[Common Talent\] - Your Haunted Phantoms become Apparitions that apply **[Winded](../Status_Effects.md#winded)** on hit. Apparitions cannot be parried if you are in **[Phantom Step](../Status_Effects.md#phantom-step)**.
     -   Apparitions can be parried in "Phantom step" (Possibly a bug)
     -   Landing an ability that would normally apply [Suffocation](../Status_Effects.md#suffocation) or landing a Galebreathe Mantra during [Haunted Gale](../Status_Effects.md#haunted) creates an Apparition.
-    -   Apparitions have the same stats as Haunted Gale's Ghosts, with 15 base damage and 5 Galebreathe scaling. Though, their model is very different and Apparitions can proc Specter Talents.
-    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 50 Galebreathe
+    -   Apparitions have the same stats as Haunted Gale's Ghosts, with 10 base damage and 5 Galebreathe scaling. Though, their model is very different and Apparitions can proc Specter Talents.  
+        
+    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 50 Galebreathe  
+        
+    -   Tags: \[Galebreathe\] \[Debuff\]
 
--   Phantom Step \[Common Talent, Galebreathe\] - Press X to begine running at high speeds. While in Phantom Step, your dashes transform into Gale Dashes. (Must have at least 10% Spectral Gauge)
+-   **Phantom Step** \[Common Talent\] - Press X to begine running at high speeds. While in Phantom Step, your dashes transform into Gale Dashes. (Must have at least 10% Spectral Gauge)
     -   Has a 3 second cooldown on activation.
     -   Passively drains your Spectral Gauge while active.
     -   Grants a speed boost for the full duration.
     -   Phantom Step dashes have an extended travel distance and increased i-frames, however they will end early if you attack.
-    -   Phantom Step dashes have a 3 second cooldown.
-        -   Phantom Step dashes and Gale Dashes have separate cooldowns.
-    -   Phantom Step dashes can proc Cyclone Blade.
-    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 55 Galebreathe
+    -   Phantom Step dashes have a 3 second cooldown. This cooldown is separate from [Air Pressure](../Talents.md#air-pressure)'s Gale Dashes.
+    -   Phantom Step dashes can proc [Cyclone Blade](../Talents.md#cyclone-blade).  
+        
+    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 55 Galebreathe  
+        
+    -   Tags: \[Galebreathe\] \[Dodge\] \[Speed Boost\]
 
--   _Vanishing Wraith_ \[Rare Talent, Galebreathe\] - Your 'Aerial Attacks' while in Phantom Step will now teleport you behind your target
-    -   Prerequisites: [Phantom Step](../Talents.md#phantom-step), 60 Galebreathe
+-   **Vanishing Wraith** \[Rare Talent\] - Your 'Aerial Attacks' while in Phantom Step will now teleport you behind your target.
+    
+    -   Prerequisites: [Phantom Step](../Talents.md#phantom-step), 60 Galebreathe  
+        
+    -   Tags: \[Galebreathe\] \[Aerial Attack\] \[Weapon Attack\]
 
--   _**Possession**_ \[Advanced Talent, Galebreathe\] - After an apparition hits an enemy, receive 7.5% posture damage on all Galebreath attacks for 8 seconds. If the apparition hits while you have Phantom Step active, receive a 7.55% chip damage buff for 6 seconds.
+-   **Possession** \[Advanced Talent\] - After an apparition hits an enemy, receive 7.5% posture damage on all Galebreath attacks for 8 seconds. If the apparition hits while you have Phantom Step active, receive a 7.55% chip damage buff for 6 seconds.
     -   Only applies to Galebreathe Mantras.
-    -   The posture damage and chip damage buffs have reduced effects if you have under 75 Galebreathe.
-    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 75 Galebreathe
+    -   The posture damage and chip damage buffs have reduced effects if you have under 75 Galebreathe.  
+        
+    -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 75 Galebreathe  
+        
+    -   Tags: \[Galebreathe\] \[Chip Damage\] \[Posture Damage Buff\]
 
 ### Starkindred
 
--   [**Oath: Starkindred**](../Oath%253A_Starkindred.md) - You vow to feel the knowledge of all that is, all at once. Your heart beats with the world itself, as the Stars above watch over you. (+8 Health, +2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   For more information, view [Oath: Starkindred](../Oath%253A_Starkindred.md).
-    -   Prerequisites: 40 Strength, talk to Samael in the [Derelict Highchurch](../Derelict_Highchurch.md) (Songseeker Wilds) and kill [Iblis, The Fallen Angel](../Iblis,_The_Fallen_Angel.md), then return to [Samael](../Samael.md).
+-   **Oath: Starkindred** \[Oath Talent\] - You [vow](../Glossary.md#vows) to feel the knowledge of all that is, all at once. Your heart beats with the world itself, as the Stars above watch over you. (+8 Health, +2 Combat Mantra Slots, +5% PEN)
+    -   For more information, view [Oath: Starkindred](../Oath%253A_Starkindred.md).  
+        
+    -   Prerequisites: 40 Strength, talk to Samael in the [Derelict Highchurch](../Derelict_Highchurch.md) (Songseeker Wilds) and kill [Iblis, The Fallen Angel](../Iblis,_The_Fallen_Angel.md), then return to [Samael](../Samael.md)  
+        
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Strength\] \[+Health\] \[+Mantra Slots\] \[+PEN\]
 
--   Death From Above \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
+-   **Death From Above** \[Oath Talent\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
-    -   Deals moderate Slash damage and posture damage per hit.
-    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
+    -   Deals moderate Slash damage and posture damage per hit.  
+        
+    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
+        
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Dodhe\] \[Feint\]
 
--   Ichor Imbuement \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Using a Starkindred mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while your wings are not out increases the damage they deal by 2 times.
+-   **Ichor Imbuement** \[Oath Talent\] - Using a Starkindred mantra while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.
-    -   This Talent is extremely situational, as your wings will be equipped upon casting a Starkindred Mantra or using Death From Above, regardless of it hits or not, and there is no way to deactivate your wings once they are out.
-    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
+    -   This Talent is extremely situational, as your wings will be equipped upon casting a Starkindred Mantra or using Death From Above, regardless of it hits or not, and there is no way to deactivate your wings once they are out.  
+        
+    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
+        
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] Damage Buff\] \[Mantra\]
 
 ### Static Weaver
 
--   Static Link \[Common Talent, Intelligence, Thundercall\] - Flourishing or uppercutting an enemy creates a static link between you and your enemy.
+-   **Static Link** \[Common Talent\] - Flourishing or uppercutting an enemy creates a static link between you and your enemy.
     -   Static Link lasts 15 seconds.
     -   The links are non-refreshable, meaning you'll need to wait until after the duration ends to reapply the status effect.
-    -   Prerequisites: 40 Thundercall, 15 Intelligence
+    -   Many Talents utilize Static Links. Search these Talents with the \[Static Link\] Talent tag!  
+        
+    -   Prerequisites: 15 Intelligence, 40 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Thundercall\] \[Flourish\] \[Static Link\] \[Uppercut\] \[Weapon Attack\]
 
--   Jumper Cables \[Common Talent, Fortitude, Thundercall\] - Being made **[Unconscious](../Status_Effects.md#unconscious)** with an active tether allows you to steal health from a tethered target and not be made **[Unconscious](../Status_Effects.md#unconscious)**.
-    -   Whenever you would get knocked but have a tether active, steal HP from the latest static linked target to survive the hit.
+-   **Jumper Cables** \[Common Talent\] - Being made **[Unconscious](../Status_Effects.md#unconscious)** with an active tether allows you to steal health from a tethered target and not be made **[Unconscious](../Status_Effects.md#unconscious)**.
+    -   Whenever you would get knocked Unconscious but have a tether active, steal HP from the latest static linked target to survive the hit.
     -   Deals 30 true damage to the Jumper Cables victim, and heals you for 30 health.
     -   Nullifies the damage that the hit would have done.
     -   The Static Link is removed on proc.
-    -   45 second cooldown.
-    -   Prerequisites: Static Link, 40 Thundercall, 20 Fortitude
+    -   45 second cooldown.  
+        
+    -   Prerequisites: [Static Link](../Talents.md#static-link), 20 Fortitude, 40 Thundercall  
+        
+    -   Tags: \[Fortitude\] \[Intelligence\] \[Thundercall\] \[Static Link\] \[Sustain\] \[True Damage\]
 
--   Link Conduction \[Common Talent, Thundercall\] - While you have active tethers your lightning mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] cost less ether.
-    -   Each active link reduces the Ether cost of your Thundercall Mantras by 30%.
-    -   Prerequisites: Static Link, 65 Thundercall
+-   **Link Conduction** \[Common Talent\] - While you have active tethers your lightning mantras cost less ether.
+    -   Each active link reduces the Ether cost of your Thundercall Mantras by 30%.  
+        
+    -   Prerequisites: [Static Link](../Talents.md#static-link), 65 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Thundercall\] \[Mantra\] \[Static Link\]
 
--   Static Ace \[Common Talent, Thundercall\] - Using [Lightning Stream](../Thundercall.md#lightning-stream) with an active tether link targets your closest active link.
+-   **Static Ace** \[Common Talent\] - Using [Lightning Stream](../Thundercall.md#lightning-stream) with an active tether link targets your closest active link.
     -   Using Lightning Stream with a tether will instantly grab the target with no travel time.
-    -   Actually target the first active tether, not the closest.
-    -   Prerequisites: [Lightning Stream](../Thundercall.md#lightning-stream) (Mantra), Static Link, 70 Thundercall
+    -   Targets the first active tether, not the closest.  
+        
+    -   Prerequisites: [Lightning Stream](../Thundercall.md#lightning-stream) (Mantra), [Static Link](../Talents.md#static-link), 70 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Mantra\] \[Static Link\]
 
--   Static Allure \[Common Talent, Intelligence, Thundercall\] - Having two active tethers will cause the previous tethered enemy to get magnetized to your newest tethered enemy, also increases the duration of tethers by 15 seconds.
+-   **Static Allure** \[Common Talent\] - Having two active tethers will cause the previous tethered enemy to get magnetized to your newest tethered enemy, also increases the duration of tethers by 15 seconds.
     -   The magnetization instantly procs upon applying a second Static Link.
-    -   The Static Link duration increase is only applied to the Static Link that procced the magnetization effect.
-    -   Prerequisites: Static Link, 50 Thundercall, 15 Intelligence
+    -   The Static Link duration increase is only applied to the Static Link that procced the magnetization effect.  
+        
+    -   Prerequisites: [Static Link](../Talents.md#static-link), 15 Intelligence, 50 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Thundercall\] \[Static Link\]
 
 ### Stormcaller
 
--   Storm Link \[Common Talent, Dual Attunement, Galebreathe, Thundercall\] - While you have a Static Link on someone, your Wind mantras that hit them are imbued with flashes of Lightning.
-    -   Adds a secondary instance of damage to your Galebreathe Mantras if they hit a Static Linked target. This deals 10% of your attack's scaled damage as Thundercall damage.
-    -   This does not allow your Galebreathe Mantras to proc any Thundercall Talents or status effects.
-    -   Prerequisites: Static Link, 60 Thundercall, 50 Galebreathe
+-   **Storm Link** \[Common Talent\] - While you have a Static Link on someone, your Wind mantras that hit them are imbued with flashes of Lightning.
+    -   Adds a secondary instance of damage to your Galebreathe Mantras if they hit a Static Linked target. This deals 10% of your attack's scaled damage as Thundercall damage with no cooldown.
+    -   The Thundercall damage from this Talent cannot be buffed through damage modifiers.
+    -   This does not allow your Galebreathe Mantras to proc any Thundercall Talents or status effects.  
+        
+    -   Prerequisites: [Static Link](../Talents.md#static-link), 50 Galebreathe, 60 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Galebreathe\] \[Thundercall\] \[Mantra\] \[Multi-Attunement\] \[Static Link\]
 
 ### Sturdy Resolve
 
--   Grasp on Reality \[Common Talent, Fortitude, Willpower\] - Damage taken from insanity is reduced.
-    -   Reduce damage taken from the Tier 2 insanity effect, Scratching.
-    -   Prerequisites: 25 Fortitude, 5 Willpower
-    -   The [Celtor Commander Helm](../Celtor_Commander_Helm.md) equipment has this Talent.
+-   **Grasp on Reality** \[Common Talent\] - Damage taken from insanity is reduced.
+    -   Halves the damage from Panicking (tier 2) and Scratching (tier 3) insanity effects.  
+        
+    -   Prerequisites: 25 Fortitude, 5 Willpower  
+        
+    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Celtor Commander Helm](../Celtor_Commander_Helm.md)  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[Damage Resistance\] \[Sanity\]
 
--   Magical Resolve \[Common Talent, Willpower\] - Being hit increases [Ether](../Ether.md) regen for a short duration, the strength of the regen scales off your Willpower. (+7 Sanity)
+-   **Magical Resolve** \[Common Talent\] - Being hit increases [Ether](../Ether.md) regen for a short duration, the strength of the regen scales off your Willpower. (+7 Sanity)
     -   Does not work on self damage.
-    -   Can be procced multiple times.
-    -   The Ether regen effect is based on your maximum Ether, and it regenerates your ether for that value over 1 second.
-        -   The value is ~1.84% of your maximum Ether at 40 Willpower. Around ~7.36 Ether per proc at 400 maximum Ether.
-        -   The value is ~0.97% of your maximum Ether at 15 Willpower. Around ~3.88 Ether per proc at 400 maximum Ether.
-    -   This effect scales on Willpower, and can be scaled further than 40 Willpower.
-        -   The exact percentage changes can be seen on this calculator: [https://www.desmos.com/calculator/jtdyx1vlsj](https://www.desmos.com/calculator/jtdyx1vlsj) (The red line is the value for the percentages. The green line is for testing purposes, ignore.)
-    -   Prerequisites: 40 Willpower, Battle Tendency
+    -   Upon being hit, this restores 0.2% of your maximum Ether over 1 second. This is increased by 0.04% additively for every 1 Willpower you have, granting 0.8% Ether at 15 Willpower, 1.8% Ether at 40 Willpower, and 4.2% Ether at 100 Willpower.
+    -   This has no cooldown and can be stacked.  
+        
+    -   Prerequisites: [Battle Tendency](../Talents.md#battle-tendency), 40 Willpower  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[+Sanity\] \[Investment Scaling\] \[Scale-down\]
 
--   Unfazed \[Common Talent, Fortitude, Willpower\] - You are more resilient to the side effects of going insane. You no longer Shiver and you Panic with less severity.
-    -   Contrary to the card's description, effect of insanities are delayed by a full tier.
-        -   You now Shiver at Tier 2 insanity instead of Tier 1.
-        -   You now Scratch yourself at Tier 3 insanity instead of Tier 2.
-    -   Prerequisites: Grasp on Reality, 50 Willpower, 50 Fortitude
+-   **Unfazed** \[Common Talent\] - You are more resilient to the side effects of going insane. You no longer Shiver and you Panic with less severity.
+    -   You now Panick at Tier 2 insanity instead of Shivering.
+    -   You will still Scratch at tier 3 insanity, however, as this Talent provides no protection against this.  
+        
+    -   Prerequisites: [Grasp on Reality](../Talents.md#grasp-on-reality), 50 Fortitude, 50 Willpower  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[Sanity\]
 
 ### Superconductor
 
--   Voltaic Conductor \[Common Talent, Dual Attunement, Ironsing, Thundercall\] - Your Thundercall Mantras deal 30% chip damage against enemies with conductor rods.
-    -   Prerequisites: Rending Needle: Conductor, 40 Thundercall, 75 Ironsing
+-   **Voltaic Conductor** \[Common Talent\] - Your Thundercall Mantras deal 30% chip damage against enemies with conductor rods.
+    
+    -   Prerequisites: [Rending Needle: Conductor](../Talents.md#rending-needle-conductor) 75 Ironsing, 40 Thundercall  
+        
+    -   Tags: \[Ironsing\] \[Thundercall\] \[Chip Damage\] \[Mantra\]
 
 ### Survival Kit
 
--   Cook's Kit \[Common Talent, Fortitude, Mind\] - Each food item's max quantity is increased by 5. Your kit comes with a lighter. (+10 Carry Load)
+-   **Cook's Kit** \[Common Talent\] - Each food item's max quantity is increased by 5. Your kit comes with a lighter. (+10 Carry Load)
     -   You can now light a [Campfire Pit](../Campfire_Pit.md) without the use of a [Flint](../Flint.md) by interacting with it.
     -   The stack limit of all [food](../Food.md) items is increased by 5; from 10 to 15. This stacks with the [Packmule](../Boons_and_Flaws.md#packmule) Boon, allowing you to carry 20 of the same food item.
-    -   The old [Pack Mule](../Cut_Content.md#pack-mule) and [Survival Kit](../Cut_Content.md#survival-kit) Talents were merged into this Talent.
-    -   Prerequisites: 5 Fortitude, 5 Mind (5 Intelligence // 5 Willpower // 5 Charisma).
+    -   The old [Pack Mule](../Cut_Content.md#pack-mule) and [Survival Kit](../Cut_Content.md#survival-kit) Talents were merged into this Talent.  
+        
+    -   Prerequisites: 5 Fortitude, 5 Mind (5 Intelligence // 5 Willpower // 5 Charisma)  
+        
+    -   Tags: \[Foritude\] \[Mind\] \[+Carry Load\] \[Food\]
 
--   Iron Gut \[Common Talent, Fortitude // Willpower\] - You have resistance against being poisoned by foods.
-    -   Does not work when eating [Pufferfish](../Pufferfish.md) (gamebreaking).
-    -   Prerequisites: 20 Fortitude // 20 Willpower, vomit once
-    -   The [Herbalist's Hat](<../Herbalist's_Hat.md>) and [Big Herbalist's Hat](<../Big_Herbalist's_Hat.md>) equipment have this Talent.
+-   **Iron Gut** \[Common Talent\] - You have resistance against being poisoned by foods.
+    -   You no longer vomit when eating most raw or inedible food ingredients.
+    -   Does not work when eating [Pufferfish](../Pufferfish.md) (gamebreaking).  
+        
+    -   Prerequisites: 20 Fortitude // 20 Willpower, vomit once  
+        
+    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Herbalist's Hat](<../Herbalist's_Hat.md>) and [Big Herbalist's Hat](<../Big_Herbalist's_Hat.md>)  
+        
+    -   Tags: \[Fortitude\] \[Willpower\] \[Food\]
 
--   Termite \[Common Talent, Unlockable Talent, Fortitude, Willpower\] - You can eat things most would consider inedible. (+3 Health)
-    -   Allows user to eat [Sticks](../Stick.md), [Bamboo](../Bamboo_Bundle.md), [Beeswax](../Beeswax.md), [Coral](../Alestrian_Coral.md), [Spider Eggs](../Spider_Egg.md), [Pristine Lotus](../Pristine_Lotus.md), and every [Ore](../Ores.md).
-    -   Unlock requirement: Wipe with the Iron Gut Talent (can't be given by armor)
+-   **Termite** \[Common Talent\] - You can eat things most would consider inedible. (+3 Health)
+    -   Allows user to eat [Sticks](../Stick.md), [Bamboo](../Bamboo_Bundle.md), [Beeswax](../Beeswax.md), [Coral](../Alestrian_Coral.md), [Spider Eggs](../Spider_Egg.md), [Pristine Lotus](../Pristine_Lotus.md), and every [Ore](../Ores.md) to gain a small amount of sustenance.  
+        
     -   Prerequisites: 20 Fortitude, 10 Willpower
+        -   Unlock requirement: Wipe with [Iron Gut](../Talents.md#iron-gut) (cannot be given by an Equipment item)  
+            
+    -   Tags: \[Fortitude\] \[Willpower\] \[+Health\] \[Food\] \[Unlockable Talent\]
 
 ### Swiftshade
 

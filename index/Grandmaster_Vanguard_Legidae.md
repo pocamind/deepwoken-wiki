@@ -4,8 +4,6 @@ revid: 224786
 source: https://deepwoken.fandom.com/wiki/Grandmaster_Vanguard_Legidae
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Tiran NPCs, Individuals with He/him pronouns, In progress with reason, InProgressPages, Pathfinder Exclusive, NPCs, NPCs located in the Etrean Luminant]
-notices:
-  - This page is currently being worked on. Potentially more dialogue that has yet to be found.
 ---
 
 # Grandmaster Vanguard Legidae
@@ -18,6 +16,12 @@ notices:
 | pronouns | He/him |
 | location | Alsin's Landing |
 | affiliation | The Justicar |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Potentially more dialogue that has yet to be found.
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

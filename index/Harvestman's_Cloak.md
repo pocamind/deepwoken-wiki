@@ -4,8 +4,6 @@ revid: 235516
 source: https://deepwoken.fandom.com/wiki/Harvestman's_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Equipment, Torso, Hallowtide, Equipment with Exclusive Talents, Equipment with Talents, Event Item]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Harvestman's Cloak
@@ -27,6 +25,14 @@ notices:
 | pass down | Yes |
 | obtainment | Any Blacksmith if you have the Harvestman Hallowtide Medal [5 Crowns ], The Harvestman |
 | description | According to the various folk beliefs of Lumen, to ensure a successful harvest, a farmer must offer their prayer to an effigy of the Harvestman. Made from dried straws of Ichorgrass, it is said that on rare occasion, these effigies can come to life - a true blessing from the Harvestman himself. |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 Harvestman Set
 

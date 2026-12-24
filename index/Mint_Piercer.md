@@ -1,6 +1,6 @@
 ---
 title: Mint Piercer
-revid: 238319
+revid: 238377
 source: https://deepwoken.fandom.com/wiki/Mint_Piercer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Light Weapons, Event Item, Kyrsmas]
@@ -13,7 +13,7 @@ categories: [Event Only Content, Weapons, Criticals with M1 tag, "Weapons with M
 | type | Rapier |
 | damage type | Slash |
 | requirements | LHT: 75 |
-| damage | 16 |
+| damage | 16 + 2.4 BLD |
 | scaling | LHT: 7.5 |
 | posture damage | 4 |
 | range | 8.5 Lunge |

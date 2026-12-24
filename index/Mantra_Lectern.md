@@ -4,8 +4,6 @@ revid: 209277
 source: https://deepwoken.fandom.com/wiki/Mantra_Lectern
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages, Mechanics, Mantras]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Mantra Lectern
@@ -13,6 +11,12 @@ notices:
 | Mantra Lectern | |
 |---|---|
 | usage | Modifying, Levelling, and Naming Mantras |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 ## Description
 

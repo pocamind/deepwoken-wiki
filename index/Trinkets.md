@@ -4,8 +4,6 @@ revid: 220100
 source: https://deepwoken.fandom.com/wiki/Trinkets
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages, Currency, Mechanics]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Trinkets
@@ -14,6 +12,12 @@ notices:
 |---|---|
 | usage | -Exchange for Notes at Antiquarians |
 | obtainment | Chests & Sacks, Killing players, World Bosses, Random Encounters |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 “ Curios and valuable items salvaged from ruins and wreckage. ”
 

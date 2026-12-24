@@ -4,11 +4,15 @@ revid: 234300
 source: https://deepwoken.fandom.com/wiki/Faction_Ambushes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages, Factions, Reputation, Mechanics]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Faction Ambushes
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 ## Description
 

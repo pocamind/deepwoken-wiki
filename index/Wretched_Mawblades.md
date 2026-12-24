@@ -4,8 +4,6 @@ revid: 237566
 source: https://deepwoken.fandom.com/wiki/Wretched_Mawblades
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", "Dual-wielded Weapons", Event Item, Hallowtide, Heavy Weapons]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Wretched Mawblades
@@ -34,6 +32,14 @@ notices:
 | pass down | Yes |
 | obtainment | Any Blacksmith if you have the '24 Hallowtide Medal [7 Knowledge ], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
 | description | Born from a twisted experiment by the enigmatic lightborn [sic] smiths of the floating keep [sic], the Mawblades are a testament to unspeakable treachery. Stripped of mortality and violently reshaped, the tortured souls within these blades endure a fate crueler than death, their teeth aching eternally as they are bound to the insatiable hunger for destruction. |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

@@ -4,8 +4,6 @@ revid: 237050
 source: https://deepwoken.fandom.com/wiki/Familiar_Heretic's_Helm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Equipment, Head, Helmets, Event Item, Hallowtide]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Familiar Heretic's Helm
@@ -25,6 +23,14 @@ notices:
 | pass down | Yes |
 | obtainment | Any Blacksmith if you have the '22 Hallowtide Medal [3 Knowledge ], Lysander Spellhardt [35 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
 | description | A familiar helm said to have been passed down by a wayward line of a distant land. |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

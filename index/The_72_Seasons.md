@@ -4,14 +4,23 @@ revid: 237947
 source: https://deepwoken.fandom.com/wiki/The_72_Seasons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Non-canon articles", Event Only Content, Locations, Events]
-notices:
-  - "Heretical tomes... The content found within this article is considered non-canonical in regards to the wider Deepwoken universe."
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---
 
 # The 72 Seasons
 
 _This is about The **72 Seasons** inn, which was created as a part of the event. For more general information on the event, see [Metallica x Deepwoken '72 Seasons' Listening Party](<Metallica_x_Deepwoken_'72_Seasons'_Listening_Party.md>)._
+
+Strange...
+
+**Heretical tomes...**
+
+The content found within this article is considered non-canonical in regards to the wider _Deepwoken_ universe.
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
 
 LocationLThe 72 SeasonsLocationR
 

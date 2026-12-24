@@ -4,8 +4,6 @@ revid: 231767
 source: https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Solitude
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, NPCs]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Deep Shrines/Shrine of Solitude
@@ -15,6 +13,12 @@ notices:
 | location | Temple of Hearts, Trial of One, The Diluvian Mechanism |
 
 **If your looking for another shrine return to [Deep Shrines](../Deep_Shrines.md) or head to [Navigation](#navigation).**
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 “ Won't you share with me your thoughts? Solitude need not be prolonged. ”
 

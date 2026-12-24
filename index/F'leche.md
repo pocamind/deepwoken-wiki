@@ -4,8 +4,6 @@ revid: 224764
 source: https://deepwoken.fandom.com/wiki/F'leche
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Tiran NPCs, Individuals with She/her pronouns, Cut Content, NPCs]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # F'leche
@@ -16,6 +14,12 @@ notices:
 | aspect | Tiran |
 | pronouns | She/her |
 | location | New Kyrsa, The Sleeping City |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 “ You! You have no idea how happy I am to see your face right now. I thought I was losing myself from the loneliness of this city! ”
 

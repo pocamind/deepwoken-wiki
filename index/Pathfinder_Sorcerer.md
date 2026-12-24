@@ -1,11 +1,9 @@
 ---
 title: Pathfinder Sorcerer
-revid: 237264
+revid: 238372
 source: https://deepwoken.fandom.com/wiki/Pathfinder_Sorcerer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Starter Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Pathfinder Sorcerer
@@ -24,6 +22,12 @@ notices:
 | obtainment | Sold by Nyanna for 200 , Sold by Traan Zakshun in the Salvaged Stock for 200 , Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's Eyrie |
 | selling_price | 10 |
 | weight | 1 |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 **Pathfinder Sorcerer** is a Starter [Outfit](Outfits.md) in _Deepwoken_.
 
@@ -44,4 +48,3 @@ The [Mantra Permanence](Talents.md#mantra-permanence) Talent grants the ether co
 ## Trivia
 
 -   Stats wise, Pathfinder Sorcerer is very lacking compared to others of the same level.
--   The Pathfinder Sorcerer is a recolored and statistically inferior version of the [Pathfinder Thaumaturge](Pathfinder_Thaumaturge.md).

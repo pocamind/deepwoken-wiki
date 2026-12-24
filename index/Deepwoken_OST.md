@@ -4,12 +4,21 @@ revid: 230555
 source: https://deepwoken.fandom.com/wiki/Deepwoken_OST
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Upcoming content, In progress with reason, InProgressPages, Deepwoken]
-notices:
-  - "This page contains upcoming content. This page contains information that was revealed by official sources, such as the Deepwoken Twitter. Information may be subject to change and is not representative of the final product. Information sourced from datamines and leaked game versions are strictly banned on the Wiki. Prohibited content will be deleted and will result in a block."
-  - "This page is currently being worked on. New soundtracks are constantly added!"
 ---
 
 # Deepwoken OST
+
+Guild Base Leak
+
+**This page contains upcoming content.**
+
+This page contains information that was revealed by official sources, such as the Deepwoken Twitter. Information may be subject to change and is not representative of the final product. Information sourced from datamines and leaked game versions are strictly banned on the Wiki. Prohibited content will be deleted and will result in a block.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+New soundtracks are constantly added!
 
 _For the Deepwoken sound effects, see [Deepwoken Sounds](Deepwoken_Sounds.md)._
 

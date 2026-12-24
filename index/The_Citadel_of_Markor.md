@@ -4,8 +4,6 @@ revid: 233239
 source: https://deepwoken.fandom.com/wiki/The_Citadel_of_Markor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Content not present in-game", In progress without reason, InProgressPages, Departments and divisions of The Central Authority, The Citadel of Markor, Locations in the Central Luminant]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # The Citadel of Markor
@@ -21,6 +19,12 @@ notices:
 **Content is not present in-game**  
 The subject of this page is mentioned in-game, but is not tangibly implemented into the game.  
 E.G. a character mentioned in a book doesn't exist as an interactible NPC.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 The Citadel of Markor, as seen in an official twitter post
 

@@ -4,8 +4,6 @@ revid: 224826
 source: https://deepwoken.fandom.com/wiki/Karliah
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adret NPCs, Individuals with She/her pronouns, Pathfinder Exclusive, SpoilerPages, The Divers, NPCs, NPCs located in the Etrean Luminant, Quests]
-notices:
-  - "This page contains spoilers This page contains significant information on the game's story and lore, you are still in time to turn back."
 ---
 
 # Karliah
@@ -21,6 +19,12 @@ notices:
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
+
+Inprogress-temp
+
+**This page contains spoilers!**
+
+This page contains significant information on the game's story and lore, you are still in time to turn back.
 
 “ Oh, sorry, I didn't see you there. I'm Karliah, apprentice Diver extraordinaire! ”
 

@@ -4,11 +4,17 @@ revid: 237063
 source: https://deepwoken.fandom.com/wiki/A_Light_In_The_Sky
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Books]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # A Light In The Sky
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

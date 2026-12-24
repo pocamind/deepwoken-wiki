@@ -4,9 +4,6 @@ revid: 237603
 source: https://deepwoken.fandom.com/wiki/Reclaimer_of_the_Recollection
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Gremor NPCs, Vow of Iron Exclusive, SpoilerPages, Stub pages with reason, StubPages, Vendors, NPCs, Voiced Characters, Circle of Honour members, NPCs located in the Cerebral Spire, Humanoids with Unobtainable Outfits, Individuals with unspecified pronouns]
-notices:
-  - "This page contains spoilers This page contains significant information on the game's story and lore, you are still in time to turn back."
-  - "This page is a stub. It requires further information, or has little to no information. Voicelines needed regarding Zi'eer"
 ---
 
 # Reclaimer of the Recollection
@@ -22,6 +19,18 @@ notices:
 **[Vow of Iron](Vow_of_Iron.md) Exclusive**  
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
+
+Inprogress-temp
+
+**This page contains spoilers!**
+
+This page contains significant information on the game's story and lore, you are still in time to turn back.
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Voicelines needed regarding Zi'eer
 
 ## Description
 

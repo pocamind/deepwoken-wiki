@@ -4,8 +4,6 @@ revid: 231598
 source: https://deepwoken.fandom.com/wiki/Dwelling_Charm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Guilds, Items]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Dwelling Charm
@@ -21,6 +19,14 @@ notices:
 | pass down | No |
 | desc | A charm enscribed with a Tone of Dwelling, enabling its user to call forth a road home. |
 | obtainment | Guild Halls |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
+
+  
 
 ## Description
 

@@ -4,8 +4,6 @@ revid: 204091
 source: https://deepwoken.fandom.com/wiki/Attack_on_the_Scoundrel's_Bounty
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Articles with conjectural titles, Battles]
-notices:
-  - "The archives... are incomplete? While this page's contents are based on real information within the Deepwoken universe, the title itself is conjectural."
 ---
 
 # Attack on the Scoundrel's Bounty
@@ -23,6 +21,12 @@ notices:
 | ppl2 | 1 sailing vessel, 'The Scoundrel's Bounty', Crew of 'The Scoundrel's Bounty', 8 sailors, The Pathfinder |
 | casual1 | None |
 | casual2 | All excluding The Pathfinder[3] |
+
+Silhouette
+
+**The archives... are incomplete?**
+
+While this page's contents are based on real information within the _Deepwoken_ universe, the title itself is conjectural.
 
 “ No... The Authority can't have... GET BELOW DECK, NOW! ”
 

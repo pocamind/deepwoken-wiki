@@ -1,6 +1,6 @@
 ---
 title: Celestial
-revid: 238309
+revid: 238381
 source: https://deepwoken.fandom.com/wiki/Celestial
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Sapient species]
@@ -20,7 +20,7 @@ categories: [Sapient species]
 
 ## Description
 
-Celestials are mysterious, alien-like species that possess some human features, although they differ in various ways due to them modifying themselves using the Song.[\[1\]](#cite-note-1) They are said to originate from the [The Heavens](The_Heavens.md).[\[2\]](#cite-note-celestial-2) Although their appearances may be vague and their powers vary depending on their sources, people tend to worship them as gods due to the Blessings they have bestowed upon Mankind. Celestials are immortal and ageless, a trait seemingly inherited by their children, the [Lightborns](Lightborn.md), who are unable to age normally.[\[3\]](#cite-note-kaide-3)[\[4\]](#cite-note-4)
+Celestials are mysterious, alien-like species that possess some human features, although they differ in various ways due to them modifying themselves using the Song.[\[1\]](#cite-note-1) They are said to originate from the [The Heavens](The_Heavens.md).[\[2\]](#cite-note-celestial-2) Although their appearances may be vague and their powers vary depending on their sources, people tend to worship them as gods due to the Blessings they have bestowed upon Mankind. Celestials are immortal and ageless, a trait seemingly inherited by their children, the [Lightborn](Lightborn.md), who are unable to age normally.[\[3\]](#cite-note-kaide-3)[\[4\]](#cite-note-4)
 
 According to the [Celestial Telescope](Greathive_Aratel.md#observatory-2), the Celestials were drawn to the surface by the Song during [the Canticlysm](The_Canticlysm.md). To the [Lightborn](Lightborn.md) this was known as the [Heavensfall](Heavensfall.md).[\[3\]](#cite-note-kaide-3) Their descent was not voluntary, but rather the result of an external force that drew them to the surface. This can be seen with [Navae](Navae.md) and the [unnamed crucified Celestial](<Celestial_(Derelict_Highchurch).md>) captured by [the Starkindred Faith](The_Starkindred_Church.md). The description provided by the Celestial Telescope further supports this interpretation: "Their arrival seems less like divine visitation and more like evacuation. As above, so below."
 

@@ -4,8 +4,6 @@ revid: 231468
 source: https://deepwoken.fandom.com/wiki/Destroyman_Chain
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Equipment, Torso, Necklaces]
-notices:
-  - "This page contains Cut Content This item was exclusively given out to the winners of the \"Great War\" event hosted by Deep League and is no longer available. The item was completely removed from the game and it's unknown whether it will ever return."
 ---
 
 # Destroyman Chain
@@ -25,6 +23,12 @@ notices:
 | pass down | Yes |
 | obtainment | Deep League International Greatwar |
 | description | A chain for only the strongest of pathfinders. Some would say the extra 0.1% physical armor on this makes it a spec. They would be right. |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This item was exclusively given out to the winners of the "Great War" event hosted by Deep League and is no longer available. The item was completely removed from the game and it's unknown whether it will ever return.
 
 ## Description
 

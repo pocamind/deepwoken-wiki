@@ -4,8 +4,6 @@ revid: 237712
 source: https://deepwoken.fandom.com/wiki/Gourdguard
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Shields, Event Item, Hallowtide, Offhand]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Gourdguard
@@ -26,6 +24,14 @@ notices:
 | pass down | Yes |
 | obtainment | Any Blacksmith if you have the '23 Hallowtide Medal [7 Knowledge ], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag |
 | description | ... |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

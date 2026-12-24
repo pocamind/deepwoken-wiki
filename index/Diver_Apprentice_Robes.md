@@ -4,8 +4,6 @@ revid: 236458
 source: https://deepwoken.fandom.com/wiki/Diver_Apprentice_Robes
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, The Divers]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Diver Apprentice Robes
@@ -25,6 +23,12 @@ notices:
 | obtainment | Deepbound Origin (automatically crafted), Sold by Nyanna for 80 , Sold by Traan Zakshun in the Salvaged Stock for 80 Chests from:, Lodestar Bounty job, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobsVow of Iron:, Sold by Naan Zakshun in the Salvaged Stock for 80 |
 | selling_price | 10 |
 | weight | 1 |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 **Diver Apprentice Robes** is an Adept [Outfit](Outfits.md) in _Deepwoken_.
 

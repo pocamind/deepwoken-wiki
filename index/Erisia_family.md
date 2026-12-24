@@ -4,8 +4,6 @@ revid: 235383
 source: https://deepwoken.fandom.com/wiki/Erisia_family
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Families and lineages]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Erisia family
@@ -18,6 +16,12 @@ notices:
 | origin | City of Celtor |
 | locations | Erisia[1] |
 | fragmented | 904 CE[3] |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 ## Description
 

@@ -4,8 +4,6 @@ revid: 229534
 source: https://deepwoken.fandom.com/wiki/Armorer's_Ring
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with loot table reason, InProgressPages, Equipment, Rings]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Armorer's Ring
@@ -24,6 +22,12 @@ notices:
 | pass down | Yes |
 | obtainment | Chests from:, The Ferryman, Maestro Evengarde Rest, Lodestar Bounty job, Authority Ensign Missions, Ancient Rotlands (Deep Cave) |
 | description | Ring imbued with self-fortifying Ironsing. Reduces Armor loss by 25%. |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 ## Description
 

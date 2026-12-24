@@ -4,8 +4,6 @@ revid: 237999
 source: https://deepwoken.fandom.com/wiki/Goodie_Bag
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Event Only Content, Relics, Items, Hallowtide]
-notices:
-  - "This page contains Event Exclusive Content Once Hallowtide ends, this item will be unobtainable from most sources.This item can only be used from October 1st to December 21st."
 ---
 
 # Goodie Bag
@@ -27,6 +25,13 @@ notices:
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+Once [Hallowtide](Hallowtide.md) ends, this item will be unobtainable from most sources.  
+This item can only be used from October 1st to December 21st.
 
 ## Description
 

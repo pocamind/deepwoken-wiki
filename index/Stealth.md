@@ -1,6 +1,6 @@
 ---
 title: Stealth
-revid: 234119
+revid: 238368
 source: https://deepwoken.fandom.com/wiki/Stealth
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics]
@@ -40,7 +40,7 @@ NPCs and monsters alike have a cone of vision in which they can spot the player,
     -   [Grand Pathfinder Cloak](Grand_Pathfinder_Cloak.md) grants +40% Stealth.
     -   [Whaler Initiate](Whaler_Initiate.md) grants +25% Stealth.
     -   **Some Outfits have the [Lowstride](Talents.md#lowstride) Talent**:
-        -   [Authority Peacekeeper Armor](Authority_Peacekeeper_Armor.md), [Diver Journeyman Robes](Diver_Journeyman_Robes.md), [Hive Adjudicator](Hive_Adjudicator.md), [Hive Drone](Hive_Drone.md), [Pathfinder Sorcerer](Pathfinder_Sorcerer.md), [Pathfinder Thaumaturge](Pathfinder_Thaumaturge.md), [Shadow Hunter](Shadow_Hunter.md), and [Steel Plate](Steel_Plate.md)
+        -   [Authority Peacekeeper Armor](Authority_Peacekeeper_Armor.md), [Diver Journeyman Robes](Diver_Journeyman_Robes.md), [Hive Adjudicator](Hive_Adjudicator.md), [Hive Drone](Hive_Drone.md), [Pathfinder Sorcerer](Pathfinder_Sorcerer.md), [Shadow Hunter](Shadow_Hunter.md), [Steel Plate](Steel_Plate.md), and [Thaumaturge](Thaumaturge.md)
 -   Wearing the following Equipment:
     -   [**Head Equipment**](Equipment.md#head):
         -   [Dark Owl Chapeau](Dark_Owl_Chapeau.md) and [Mercenary's Hood](<Mercenary's_Hood.md>) grant 10% Stealth.

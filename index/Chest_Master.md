@@ -4,8 +4,6 @@ revid: 226015
 source: https://deepwoken.fandom.com/wiki/Chest_Master
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Felinor NPCs, Vow of Iron Exclusive, In progress with VOI reason, InProgressPages, NPCs, Mechanics]
-notices:
-  - "This page is currently being worked on. New Vow of Iron Content, please be patient as new information is added."
 ---
 
 # Chest Master
@@ -20,6 +18,12 @@ notices:
 **[Vow of Iron](Vow_of_Iron.md) Exclusive**  
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+New Vow of Iron Content, please be patient as new information is added.
 
 “ Ah, got something to turn in? ”
 

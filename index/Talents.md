@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 238301
+revid: 238369
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -679,7 +679,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 20 Agility  
         
-    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Authority Peacekeeper Armor](Authority_Peacekeeper_Armor.md), [Diver Journeyman Robes](Diver_Journeyman_Robes.md), [Hive Adjudicator](Hive_Adjudicator.md), [Hive Drone](Hive_Drone.md), [Pathfinder Sorcerer](Pathfinder_Sorcerer.md), [Pathfinder Thaumaturge](Pathfinder_Thaumaturge.md), [Shadow Hunter](Shadow_Hunter.md), [Steel Plate](Steel_Plate.md), [Assassin's Cloak](<Assassin's_Cloak.md>), [Hive Scourge Cuirass](Hive_Scourge_Cuirass.md), and [Tracker's Boots](<Tracker's_Boots.md>)  
+    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Authority Peacekeeper Armor](Authority_Peacekeeper_Armor.md), [Diver Journeyman Robes](Diver_Journeyman_Robes.md), [Hive Adjudicator](Hive_Adjudicator.md), [Hive Drone](Hive_Drone.md), [Pathfinder Sorcerer](Pathfinder_Sorcerer.md), [Shadow Hunter](Shadow_Hunter.md), [Steel Plate](Steel_Plate.md), [Thaumaturge](Thaumaturge.md), [Assassin's Cloak](<Assassin's_Cloak.md>), [Hive Scourge Cuirass](Hive_Scourge_Cuirass.md), and [Tracker's Boots](<Tracker's_Boots.md>)  
         
     -   Tags: \[Agility\] \[+Passive Agility\]
 
@@ -6370,12 +6370,10 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 ### Whisper
 
--   Haunted Gale \[Common Talent, Galebreathe\] - Landing 4 Galebreathe Mantras without whiffing calls forth a Haunted Phantom. The Phantom will attack alongside you for the next 8s before dissipating.
+-   Haunted Gale \[Common Talent, Galebreathe\] - Landing 5 Galebreathe mantras calls forth a Haunted Phantom. Getting your Galebreath mantras parried removes a stack. The Phantom will attack alongside you when landing your next matnra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] for 8 seconds.
     -   On proc, gain the Haunted status effect, spawning ghosts that attack your opponent every time you land a Galebreathe Mantra. Only one Ghost can spawn per Mantra.
         -   [Gale Wisp](Galebreathe.md#gale-wisp) increases the duration of Haunted by 3 seconds.
     -   Haunted Gale Ghosts have 10 base damage with 5 Galebreathe scaling.
-    -   When gaining stacks, if any of your Gale Mantras do not hit a target, are blocked, or are dodged, all stacks will be reset. This includes Mantras that do not have hitregistry, such as Gale Wisp.
-    -   When gaining stacks, if any of your Gale Mantras get parried, you will lose 1 stack.
     -   Haunted Gale stacks are counted **per person**, not globally.
     -   If you are a [Saintsworn](Oath%253A_Saintsworn.md), you will be able to build stacks through non-Galebreathe Mantras (via [Ether Proselyte](#ether-proselyte)), but you can still only summon the ghosts through using Gale Mantras.
     -   If you have [Apparitions](#apparitions), landing a Galebreathe Mantra while having the Haunted Gale status effect will create an Apparition instead.

@@ -3,9 +3,7 @@ title: Ritual Sacrifice
 revid: 236236
 source: https://deepwoken.fandom.com/wiki/Ritual_Sacrifice
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Weapons, Named Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons, Legendary Weapons]
-notices:
-  - "Vaulted All 'Named' weapons were removed from lootpools. Any existing copies have had their stats and Talents reverted to their non named counterpart, solely existing as cosmetic variants that remain unenchantable and degrade upon death."
+categories: [Vaulted Content, Weapons, Named Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons, Legendary Weapons]
 ---
 
 # Ritual Sacrifice
@@ -39,6 +37,10 @@ notices:
 | description | Is sacrifice not the most potent of all rituals? |
 
 Variants: [Ritual Spear](Ritual_Spear.md)
+
+_**Vaulted**_
+
+All 'Named' weapons were removed from lootpools. Any existing copies have had their stats and Talents reverted to their non named counterpart, solely existing as cosmetic variants that remain unenchantable and degrade upon death.
 
 ## Description
 

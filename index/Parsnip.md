@@ -4,8 +4,6 @@ revid: 231574
 source: https://deepwoken.fandom.com/wiki/Parsnip
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Celtor NPCs, Cut Content, NPCs, NPCs located in the Eastern Luminant, Individuals with unspecified pronouns]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Parsnip
@@ -16,6 +14,12 @@ notices:
 | aspect | Celtor |
 | location | Miner's Landing |
 | affiliation | The Ignition Union |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 “ Oh, you know. The weather. Things and such. What the _HELL_ do you think I'm talking about?! Do you not hear that ruckus in the upper level? ”
 

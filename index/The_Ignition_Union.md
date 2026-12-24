@@ -4,8 +4,6 @@ revid: 233456
 source: https://deepwoken.fandom.com/wiki/The_Ignition_Union
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages, Factions, The Ignition Union]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # The Ignition Union
@@ -14,6 +12,12 @@ notices:
 |---|---|
 | territory | Miner's Landing, The Frontier Furnace, The Chariot's Spire |
 | goals | Competing with The Summer Company and The Divers., Gain territory in and explore The Depths. |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 “ Fine workers of the Union,  
 Come hear our hammer call!  

@@ -3638,6 +3638,9 @@
   "Pathfinder (Path)": {
     "to": "Pathfinder"
   },
+  "Pathfinder Thaumaturge": {
+    "to": "Thaumaturge"
+  },
   "Pathfinders": {
     "to": "Glossary",
     "fragment": "Pathfinders"

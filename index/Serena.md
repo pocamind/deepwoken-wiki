@@ -4,8 +4,6 @@ revid: 231772
 source: https://deepwoken.fandom.com/wiki/Serena
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, NPCs, Enemies, NPCs located in the Eastern Luminant, Quests]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Serena
@@ -16,6 +14,12 @@ notices:
 | drops | N/A |
 | weapon | Shotel |
 | moves | Assault, Critical, Ice Eruption, Glacial Shower, Ice Smash |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

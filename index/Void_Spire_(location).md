@@ -4,13 +4,17 @@ revid: 238026
 source: https://deepwoken.fandom.com/wiki/Void_Spire_(location)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Voidzones]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Void Spire (location)
 
 _This page is about the location. For the [Relic](Relics.md), see [Void Spire](Void_Spire.md)._
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 LocationLVoid SpireLocationR
 

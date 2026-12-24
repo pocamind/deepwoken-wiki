@@ -4,8 +4,6 @@ revid: 237058
 source: https://deepwoken.fandom.com/wiki/Toffee
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Food]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Toffee
@@ -24,6 +22,12 @@ notices:
 | pass down | No |
 | desc | A rich toffee, courtesy of the Spellhardt family. |
 | obtainment | Goodie Bag |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 ## Description
 

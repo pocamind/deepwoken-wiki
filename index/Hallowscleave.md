@@ -4,8 +4,6 @@ revid: 236514
 source: https://deepwoken.fandom.com/wiki/Hallowscleave
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Swords, Event Item, Hallowtide, Medium Weapons]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Hallowscleave
@@ -34,6 +32,14 @@ notices:
 | pass down | Yes |
 | obtainment | Any Blacksmith if you have the '22 Hallowtide Medal [7 Knowledge ], Glaive Spellhardt [100 Joy], Trial of The Gourdskipper, Goodie Bag, The Harvestman |
 | description | A blade said to be fashioned by the Spellhardt family to settle disputes in a festive style. It's bound to catch an odd gaze at a standard tavern, but one must simply express their Hallowtide spirit. |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

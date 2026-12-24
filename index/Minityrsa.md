@@ -4,8 +4,6 @@ revid: 237888
 source: https://deepwoken.fandom.com/wiki/Minityrsa
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, In progress without reason, InProgressPages, Locations, The Ministry, Locations in the Etrean Luminant]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Minityrsa
@@ -15,6 +13,12 @@ Variants: [Minityrsa (Vow of Iron)](<Minityrsa_(Vow_of_Iron).md>)
 **[Pathfinder](Pathfinder.md) Exclusive**  
 You are currently viewing the version of this content that only applies to the **[Pathfinder](Pathfinder.md)** gamemode.  
 For its gameplay counterpart in **[Vow of Iron](Vow_of_Iron.md)**, use the above navigation.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 LocationLMinityrsaLocationR
 

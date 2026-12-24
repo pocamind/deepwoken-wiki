@@ -4,8 +4,6 @@ revid: 236480
 source: https://deepwoken.fandom.com/wiki/Champion's_Helmet
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Stub pages with reason, StubPages, Equipment, Head, Helmets]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Missing alt style images."
 ---
 
 # Champion's Helmet
@@ -28,6 +26,12 @@ notices:
 | pass down | Yes |
 | obtainment | Sold by Raudra, the Winged Lion for 25 |
 | description | ... |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Missing alt style images.
 
 Champion Set
 

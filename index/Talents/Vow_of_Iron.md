@@ -4,8 +4,6 @@ revid: 235181
 source: https://deepwoken.fandom.com/wiki/Talents/Vow_of_Iron
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
-notices:
-  - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
 
 # Talents/Vow of Iron
@@ -21,6 +19,12 @@ Sub-Pages
 Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories G-K](Categories_G-K.md) · [Talents/Categories L-P](Categories_L-P.md) · [Talents/Categories Q-U](Categories_Q-U.md) · [Talents/Categories V-Z](Categories_V-Z.md)
 
 Variants: [Talents/Oaths](Oaths.md) · [Talents/Equipment](Equipment.md)
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page is currently undergoing changes. Please be patient.
 
 **This page refers to the Talents and Talent mechanics present in the [Vow of Iron](../Vow_of_Iron.md) gamemode. See [Talents](../Talents.md) for the [Pathfinder](../Pathfinder.md) version of this page.**
 

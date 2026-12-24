@@ -4,8 +4,6 @@ revid: 238122
 source: https://deepwoken.fandom.com/wiki/The_Harvestman
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Bosses, Hallowtide, "Non-humanoid Bosses"]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # The Harvestman
@@ -17,6 +15,12 @@ notices:
 | moves | Resurrection, Blackhole Flames, Accursed Flames: Rift, Line Fire, The Harvestman's Culling |
 | pronouns | He/Him[1] |
 | locations | The Harvest Ritual |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 “ An effigy made, a prayer whispered, a harvest blessed - face the wrath of the Harvestman, if you dare! ”
 

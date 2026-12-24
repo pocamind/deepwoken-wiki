@@ -4,8 +4,6 @@ revid: 238104
 source: https://deepwoken.fandom.com/wiki/Brasidas_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Lightborn NPCs, Event Only Content, NPCs, NPCs located in The Floating Keep, Members of the Spellhardt family, Hallowtide]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Brasidas Spellhardt
@@ -17,13 +15,19 @@ notices:
 | location | The Floating Keep |
 | family | Spellhardt family, Lysander Spellhardt (elder brother) |
 
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
 ## Description
 
 Brasidas Spellhardt is [Lightborn](Lightborn.md) found within [The Floating Keep](The_Floating_Keep.md). He is the Treasurer and [Antiquarian](Antiquarian.md) for the Keep and [Spellhardt family](Spellhardt_family.md).
 
 He appears fond of metaphors to do with storms.
 
-He wears a red [Megalodaunt Coat](Megalodaunt_Coat.md) with the [Pathfinder Thaumaturge](Pathfinder_Thaumaturge.md) [Outfit](Outfits.md) underneath.
+He wears a red [Megalodaunt Coat](Megalodaunt_Coat.md) with the [Pathfinder Thaumaturge](Thaumaturge.md) [Outfit](Outfits.md) underneath.
 
 ## Dialogue
 

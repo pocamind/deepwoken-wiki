@@ -4,8 +4,6 @@ revid: 234027
 source: https://deepwoken.fandom.com/wiki/Vigil_Captain
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Enemies, Etrea Enemies, Enemies that can wield Enchantments]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Vigil Captain
@@ -17,6 +15,12 @@ notices:
 | weapon | Vigil Longsword |
 | moves | Assault, Critical, Gale Lunge, Wind Blade, Astral Wind, Gale Punch, Wind Passage, Flashdraw Strike |
 | affiliation | Etrea |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

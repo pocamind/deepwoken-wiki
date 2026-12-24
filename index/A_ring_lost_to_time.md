@@ -4,8 +4,6 @@ revid: 236097
 source: https://deepwoken.fandom.com/wiki/A_ring_lost_to_time
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Equipment, Rings]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # A ring lost to time
@@ -24,6 +22,12 @@ notices:
 | pass down | No |
 | obtainment | Own a Ring of a Forgotten King |
 | description | With the secret revealed, it withered away in the hands of those who once wore it. |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

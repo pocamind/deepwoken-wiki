@@ -4,8 +4,6 @@ revid: 204579
 source: https://deepwoken.fandom.com/wiki/Andros'_grandfather
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Articles with conjectural titles, Old Stewards]
-notices:
-  - "The archives... are incomplete? While this page's contents are based on real information within the Deepwoken universe, the title itself is conjectural."
 ---
 
 # Andros' grandfather
@@ -14,6 +12,12 @@ notices:
 |---|---|
 | affiliation | Old Stewards[1] |
 | family | Bookkeeper Andros (grandson)[1] |
+
+Silhouette
+
+**The archives... are incomplete?**
+
+While this page's contents are based on real information within the _Deepwoken_ universe, the title itself is conjectural.
 
 ## Description
 

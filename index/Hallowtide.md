@@ -4,8 +4,6 @@ revid: 237061
 source: https://deepwoken.fandom.com/wiki/Hallowtide
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Events, Hallowtide]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Hallowtide
@@ -16,6 +14,12 @@ notices:
 | date2 | October 31st 2022-???, October 27th 2023-November 10th 2023, October 31st 2024-November 16th 2024, October 31st 2025-November 29th 2025, October 31st 2026-November 23rd 2026 |
 | items | Hallowtide-exclusive Equipment, Outfits, and Weapons, Joy, Hallowtide Mask and its ingredients, Aspect Variants, Harrowing Enchant Stone, Pumpkin Pitch, Spectral Instruments, Arachnid Instruments, A Light In The Sky |
 | type | Seasonal (Halloween) |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the **Hallowtide** Event.
 
 “ Hallowtide arrives in Deepwoken... Seek out the mysterious Floating Keep and complete your tasks to be awarded limited edition loot and cosmetics! ”
 

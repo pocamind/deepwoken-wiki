@@ -4,8 +4,6 @@ revid: 237060
 source: https://deepwoken.fandom.com/wiki/Pumpkin_Pie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Food, Event Item, Hallowtide]
-notices:
-  - "This page contains Event Exclusive Content This item requires Pumpkins to make, which are exclusive to the Hallowtide event."
 ---
 
 # Pumpkin Pie
@@ -25,6 +23,14 @@ notices:
 | pass down | No |
 | desc | A decedant slice of pie, a favorite amongst the Spellhardts. |
 | obtainment | Crafting |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This item requires [Pumpkins](Pumpkin.md) to make, which are exclusive to the [Hallowtide](Hallowtide.md) event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

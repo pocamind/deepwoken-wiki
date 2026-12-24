@@ -4,8 +4,6 @@ revid: 230766
 source: https://deepwoken.fandom.com/wiki/High_Inquisitor_Merey
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Individuals with She/her pronouns, Pathfinder Exclusive, In progress with reason, InProgressPages, NPCs, NPCs located in the Eastern Luminant, Inquisitors of The Central Authority]
-notices:
-  - "This page is currently being worked on. Missing Operation 'Puppet Master' Dialogue"
 ---
 
 # High Inquisitor Merey
@@ -21,6 +19,12 @@ notices:
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  
 This content is not accessible outside of this gamemode.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Missing Operation 'Puppet Master' Dialogue
 
 ## Description
 

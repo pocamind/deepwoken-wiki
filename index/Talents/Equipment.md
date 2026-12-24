@@ -4,8 +4,6 @@ revid: 231995
 source: https://deepwoken.fandom.com/wiki/Talents/Equipment
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills, Outfits, Equipment, Weapons, Equipment with Set Bonuses]
-notices:
-  - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
 
 # Talents/Equipment
@@ -21,6 +19,12 @@ Sub-Pages
 Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories G-K](Categories_G-K.md) · [Talents/Categories L-P](Categories_L-P.md) · [Talents/Categories Q-U](Categories_Q-U.md) · [Talents/Categories V-Z](Categories_V-Z.md)
 
 Variants: [Talents/Oaths](Oaths.md)
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page is currently undergoing changes. Please be patient.
 
 **This page pertains to Talents that are obtained via equipping [Weapons](../Weapons.md), [Equipment](../Equipment.md), or [Outfits](../Outfits.md).**
 

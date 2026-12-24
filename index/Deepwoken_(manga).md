@@ -4,11 +4,15 @@ revid: 202350
 source: https://deepwoken.fandom.com/wiki/Deepwoken_(manga)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Non-canon articles", Deepwoken]
-notices:
-  - "Heretical tomes... The content found within this article is considered non-canonical in regards to the wider Deepwoken universe."
 ---
 
 # Deepwoken (manga)
+
+Strange...
+
+**Heretical tomes...**
+
+The content found within this article is considered non-canonical in regards to the wider _Deepwoken_ universe.
 
 _**Deepwoken**_ is a one-shot manga written by Keiichi Tsuha and illustrated by Akeji Fujimura. It was published as part of a collection of short stories serving as adaptations of _Roblox_ games. The collection was a collaboration between [Dentsu](https://en.wikipedia.org/wiki/Dentsu), [Kodansha](https://en.wikipedia.org/wiki/Kodansha) and [GeekOut](https://geek-out.io/en/), distributed during the Roblox Developers Conference of 2025.
 

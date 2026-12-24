@@ -4,8 +4,6 @@ revid: 237258
 source: https://deepwoken.fandom.com/wiki/Pathfinder_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, Outfits with Exclusive Talents]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Pathfinder Cloak
@@ -26,6 +24,12 @@ notices:
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 **Pathfinder Cloak** is an Adept [Outfit](Outfits.md) in _Deepwoken_.
 

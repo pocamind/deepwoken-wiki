@@ -4,8 +4,6 @@ revid: 237072
 source: https://deepwoken.fandom.com/wiki/Pendant_of_Order
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Event Only Content, Equipment, Torso, Necklaces]
-notices:
-  - "This page contains Event Exclusive Content This item is exclusive to characters and accounts that have used the Shrine of Order prior to September 6th, 2025."
 ---
 
 # Pendant of Order
@@ -26,6 +24,14 @@ notices:
 | pass down | Yes |
 | obtainment | Blacksmith for 1 if you have the Ordergeddon '25 Seasonal Medal, Shrine of Order on eligible characters |
 | description | My build got gutted and all I got was this lousy necklace? |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This item is exclusive to characters and accounts that have used the [Shrine of Order](Deep_Shrines/Shrine_of_Order.md) prior to [September 6th, 2025](Version_History/2025.md#september-6th-2025).
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 ## Description
 

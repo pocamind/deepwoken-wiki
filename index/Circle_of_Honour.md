@@ -4,8 +4,6 @@ revid: 230616
 source: https://deepwoken.fandom.com/wiki/Circle_of_Honour
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Circle of Honour]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Circle of Honour
@@ -15,6 +13,12 @@ notices:
 | leader | Unknown |
 | territory | The Cerebral Spire |
 | goals | Defeat Zi'eer. |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 “ Memory of warriors,  
 In Iron we recall -  

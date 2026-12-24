@@ -4,9 +4,6 @@ revid: 229619
 source: https://deepwoken.fandom.com/wiki/Spotlight
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Upcoming content, Weapons, Criticals with M1 tag, Weapons with Unique Criticals, Heavy Weapons, "Weapons with Multi-Hit Criticals", Weapons with Unique Animations]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
-  - "This page contains upcoming content. This page contains information that was revealed by official sources, such as the Deepwoken Twitter. Information may be subject to change and is not representative of the final product. Information sourced from datamines and leaked game versions are strictly banned on the Wiki. Prohibited content will be deleted and will result in a block."
 ---
 
 # Spotlight
@@ -35,6 +32,18 @@ notices:
 | enchantable | ? |
 | pass down | Yes |
 | description | ? |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
+
+Guild Base Leak
+
+**This page contains upcoming content.**
+
+This page contains information that was revealed by official sources, such as the Deepwoken Twitter. Information may be subject to change and is not representative of the final product. Information sourced from datamines and leaked game versions are strictly banned on the Wiki. Prohibited content will be deleted and will result in a block.
 
 ## Description
 

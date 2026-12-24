@@ -4,8 +4,6 @@ revid: 235518
 source: https://deepwoken.fandom.com/wiki/Harvestman's_Halo
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Event Only Content, Equipment, Head, Hallowtide, Equipment with Talents, Equipment with Exclusive Talents, Event Item]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Harvestman's Halo
@@ -28,6 +26,14 @@ notices:
 | pass down | Yes |
 | obtainment | Any Blacksmith if you have the Harvestman Hallowtide Medal [10 Crowns ], Lysander Spellhardt [2500 Joy], The Harvestman |
 | description | The steel-wrought crown of the Harvestman, a folklore figure among the peoples of Lumen. He is seen as a patron figure of harvests, a protector of crops, and is often associated with the Ardenstar - a brilliant star of the night sky, believed to be the Harvestman's home... |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+However, the content present on this page may still be obtainable after the event ends for players who have met certain prerequisites; this is most typically, obtaining the respective [Seasonal Medal](Seasonal_Medals.md). More information is detailed below.
 
 Harvestman Set
 

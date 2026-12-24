@@ -4,8 +4,6 @@ revid: 229395
 source: https://deepwoken.fandom.com/wiki/Ring_of_a_Forgotten_King
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Equipment, Rings, Named Items]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Ring of a Forgotten King
@@ -24,6 +22,12 @@ notices:
 | pass down | No |
 | obtainment | Erisae |
 | description | Not meant to be worn by many, be wary of letting others know that you have this gift. An item of immense value, treat its existence carefully. |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

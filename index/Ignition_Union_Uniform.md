@@ -4,8 +4,6 @@ revid: 236455
 source: https://deepwoken.fandom.com/wiki/Ignition_Union_Uniform
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, The Ignition Union]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Ignition Union Uniform
@@ -23,6 +21,12 @@ notices:
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 **Ignition Union Uniform** is an Adept [Outfit](Outfits.md) in _Deepwoken_.
 

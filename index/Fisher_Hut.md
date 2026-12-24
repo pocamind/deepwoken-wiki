@@ -4,11 +4,15 @@ revid: 237862
 source: https://deepwoken.fandom.com/wiki/Fisher_Hut
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Articles with conjectural titles, Locations, Locations in the Etrean Luminant]
-notices:
-  - "The archives... are incomplete? While this page's contents are based on real information within the Deepwoken universe, the title itself is conjectural."
 ---
 
 # Fisher Hut
+
+Silhouette
+
+**The archives... are incomplete?**
+
+While this page's contents are based on real information within the _Deepwoken_ universe, the title itself is conjectural.
 
 The fisher hut is an location in the [Etrean Luminant](Luminants.md). It can be found when sailing from [Isle of Vigils](Isle_of_Vigils.md) to [Erisia](Erisia.md). The hut itself is on an small island with a [boat spawner](Ships_&_Sailing.md).
 

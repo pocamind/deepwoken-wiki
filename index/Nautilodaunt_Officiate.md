@@ -4,8 +4,6 @@ revid: 236564
 source: https://deepwoken.fandom.com/wiki/Nautilodaunt_Officiate
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Stub pages with reason, StubPages, Monsters, The Depths]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Gifs needed for Attacks"
 ---
 
 # Nautilodaunt Officiate
@@ -22,6 +20,12 @@ Variants: [Nautilodaunt](Nautilodaunt.md) · [Fury Nautilodaunt](Fury_Nautilodau
 **[Vow of Iron](Vow_of_Iron.md) Exclusive**  
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  
 This content is not accessible outside of this gamemode.
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Gifs needed for Attacks
 
 ## Description
 

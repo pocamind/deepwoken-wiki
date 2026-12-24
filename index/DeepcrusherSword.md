@@ -4,8 +4,6 @@ revid: 224542
 source: https://deepwoken.fandom.com/wiki/DeepcrusherSword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Weapons, Greathammers]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # DeepcrusherSword
@@ -31,6 +29,12 @@ notices:
 | pass down | Yes |
 | obtainment | N/A |
 | description | It is said that blacksmiths always keep one of these handy should someone ever stiff them on the bill. |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

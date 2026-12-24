@@ -4,11 +4,15 @@ revid: 237845
 source: https://deepwoken.fandom.com/wiki/Diver's_Camp
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Articles with conjectural titles, Locations, Locations in the First Layer]
-notices:
-  - "The archives... are incomplete? While this page's contents are based on real information within the Deepwoken universe, the title itself is conjectural."
 ---
 
 # Diver's Camp
+
+Silhouette
+
+**The archives... are incomplete?**
+
+While this page's contents are based on real information within the _Deepwoken_ universe, the title itself is conjectural.
 
 LocationLDiver's CampLocationR
 

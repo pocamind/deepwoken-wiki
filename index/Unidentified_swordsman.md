@@ -4,15 +4,24 @@ revid: 230620
 source: https://deepwoken.fandom.com/wiki/Unidentified_swordsman
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Articles with conjectural titles, "Non-canon articles", Manga characters]
-notices:
-  - "The archives... are incomplete? While this page's contents are based on real information within the Deepwoken universe, the title itself is conjectural."
-  - "Heretical tomes... The content found within this article is considered non-canonical in regards to the wider Deepwoken universe."
 ---
 
 # Unidentified swordsman
 
 | Unidentified swordsman | |
 |---|---|
+
+Silhouette
+
+**The archives... are incomplete?**
+
+While this page's contents are based on real information within the _Deepwoken_ universe, the title itself is conjectural.
+
+Strange...
+
+**Heretical tomes...**
+
+The content found within this article is considered non-canonical in regards to the wider _Deepwoken_ universe.
 
 “ I'M PARRYING IT! ”
 

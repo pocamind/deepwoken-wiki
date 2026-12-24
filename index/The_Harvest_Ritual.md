@@ -4,11 +4,15 @@ revid: 237970
 source: https://deepwoken.fandom.com/wiki/The_Harvest_Ritual
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Locations, Dungeons]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # The Harvest Ritual
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 LocationLThe Harvest RitualLocationR
 

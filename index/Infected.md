@@ -4,8 +4,6 @@ revid: 236912
 source: https://deepwoken.fandom.com/wiki/Infected
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Fists, Light Weapons, Fighting Styles, Hallowtide]
-notices:
-  - This page contains Event Exclusive Content This fighting style is exclusive to the Hallowtide event.
 ---
 
 # Infected
@@ -35,6 +33,12 @@ notices:
 | description | Infected... |
 
 Variants: [Fang and Coil](Fang_and_Coil.md) · [Imperium Kata](Imperium_Kata.md) · [Jus Karita](Jus_Karita.md) · [Legion Kata](Legion_Kata.md) · [Untrained Fist](Untrained_Fist.md) · [Way of Navae](Way_of_Navae.md)
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This fighting style is exclusive to the [Hallowtide](Hallowtide.md) event.
 
 ## Description
 

@@ -4,8 +4,6 @@ revid: 198967
 source: https://deepwoken.fandom.com/wiki/Rotten_Lot
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Pages requiring a cleanup]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Rotten Lot
@@ -15,6 +13,12 @@ notices:
 | leader | Cap'n Orlandeau |
 | goals | Improve their crew members’ lives |
 | dissolved | 1271 CE[1] |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 MopMan
 

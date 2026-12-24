@@ -4,8 +4,6 @@ revid: 231993
 source: https://deepwoken.fandom.com/wiki/Talents/Categories_V-Z
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
-notices:
-  - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
 
 # Talents/Categories V-Z
@@ -21,6 +19,12 @@ Sub-Pages
 Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories G-K](Categories_G-K.md) · [Talents/Categories L-P](Categories_L-P.md) · [Talents/Categories Q-U](Categories_Q-U.md)
 
 Variants: [Talents/Oaths](Oaths.md) · [Talents/Equipment](Equipment.md)
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page is currently undergoing changes. Please be patient.
 
 **The information on this page has been _transcluded_ from [Talents](../Talents.md). To change it, edit that page.**
 
@@ -363,12 +367,10 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Whisper
 
--   Haunted Gale \[Common Talent, Galebreathe\] - Landing 4 Galebreathe Mantras without whiffing calls forth a Haunted Phantom. The Phantom will attack alongside you for the next 8s before dissipating.
+-   Haunted Gale \[Common Talent, Galebreathe\] - Landing 5 Galebreathe mantras calls forth a Haunted Phantom. Getting your Galebreath mantras parried removes a stack. The Phantom will attack alongside you when landing your next matnra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] for 8 seconds.
     -   On proc, gain the Haunted status effect, spawning ghosts that attack your opponent every time you land a Galebreathe Mantra. Only one Ghost can spawn per Mantra.
         -   [Gale Wisp](../Galebreathe.md#gale-wisp) increases the duration of Haunted by 3 seconds.
     -   Haunted Gale Ghosts have 10 base damage with 5 Galebreathe scaling.
-    -   When gaining stacks, if any of your Gale Mantras do not hit a target, are blocked, or are dodged, all stacks will be reset. This includes Mantras that do not have hitregistry, such as Gale Wisp.
-    -   When gaining stacks, if any of your Gale Mantras get parried, you will lose 1 stack.
     -   Haunted Gale stacks are counted **per person**, not globally.
     -   If you are a [Saintsworn](../Oath%253A_Saintsworn.md), you will be able to build stacks through non-Galebreathe Mantras (via [Ether Proselyte](../Talents.md#ether-proselyte)), but you can still only summon the ghosts through using Gale Mantras.
     -   If you have [Apparitions](../Talents.md#apparitions), landing a Galebreathe Mantra while having the Haunted Gale status effect will create an Apparition instead.

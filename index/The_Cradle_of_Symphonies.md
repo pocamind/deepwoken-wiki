@@ -4,11 +4,15 @@ revid: 237956
 source: https://deepwoken.fandom.com/wiki/The_Cradle_of_Symphonies
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Locations, Dungeons]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # The Cradle of Symphonies
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 LocationLThe Cradle of SymphoniesLocationR
 

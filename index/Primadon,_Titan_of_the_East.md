@@ -251,7 +251,7 @@ Exhaustive Loot Table
   <td>
   <ul>
     <li><b>Starter</b>: <a href="Eager_Tradesman.md">Eager Tradesman</a>, <a href="Pathfinder_Sorcerer.md">Pathfinder Sorcerer</a>, <a href="Scholar.md">Scholar</a>, <a href="Merchant_Robes.md">Merchant Robes</a></li>
-    <li><b>Adept</b>: <a href="Pathfinder_Thaumaturge.md">Pathfinder Thaumaturge</a>, <a href="Navaen_Nomad_Robes.md">Navaen Nomad Robes</a></li>
+    <li><b>Adept</b>: <a href="Thaumaturge.md">Pathfinder Thaumaturge</a>, <a href="Navaen_Nomad_Robes.md">Navaen Nomad Robes</a></li>
     <li><b>Expert</b>: <a href="Ignition_Trailblazer.md">Ignition Trailblazer</a>, <a href="Troublemaker's_Overcoat.md">Troublemaker's Overcoat</a>, <a href="Hive_Tactician_Armor.md">Hive Tactician Armor</a>, <a href="Seamstress's_Attire.md">Seamstress's Attire</a></li>
     <li><b>Master</b>: <a href="Legion_Centurion.md">Legion Centurion</a>, <a href="Navaen_War_Chief.md">Navaen War Chief</a>, <a href="Prophet's_Cloak.md">Prophet's Cloak</a>, <a href="Titanslayer's_Adornment.md">Titanslayer's Adornment</a> (very rare)</li>
   </ul></td>

@@ -4,12 +4,17 @@ revid: 230646
 source: https://deepwoken.fandom.com/wiki/Bullets
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Mechanics, Items]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Bullets
 
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
+
+  
 Bullets are ammunition for [Guns](Guns.md) that can apply special effects when fired. Effects can be added by adding [Bullet Casings](Bullets.md#bullet-casings).
 
 ## Obtainment

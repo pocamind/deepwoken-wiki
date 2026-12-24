@@ -4,8 +4,6 @@ revid: 232111
 source: https://deepwoken.fandom.com/wiki/Talents/Oaths
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Talents, Mechanics, Skills]
-notices:
-  - This page is currently being worked on. This page is currently undergoing changes. Please be patient.
 ---
 
 # Talents/Oaths
@@ -21,6 +19,12 @@ Sub-Pages
 Variants: [Talents/Categories A-F](Categories_A-F.md) · [Talents/Categories G-K](Categories_G-K.md) · [Talents/Categories L-P](Categories_L-P.md) · [Talents/Categories Q-U](Categories_Q-U.md) · [Talents/Categories V-Z](Categories_V-Z.md)
 
 Variants: [Talents/Equipment](Equipment.md)
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+This page is currently undergoing changes. Please be patient.
 
 **The information on this page has been _transcluded_ from [Talents](../Talents.md). To change it, edit that page.**
 
@@ -666,111 +670,162 @@ _This section is transcluded from [Talents § Sage of Wisps](../Talents.md#sage-
 
 ### Silentheart
 
--   [**Oath: Silentheart**](../Oath%253A_Silentheart.md) - You vow to reject the Words of the Song, denying yourself of mantras in pursuit of your own path to true strength, no matter the cost. You can wield weapons with 25 points below their usual requirements. (+2 Posture, +10 Health, +5% PEN)
+-   **Oath: Silentheart** \[Silentheart • Oath Talent\] - You [vow](../Glossary.md#vows) to reject the Words of the Song, denying yourself of mantras in pursuit of your own path to true strength, no matter the cost. You can wield weapons with 25 points below their usual requirements. (+10 Health, +2 Posture, +5% PEN)
     -   Reduces the **weapon (LHT, MED, HVY)** requirement of all weapons by 25 points. This stacks with [Khan](../Khan.md)'s [Versatile](../Talents.md#versatile) Talent, individually affecting every eligible requirement (e.g. [Wyrmtooth](../Wyrmtooth.md)'s requirements are reduced to 35 MED 15 HVY).
     -   You can no longer cast Mantras nor gain Attunements. However, you can still obtain Mantras in the case that you want to use them for deals with [Deep Shrines](../Deep_Shrines.md) (primarily [Shrine of Division](../Deep_Shrines/Shrine_of_Division.md)).
     -   You can no longer equip "elemental weapons."
-    -   For more information, view [Oath: Silentheart](../Oath%253A_Silentheart.md).
-    -   Prerequisites: 25 Strength, 25 Agility // 25 Charisma, combined 75 weapon invest (HVY + MED + LHT ≥ 75), be attunement-less, get gripped by any attunement user, go to the [Beloved Zofia](../Beloved_Zofia.md) and talk to [The Dreadstar](../The_Dreadstar.md).
+    -   For more information, view [Oath: Silentheart](../Oath%253A_Silentheart.md).  
+        
+    -   Prerequisites: 25 Strength, 25 Agility // 25 Charisma, combined 75 weapon invest (HVY + MED + LHT ≥ 75), be attunement-less, get gripped by any attunement user, go to the [Beloved Zofia](../Beloved_Zofia.md) and talk to [The Dreadstar](../The_Dreadstar.md)  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Strength\] \[Agility\] \[Charisma\] \[Light Weapon\] \[Medium Weapon\] \[Heavy Weapon\] \[+Health\] \[+Posture\] \[+PEN\]
 
--   Ankle Cutter \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - You can now do a special ground slash while sliding, applying a temporary speed debuff to those hit, and applying **[Grounded](../Status_Effects.md#grounded)**.
+-   **Ankle Cutter** \[Silentheart • Oath Talent\] - You can now do a special ground slash while sliding, applying a temporary speed debuff to those hit, and applying **[Grounded](../Status_Effects.md#grounded)**.
     -   The Grounded status prevents jumping.
     -   Deals fixed damage with innate bleed.
-    -   Attack speed scales on your weapon's swingspeed stat.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Attack speed scales on your weapon's swingspeed stat.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Bleed\] \[Debuff\] \[Weapon Attack\]
 
--   Dread Fighter \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Parrying and getting hit by mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now give you stacks of **[Dread](../Status_Effects.md#dread)**. Each stack lasts for 15 seconds.
-    -   Stacks of dread are represented as a halo that grows from your chest. Each stack makes the halo larger and adds 5% Mantra resistance. Stacks up to 5 times for 25% Mantra resistance.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+-   **Dread Fighter** \[Silentheart • Oath Talent\] - Parrying and getting hit by mantras now give you stacks of **[Dread](../Status_Effects.md#dread)**. Each stack lasts for 15 seconds.
+    -   Stacks of dread are represented as a halo that grows from your chest. Each stack makes the halo larger and adds 5% Mantra resistance. Stacks up to 5 times for 25% Mantra resistance.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Damage Resistance\] \[Mantra\] \[Parry\]
 
--   Flow State \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Enter a moment of extreme focus in which you can change the windup of your special attacks with the correct timing.
+-   **Flow State** \[Silentheart • Oath Talent\] - Enter a moment of extreme focus in which you can change the windup of your special attacks with the correct timing.
     -   Grants a Talent tool that when used just before using a Silentheart move, it will modify the base behavior of the move.
     -   Increases the damage of most Silentheart moves.
     -   Mayhem variants autogrip when buffed with Flow State.
     -   Often lowers the windup of your Silentheart abilities.
-    -   Active for 2 seconds. 15s CD, landing a Flow State-enhanced Silentheart ability refreshes Flow State's cooldown.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Active for 2 seconds. 15s CD, landing a Flow State-enhanced Silentheart ability refreshes Flow State's cooldown.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Tool\]
 
--   Mayhem \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Initiate a special dash attack by pressing M1 during the start of your dodge.
+-   **Mayhem** \[Silentheart • Oath Talent\] - Initiate a special dash attack by pressing M1 during the start of your dodge.
     -   Movesets and damage differ depending on the weapon type; Light, Medium, or Heavy.
+    -   The damage of this ability scales on your respective weapon investment stat (e.g. Light Weapon if youre using a Light Weapon).
     -   11s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
     -   Capable of auto-gripping with Flow State active.
-    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Dodge\] \[Investment Scaling\] \[Weapon Attack\]
 
--   Merciless Blade \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Increases your Execution speed by 40%.
-    -   Reduces the animation duration for Executing down to 1.8 seconds (from 3).
-    -   Prerequisite: [Oath: Silentheart](../Oath%253A_Silentheart.md)
+-   **Merciless Blade** \[Silentheart • Oath Talent\] - Increases your Execution speed by 40%.
+    -   Reduces the animation duration for Executing down to 1.8 seconds (from 3).  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md)  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Grip\]
 
--   Relentless Hunt \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - M1 while doing an Aerial Attack to initiate a special gap closer attack.
+-   **Relentless Hunt** \[Silentheart • Oath Talent\] - M1 while doing an Aerial Attack to initiate a special gap closer attack.
     -   Movesets differ depending on the weapon type; Light, Medium, or Heavy.
+    -   The damage of this ability scales on your respective weapon investment stat (e.g. Light Weapon if youre using a Light Weapon).
     -   11s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
     -   Has faster windup with Flow State active. Useful for mixups.
     -   Movesets and damage differ depending on weapon type; Light, Medium, or Heavy.
-    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Aerial Attack\] \[Investment Scaling\] \[Weapon Attack\]
 
--   Rising Star \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Press Ctrl + M2 to activate a special uppercut attack.
+-   **Rising Star** \[Silentheart • Oath Talent\] - Press Ctrl + M2 to activate a special uppercut attack.
     -   Procs all "on uppercut" Talents.
     -   Movesets and damage differ depending on the weapon type; Light, Medium, or Heavy.
+    -   The damage of this ability scales on your respective weapon investment stat (e.g. Light Weapon if youre using a Light Weapon).
     -   Can proc your weapon's [Enchantment](../Enchantments.md), putting Silentheart Enchant procs on cooldown for 30 seconds.
-    -   12s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   12s CD per **weapon type**, meaning if you swap weapon types you can use multiple different versions of Rising Star back to back.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Investment Scaling\] \[Uppercut\] \[Weapon Attack\]
 
--   Silent Cascade \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Landing physical attacks on an opponent charges up your Silent Cascade, a devastating barrage that can be released with Ctrl + M2.
+-   **Silent Cascade** \[Silentheart • Oath Talent\] - Landing physical attacks on an opponent charges up your Silent Cascade, a devastating barrage that can be released with Ctrl + M2.
     -   Landing 8 weapon attacks or Silentheart abilities will grant the Silent Cascade status effect for 30 seconds.
-    -   Your next uppercut while you have the Silent Cascade status effect will perform the Silent Cascade attack.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Your next uppercut while you have the Silent Cascade status effect will perform the Silent Cascade attack.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Uppercut\]
 
--   True Vantage \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - [Venting](../Combat_Mechanics.md#tempo) makes you invisible briefly, as well as boosting your speed.
-    -   Changes your Vent color to align with your Oath Cosmetic color. Can be [dyed](../Dye_Packet.md).
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+-   **True Vantage** \[Silentheart • Oath Talent\] - [Venting](../Combat_Mechanics.md#tempo) makes you invisible briefly, as well as boosting your speed.
+    -   Changes your Vent color to align with your Oath Cosmetic color. Can be [dyed](../Dye_Packet.md).  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Speed Boost\] \[Vent\]
 
--   Unmatched Dexterity \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Press X to Quick Swap between weapons within your toolbar.
-    -   Selects a random weapon on your hotbar to equip.
+-   **Unmatched Dexterity** \[Silentheart • Oath Talent\] - Press X to Quick Swap between weapons within your toolbar.
+    -   On use, your current weapon is swapped with a random weapon on your hatbar that you meet the requirements of.
     -   Works on offhand weapons.
     -   This Talent passively allows Silenthearts to manually swap equipment and weapons while in danger as well.
-    -   Notably, the [Curse of the No Life King](../Curse_of_the_No_Life_King.md) and [Curse of Void](../Curse_of_Void.md) curse effects of having a **[Cursed](../Status_Effects.md#cursed)** (stained) healthbar have their durations extended for 60 seconds upon taking damage. This means you cannot avoid being sent to [the Depths](../The_Depths.md) by swapping swapping to a non-cursed weapon just before being knocked Unconscious.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Notably, the [Curse of the No Life King](../Curse_of_the_No_Life_King.md) and [Curse of Void](../Curse_of_Void.md) curse effects of having a **[Cursed](../Status_Effects.md#cursed)** (stained) healthbar have their durations extended for 60 seconds upon taking damage. This means you cannot avoid being sent to [the Depths](../The_Depths.md) by swapping swapping to a non-cursed weapon just before being knocked Unconscious.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\]
 
--   Vengeful Pursuit \[Oath Talent, [Silentheart](../Oath%253A_Silentheart.md)\] - Your running attacks that don't hit send out a special mid-range crescent projectile that slows on hit. Tracks onto those with their backs turned to you.
+-   **Vengeful Pursuit** \[Silentheart • Oath Talent\] - Your running attacks that don't hit send out a special mid-range crescent projectile that slows on hit. Tracks onto those with their backs turned to you.
     -   8 second cooldown.
-    -   Base damage and scaling depend on your current weapon's type; Light, Medium, or Heavy.
-    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information
+    -   Base damage and scaling depend on your current weapon's type; Light, Medium, or Heavy. Has Strength scaling.  
+        
+    -   Prerequisites: [Oath: Silentheart](../Oath%253A_Silentheart.md), progress the Silentheart Oath; see [Oath: Silentheart](../Oath%253A_Silentheart.md) for more information  
+        
+    -   Tags: \[[Silentheart](../Oath%253A_Silentheart.md)\] \[Debuff\] \[Investment Scaling\] \[Running Attack\] \[Weapon Attack\]
 
 ### Soulbreaker
 
--   [**Oath: Soulbreaker**](../Oath%253A_Soulbreaker.md) - The sum of your fragments is greater than the whole. Though your very being is splintered and threatening to drift apart, every shard of you Vows to remain One. Your Oath is a solvent that joins all of your distinct selves into the gestalt you (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
+-   **Oath: Soulbreaker** \[Soulbreaker • Oath Talent\] - The sum of your fragments is greater than the whole. Though your very being is splintered and threatening to drift apart, every shard of you [Vows](../Glossary.md#vows) to remain One. Your Oath is a solvent that joins all of your distinct selves into the gestalt you. (+2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
     -   Gives your [Murmur: Ardour](../Murmur%253A_Ardour.md) a new visual effect; a crackling purple lightning visual on your weapon. Additionally your Ardour will provide a 5% damage buff to light attacks and criticals with the M1 tag instead of the base 2.5%.
-    -   Upon obtaining this Oath, you will additionally gain the other two Murmurs you did not have, [Ardour Scream](../Talents.md#ardour-scream), and [Spotter](../Talents.md#spotter) for free. Keep in mind that Spotter cannot be used without its prerequisite Talent, [Callout](../Talents.md#callout).
-    -   For more information, view [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md).
+    -   Upon obtaining this Oath, you will additionally gain the other two [Murmurs](../Murmur.md) you did not have, [Ardour Scream](../Talents.md#ardour-scream), and [Spotter](../Talents.md#spotter) for free. Keep in mind that Spotter cannot be used without its prerequisite Talent, [Callout](../Talents.md#callout).
+    -   For more information, view [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md).  
+        
     -   Prerequisites: Combined 50 Charisma/Willpower total (CHA + WLL ≥ 50), and any [Murmur](../Murmur.md). The rest of the requirements depends on the obtainment method.
         -   **Yunshul method**: Additional requirements: very high Ally reputation with [Etris](../Etris.md), a [Resonance](../Resonance.md), and have a Yun'shul Wish. **Obtainment method**: Step 1: Talk to [Theadre](../Theadre.md) about The King being a God. Step 2: Talk to [Bookkeeper Andros](../Bookkeeper_Andros.md) about The King's Ardour. Step 3: Go to [Yun'shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and unlock it "For now I am one, but I wish to be three."
-        -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<../Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](../Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<../Sinner's_Ash.md>) in [Duke Erisia's Manor](<../Duke_Erisia's_Manor.md>) before you get teleported out.
+        -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<../Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](../Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<../Sinner's_Ash.md>) in [Duke Erisia's Manor](<../Duke_Erisia's_Manor.md>) before you get teleported out.  
+            
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] \[Rhythm\] \[Tacet\]
 
--   Soul Infusion \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
+-   **Soul Infusion** \[Soulbreaker • Oath Talent\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
     -   Reduces Ardour Scream's minimum Ether to cast from 100% ether to 40%. It will still drain all of your Ether however.
     -   You automatically use Ardour Scream for free upon finishing an execution.
-    -   Grants a unique visual and sound effect to your Ardour Scream and massively increases its range.
-    -   Purple lightning particles are left on knocked players after the secondary effect of this Talent procs.
-    -   You perform grips much faster and have a unique grip animation. The grip animation approximately takes 1.8 seconds to complete, which is even faster than using [Reaper](../Blood_Scourge.md).
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
+    -   Grants a unique visual and sound effect to your Ardour Scream and massively increases its range. Additionally, the color of your Ardour Scream will now align with your Oath Cosmetic's [dye](../Dye_Packet.md).
+    -   Purple lightning particles are left on Unconscious humanoids after the secondary effect of this Talent procs.
+    -   You perform manual executions much faster and have a unique execution animation. The grip animation approximately takes 1.8 seconds to complete, which is even faster than using [Blood Scourge](../Blood_Scourge.md).  
+        
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information  
+        
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Ardour\] \[Debuff\] \[Grip\]
 
--   Formless \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Teleport to a location within your Tacet bubble. Receive a slight speed boost when activating Tacet.
+-   **Formless** \[Soulbreaker • Oath Talent\] - Teleport to a location within your Tacet bubble. Receive a slight speed boost when activating Tacet.
     -   Grants a Talent tool that activates Formless on cast. After an animation and a fairly long delay, you will teleport to your cursor's location. Cannot teleport yourself outside of the range of your Tacet bubble.
     -   Formless can only be used during Tacet, and will end your Tacet upon successful teleport.
-    -   Formless costs 50 Ether and has a 5 second cooldown.
+    -   Formless' tool costs 50 Ether and has a 5 second cooldown.
     -   Because Formless' maximum teleportation distance is determined by the size of your Tacet bubble, having low or even negative [stealth](../Stealth.md) is a viable option.
     -   The speed boost granted upon activating Tacet lasts 2.5 seconds and is retained upon exiting Tacet.
-    -   Outside of Tacet's innate cooldown, the speed boost for activating it has no cooldown.
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
+    -   Outside of Tacet's innate cooldown, the speed boost for activating it has no cooldown.  
+        
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information  
+        
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Speed Boost\] \[Tacet\] \[Tool\]
 
--   Heart Reverb \[Oath Talent, [Soulbreaker](../Oath%253A_Soulbreaker.md)\] - Those picked up by your Rhythm are marked for 8 seconds. Whenever an opponent dodges your attack, detect their rhythm and vigor. You can use Rhythm while standing.
+-   **Heart Reverb** \[Soulbreaker • Oath Talent\] - Those picked up by your Rhythm are marked for 8 seconds. Whenever an opponent dodges your attack, detect their rhythm and vigor. You can use Rhythm while standing.
     -   After activating Rhythm, it won't deactivate unless manually toggled or if you get hit.
     -   If your Rhythm detects a player who's performing an action, it will put a red highlight on them for 8 seconds. 3 second cooldown. This highlight can be seen through walls and can detect players from very far away, even further than your Rhythm range.
-    -   When someone would dodge through one of your attacks, their health and posture will be shown in text as a percentage.
-    -   Unlike base Rhythm, the visual HP and posture percentages works on players with the Not a Scratch Talent.
-    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information
+    -   When someone would dodge through one of your attacks, their current health and posture percentage will be shown next to their character.
+    -   Unlike base Rhythm, the visual HP and posture percentages works on players with the [Not a Scratch](../Talents.md#not-a-scratch) Talent.  
+        
+    -   Prerequisites: [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md), progress the Soulbreaker Oath; see [Oath: Soulbreaker](../Oath%253A_Soulbreaker.md) for more information  
+        
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Dodge\] \[Rhythm\]
 
 _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To change it, please edit the transcluded page._
 
@@ -840,20 +895,29 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
 
 ### Starkindred
 
--   [**Oath: Starkindred**](../Oath%253A_Starkindred.md) - You vow to feel the knowledge of all that is, all at once. Your heart beats with the world itself, as the Stars above watch over you. (+8 Health, +2 Combat Mantra Slots, +1 Wildcard Mantra Slot, +5% PEN)
-    -   For more information, view [Oath: Starkindred](../Oath%253A_Starkindred.md).
-    -   Prerequisites: 40 Strength, talk to Samael in the [Derelict Highchurch](../Derelict_Highchurch.md) (Songseeker Wilds) and kill [Iblis, The Fallen Angel](../Iblis,_The_Fallen_Angel.md), then return to [Samael](../Samael.md).
+-   **Oath: Starkindred** \[Starkindred • Oath Talent\] - You [vow](../Glossary.md#vows) to feel the knowledge of all that is, all at once. Your heart beats with the world itself, as the Stars above watch over you. (+8 Health, +2 Combat Mantra Slots, +5% PEN)
+    -   For more information, view [Oath: Starkindred](../Oath%253A_Starkindred.md).  
+        
+    -   Prerequisites: 40 Strength, talk to Samael in the [Derelict Highchurch](../Derelict_Highchurch.md) (Songseeker Wilds) and kill [Iblis, The Fallen Angel](../Iblis,_The_Fallen_Angel.md), then return to [Samael](../Samael.md)  
+        
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Strength\] \[+Health\] \[+Mantra Slots\] \[+PEN\]
 
--   Death From Above \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
+-   **Death From Above** \[Starkindred • Oath Talent\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
-    -   Deals moderate Slash damage and posture damage per hit.
-    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
+    -   Deals moderate Slash damage and posture damage per hit.  
+        
+    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
+        
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Dodhe\] \[Feint\]
 
--   Ichor Imbuement \[Oath Talent, [Starkindred](../Oath%253A_Starkindred.md)\] - Using a Starkindred mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] while your wings are not out increases the damage they deal by 2 times.
+-   **Ichor Imbuement** \[Starkindred • Oath Talent\] - Using a Starkindred mantra while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.
-    -   This Talent is extremely situational, as your wings will be equipped upon casting a Starkindred Mantra or using Death From Above, regardless of it hits or not, and there is no way to deactivate your wings once they are out.
-    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information
+    -   This Talent is extremely situational, as your wings will be equipped upon casting a Starkindred Mantra or using Death From Above, regardless of it hits or not, and there is no way to deactivate your wings once they are out.  
+        
+    -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
+        
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] Damage Buff\] \[Mantra\]
 
 ### Visionshaper
 

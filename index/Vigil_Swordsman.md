@@ -4,8 +4,6 @@ revid: 234029
 source: https://deepwoken.fandom.com/wiki/Vigil_Swordsman
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Enemies, Etrea Enemies, Ambush Enemies]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Vigil Swordsman
@@ -17,6 +15,12 @@ notices:
 | weapon | Vigil Longsword |
 | moves | Assault, Critical, Gale Lunge, Wind Blade |
 | affiliation | Etrea |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

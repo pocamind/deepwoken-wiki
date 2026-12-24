@@ -4,8 +4,6 @@ revid: 221385
 source: https://deepwoken.fandom.com/wiki/Moonseye_Scalpel
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Weapons]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Moonseye Scalpel
@@ -34,6 +32,12 @@ notices:
 | description | Congratulations! You've won the Rifle Spear lottery. |
 
 _This page is for the publicly released version of the Moonseye Scalpel, not to be confused with the [Developer Spec](Developer_Specs.md) exclusive version, the [Carrion's Moonseye Scalpel](<Carrion's_Moonseye_Scalpel.md>). For other uses, see [Moon (disambiguation)](<Moon_(disambiguation).md>)._
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

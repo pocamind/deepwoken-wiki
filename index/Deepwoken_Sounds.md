@@ -4,13 +4,17 @@ revid: 235047
 source: https://deepwoken.fandom.com/wiki/Deepwoken_Sounds
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [OutdatedPages, Deepwoken]
-notices:
-  - This page may contain incorrect information. Missing numerous sound effects added in updates released after 2024.
 ---
 
 # Deepwoken Sounds
 
 _For the Deepwoken soundtrack, see [Deepwoken OST](Deepwoken_OST.md)._
+
+Inprogress-temp
+
+**This page may contain incorrect information.**
+
+Missing numerous sound effects added in updates released after 2024.
 
 **A large collection of sounds found within Deepwoken.**
 

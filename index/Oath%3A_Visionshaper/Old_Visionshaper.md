@@ -4,8 +4,6 @@ revid: 152590
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Visionshaper/Old_Visionshaper
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Oaths]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Oath: Visionshaper/Old Visionshaper
@@ -14,6 +12,12 @@ notices:
 |---|---|
 | oath_req | 50 Charisma, Completing the Aelita event, One Dark Feather |
 | effects | +1 Support Mantra, +2 Combat Mantra |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 “ We Owls find man to be capable of... Suitably sophisticated thought, enough to indulge our palate... You will fill the minds of our prey with grand facades, ripen them for us. When your time comes to pass, you too will become a feast for the Nest... ”
 

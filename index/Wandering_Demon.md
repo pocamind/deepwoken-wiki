@@ -4,8 +4,6 @@ revid: 217949
 source: https://deepwoken.fandom.com/wiki/Wandering_Demon
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Upcoming content, Vow of Iron Exclusive]
-notices:
-  - "This page contains upcoming content. This page contains information that was revealed by official sources, such as the Deepwoken Twitter. Information may be subject to change and is not representative of the final product. Information sourced from datamines and leaked game versions are strictly banned on the Wiki. Prohibited content will be deleted and will result in a block."
 ---
 
 # Wandering Demon
@@ -19,6 +17,12 @@ notices:
 | allowed weapons | Fists |
 | starting weapons | ? |
 | starting items | ? |
+
+Guild Base Leak
+
+**This page contains upcoming content.**
+
+This page contains information that was revealed by official sources, such as the Deepwoken Twitter. Information may be subject to change and is not representative of the final product. Information sourced from datamines and leaked game versions are strictly banned on the Wiki. Prohibited content will be deleted and will result in a block.
 
 **[Vow of Iron](Vow_of_Iron.md) Exclusive**  
 This page describes content that is exclusive to the **Vow of Iron** gamemode.  

@@ -1,6 +1,6 @@
 ---
 title: Pathfinder (disambiguation)
-revid: 184157
+revid: 238370
 source: https://deepwoken.fandom.com/wiki/Pathfinder_(disambiguation)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Disambiguations]
@@ -26,7 +26,6 @@ A **Pathfinder** are explorers who make a living navigating unknown lands.
     -   [Corrupted Pathfinder Elite](Corrupted_Pathfinder_Elite.md) - The Vow of Iron counterpart to the regular Pathfinder Elite.
 -   [Pathfinder Lantern](Pathfinder_Lantern.md) - The Common Equipment item under the "Torso" category that gives the [Breathing Exercise](Talents.md#breathing-exercise) Talent.
 -   [Pathfinder Sorcerer](Pathfinder_Sorcerer.md) - The Starter Outfit.
--   [Pathfinder Thaumaturge](Pathfinder_Thaumaturge.md) - The Adept Outfit.
 -   [Pathfinder's Backpack](<Pathfinder's_Backpack.md>) - The Uncommon Equipment item under the "Torso" category that gives the [Robber Baron](Talents.md#robber-baron) Talent.
     -   [Grand Pathfinder's Backpack](<Grand_Pathfinder's_Backpack.md>) - The Rare Equipment item under the "Torso" category that gives the [Robber Baron](Talents.md#robber-baron) Talent.
 -   [Pathfinder's Respite](<Pathfinder's_Respite.md>) - A location found within [Erisia](Erisia.md).

@@ -4,9 +4,6 @@ revid: 236446
 source: https://deepwoken.fandom.com/wiki/Deepwoken_OG
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, In progress without reason, InProgressPages, "April Fools' Day events", Events]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
-  - This page is currently being worked on. Some things may be incomplete.
 ---
 
 # Deepwoken OG
@@ -17,6 +14,18 @@ notices:
 | date2 | 4/1/2026 |
 | effects | Reverted combat mechanics to those of Verse 1, Gave Boats the ability to fly, Exclusive Traan Zakshun stock |
 | type | April Fools' Update |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
 
 ## Overview
 

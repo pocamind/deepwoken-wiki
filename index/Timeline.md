@@ -4,11 +4,15 @@ revid: 195710
 source: https://deepwoken.fandom.com/wiki/Timeline
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [OutdatedPages, Pages requiring a cleanup]
-notices:
-  - This page may contain incorrect information. Please wait for an updated version to release.
 ---
 
 # Timeline
+
+Inprogress-temp
+
+**This page may contain incorrect information.**
+
+Please wait for an updated version to release.
 
 MopMan
 

@@ -4,8 +4,6 @@ revid: 236454
 source: https://deepwoken.fandom.com/wiki/Hired_Mercenary
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Starter Outfits, In progress with loot table reason, InProgressPages, Outfits]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Hired Mercenary
@@ -24,6 +22,12 @@ notices:
 | selling_price | 10 |
 | weight | 1 |
 | shirt | Shirt • Pants |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 **Hired Mercenary** is a Starter [Outfit](Outfits.md) in _Deepwoken_.
 

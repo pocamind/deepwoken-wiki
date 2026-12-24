@@ -4,8 +4,6 @@ revid: 237317
 source: https://deepwoken.fandom.com/wiki/Etrea
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [SpoilerPages, Factions, Etrea]
-notices:
-  - "This page contains spoilers This page contains significant information on the game's story and lore, you are still in time to turn back."
 ---
 
 # Etrea
@@ -15,6 +13,12 @@ notices:
 | leader | King (formerly), Rolen Vashtir, Acting regents, Lord Guardians, The Lord Regent |
 | territory | EtrisIsle of Vigils |
 | goals | Survival, Collecting artifacts and the Forge of Sin, Defeat The Central Authority |
+
+Inprogress-temp
+
+**This page contains spoilers!**
+
+This page contains significant information on the game's story and lore, you are still in time to turn back.
 
 “ Welcome, traveler. Don’t go causing any trouble, all right? ”
 

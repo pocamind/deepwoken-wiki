@@ -4,11 +4,15 @@ revid: 235334
 source: https://deepwoken.fandom.com/wiki/Prop_Hunt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Hallowtide, World Event]
-notices:
-  - This page contains Event Exclusive Content This gamemode is exclusive to the Hallowtide event.
 ---
 
 # Prop Hunt
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This gamemode is exclusive to the [Hallowtide](Hallowtide.md) event.
 
 “ You are invited to an unorthodox game of hide-and-seek on the mysterious Isle of Crows... ”
 

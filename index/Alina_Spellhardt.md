@@ -4,8 +4,6 @@ revid: 235703
 source: https://deepwoken.fandom.com/wiki/Alina_Spellhardt
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Lightborn NPCs, Event Only Content, NPCs, NPCs located in The Floating Keep, Hallowtide, Members of the Spellhardt family]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Alina Spellhardt
@@ -16,6 +14,12 @@ notices:
 | aspect | Lightborn |
 | location | The Floating Keep |
 | family | Spellhardt family, Glaive Spellhardt (father)[1] |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 ## Description
 

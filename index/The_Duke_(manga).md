@@ -4,8 +4,6 @@ revid: 230822
 source: https://deepwoken.fandom.com/wiki/The_Duke_(manga)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Individuals with He/him pronouns, "Non-canon articles", Manga characters, Deceased characters]
-notices:
-  - "Heretical tomes... The content found within this article is considered non-canonical in regards to the wider Deepwoken universe."
 ---
 
 # The Duke (manga)
@@ -15,6 +13,12 @@ notices:
 | alias | The Duke |
 | pronouns | He/him |
 | death | Killed by an adventuring party |
+
+Strange...
+
+**Heretical tomes...**
+
+The content found within this article is considered non-canonical in regards to the wider _Deepwoken_ universe.
 
 “ Welcome, adventurers. Do you, too, seek power? ”
 

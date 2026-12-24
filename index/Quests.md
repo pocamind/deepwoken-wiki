@@ -4,11 +4,15 @@ revid: 236554
 source: https://deepwoken.fandom.com/wiki/Quests
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [SpoilerPages, Quests, Mechanics]
-notices:
-  - "This page contains spoilers This page contains significant information on the game's story and lore, you are still in time to turn back."
 ---
 
 # Quests
+
+Inprogress-temp
+
+**This page contains spoilers!**
+
+This page contains significant information on the game's story and lore, you are still in time to turn back.
 
 ## Description
 

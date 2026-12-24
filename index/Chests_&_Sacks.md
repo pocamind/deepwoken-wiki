@@ -1,6 +1,6 @@
 ---
 title: "Chests & Sacks"
-revid: 238327
+revid: 238347
 source: https://deepwoken.fandom.com/wiki/Chests_%26_Sacks
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, Mechanics]
@@ -51,6 +51,7 @@ Reskin of the gold chests
 -   A red present with a gold ribbon and wrapped in a repeating pattern of the Deepwoken logo.
 -   A green present with a gold ribbon and wrapped in a repeating pattern of the Deepwoken logo.
 -   A blue present with a gold ribbon and wrapped in a repeating pattern of the Deepwoken logo.
+-   A pink present with a gold ribbon and wrapped in a repeating pattern of the Deepwoken logo.
 
   
 Reskin of the cyan chests
@@ -60,6 +61,9 @@ Reskin of the cyan chests
 
   
 Reskin of the brown chests
+
+  
+Reskin of the black chests
 
 A Mimic Chest
 

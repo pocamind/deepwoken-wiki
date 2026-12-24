@@ -1,14 +1,14 @@
 ---
-title: Pathfinder Thaumaturge
-revid: 238187
-source: https://deepwoken.fandom.com/wiki/Pathfinder_Thaumaturge
+title: Thaumaturge
+revid: 238362
+source: https://deepwoken.fandom.com/wiki/Thaumaturge
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adept Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
 ---
 
-# Pathfinder Thaumaturge
+# Thaumaturge
 
-| Pathfinder Thaumaturge | |
+| Thaumaturge | |
 |---|---|
 | caption | A coat worn by pathfinder scholars who study the art of Thaumaturgy, the mastery of ether. |
 | tier | Adept |
@@ -31,7 +31,7 @@ Inprogress-temp
 
 Drop table information about this item is currently under maintenance. Please be patient.
 
-**Pathfinder Thaumaturge** is an Adept [Outfit](Outfits.md) in _Deepwoken._
+**Thaumaturge** is an Adept [Outfit](Outfits.md) in _Deepwoken._
 
 ## Statistics
 
@@ -46,8 +46,3 @@ This Outfit additionally requires the player to be at least [Power](Power.md) 5 
 This Outfit has 1000 Durability, grants +10% Physical resistance ResistancePhysical, and +15% Elemental resistance [ResistanceElemental](Attunements.md). Additionally, it provides the [Lowstride](Talents.md#lowstride) Talent.
 
 The [Lowstride](Talents.md#lowstride) Talent increases your [Stealth](Stealth.md) and movement speed while crouching. Additionally, this removes the sound that sheathing and unsheathing your weapon makes.
-
-## Trivia
-
--   The Pathfinder Thaumaturge is a recolored and superior version of the [Pathfinder Sorcerer](Pathfinder_Sorcerer.md) outfit
--   The Pathfinder Thaumaturge is an inferior version of the [Pathfinder Arch-Sorcerer](Pathfinder_Arch-Sorcerer.md) outfit

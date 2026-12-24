@@ -4,8 +4,6 @@ revid: 229128
 source: https://deepwoken.fandom.com/wiki/Memory_Shard
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Relics, Vow of Iron Exclusive]
-notices:
-  - "This page contains Cut Content While the item has been removed from the game, its core functionality has been made an innate feature for Vow of Iron."
 ---
 
 # Memory Shard
@@ -20,6 +18,12 @@ notices:
 | droppable | Yes |
 | pass down | No |
 | desc | Useless |
+
+Erebus
+
+**This page contains Cut Content.**
+
+While the item has been removed from the game, its core functionality has been made an innate feature for Vow of Iron.
 
 **Memory Shards** were a [Relic](Relics.md) given to you when you spawned in the [Vow of Iron](Vow_of_Iron.md) gamemode to restart the fight against the mode's mandatory [Bosses](Bosses.md).
 

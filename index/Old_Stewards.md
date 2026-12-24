@@ -4,8 +4,6 @@ revid: 221175
 source: https://deepwoken.fandom.com/wiki/Old_Stewards
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Pages requiring a cleanup, Old Stewards]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Old Stewards
@@ -15,6 +13,12 @@ notices:
 | subunits | Society of Luminance |
 | territory | Adrofalis' laboratory |
 | goals | Preserve & research knowledge of the Old World, Prevent knowledge of the Old World from falling into the wrong hands |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 MopMan
 

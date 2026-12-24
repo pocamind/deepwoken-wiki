@@ -4,11 +4,15 @@ revid: 234995
 source: https://deepwoken.fandom.com/wiki/Reputation
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, Reputation, Mechanics]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. There is little information about Vow of Iron"
 ---
 
 # Reputation
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+There is little information about [Vow of Iron](Vow_of_Iron.md)
 
 “ In trouble with the law? Some less scrupulous individuals may be willing to take a bribe to fix your reputation... ”
 

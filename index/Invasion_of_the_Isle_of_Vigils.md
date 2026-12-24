@@ -4,9 +4,6 @@ revid: 224016
 source: https://deepwoken.fandom.com/wiki/Invasion_of_the_Isle_of_Vigils
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Articles with conjectural titles]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
-  - "The archives... are incomplete? While this page's contents are based on real information within the Deepwoken universe, the title itself is conjectural."
 ---
 
 # Invasion of the Isle of Vigils
@@ -24,6 +21,18 @@ notices:
 | commanders2 | Maestro Alkhurst Legato†[3] |
 | casual1 | Unknown |
 | casual2 | Maestro Alkhurst Legato[3] |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
+
+Silhouette
+
+**The archives... are incomplete?**
+
+While this page's contents are based on real information within the _Deepwoken_ universe, the title itself is conjectural.
 
 During the twilight years of the [Etrean Civil War](Etrean_Civil_War.md), the [Ministry](The_Ministry.md)\-backed forces of [Etrea](Etrea.md) launched a full **invasion** of the [Isle of Vigils](Isle_of_Vigils.md). Without the [Etrean Royalists](Etrean_Royalists.md) to help them the Vigils, under [Maestro Alkhurst Legato](Maestro_Alkhurst_Legato.md), had to fend them off on their lonesome.
 

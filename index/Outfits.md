@@ -1,6 +1,6 @@
 ---
 title: Outfits
-revid: 235018
+revid: 238366
 source: https://deepwoken.fandom.com/wiki/Outfits
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Outfits, Pages that use a deprecated format of the math tags]
@@ -82,7 +82,7 @@ These Outfits are completely unobtainable.
 <tr>
   <td><b>Pathfinders</b></td>
   <td><a href="Pathfinder_Sorcerer.md">Pathfinder Sorcerer</a></td>
-  <td><a href="Pathfinder_Cloak.md">Pathfinder Cloak</a>, <a href="Pathfinder_Thaumaturge.md">Pathfinder Thaumaturge</a></td>
+  <td><a href="Pathfinder_Cloak.md">Pathfinder Cloak</a></td>
   <td><a href="Grand_Pathfinder_Cloak.md">Grand Pathfinder Cloak</a>, <a href="Pathfinder_Arch-Sorcerer.md">Pathfinder Arch-Sorcerer</a></td>
   <td></td>
   <td></td>

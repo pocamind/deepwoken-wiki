@@ -4,8 +4,6 @@ revid: 220054
 source: https://deepwoken.fandom.com/wiki/Attribute_Flasks
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Items, Tools, Consumables, Craftable]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Attribute Flasks
@@ -69,6 +67,12 @@ notices:
 | droppable | No |
 | pass down | No |
 | desc | A rare flask containg [sic] raw power, holding the potential to increase the attributes of its user. |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

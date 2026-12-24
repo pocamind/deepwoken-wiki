@@ -1,6 +1,6 @@
 ---
 title: Deep Gems
-revid: 236550
+revid: 238359
 source: https://deepwoken.fandom.com/wiki/Deep_Gems
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Mantras, Treasures, Deep Gems]
@@ -16,7 +16,7 @@ You can equip Deep Gems onto Mantras by clicking on them from your inventory. De
 
 ## Effects
 
-There are currently 12 Deep Gems in Deepwoken, each with their own distinct effects. The effectiveness or efficiency of each Gem can be increased with the Brain [Food Buff](Status_Effects.md#food-buff), obtained by consuming the [Grilled Parasol Brain](Grilled_Parasol_Brain.md).
+There are currently 12 Deep Gems in Deepwoken, each with their own distinct effects. The effectiveness or efficiency of each Gem can be increased with the Brain [Food Buff](Status_Effects.md#food-buff), obtained by consuming the [Grilled Parasol Brain](Grilled_Parasol_Brain.md) or [Deep Gem Gummies](Deep_Gem_Gummies.md).
 
 ## Compatibility
 
@@ -24,7 +24,7 @@ While any Deep Gem can be equipped onto any Mantra, certain Gems may not proc on
 
 -   Most Deep Gems proc upon dealing damage or otherwise landing a hit with your Mantra, and as such these Gems will not work with Mantras that do not deal damage.
 -   [Revenge](Attunement-less.md#revenge) cannot proc [Wayward Gem](Wayward_Gem.md)
--   [Gaze](Attunement-less.md#gaze) and [Glare](Attunement-less.md#glare) cannot proc any "on-hit" Deep Gem
+-   [Gaze](Attunement-less.md#gaze), [Glare](Attunement-less.md#glare) and [Iceberg](Frostdraw.md) cannot proc any "on-hit" Deep Gem
 -   Some Mantras are not affected by [Insignia Gem](Insignia_Gem.md)'s windup decrease, these are:
     -   [Sightless Beam](Oath%253A_Blindseer.md#sightless-beam)
     -   [Eclipse Kick](Shadowcast.md#eclipse-kick)

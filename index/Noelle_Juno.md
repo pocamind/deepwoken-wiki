@@ -4,8 +4,6 @@ revid: 220878
 source: https://deepwoken.fandom.com/wiki/Noelle_Juno
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Non-canon articles", Individuals with unspecified pronouns]
-notices:
-  - "Heretical tomes... The content found within this article is considered non-canonical in regards to the wider Deepwoken universe."
 ---
 
 # Noelle Juno
@@ -14,6 +12,12 @@ notices:
 |---|---|
 | name | Noelle Juno[1] |
 | affiliation | The Citadel of Markor[1] |
+
+Strange...
+
+**Heretical tomes...**
+
+The content found within this article is considered non-canonical in regards to the wider _Deepwoken_ universe.
 
 ## Description
 

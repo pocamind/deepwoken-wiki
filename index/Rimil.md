@@ -4,8 +4,6 @@ revid: 231731
 source: https://deepwoken.fandom.com/wiki/Rimil
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Cut Content, NPCs, The Ministry, NPCs located in the Eastern Luminant, Individuals with unspecified pronouns]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Rimil
@@ -18,6 +16,12 @@ notices:
 | affiliation | The Ministry |
 
 Variants: [Emel](Emel.md) · [Imel](Imel.md)
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

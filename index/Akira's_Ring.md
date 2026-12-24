@@ -4,8 +4,6 @@ revid: 229365
 source: https://deepwoken.fandom.com/wiki/Akira's_Ring
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with loot table reason, InProgressPages, Equipment, Rings, The Divers, Scaling Rings]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Akira's Ring
@@ -24,6 +22,12 @@ notices:
 | pass down | Yes |
 | obtainment | The Ferryman, Lodestar Bounty job, Trading with Jeremiah, Ancient Rotlands (Deep Cave) |
 | description | A ring once worn by a Black Diver. It seems he's since passed the need for such trinkets. +1.2 WLL scaling to all weapons. |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 ## Description
 

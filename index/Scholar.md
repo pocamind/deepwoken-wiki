@@ -4,8 +4,6 @@ revid: 236338
 source: https://deepwoken.fandom.com/wiki/Scholar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Starter Outfits, In progress with loot table reason, InProgressPages, Outfits, Outfits with Talents, Outfits with Exclusive Talents]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Scholar
@@ -24,6 +22,12 @@ notices:
 | obtainment | Chests from:, Depths Island Sea Events, Faction Ambushes (The Divers, and mid-tier The Ministry), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs, Moon's Eyrie, Sold by Traan Zakshun in the Salvaged Stock for 200 , Sold by Nyanna for 200 |
 | selling_price | 10 |
 | weight | 1 |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 **Scholar** is a Starter [Outfit](Outfits.md) in _Deepwoken_.
 

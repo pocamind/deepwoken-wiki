@@ -4,8 +4,6 @@ revid: 235545
 source: https://deepwoken.fandom.com/wiki/Gourdskipper
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Monsters, Humanoid Monsters, Hallowtide]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Gourdskipper
@@ -19,6 +17,12 @@ notices:
 | challenges | -- Mudskipper --, Dawn of the Drowned - Slay 10.Reward: +10% DMG; +5% RES, 25 Drowns Later - Slay 25.Reward: +10% DMG; +5% RES, Night of the Living Drowned - Slay 100.Reward: +10% DMG; +5% RES |
 
 _This might have not been the page you were looking for, if you were looking for a different page, view the [disambiguation](<Mudskipper_(disambiguation).md>)._
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 ## Description
 

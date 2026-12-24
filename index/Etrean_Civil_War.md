@@ -4,9 +4,6 @@ revid: 224020
 source: https://deepwoken.fandom.com/wiki/Etrean_Civil_War
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress without reason, InProgressPages, SpoilerPages, Civil wars]
-notices:
-  - This page is currently being worked on. Some things may be incomplete.
-  - "This page contains spoilers This page contains significant information on the game's story and lore, you are still in time to turn back."
 ---
 
 # Etrean Civil War
@@ -24,6 +21,18 @@ notices:
 | side2 | Etrean Royalists[1], Clan Mofisu[1], Clan Anako[1], Clan Ganba[1], Clan Kobura[1] (later withdrew)[5], Circle of Honour, The Vigils |
 | commanders1 | The Lord Regent[1] |
 | commanders2 | Sachan Choji Mofisu[1], Sachan Yi Anako[1], Sachan Zaru Ganba[1], Sachan Shisui Kobura, High Monk Junsui†, Maestro Alkhurst Legato† |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Some things may be incomplete.
+
+Inprogress-temp
+
+**This page contains spoilers!**
+
+This page contains significant information on the game's story and lore, you are still in time to turn back.
 
 The **Etrean Civil War** was a civil conflict that took place between the [Ministry](The_Ministry.md)\-backed forces of [Etrea](Etrea.md) and the combined forces of the [Etrean Royalists](Etrean_Royalists.md), [The Vigils](The_Vigils_of_Winds.md), and the [Circle of Honour](Circle_of_Honour.md), who opposed the ascension of [Zi'eer](The_Lord_Regent.md) as Etrea's current ruler.
 

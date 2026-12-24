@@ -4,8 +4,6 @@ revid: 233777
 source: https://deepwoken.fandom.com/wiki/The_Justicar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, Justicars]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # The Justicar
@@ -15,6 +13,12 @@ notices:
 | leader | Alsin (Spiritual leader) |
 | territory | Alsin's Landing |
 | goals | Walking the path they see fit, which in the end is up to Alsin to judge.[1] |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
 
 This article is about the faction. For the [Origin](Origins.md), visit [Justicar](<Justicar_(Origin).md>).
 

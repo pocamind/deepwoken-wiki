@@ -4,8 +4,6 @@ revid: 237057
 source: https://deepwoken.fandom.com/wiki/Candy_Suncorn
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Food]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Candy Suncorn
@@ -26,6 +24,12 @@ notices:
 | pass down | No |
 | desc | A waxy sweet treat shaped after the Suncross, a favourite among the residents of the Floating Keep. |
 | obtainment | Goodie Bag |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
 
 ## Description
 

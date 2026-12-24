@@ -4,8 +4,6 @@ revid: 237623
 source: https://deepwoken.fandom.com/wiki/Kyrsan_Gingerbread
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Food, Event Item, Kyrsmas]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---
 
 # Kyrsan Gingerbread
@@ -26,6 +24,12 @@ notices:
 | pass down | No |
 | desc | A yummy Kyrsan delight! |
 | obtainment | Kyrsmas Gift |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
 
 ## Description
 

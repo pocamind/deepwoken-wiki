@@ -4,8 +4,6 @@ revid: 179047
 source: https://deepwoken.fandom.com/wiki/Council_of_the_Moonlit_Faith
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages without reason, StubPages, The Moonlit Faith, Religious groups, Councils]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Please wait for an updated version to release, or help improve the page."
 ---
 
 # Council of the Moonlit Faith
@@ -15,6 +13,14 @@ notices:
 | leader | The Lady Confessor |
 | territory | Lullaby Isles |
 | goals | Ensuring operations within the Lullaby Isles run smoothly.[1], Putting all decrees of the Lady Confessor into action. |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Please wait for an updated version to release, or help improve the page.
+
+  
 
 ## Description
 

@@ -4,11 +4,15 @@ revid: 237856
 source: https://deepwoken.fandom.com/wiki/Etris_(Vow_of_Iron)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, Vow of Iron Exclusive, Locations, Territory of Etrea]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. Add guild hall image."
 ---
 
 # Etris (Vow of Iron)
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+Add guild hall image.
 
 Variants: [Etris](Etris.md)
 

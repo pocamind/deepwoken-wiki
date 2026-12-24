@@ -6776,336 +6776,6 @@ N/A
 | --- | --- | --- | --- | --- | --- | --- |
 | 
 
-**Cauterize** (☆☆☆)
-
-**Combat Mantra**
-
-_Lunge and grab your foe. Their Black Blood is ignited if they have it, and inflicted if they don't._
-
- | 
-
-## Cauterize (☆☆☆)
-
-  
-**Combat Mantra**  
-_Lunge and grab your foe. Their Black Blood is ignited if they have it, and inflicted if they don't._
-
- |
-| 
-
-60 Ether [IconEther](../Ether.md)
-
- | 
-
-?
-
- | 
-
-[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)  
-([Flamecharm](../Flamecharm.md) + [Bloodrend](../Bloodrend.md))
-
- |
-| 
-
-**Effect:** _User quickly lunges forwards and grabs their target, before applying [Black Blood](../Status_Effects.md#black-blood). If Black Blood is already applied, it will be ignited instead._
-
--   Does not recolor if the user removes the Exotherm Path.
-
- |
-| 
-
-**Combustion Tide** (☆☆☆)
-
-**Combat Mantra**
-
-_Send out a tide of blood that drags foes along with it, then bursts into fire and ignites their Black Blood._
-
- | 
-
-## Combustion Tide (☆☆☆)
-
-  
-**Combat Mantra**  
-_Send out a tide of blood that drags foes along with it, then bursts into fire and ignites their Black Blood._
-
- |
-| 
-
-60 Ether [IconEther](../Ether.md)
-
- | 
-
-?
-
- | 
-
-[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)  
-([Flamecharm](../Flamecharm.md) + [Bloodrend](../Bloodrend.md))
-
- |
-| 
-
-**Effect:** _User sends forth a wave of black blood that carries foes with it. At its apex, it ignites._
-
--   Does not recolor if the user removes the Exotherm Path.
-
- |
-| 
-
-**Flashfusion** (☆☆☆)
-
-**Combat Mantra**
-
-_Apply blood then quickly ignite it_
-
- | 
-
-## Flashfusion (☆☆☆)
-
-  
-**Combat Mantra**  
-_Apply blood then quickly ignite it_
-
- |
-| 
-
-60 Ether [IconEther](../Ether.md)
-
- | 
-
-?
-
- | 
-
-[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze)  
-([Flamecharm](../Flamecharm.md) + [Bloodrend](../Bloodrend.md))
-
- |
-| 
-
-**Effect:** _User lunges forwards and strikes their opponent with [Black Blood](../Status_Effects.md#black-blood) from their left hand, before igniting them with their right._
-
--   Does not recolor if the user removes the Exotherm Path.
--   Has 0.5s of windup.
-
- |
-| 
-
-**Infused Slash** (☆☆☆)
-
-**Combat Mantra**
-
-_Harvest the composite plasma in your opponent's blood and summon 2 daggers to slash them with._
-
- | 
-
-## Infused Slash (☆☆☆)
-
-  
-**Combat Mantra**  
-_Harvest the composite plasma in your opponent's blood and summon 2 daggers to slash them with._
-
- |
-| 
-
-20 Ether [IconEther](../Ether.md)  
-\+ 75 [Composite Plasma](../Status_Effects.md#composite-plasma)
-
- | 
-
-Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Ironsing.md) + [Bleed](../Status_Effects.md#bleed)
-
- | 
-
-[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)  
-([Ironsing](../Ironsing.md) + [Bloodrend](../Bloodrend.md))
-
- |
-| 
-
-**Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent and teleports behind the target before slashing them with daggers made of blood and metal._
-
--   Has a base damage of 10/13/16/19/22 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
--   Changes the user's weapon to the **[Alloyblood Daggers](../Alloyblood_Daggers.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
--   15 second cooldown.
--   The teleportation has a range limit of ? studs.
--   Applies [Composite Plasma](../Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Metal Rods](../Status_Effects.md#metal-rods) instead via the [Ultrafiltration](../Talents.md#ultrafiltration) Talent.
--   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
--   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
-
- |
-| 
-
-**Rising Plasma** (☆☆☆)
-
-**Combat Mantra**
-
-_Harvest the composite plasma in your opponent's blood and summon a greataxe to slash upwards with._
-
- | 
-
-## Rising Plasma (☆☆☆)
-
-  
-**Combat Mantra**  
-_Harvest the composite plasma in your opponent's blood and summon a greataxe to slash upwards with._
-
- |
-| 
-
-20 Ether [IconEther](../Ether.md)  
-\+ 85 [Composite Plasma](../Status_Effects.md#composite-plasma)
-
- | 
-
-Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Ironsing.md) + [Bleed](../Status_Effects.md#bleed)
-
- | 
-
-[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)  
-([Ironsing](../Ironsing.md) + [Bloodrend](../Bloodrend.md))
-
- |
-| 
-
-**Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent and uppercuts them with a blood alloy greataxe._
-
--   Has a base damage of 21/25.2/29.4/33.6/37.8 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
--   Deals 35 posture damage.
--   Changes the user's weapon to the **[Alloyblood Axe](../Alloyblood_Axe.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
--   15 second cooldown.
--   Applies [Composite Plasma](../Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Metal Rods](../Status_Effects.md#metal-rods) instead via the [Ultrafiltration](../Talents.md#ultrafiltration) Talent.
--   Counts as an uppercut for Talent and ability conditions.
--   Can be augmented through the [Hypoferritinemia](../Talents.md#hypoferritinemia) Talent, making this Mantra change your weapon to the **[Metal Greatsword](../Metal_Greatsword.md)** on use instead. This Talent has other effects as well, but they aren't relevant to this Mantra. See [below](#alloyblood) for more info.
--   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
--   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
-
- |
-| 
-
-**Spinning Serum** (☆☆☆)
-
-**Combat Mantra**
-
-_Harvest the composite plasma in your opponent's blood and summon a spear to spin with._
-
- | 
-
-## Spinning Serum (☆☆☆)
-
-  
-**Combat Mantra**  
-_Harvest the composite plasma in your opponent's blood and summon a spear to spin with._
-
- |
-| 
-
-20 Ether [IconEther](../Ether.md)  
-\+ 80 [Composite Plasma](../Status_Effects.md#composite-plasma)
-
- | 
-
-Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Ironsing.md) + [Bleed](../Status_Effects.md#bleed)
-
- | 
-
-[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood)  
-([Ironsing](../Ironsing.md) + [Bloodrend](../Bloodrend.md))
-
- |
-| 
-
-**Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent before winding up and performing a spinning attack spinning in their direction with a spear of steel and blood._
-
--   Has a base damage of 6/9/12/15/18 at each level, per hit (3) with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
--   Deals 17 posture damage per hit (3).
--   Changes the user's weapon to the **[Alloyblood Spear](../Alloyblood_Spear.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
--   15 second cooldown.
--   Applies [Composite Plasma](../Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Metal Rods](../Status_Effects.md#metal-rods) instead via the [Ultrafiltration](../Talents.md#ultrafiltration) Talent.
--   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
--   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
-
- |
-| 
-
-**Frigid Embrace** (☆☆☆)
-
-**Combat Mantra**
-
-_Drag a distant enemy into your grasp, then strike them._
-
- | 
-
-## Frigid Embrace (☆☆☆)
-
-  
-**Combat Mantra**  
-_Drag a distant enemy into your grasp, then strike them._
-
- |
-| 
-
-75 Ether [IconEther](../Ether.md)
-
- | 
-
-Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
-
- | 
-
-[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
-([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
-
- |
-| 
-
-**Effect:**
-
--   Has an upgraded variant at 3 snowflakes that applies a weak freeze.
-
- |
-| 
-
-**Rime Rising** (☆☆☆)
-
-**Combat Mantra**
-
-_Seize your enemy and carry them skyward. Press F to kick them down._
-
- | 
-
-## Rime Rising (☆☆☆)
-
-  
-**Combat Mantra**  
-_Seize your enemy and carry them skyward. Press F to kick them down._
-
- |
-| 
-
-60 Ether [IconEther](../Ether.md)
-
- | 
-
-Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
-
- | 
-
-[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
-([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
-
- |
-| 
-
-**Effect:**
-
--   The down-slam is parryable.
--   Has an upgraded variant at 3 snowflakes that does a down-slam during block input to apply a weak freeze.
--   Procs Meteor Impact.
-
- |
-| 
-
 **Iron Tether** (★★☆)
 
 **Combat Mantra**
@@ -7142,7 +6812,7 @@ Lightning [ResistanceThundercall](../Thundercall.md) + Metal [ResistanceIronsing
 -   The damage will ramp up the longer the Tether has been on the field, having a maximum base damage of 16/17.5/19/20.5/22 at each level, per hit (2) with 2.75 Thundercall and 2.75 Ironsing scaling.
 -   After being on the field for a certain duration (presumably at max damage), iron tether will become unblockable.
 -   Can apply Electrified.
--   Compatible with Surge Path and Gilded Path.
+-   Compatible with all correlating Attunement recolors.
 -   Can be modified with [Eternal and Aeon Logstones](../Mantra_Modifiers.md) to increase its duration slightly.
 -   Can be upgraded with a [Multiplying Spark](../Mantra_Modifiers.md#sparks) to summon 3, but dividing the damage dealt per Tether into thirds.
 -   Can be upgraded with a [Magnet Spark](../Mantra_Modifiers.md#sparks) allowing it to move.
@@ -7184,7 +6854,7 @@ Ice [ResistanceFrostdraw](../Frostdraw.md) + Shadow [ResistanceShadowcast](../Sh
 
 -   Deals moderate damage.
 -   Inflicts Chill.
--   Works with Twisted Puppets, applying Shadow Burn (it won't spawn puppets) and Crystal Path.
+-   Compatible with all correlating Attunement recolors.
 -   Compatible with [Cloudstones/Stratus Stones](../Mantra_Modifiers.md#regular-modifiers) to make the AoE larger.
 -   Can be modified with [Aeon/Eternal Logstones](../Mantra_Modifiers.md#regular-modifiers), although this is bugged and it results in the attack count being reset to the base value of 2.
 -   Can be modified with [Magnet Spark](../Mantra_Modifiers.md#sparks) allowing it to follow the user, also creates more spikes from 2 -> 4.
@@ -7229,7 +6899,7 @@ Fire [ResistanceFlamecharm](../Flamecharm.md) + Blunt ResistanceBlunt (Uppercut)
 
 -   Deals moderate damage.
 -   Can apply both Shock and Burning.
--   Compatible with Surge Path, Eruption Path, Wraith Path, and Azure Flames.
+-   Compatible with all correlating Attunement recolors.
 -   Procs Meteor Impact.
 
  |
@@ -7268,44 +6938,6 @@ Fire [ResistanceFlamecharm](../Flamecharm.md) + Blunt ResistanceBlunt (Uppercut)
 | --- | --- | --- | --- | --- | --- | --- |
 | 
 
-**Pirouette** (☆☆☆)
-
-**Mobility Mantra**
-
-_Glide forward on a trail of ice, chilling the enemy you strike._
-
- | 
-
-## Pirouette (☆☆☆)
-
-  
-**Mobility Mantra**  
-_Glide forward on a trail of ice, chilling the enemy you strike._
-
- |
-| 
-
-60 Ether [IconEther](../Ether.md)
-
- | 
-
-Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
-
- | 
-
-[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
-([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
-
- |
-| 
-
-**Effect:**
-
--   Has an upgraded variant at 3 snowflakes that applies [Bottom Freeze](../Talents.md#bottom-freeze).
-
- |
-| 
-
 **Tempest Blitz** (★★☆)
 
 **Mobility Mantra**
@@ -7341,11 +6973,11 @@ Wind [ResistanceGalebreathe](../Galebreathe.md) + Lightning [ResistanceThunderca
 -   Has a base damage of 10/18/26/34/42 per level with 2.75 Galebreathe and Thundercall scaling.
 -   Can be feinted to end early.
 -   Inflicts Shock and Winded.
--   Compatible with Surge Path and Specter Path.
+-   Compatible with all correlating Attunement recolors.
 
  |
 
-### Support Mantras
+### Blizzard Path: Snowdrifter
 
 | 
 **Name**
@@ -7379,7 +7011,123 @@ Wind [ResistanceGalebreathe](../Galebreathe.md) + Lightning [ResistanceThunderca
 | --- | --- | --- | --- | --- | --- | --- |
 | 
 
-**Numbing Adagio** (☆☆☆)
+**Frigid Embrace** (★★☆)
+
+**Combat Mantra**
+
+_Drag a distant enemy into your grasp, then strike them._
+
+ | 
+
+## Frigid Embrace (★★☆)
+
+  
+**Combat Mantra**  
+_Drag a distant enemy into your grasp, then strike them._
+
+ |
+| 
+
+75 Ether [IconEther](../Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 30 Frostdraw, 30 Galebreathe
+
+ |
+| 
+
+**Effect:** _The user pulls the target to them, before striking them with a frigid blast._
+
+-   Has an upgraded variant at 3 snowflakes that applies a weak freeze.
+-   Does not recolor if the user removes the Snowdrifter Path.
+
+ |
+| 
+
+**Rime Rising** (★★☆)
+
+**Combat Mantra**
+
+_Seize your enemy and carry them skyward. Press F to kick them down._
+
+ | 
+
+## Rime Rising (★★☆)
+
+  
+**Combat Mantra**  
+_Seize your enemy and carry them skyward. Press F to kick them down._
+
+ |
+| 
+
+60 Ether [IconEther](../Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 30 Frostdraw, 30 Galebreathe
+
+ |
+| 
+
+**Effect:** _The user uppercuts their target, hitting them multiple times before an optional downslam._
+
+-   The down-slam is parryable.
+-   Has an upgraded variant at 3 snowflakes that does a down-slam during block input to apply a weak freeze.
+-   Procs Meteor Impact.
+-   Does not recolor if the user removes the Snowdrifter Path.
+
+ |
+| 
+
+**Pirouette** (★★☆)
+
+**Mobility Mantra**
+
+_Glide forward on a trail of ice, chilling the enemy you strike._
+
+ | 
+
+## Pirouette (★★☆)
+
+  
+**Mobility Mantra**  
+_Glide forward on a trail of ice, chilling the enemy you strike._
+
+ |
+| 
+
+60 Ether [IconEther](../Ether.md)
+
+ | 
+
+Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../Frostdraw.md)
+
+ | 
+
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 30 Frostdraw, 30 Galebreathe
+
+ |
+| 
+
+**Effect:** _User crouches low to the ground before sliding forwards on an ice path._
+
+-   Has an upgraded variant at 3 snowflakes that applies [Bottom Freeze](../Talents.md#bottom-freeze).
+-   Does not recolor if the user removes the Snowdrifter Path.
+
+ |
+| 
+
+**Numbing Adagio** (★★☆)
 
 **Support Mantra**
 
@@ -7387,7 +7135,7 @@ _Cover the ground in ice, chilling nearby enemies._
 
  | 
 
-## Numbing Adagio (☆☆☆)
+## Numbing Adagio (★★☆)
 
   
 **Support Mantra**  
@@ -7404,15 +7152,327 @@ Wind [ResistanceGalebreathe](../Galebreathe.md) + Ice [ResistanceFrostdraw](../F
 
  | 
 
-[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter)  
-([Galebreathe](../Galebreathe.md) + [Frostdraw](../Frostdraw.md))
+[Blizzard Path: Snowdrifter](../Talents.md#blizzard-path-snowdrifter), 30 Frostdraw, 30 Galebreathe
 
  |
 | 
 
-**Effect:**
+**Effect:** _User places a ring of ice below themselves, freezing the ground and applying [Chill](../Status_Effects.md#chill) to any foes caught in it._
 
--   Has an upgraded variant at 5 snowflakes that applies [Bottom Freeze](../Talents.md#bottom-freeze), seemingly does no damage but is incredibly fast.
+-   Has an upgraded variant at 5 Snowflakes that applies [Bottom Freeze](../Talents.md#bottom-freeze), seemingly does no damage but is incredibly fast.
+-   Does not recolor if the user removes the Snowdrifter Path.
+
+ |
+
+### Composite Path: Alloyblood
+
+| 
+**Name**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+**Requirements**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+  
+**Requirements**
+
+ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 
+
+**Infused Slash** (★★★)
+
+**Combat Mantra**
+
+_Harvest the composite plasma in your opponent's blood and summon 2 daggers to slash them with._
+
+ | 
+
+## Infused Slash (★★★)
+
+  
+**Combat Mantra**  
+_Harvest the composite plasma in your opponent's blood and summon 2 daggers to slash them with._
+
+ |
+| 
+
+20 Ether [IconEther](../Ether.md)  
+\+ 75 [Composite Plasma](../Status_Effects.md#composite-plasma)
+
+ | 
+
+Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Ironsing.md) + [Bleed](../Status_Effects.md#bleed)
+
+ | 
+
+[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 50 Bloodrend, 50 Ironsing
+
+ |
+| 
+
+**Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent and teleports behind the target before slashing them with daggers made of blood and metal._
+
+-   Has a base damage of 10/13/16/19/22 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
+-   Changes the user's weapon to the **[Alloyblood Daggers](../Alloyblood_Daggers.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
+-   15 second cooldown.
+-   The teleportation has a range limit of ? studs.
+-   Applies [Composite Plasma](../Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Metal Rods](../Status_Effects.md#metal-rods) instead via the [Ultrafiltration](../Talents.md#ultrafiltration) Talent.
+-   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
+
+ |
+| 
+
+**Rising Plasma** (★★★)
+
+**Combat Mantra**
+
+_Harvest the composite plasma in your opponent's blood and summon a greataxe to slash upwards with._
+
+ | 
+
+## Rising Plasma (★★★)
+
+  
+**Combat Mantra**  
+_Harvest the composite plasma in your opponent's blood and summon a greataxe to slash upwards with._
+
+ |
+| 
+
+20 Ether [IconEther](../Ether.md)  
+\+ 85 [Composite Plasma](../Status_Effects.md#composite-plasma)
+
+ | 
+
+Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Ironsing.md) + [Bleed](../Status_Effects.md#bleed)
+
+ | 
+
+[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 50 Bloodrend, 50 Ironsing
+
+ |
+| 
+
+**Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent and uppercuts them with a blood alloy greataxe._
+
+-   Has a base damage of 21/25.2/29.4/33.6/37.8 at each level, with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
+-   Deals 35 posture damage.
+-   Changes the user's weapon to the **[Alloyblood Axe](../Alloyblood_Axe.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
+-   15 second cooldown.
+-   Applies [Composite Plasma](../Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Metal Rods](../Status_Effects.md#metal-rods) instead via the [Ultrafiltration](../Talents.md#ultrafiltration) Talent.
+-   Counts as an uppercut for Talent and ability conditions.
+-   Can be augmented through the [Hypoferritinemia](../Talents.md#hypoferritinemia) Talent, making this Mantra change your weapon to the **[Metal Greatsword](../Metal_Greatsword.md)** on use instead. This Talent has other effects as well, but they aren't relevant to this Mantra. See [below](#alloyblood) for more info.
+-   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
+
+ |
+| 
+
+**Spinning Serum** (★★★)
+
+**Combat Mantra**
+
+_Harvest the composite plasma in your opponent's blood and summon a spear to spin with._
+
+ | 
+
+## Spinning Serum (★★★)
+
+  
+**Combat Mantra**  
+_Harvest the composite plasma in your opponent's blood and summon a spear to spin with._
+
+ |
+| 
+
+20 Ether [IconEther](../Ether.md)  
+\+ 80 [Composite Plasma](../Status_Effects.md#composite-plasma)
+
+ | 
+
+Blood [ResistanceBloodrend](../Bloodrend.md) + Metal [ResistanceIronsing](../Ironsing.md) + [Bleed](../Status_Effects.md#bleed)
+
+ | 
+
+[Composite Path: Alloyblood](../Talents.md#composite-path-alloyblood), 50 Bloodrend, 50 Ironsing
+
+ |
+| 
+
+**Effect:** _User siphons [Composite Plasma](../Status_Effects.md#composite-plasma) from the opponent before winding up and performing a spinning attack spinning in their direction with a spear of steel and blood._
+
+-   Has a base damage of 6/9/12/15/18 at each level, per hit (3) with 2.75 Bloodrend and 2.75 Ironsing scaling. This Mantra has innate [Bleed](../Status_Effects.md#bleed).
+-   Deals 17 posture damage per hit (3).
+-   Changes the user's weapon to the **[Alloyblood Spear](../Alloyblood_Spear.md)** for 15s on use. The duration can be increased to 20s through the [Stored Plasma](../Status_Effects.md#stored-plasma) Talent.
+-   15 second cooldown.
+-   Applies [Composite Plasma](../Status_Effects.md#composite-plasma) on hit. This can be changed to apply [Blood Poisoning](../Status_Effects.md#blood-poisoning) and [Metal Rods](../Status_Effects.md#metal-rods) instead via the [Ultrafiltration](../Talents.md#ultrafiltration) Talent.
+-   Can be upgraded with the [Retained Hemoglobin](../Talents.md#retained-hemoglobin) Talent, which reduces the Composite Plasma cost when casted within 10 seconds of another Alloyblood Mantra.
+-   Can be upgraded with the [Plasma Refresh](../Talents.md#plasma-refresh) Talent, causing your critical attack cooldown to fully refresh upon casting an Alloyblood Mantra.
+
+ |
+
+### Exotherm Path: Sanguine Blaze
+
+| 
+**Name**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+**Requirements**
+
+ | 
+
+**Ether Cost**
+
+ | 
+
+**Damage Type**
+
+ | 
+
+  
+**Requirements**
+
+ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 
+
+**Cauterize** (★★☆)
+
+**Combat Mantra**
+
+_Lunge and grab your foe. Their Black Blood is ignited if they have it, and inflicted if they don't._
+
+ | 
+
+## Cauterize (★★☆)
+
+  
+**Combat Mantra**  
+_Lunge and grab your foe. Their Black Blood is ignited if they have it, and inflicted if they don't._
+
+ |
+| 
+
+60 Ether [IconEther](../Ether.md)
+
+ | 
+
+?
+
+ | 
+
+[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze), 30 Bloodrend, 30 Flamecharm
+
+ |
+| 
+
+**Effect:** _User quickly lunges forwards and grabs their target, before applying [Black Blood](../Status_Effects.md#black-blood). If Black Blood is already applied, it will be ignited instead._
+
+-   Does not recolor if the user removes the Exotherm Path.
+
+ |
+| 
+
+**Combustion Tide** (★★☆)
+
+**Combat Mantra**
+
+_Send out a tide of blood that drags foes along with it, then bursts into fire and ignites their Black Blood._
+
+ | 
+
+## Combustion Tide (★★☆)
+
+  
+**Combat Mantra**  
+_Send out a tide of blood that drags foes along with it, then bursts into fire and ignites their Black Blood._
+
+ |
+| 
+
+60 Ether [IconEther](../Ether.md)
+
+ | 
+
+?
+
+ | 
+
+[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze), 30 Bloodrend, 30 Flamecharm
+
+ |
+| 
+
+**Effect:** _User sends forth a wave of black blood that carries foes with it. At its apex, it ignites._
+
+-   Does not recolor if the user removes the Exotherm Path.
+
+ |
+| 
+
+**Flashfusion** (★★☆)
+
+**Combat Mantra**
+
+_Apply blood then quickly ignite it_
+
+ | 
+
+## Flashfusion (★★☆)
+
+  
+**Combat Mantra**  
+_Apply blood then quickly ignite it_
+
+ |
+| 
+
+60 Ether [IconEther](../Ether.md)
+
+ | 
+
+?
+
+ | 
+
+[Exotherm Path: Sanguine Blaze](../Talents.md#exotherm-path-sanguine-blaze), 30 Bloodrend, 30 Flamecharm
+
+ |
+| 
+
+**Effect:** _User lunges forwards and strikes their opponent with [Black Blood](../Status_Effects.md#black-blood) from their left hand, before igniting them with their right._
+
+-   Does not recolor if the user removes the Exotherm Path.
+-   Has 0.5s of windup.
 
  |
 

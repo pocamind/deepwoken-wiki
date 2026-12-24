@@ -4,8 +4,6 @@ revid: 225028
 source: https://deepwoken.fandom.com/wiki/Deep_Angel
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Enemies, Enemies that can wield Enchantments]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Deep Angel
@@ -15,6 +13,12 @@ notices:
 | health | 16004800(Corrupted) |
 | attacks | Light AttackLight Gun |
 | locations | Starfield Grove, Ancient Rotlands, The Diluvian Mechanism |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 ## Description
 

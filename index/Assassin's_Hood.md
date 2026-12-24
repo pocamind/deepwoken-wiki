@@ -4,8 +4,6 @@ revid: 229373
 source: https://deepwoken.fandom.com/wiki/Assassin's_Hood
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, In progress with loot table reason, InProgressPages, Equipment, Head, Hoods, Equipment with Talents, "Equipment with Non-exclusive Talents"]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Assassin's Hood
@@ -27,6 +25,12 @@ notices:
 | pass down | Yes |
 | obtainment | Cloaked Assassin (Direct drop)Chests from:, Aelita, The Ferryman (Winter), Carnival of Hearts |
 | description | ... |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 Variants: [Rogue Assassin's Hood](<Rogue_Assassin's_Hood.md>)
 

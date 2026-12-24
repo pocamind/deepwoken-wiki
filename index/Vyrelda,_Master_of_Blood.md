@@ -4,8 +4,6 @@ revid: 235551
 source: https://deepwoken.fandom.com/wiki/Vyrelda%2C_Master_of_Blood
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Individuals with She/her pronouns, Stub pages with reason, StubPages, Pathfinder Exclusive, NPCs, Attunement Trainers, NPCs located in the First Floor of the Second Layer, NPCs located in the Eastern Luminant, Enemies]
-notices:
-  - "This page is a stub. It requires further information, or has little to no information. No info on her combat"
 ---
 
 # Vyrelda, Master of Blood
@@ -18,6 +16,12 @@ notices:
 | moves | Assault, Critical, TBA |
 | pronouns | She/her |
 | affiliation | The Ministry (formerly) |
+
+Inprogress-temp
+
+**This page is a stub. It requires further information, or has little to no information.**
+
+No info on her combat
 
 **[Pathfinder](Pathfinder.md) Exclusive**  
 This page describes content that is exclusive to the **Pathfinder** gamemode.  

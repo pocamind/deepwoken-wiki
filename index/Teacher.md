@@ -1,6 +1,6 @@
 ---
 title: Teacher
-revid: 235907
+revid: 238371
 source: https://deepwoken.fandom.com/wiki/Teacher
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Enemies, NPCs]
@@ -21,7 +21,7 @@ This content is not accessible outside of this gamemode.
 
 ## Description
 
-The Teacher is a Pathfinder NPC that spawns during the [Pathfinder Gathering](Random_Encounters.md#pathfinder-gathering) event. Talking to the Teacher will prompt you to listen to one of six stories that will grant you a free attribute point at the end. They wear the [Pathfinder Thaumaturge](Pathfinder_Thaumaturge.md) outfit.
+The Teacher is a Pathfinder NPC that spawns during the [Pathfinder Gathering](Random_Encounters.md#pathfinder-gathering) event. Talking to the Teacher will prompt you to listen to one of six stories that will grant you a free attribute point at the end. They wear the [Pathfinder Sorcerer](Pathfinder_Sorcerer.md) outfit.
 
 -   A story of bravery. (Willpower)
 -   A story of cunning. (Intelligence)

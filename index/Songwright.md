@@ -4,8 +4,6 @@ revid: 224951
 source: https://deepwoken.fandom.com/wiki/Songwright
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Chrysid NPCs, Cut Content, NPCs, NPCs located in the Guild Base, Attunement Trainers]
-notices:
-  - "This page contains Cut Content As of the March 21st, 2026 update, Songwrights were replaced with the ability to simply upgrade mantras at a Mantra Lectern."
 ---
 
 # Songwright
@@ -14,6 +12,12 @@ notices:
 |---|---|
 | aspect | Chrysid |
 | location | Guild Base Song Room |
+
+Erebus
+
+**This page contains Cut Content.**
+
+As of the March 21st, 2026 update, Songwrights were replaced with the ability to simply upgrade mantras at a [Mantra Lectern](Mantra_Lectern.md).
 
 ## Description
 

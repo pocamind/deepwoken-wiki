@@ -4,8 +4,6 @@ revid: 231765
 source: https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Mastery
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, NPCs]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Deep Shrines/Shrine of Mastery
@@ -13,6 +11,12 @@ notices:
 | Shrine of Mastery | |
 |---|---|
 | location | Temple of Hearts, Widow's Hollow, Celtor Wastes |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 “ CHOOSE THE TRAIT OF YOUR SOUL TO DIMINISH. ”
 

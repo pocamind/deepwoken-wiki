@@ -4,8 +4,6 @@ revid: 209282
 source: https://deepwoken.fandom.com/wiki/Repair_Hammer
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Items, Tools]
-notices:
-  - This page contains Cut Content This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 ---
 
 # Repair Hammer
@@ -13,6 +11,12 @@ notices:
 | Repair Hammer | |
 |---|---|
 | usage | Repairs your boat's health by 100 for one Wood. |
+
+Erebus
+
+**This page contains Cut Content.**
+
+This page contains information regarding content that has been removed from the game and is no longer present or was scrapped during development and never made it to the final product.
 
 The **Repair Hammer** was a utility item that was used to recover the health of damaged [boats](Ships_&_Sailing.md).
 

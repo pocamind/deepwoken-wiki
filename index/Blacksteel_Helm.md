@@ -4,8 +4,6 @@ revid: 234262
 source: https://deepwoken.fandom.com/wiki/Blacksteel_Helm
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with loot table reason, InProgressPages, Equipment, Head, Helmets]
-notices:
-  - This page is currently being worked on. Drop table information about this item is currently under maintenance. Please be patient.
 ---
 
 # Blacksteel Helm
@@ -27,6 +25,12 @@ notices:
 | pass down | Yes |
 | obtainment | Drops from:, Blacksteel Pirate |
 | description | An imposing helmet made from blackened steel. |
+
+Inprogress-temp
+
+**This page is currently being worked on.**
+
+Drop table information about this item is currently under maintenance. Please be patient.
 
 Blacksteel Set
 

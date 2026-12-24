@@ -4,8 +4,6 @@ revid: 235547
 source: https://deepwoken.fandom.com/wiki/Hallowtide_Mask_Ingredients
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Items, Hallowtide, Event Item]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that is only present within, or obtainable from, the Hallowtide Event."
 ---
 
 # Hallowtide Mask Ingredients
@@ -49,6 +47,13 @@ notices:
 | desc | An odd shell with a cardboard like texture. Why has no one found this before? |
 | obtainment | Any Chest during Hallowtide |
 
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that is only present within, or obtainable from, the [Hallowtide](Hallowtide.md) Event.
+
+  
 The **Fine Ink**, **Paperette**, and **Shell Stock** are items used for the _Deepwoken_ [Hallowtide](Hallowtide.md) event to craft the [Hallowtide Mask](Hallowtide_Mask.md).
 
 These items are found within chests of any mob during the event The items have no other use besides crafting the Hallowtide Mask. The items can be dropped and will stay in the inventory even after Hallowtide ends.
