@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Miracle
-revid: 238328
+revid: 238334
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Miracle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Clubs, Event Item, Kyrsmas, Medium Weapons]

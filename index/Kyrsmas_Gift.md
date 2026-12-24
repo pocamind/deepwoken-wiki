@@ -1,11 +1,9 @@
 ---
 title: Kyrsmas Gift
-revid: 238178
+revid: 238337
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Gift
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
-notices:
-  - "This page contains Event Exclusive Content This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs."
 ---
 
 # Kyrsmas Gift
@@ -23,6 +21,12 @@ notices:
 | pass down | No |
 | desc | To help morale in Scyphozia, some of the Divers decided to give each presents back at Castle Light. This would turn into a holiday celebrated by the lower brass of the Divers, of which they called this holiday "Kyrsmas". |
 | obtainment | Any chest during the Kyrsmas event (more common from World Boss chests) |
+
+YesterDoor
+
+**This page contains Event Exclusive Content**
+
+This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
 
 ## Description
 
@@ -66,6 +70,7 @@ The **Kyrsmas Gift** is a consumable [Relic](Relics.md) that on use will grant t
     <li><b><a href="Kyrsmas.md">Kyrsmas</a> exclusive</b>:
   <ul>
     <li><b><a href="Equipment.md#head">Head Equipment</a></b>: <a href="Kyrsmas_Hat.md">Kyrsmas Hat</a></li>
+    <li><b><a href="Equipment.md#head">Head Equipment</a></b>: <a href="Sparkler_Headband.md">Sparkler Headband</a></li>
   </ul></li>
   </ul></td>
 </tr>
