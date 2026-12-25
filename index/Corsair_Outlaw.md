@@ -1,9 +1,9 @@
 ---
 title: Corsair Outlaw
-revid: 223235
+revid: 238440
 source: https://deepwoken.fandom.com/wiki/Corsair_Outlaw
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Starter Outfits, Outfits, Bandits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
+categories: [Starter Outfits, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents"]
 ---
 
 # Corsair Outlaw

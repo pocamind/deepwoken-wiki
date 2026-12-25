@@ -1,6 +1,6 @@
 ---
 title: "Familiar Occultist's Armor"
-revid: 237036
+revid: 238436
 source: https://deepwoken.fandom.com/wiki/Familiar_Occultist's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Outfits with Talents, Outfits with Exclusive Talents]
@@ -57,6 +57,7 @@ The [Life Leech](Talents.md#life-leech) Talent grants healing whenever your summ
     -   [Visionshaper](Oath%253A_Visionshaper.md) clones from [Illusory Servants](Oath%253A_Visionshaper.md#illusory-servants), [Cheap trick](Oath%253A_Visionshaper.md#talents), [Mirror Illusion](Oath%253A_Visionshaper.md#mirror-illusion) and [Illusory Counter](Oath%253A_Visionshaper.md#illusory-counter)
     -   [Lightning Clones](Thundercall.md#lightning-clones)
     -   [Flame Sentinel](Flamecharm.md#flame-sentinel)
+    -   [Sworn Angel](Sworn_Angel.md) from [Sworn Angel Mask](Sworn_Angel_Mask.md)/[Hollow Angel Mask](Hollow_Angel_Mask.md) in addition to the [Oath: Starkindred](Oath%253A_Starkindred.md) wings.
 -   Ineligible summons include:
     -   [Metal Turret](Ironsing.md#metal-turret)
     -   [You'll Need to Get Past Me](Talents.md#youll-need-to-get-past-me)

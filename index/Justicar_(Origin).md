@@ -1,6 +1,6 @@
 ---
 title: Justicar (Origin)
-revid: 236541
+revid: 238438
 source: https://deepwoken.fandom.com/wiki/Justicar_(Origin)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Character, Origins]
@@ -44,8 +44,6 @@ You can however change outfit, unlike with the [Authority Origin](Authority_Ensi
 ### Justicar's Aid
 
 -   _In-game description_: Pulls up a list of active [Castaways](Castaway.md), [Lone Warriors](Lone_Warrior.md), or [Deepbounds](Deepbound.md) that have used their [Justicar Whistle](Castaway.md#justicar-whistle). Select one to teleport to their server and location, and assign them as your mark to protect and help.
--   As of 11/21/2026, the Justicar's Aid tool does not work, and instead teleports you back into your own server instead of teleporting you to the [Castaway](Castaway.md) that used their [Justicar Whistle](Castaway.md#justicar-whistle).
-    -   There is an exception to this, being if said [Castaway](Castaway.md) is in your region it has a chance to properly work and send you to them.
 
 ### Vow of Protection
 

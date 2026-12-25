@@ -1,6 +1,6 @@
 ---
 title: Old Stranger
-revid: 224891
+revid: 238422
 source: https://deepwoken.fandom.com/wiki/Old_Stranger
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Khan NPCs, NPCs, Quests, NPCs located in the Eastern Luminant, NPCs located in the Etrean Luminant, Individuals with unspecified pronouns]
@@ -142,3 +142,7 @@ If another player has already obtained Murmur: Ardour from or talked to them in 
 </tr>
 </tbody>
 </table>
+
+## Trivia
+
+-   The Old Stranger refuses to drink water purified via the [Frostdraw Cantrip](Elemental_Cantrips.md#frostdraw)

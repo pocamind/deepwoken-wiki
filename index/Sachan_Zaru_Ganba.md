@@ -1,6 +1,6 @@
 ---
 title: Sachan Zaru Ganba
-revid: 229140
+revid: 238423
 source: https://deepwoken.fandom.com/wiki/Sachan_Zaru_Ganba
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Etrean NPCs, Individuals with He/him pronouns, Vow of Iron Exclusive, NPCs, Sachans, Humanoids with Unobtainable Outfits]
@@ -96,7 +96,7 @@ Sachan Zaru Ganba is located at [The Sable Estate](The_Sable_Estate.md), inside 
   <td>I can only wish you good luck, Sachan Ganba.</td>
 </tr>
 <tr>
-  <td><i>*Zaru smiles.*</i> I had heard Junsui utter this phrase a couple of times. I always assumed it was some lesser-known blessing of <a href="Glossary.md#mur-of-light">Mur</a>... But I will remember this, Ironsworn. Thank you. I wish you well on your journeys - and may we both achieve our goal. The Lord Regent's reign <b>will</b> come to an end. Soon may he fall</td>
+  <td><i>*Zaru smiles.*</i> I had heard Junsui utter this phrase a couple of times. I always assumed it was some lesser-known blessing of <a href="Glossary.md#mur-of-light">Mur</a>... But I will remember this, Ironsworn. Thank you. I wish you well on your journeys - and may we both achieve our goal. The Lord Regent's reign <b>will</b> come to an end. Soon may he fall.</td>
   <td><i>*Sachan Ganba lowers his head pensively.*</i> Thank you. You may trust in my silence, Ironsworn. Regardless of what happens next, know that we both have the same enemy. I wish you well on your journeys - and may we both achieve our goal. The Lord Regent's reign <b>will</b> come to and end. Soon may he fall.</td>
 </tr>
 <tr>

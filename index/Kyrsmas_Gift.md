@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Gift
-revid: 238382
+revid: 238434
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Gift
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
@@ -69,11 +69,18 @@ The **Kyrsmas Gift** is a consumable [Relic](Relics.md) that on use will grant t
   <ul>
     <li><b><a href="Kyrsmas.md">Kyrsmas</a> exclusive</b>:
   <ul>
-    <li><b><a href="Equipment.md#head">Head Equipment</a></b>: <a href="Kyrsmas_Hat.md">Kyrsmas Hat</a></li>
-    <li><b><a href="Equipment.md#head">Head Equipment</a></b>: <a href="Sparkler_Headband.md">Sparkler Headband</a></li>
-    <li><b>Ear Equipment</b>: <a href="Peppermint_Earrings.md">Peppermint Earrings</a></li>
+    <li><b><a href="Equipment.md#head">Head Equipment</a></b>: <a href="Kyrsmas_Hat.md">Kyrsmas Hat</a>, <a href="Sparkler_Headband.md">Sparkler Headband</a></li>
+    <li><b><a href="Equipment.md#ears">Ears Equipment</a></b>: <a href="Peppermint_Earrings.md">Peppermint Earrings</a></li>
   </ul></li>
   </ul></td>
 </tr>
 </tbody>
 </table>
+
+## Trivia
+
+-   Attempting to use a Kyrsmas Gift in the [Fragments of Self](Fragments_of_Self.md) will prompt a message stating, "Bro... come on."[\[1\]](#cite-note-fragments-1)
+
+## References
+
+1.  [↑](#cite-ref-fragments-1-0)
