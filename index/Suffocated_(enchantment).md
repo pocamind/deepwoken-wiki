@@ -1,6 +1,6 @@
 ---
 title: Suffocated (enchantment)
-revid: 224089
+revid: 238385
 source: https://deepwoken.fandom.com/wiki/Suffocated_(enchantment)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enchantments, Weapon Enchantments, Craftable]
@@ -30,3 +30,4 @@ Landing an uppercut, flourish, critical, or [offhand attack](Pistols.md) will ap
 
 -   **If you have not defeated the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) on your character, this enchantment will not work and your weapon's damage will be voided.**
 -   This enchantment was originally going to be a Developer Spec before it was made publicly accessible during the [February 16th, 2026](Version_History/2026.md#february-16th-2026), as a part of Operation: Deep Healing.
+-   The hit that procced the effect will appear to After Cut, but it's just visual.
