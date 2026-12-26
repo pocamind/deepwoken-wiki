@@ -1,6 +1,6 @@
 ---
 title: "Nostor, Master of Shadow"
-revid: 238437
+revid: 238451
 source: https://deepwoken.fandom.com/wiki/Nostor%2C_Master_of_Shadow
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Ganymede NPCs, Individuals with They/them pronouns, Pathfinder Exclusive, Enemies, Attunement Trainers, NPCs, The Ministry, Ministry Enemies, NPCs located in the First Layer]
@@ -26,7 +26,7 @@ This content is not accessible outside of this gamemode.
 
 Nostor, Master of Shadow, is a [Ganymede](Ganymede.md) NPC who acts as both progression for the [Silentheart](Oath%253A_Silentheart.md) [Oath](Oaths.md) and the [Shadowcast](Shadowcast.md) trainer.
 
-In order to obtain Shadowcast, you must bring 2 [Umbral Obsidian](Umbral_Obsidian.md) to Nostor Alternatively, if you have obtained the Silentheart Oath, you must kill them in order to get one of five Oath Talents.
+In order to obtain Shadowcast, you must bring 2 [Umbral Obsidian](Umbral_Obsidian.md) to Nostor, Alternatively, if you have obtained the Silentheart Oath, you must kill them in order to get one of five Oath Talents.
 
 ## Location
 

@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 238369
+revid: 238449
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -5460,7 +5460,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 90 Intelligence  
         
-    -   Tags: \[Intelligence\] \[PEN\] \[Scale-down\]
+    -   Tags: \[Intelligence\] \[Mantra\] \[PEN\] \[Scale-down\]
 
 ### Soul Converter
 
@@ -5541,7 +5541,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Haunted Path: Specter](#haunted-path-specter), 50 Galebreathe  
         
-    -   Tags: \[Galebreathe\] \[Debuff\]
+    -   Tags: \[Galebreathe\] \[Debuff\] \[Investment Scaling\] \[Scale-down\] \[Suffocation\]
 
 -   **Phantom Step** \[Common Talent\] - Press X to begine running at high speeds. While in Phantom Step, your dashes transform into Gale Dashes. (Must have at least 10% Spectral Gauge)
     -   Has a 3 second cooldown on activation.
@@ -5567,7 +5567,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Haunted Path: Specter](#haunted-path-specter), 75 Galebreathe  
         
-    -   Tags: \[Galebreathe\] \[Chip Damage\] \[Posture Damage Buff\]
+    -   Tags: \[Galebreathe\] \[Chip Damage\] \[Mantra\] \[Posture Damage Buff\]
 
 ### Starkindred
 
@@ -5585,7 +5585,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Oath: Starkindred](Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Dodhe\] \[Feint\]
+    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Dodge\] \[Feint\]
 
 -   **Ichor Imbuement** \[Oath Talent\] - Using a Starkindred mantra while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.
@@ -5593,7 +5593,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Oath: Starkindred](Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] Damage Buff\] \[Mantra\]
+    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Damage Buff\] \[Mantra\]
 
 ### Static Weaver
 
@@ -5683,9 +5683,9 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 
 -   **Voltaic Conductor** \[Common Talent\] - Your Thundercall Mantras deal 30% chip damage against enemies with conductor rods.
     
-    -   Prerequisites: [Rending Needle: Conductor](#rending-needle-conductor) 75 Ironsing, 40 Thundercall  
+    -   Prerequisites: [Rending Needle: Conductor](#rending-needle-conductor), 75 Ironsing, 40 Thundercall  
         
-    -   Tags: \[Ironsing\] \[Thundercall\] \[Chip Damage\] \[Mantra\]
+    -   Tags: \[Ironsing\] \[Thundercall\] \[Chip Damage\] \[Mantra\] \[Multi-Attunement\]
 
 ### Survival Kit
 

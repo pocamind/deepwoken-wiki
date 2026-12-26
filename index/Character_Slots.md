@@ -1,12 +1,14 @@
 ---
 title: Character Slots
-revid: 238292
+revid: 238441
 source: https://deepwoken.fandom.com/wiki/Character_Slots
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Character, Attributes, Mechanics]
 ---
 
 # Character Slots
+
+Slots preview
 
 Character slots function as Deepwoken's save files.
 
