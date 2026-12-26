@@ -1,6 +1,6 @@
 ---
 title: Shadowcast
-revid: 238452
+revid: 238464
 source: https://deepwoken.fandom.com/wiki/Shadowcast
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -637,7 +637,7 @@ Blunt ResistanceBlunt
 -   Has a base damage of 2/3.6/5.2/6.8/8.4 with 2.75 Shadowcast scaling.
 -   Automatically guardbreaks.
 -   Has a Cooldown of 3 minutes or more
--   it seems like it doesn't work mobs or isn't working right now.
+-   Currently does not work.
 -   Applies PVE tag to anyone who is near it.
 -   Automatically extinguishes burn on those grabbed.
 -   Landing a [Shadow Gun](#shadow-gun) or [Shadow Seekers](#shadow-seekers) into the vortex after it has grabbed a target will cause it to explode, dealing extra damage.
