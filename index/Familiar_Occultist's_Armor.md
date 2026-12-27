@@ -1,6 +1,6 @@
 ---
 title: "Familiar Occultist's Armor"
-revid: 238436
+revid: 238531
 source: https://deepwoken.fandom.com/wiki/Familiar_Occultist's_Armor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content, Outfits, Hallowtide, Outfits with Talents, Outfits with Exclusive Talents]
@@ -64,7 +64,7 @@ The [Life Leech](Talents.md#life-leech) Talent grants healing whenever your summ
     -   [Wraith Path: Twisted Puppets](Talents.md#wraith-path-twisted-puppets)' puppets
     -   [Blacksteel pirate captains](Blacksteel_Pirate_Captain.md) summoned from the [Captain's Call talent](Talents.md) on the [Ossified Black Set.](Ossified_Black_Helm.md)
 
-## Trivia/Notes
+## Trivia
 
 -   This outfit is based on the Necromancer armor from _Rogue Lineage_, used by the [Master Necromancer](https://rogue-lineage.fandom.com/wiki/Master_Necromancer) class.
 -   The Life Leech talent is a passive similarly featured on the Necromancer class in _Rogue Lineage_, where summoned Shriekers would heal their summoner when dealing damage.

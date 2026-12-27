@@ -1,6 +1,6 @@
 ---
 title: Resonance
-revid: 236242
+revid: 238530
 source: https://deepwoken.fandom.com/wiki/Resonance
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Resonances, Mechanics]
@@ -14,7 +14,7 @@ categories: [Resonances, Mechanics]
 
 ## Description
 
-**Resonance,** commonly referred to as a **Bell**, is a type of personalized ability in Dep_woken_. It is represented by the soul of the player's connection with the Song, usually manifesting as instruments worn on the player's hip.
+**Resonance,** commonly referred to as a **Bell**, is a type of personalized ability in _Deepwoken_. It is represented by the soul of the player's connection with the Song, usually manifesting as instruments worn on the player's hip.
 
 ## Gameplay
 
