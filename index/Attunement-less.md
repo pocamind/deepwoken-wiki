@@ -1,6 +1,6 @@
 ---
 title: "Attunement-less"
-revid: 238463
+revid: 238518
 source: https://deepwoken.fandom.com/wiki/Attunement-less
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -1660,7 +1660,7 @@ Slash ResistanceSlash
 -   Has 37% chip damage.
 -   Knocks the opponent back in the direction the user is facing.
 -   Can be modified with a Glass/Magnifying stone to increase size, capping at +9.
--   Wielding the [Vigil Longsword](Vigil_Longsword.md) makes your Master's Flourish bigger and allows it to proc "on flourish" effects.
+-   Wielding the [Vigil Longsword](Vigil_Longsword.md) makes your Master's Flourish bigger and allows the second hit to proc "on flourish" effects.
 -   Changes color to orange if [One With Flame](Flame_Worshipper_Armor.md) is active.
 -   Gains additional true damage scaling on your Willpower investment if you are wielding the [Worshipper Longsword](Worshipper_Longsword.md). This true damage will additionally scale on your Flamecharm if [One With Flame](Flame_Worshipper_Armor.md) is active.
 
