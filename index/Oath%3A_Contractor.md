@@ -1,6 +1,6 @@
 ---
 title: "Oath: Contractor"
-revid: 238109
+revid: 238468
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Contractor
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths, The Ministry]
@@ -29,7 +29,7 @@ The Oath allows you to manipulate the Puppet Strings of [Zi'eer](The_Lord_Regent
 
 ## Obtainment
 
-IMPORTANT NOTICE: You MUST obtain EVERY SINGLE prerequisite before speaking to the Lord Regent. Speaking to the Lord Regent without fulfilling all prerequisites will softlock you out of obtaining the Oath on that slot. For example, failing to obtain neutral Reputation with [The Ministry](The_Ministry.md) before speaking to him will prevent you from obtaining the Oath unless you wipe your character. Make absolutely sure that every prerequisite below has been completed before entering the Lord Regent's room.
+IMPORTANT NOTICE: You MUST obtain EVERY SINGLE prerequisite before speaking to the Lord Regent. Speaking to the Lord Regent without fulfilling all prerequisites will softlock you out of obtaining the Oath on that slot. For example, failing to obtain neutral [Reputation](Reputation.md) with [The Ministry](The_Ministry.md) before speaking to him will prevent you from obtaining the Oath unless you wipe your character. Make absolutely sure that every prerequisite below has been completed before entering the Lord Regent's room.
 
 -   Obtain neutral or positive reputation with [The Ministry](The_Ministry.md). You can check your reputation through the Factions tab in your inventory. Only neutral reputation is required.
     -   One way to obtain reputation is by helping the Ministry at [Summer Isle](Summer_Isle.md). A recommended method is to knock and carry away one [Ministry Scout](Ministry_Scout.md), allowing the nomads to kill the remaining scout.
