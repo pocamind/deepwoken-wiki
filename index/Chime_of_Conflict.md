@@ -1,6 +1,6 @@
 ---
 title: Chime of Conflict
-revid: 235015
+revid: 238536
 source: https://deepwoken.fandom.com/wiki/Chime_of_Conflict
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Items, Game Modes]

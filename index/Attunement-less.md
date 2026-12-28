@@ -1,6 +1,6 @@
 ---
 title: "Attunement-less"
-revid: 238518
+revid: 238532
 source: https://deepwoken.fandom.com/wiki/Attunement-less
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -212,6 +212,7 @@ Blunt ResistanceBlunt
 
 -   Has a base damage of 20/30/40/50/60 at each level with 1.65 Strength scaling
 -   Victims crushed by the rock will be dazed and will be thrown away.
+-   Requires the caster to be standing on ground. If used airborne, nothing will happen.
 
  |
 | 

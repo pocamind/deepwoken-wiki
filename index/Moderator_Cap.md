@@ -1,6 +1,6 @@
 ---
 title: Moderator Cap
-revid: 224623
+revid: 238549
 source: https://deepwoken.fandom.com/wiki/Moderator_Cap
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Equipment, Head, Hats]
@@ -30,4 +30,4 @@ The Moderator Cap is an unobtainable [Equipment](Equipment.md) item under the "H
 
 ## Trivia
 
--   Moderator Cap is one of the five [Equipment](Equipment.md) pieces obtained through the Mod Shop. The others being [A Lot of Hats](A_Lot_of_Hats.md), [MICROWAVETM](MICROWAVETM.md), [THE MACHINE](THE_MACHINE.md), and [Tied Tie](Tied_Tie.md).
+-   Moderator Cap is one of the five [Equipment](Equipment.md) pieces obtained through the Mod Shop. The others being [A Lot of Hats](A_Lot_of_Hats.md), [MICROWAVETM](MICROWAVETM.md), [THE MACHINE](THE_MACHINE.md), Pinhead Hat and [Tied Tie](Tied_Tie.md).
