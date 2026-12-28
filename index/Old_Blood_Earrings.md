@@ -1,6 +1,6 @@
 ---
 title: Old Blood Earrings
-revid: 223072
+revid: 238648
 source: https://deepwoken.fandom.com/wiki/Old_Blood_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Ears]
@@ -30,4 +30,5 @@ Old Blood Earrings are an [Equipment](Equipment.md) item under the "Ears" catego
 
 ## Recipes
 
--   [Regenerative Earrings](Regenerative_Earrings.md) - 1x Old Blood Earrings, 5x [Vampirism](Vampirism.md) [Enchant Stones](Enchant_Stone.md), and 1x [Parasol Membrane](Parasol_Membrane.md) at the [The Lost Forge](Lost_Forge_of_Leiuna.md).
+-   [Regenerative Earrings](Regenerative_Earrings.md) - 1x Old Blood Earrings, 5x [Vampirism](Vampirism.md) [Enchant Stones](Enchant_Stone.md), and 1x [Parasol Membrane](Parasol_Membrane.md) at the [Lost Forge](Lost_Forge_of_Leiuna.md).
+-   [Ossified Blood Earrings](Ossified_Blood_Earrings.md) - 1x Old Blood Earrings and 1x [Ethereal Osseous Plate](Ethereal_Osseous_Plate.md) at the [Lost Forge](Lost_Forge_of_Leiuna.md).

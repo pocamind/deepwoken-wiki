@@ -1,6 +1,6 @@
 ---
 title: "Zi'eer, the Fourth Prophet"
-revid: 237495
+revid: 238573
 source: https://deepwoken.fandom.com/wiki/Zi'eer%2C_the_Fourth_Prophet
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, SpoilerPages, Bosses, Voiced Characters, Enemies, Humanoids with Unobtainable Outfits, Prophets of The Ministry, Humanoid Bosses]
@@ -46,7 +46,9 @@ The [Solborn](Solborn.md) & [Void Glutton](Void_Glutton.md) [Memento](Mementos.m
 
 1.  Defeat the [True Heart of Enmity](True_Heart_of_Enmity.md), which then spawns you at the Etris Palace. Destroy the statue before you to break the barrier (If outside the barrier after defeating the True Heart of Enmity, instead defeat the Shogun standing outside the Etris Palace) around the palace.
 2.  _(Recommended)_ Leave the Etris Palace and get to Power 20.
-3.  Approach Zi'eer at his usual location, where he sits upon The Coral Throne. Get caught by his strings, and you will be teleported to the fight after brief dialogue. _**Do not talk to Zi'eer without breaking the barrier, as the fight will not begin, and you will die and be sent to The Depths.**_ _**If you're below Power 10 when you get teleported, you will instead be kicked with the message "Nice try man"**_[\[1\]](#cite-note-1)_**, and be in The Depths upon rejoining.**_
+3.  Approach Zi'eer at his usual location, where he sits upon The Coral Throne. Get caught by his strings, and you will be teleported to the fight after brief dialogue.
+
+_**Do not talk to Zi'eer without breaking the barrier, as the fight will not begin, and you will die and be sent to The Depths.**_ _**If you're below Power 10 when you get teleported, you will instead be kicked with the message "Nice try man"**_[\[1\]](#cite-note-1)_**, and be in The Depths upon rejoining.**_
 
 ## Moveset
 

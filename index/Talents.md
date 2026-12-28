@@ -1,9 +1,9 @@
 ---
 title: Talents
-revid: 238546
+revid: 238674
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
+categories: [Pages where template include size is exceeded, In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
 ---
 
 # Talents
@@ -203,7 +203,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Bounty Hunter's Garb](<Bounty_Hunter's_Garb.md>), [Delver's Duster](<Delver's_Duster.md>), [Sandrunner Wraps](Sandrunner_Wraps.md), and [Abyss Wanderer's Plate](<Abyss_Wanderer's_Plate.md>)  
         
-    -   Tags: \[Agility\] \[+Passive Agility\] \[Mobility\]
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Climb\] \[Mobility\]
 
 -   **Steady Footing** \[Common Talent\] - You're much more resistant to being pushed around. (+5 Carry Load, +2 Passive Agility)
     -   Reduces knockback the user takes by 20%. (stacks with other sources of knockback resistance, including Anchor [Pips](Equipment.md))
@@ -361,7 +361,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 10 Intelligence, interact with a [Cauldron](Cauldron.md)  
         
-    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Skeptic Pioneer](Skeptic_Pioneer.md), [Alchemist's Hat](<Alchemist's_Hat.md>), and [Big Alchemist's Hat](<Big_Alchemist's_Hat.md>). It is encouraged to simply utilize these when brewing instead of taking this as a Talent card.  
+    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Alchemist's Hat](<Alchemist's_Hat.md>), and [Big Alchemist's Hat](<Big_Alchemist's_Hat.md>). It is encouraged to simply utilize these when brewing instead of taking this as a Talent card.  
         
     -   Tags: \[Intelligence\] \[Potion\]
 
@@ -511,7 +511,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   It grants a general damage buff, and as such it'll affect all sources of damage that can be modified.
     -   Flame Within can be enabled while knocked [Unconscious](Status_Effects.md#unconscious). This is meant to synergize with [Phoenix Flames](#phoenix-flames). Though, doing so will halve the strength of [Phoenix Flames](#phoenix-flames).
     -   Deals self-damage on cast, separate from the burn damage. This self damage can be resisted with the [Deepscorn Casque](Deepscorn_Casque.md)'s [Already Dead](#already-dead) Talent, Flamecharm resistance, and general resistances.
-    -   The burn damage can be reduced with Flamecharm resistance, [Immolation](#immolation), [Flame Wisp](Flamecharm.md#flame-wisp), [Parasol Planter](Parasol_Planter.md)'s [Grotesque Resilience](#grotesque-resilience) (25% damage reduction), [Flame Worshipper Armor](Flame_Worshipper_Armor.md)'s [Intrepid Flame](#intrepid-flame), [Worshipper's Shield](<Worshipper's_Shield.md>)'s [Worshipper Tolerance](#worshipper-tolerance), and sources of general damage reduction. It is recommended to have low Flamecharm investment on Flame Within builds to minimize the damage taken.
+    -   The burn damage can be reduced with Flamecharm resistance, [Immolation](#immolation), [Flame Wisp](Flamecharm.md#flame-wisp), [Parasol Planter](Parasol_Planter.md)'s [Grotesque Resilience](#grotesque-resilience) (25% damage reduction), [Flame Worshipper Armor](Flame_Worshipper_Armor.md)'s [Intrepid Flame](#intrepid-flame), [Worshipper Shield](Worshipper_Shield.md)'s [Worshipper Tolerance](#worshipper-tolerance), and sources of general damage reduction. It is recommended to have low Flamecharm investment on Flame Within builds to minimize the damage taken.
     -   [Deepfire Ring](Deepfire_Ring.md) will lower Flame Within's duration down to 25s without affecting the burn damage taken. This is a direct debuff for Flame within.
     -   The old [Last Laugh Talent](Cut_Content.md#last-laugh-talent) was merged into Flame Within.  
         
@@ -3506,7 +3506,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Oath: Jetstriker](Oath%253A_Jetstriker.md), progress the Jetstriker Oath; see [Oath: Jetstriker](Oath%253A_Jetstriker.md) for more information  
         
-    -   Tags: \[[Jetstriker](Oath%253A_Jetstriker.md)\] \[+Health\] \[+Passive Agility\] \[Mobility\]
+    -   Tags: \[[Jetstriker](Oath%253A_Jetstriker.md)\] \[+Health\] \[+Passive Agility\] \[Climb\] \[Mobility\]
 
 ### Jumpstarter
 
@@ -5528,11 +5528,11 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Death From Above** \[Oath Talent\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
-    -   Deals moderate Slash damage and posture damage per hit.  
+    -   Cannot be used during [Pale Briar](Pale_Briar.md)'s critical attack.  
         
     -   Prerequisites: [Oath: Starkindred](Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Dodge\] \[Feint\]
+    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Dodge\]
 
 -   **Ichor Imbuement** \[Oath Talent\] - Using a Starkindred mantra while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.
@@ -5540,7 +5540,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Oath: Starkindred](Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Damage Buff\] (DMG Modifier) \[Mantra\]
+    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Damage Buff\] (Base DMG Increase) \[Mantra\]
 
 ### Static Weaver
 
@@ -5770,7 +5770,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 45 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Flourish\] \[Grip\] \[Weapon Attack\]
+    -   Tags: \[Flamecharm\] \[Burn\] \[Flourish\] \[Grip\] \[Weapon Attack\]
 
 -   **Flaming Flourish** \[Common Talent\] - Set enemies on fire when you flourish or uppercut them.
     Applies burn to closeby targets when you use an uppercut; the uppercut does not need to land directly for the burn to apply.  
@@ -5959,7 +5959,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Static Blade](#static-blade), 25 Strength // 25 Agility, 65 Thundercall, Medium Weapon equipped  
         
-    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Medium Weapon\] \[Base Damage Buff\] \[Damage Buff\] (DMG Modifier) \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Medium Weapon\] \[Damage Buff\] (Base DMG Increase) \[Weapon Attack\]
 
 -   **Overcharge** \[Common Talent\] - Your next dash after activating Static Blade is enhanced by lightning.
     -   Applies after triggering [Gathering Electricity](#gathering-electricity), not [Static Blade](#static-blade).
@@ -5967,7 +5967,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Gathering Electricity](#gathering-electricity)  
         
-    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Dodge\] \[Thundercall\]
+    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Dodge\]
 
 ### Thundercaller
 
@@ -6813,7 +6813,7 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
 -   Wilting Edge: [Umbrite Witherblade](Umbrite_Witherblade.md) - The vile nature of your blade causes opponents to decay on successful swings, inflicting Wither.
     -   Deal 50% of your weapon's scaled damage as [Wither](Status_Effects.md#wither).
 
--   Worshipper's Tolerance: [Worshipper's Shield](<Worshipper's_Shield.md>) - Reduce the burn damage you take by 15%. While on fire, parrying an opponent's attack now sets them on fire \[45 second CD\].
+-   Worshipper's Tolerance: [Worshipper Shield](Worshipper_Shield.md) - Reduce the burn damage you take by 15%. While on fire, parrying an opponent's attack now sets them on fire \[45 second CD\].
 
 ## Equipment Talents
 
@@ -7319,8 +7319,8 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   The Bloodless Gem heal cap is increased from 15 to 30.
     -   You will need a scaled damage of 187 (in Pathfinder) or 125 (in [Vow of Iron](Vow_of_Iron.md)) to reach this new heal cap.
 
--   One With Flame: [Flame Worshipper Armor](Flame_Worshipper_Armor.md) - When equipping a [Worshipper Longsword](Worshipper_Longsword.md) and [Worshipper Shield](<Worshipper's_Shield.md>), you take 25% less damage while on fire and every mantra you use sets enemies on fire.
-    -   This Talent's effects only activate while you are [burning](Status_Effects.md#burn) and you have the [Worshipper Longsword](Worshipper_Longsword.md) and [Worshipper's Shield](<Worshipper's_Shield.md>) equipped alongside this Outfit.
+-   One With Flame: [Flame Worshipper Armor](Flame_Worshipper_Armor.md) - When equipping a [Worshipper Longsword](Worshipper_Longsword.md) and [Worshipper Shield](Worshipper_Shield.md), you take 25% less damage while on fire and every mantra you use sets enemies on fire.
+    -   This Talent's effects only activate while you are [burning](Status_Effects.md#burn) and you have the [Worshipper Longsword](Worshipper_Longsword.md) and [Worshipper Shield](Worshipper_Shield.md) equipped alongside this Outfit.
     -   Gain 25% damage reduction and adds Flamecharm scaling to your [Belief](Worshipper_Longsword.md) while active. This increases your Belief's damage by +0.05 for every 1 Flamecharm investment you have, capping to +5 additional damage at 100 Flamecharm.
     -   Though unlisted in the Talent description, this Talent makes your [Flame Within](#flame-within) immune to the effects of [Nullifying Clarity](#nullifying-clarity), preventing the additional damage taken and the burn from extinguishing. This of course only works if the full Flame Worshipper set is equipped.
     -   Turns your [Medium Weapon Mantras](Attunement-less.md#medium-weapon-mantras) orange while active. This does not change color based on your Flamecharm path.
@@ -7596,11 +7596,11 @@ Certain Talents cannot be obtained through Roll 2, as they come with significant
 
 ## [Vow of Iron](Vow_of_Iron.md) Exclusive Talents
 
-Many Talents are exclusive to the [Vow of Iron](Vow_of_Iron.md), though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the [Vow of Iron](Vow_of_Iron.md) [version of this page](Talents/Vow_of_Iron.md).
+Many Talents are exclusive to the [Vow of Iron](Vow_of_Iron.md), though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the Template:Iv [version of this page](Talents/Vow_of_Iron.md).
 
 ## Trivia
 
--   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play [ULTRAKILL](https://en.wikipedia.org/wiki/ULTRAKILL).
+-   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play Template:W.
     -   Ironically, it then proceeds to write the name of the game incorrectly, as ULTRAKILL is meant to be written in all capitals.
 -   If you have a very few amount of cards you are capable of rolling, instead of being dealt a hand when you power up you will be met with the message "A hand has not yet been dealt, but another hand will be dealt after your next hand."
 -   The Pocket Sand Talent, especially its description, is a reference to Rogue Lineage. Paying [Tal](https://rogue-lineage.fandom.com/wiki/Pocket_Sand) 20 Silver to "learn some tricks" results in them using pocket sand on you. Catching up to them results in you gaining an ability similar to the Talent in this game, and speaking to them afterwards yields the same dialogue as found in the Talent description, "So... We're even now, right?"

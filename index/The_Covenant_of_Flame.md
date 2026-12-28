@@ -1,6 +1,6 @@
 ---
 title: The Covenant of Flame
-revid: 204477
+revid: 238659
 source: https://deepwoken.fandom.com/wiki/The_Covenant_of_Flame
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pages requiring a cleanup, Factions, The Covenant of Flame]
@@ -45,5 +45,5 @@ The leader is [Amorus Pleeksty](Amorus_Pleeksty.md), a [Tiran](Tiran.md) man, wh
 
 1.  [↑](#cite-ref-1) [Flamekeeper Cestus](Flamekeeper_Cestus.md)
 2.  [↑](#cite-ref-2) [Worshipper Longsword](Worshipper_Longsword.md) description
-3.  [↑](#cite-ref-3) [Worshipper's Shield](<Worshipper's_Shield.md>) description
+3.  [↑](#cite-ref-3) [Worshipper Shield](Worshipper_Shield.md) description
 4.  [↑](#cite-ref-4) [Flamecharm#Talents](Flamecharm.md#talents) - Flame Within

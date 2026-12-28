@@ -1,6 +1,6 @@
 ---
 title: Talents/Vow of Iron
-revid: 235181
+revid: 238673
 source: https://deepwoken.fandom.com/wiki/Talents/Vow_of_Iron
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -1131,7 +1131,7 @@ Some Talents listed may not be usable on any Memento, but are technically obtain
     -   Uppercutting your opponent applies the [Vital Wound](../Status_Effects.md#vital-wound) status effect, reducing their **passive** posture recovery by 30% for 30 seconds.
     -   This has no cooldown, but cannot be reapplied to the same target once active.
 
--   Worshipper's Tolerance: [Worshipper's Shield](<../Worshipper's_Shield.md>) - Reduce the burn damage you take by 15%. While on fire, parrying an opponent's attack now sets them on fire \[45 second CD\].
+-   Worshipper's Tolerance: [Worshipper Shield](../Worshipper_Shield.md) - Reduce the burn damage you take by 15%. While on fire, parrying an opponent's attack now sets them on fire \[45 second CD\].
 
 ### Equipment Talents
 
@@ -1388,11 +1388,9 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   Increases the healing gained from [Etris Flasks](../Etris_Flask.md) by 15% additively, meaning Flasks will restore 65% health on use instead of 50%.
 
 -   **Fleetfoot**: [Carefree Garments](../Carefree_Garments.md) - Gain an initial speed boost when slide jumping.
-    
     -   Tags: \[ • Common Talent\] \[Outfit\] \[Speed Boost\]
 
 -   **Focused Hematoma**: [Sanguine Finery](../Sanguine_Finery.md) - Increase the amount of [temporary health](../Status_Effects.md#temporary-health) you receive by 15%.
-    
     -   Tags: \[ • Common Talent\] \[Outfit\] \[Sustain\] \[Temporary Health\]
 
 -   **Focused Strikes**: [Gale Enhanced Beads](../Gale_Enhanced_Beads.md) & [Hallowed Monastery Beads](../Hallowed_Monastery_Beads.md) - All criticals deal 15% more posture damage.
@@ -1447,7 +1445,6 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
 -   Hellion Shift: [Oni Mask](../Oni_Mask.md) - The more insane you are the more iframes you gain on your dodge.
 
 -   **Herbivore**: [Herbalist's Hat](<../Herbalist's_Hat.md>) & [Big Herbalist's Hat](<../Big_Herbalist's_Hat.md>) - You gain more nutrition from eating plants.
-    
     -   Tags: \[ • Common Talent\] \[Equipment\] \[Food\]
 
 -   _Heretic's Sacrifice_: [Heretic's Moonseye Gauntlets](<../Heretic's_Moonseye_Gauntlets.md>) - A chant that heavily sacrifices your sanity to regain a bit of health.
@@ -1536,8 +1533,8 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   The Bloodless Gem heal cap is increased from 15 to 30.
     -   You will need a scaled damage of 187 (in Pathfinder) or 125 (in [Vow of Iron](../Vow_of_Iron.md)) to reach this new heal cap.
 
--   One With Flame: [Flame Worshipper Armor](../Flame_Worshipper_Armor.md) - When equipping a [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper Shield](<../Worshipper's_Shield.md>), you take 25% less damage while on fire and every mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] you use sets enemies on fire.
-    -   This Talent's effects only activate while you are [burning](../Status_Effects.md#burn) and you have the [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper's Shield](<../Worshipper's_Shield.md>) equipped alongside this Outfit.
+-   One With Flame: [Flame Worshipper Armor](../Flame_Worshipper_Armor.md) - When equipping a [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper Shield](../Worshipper_Shield.md), you take 25% less damage while on fire and every mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] you use sets enemies on fire.
+    -   This Talent's effects only activate while you are [burning](../Status_Effects.md#burn) and you have the [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper Shield](../Worshipper_Shield.md) equipped alongside this Outfit.
     -   Gain 25% damage reduction and adds Flamecharm scaling to your [Belief](../Worshipper_Longsword.md) while active. This increases your Belief's damage by +0.05 for every 1 Flamecharm investment you have, capping to +5 additional damage at 100 Flamecharm.
     -   Turns your [Medium Weapon Mantras](../Attunement-less.md#medium-weapon-mantras) orange while active. This does not change color based on your Flamecharm path.
     -   Unlike Immolation, this can create Eruptions, and this effect is not limited to Physical damage Mantras and attacks with the Slash damage fx, allowing for much more variety.

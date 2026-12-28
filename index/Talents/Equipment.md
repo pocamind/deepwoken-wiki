@@ -495,7 +495,7 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
 -   Wilting Edge: [Umbrite Witherblade](../Umbrite_Witherblade.md) - The vile nature of your blade causes opponents to decay on successful swings, inflicting Wither.
     -   Deal 50% of your weapon's scaled damage as [Wither](../Status_Effects.md#wither).
 
--   Worshipper's Tolerance: [Worshipper's Shield](<../Worshipper's_Shield.md>) - Reduce the burn damage you take by 15%. While on fire, parrying an opponent's attack now sets them on fire \[45 second CD\].
+-   Worshipper's Tolerance: [Worshipper Shield](../Worshipper_Shield.md) - Reduce the burn damage you take by 15%. While on fire, parrying an opponent's attack now sets them on fire \[45 second CD\].
 
 ## Equipment Talents
 
@@ -914,8 +914,8 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
     -   The Bloodless Gem heal cap is increased from 15 to 30.
     -   You will need a scaled damage of 187 (in Pathfinder) or 125 (in [Vow of Iron](../Vow_of_Iron.md)) to reach this new heal cap.
 
--   One With Flame: [Flame Worshipper Armor](../Flame_Worshipper_Armor.md) - When equipping a [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper Shield](<../Worshipper's_Shield.md>), you take 25% less damage while on fire and every mantra you use sets enemies on fire.
-    -   This Talent's effects only activate while you are [burning](../Status_Effects.md#burn) and you have the [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper's Shield](<../Worshipper's_Shield.md>) equipped alongside this Outfit.
+-   One With Flame: [Flame Worshipper Armor](../Flame_Worshipper_Armor.md) - When equipping a [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper Shield](../Worshipper_Shield.md), you take 25% less damage while on fire and every mantra you use sets enemies on fire.
+    -   This Talent's effects only activate while you are [burning](../Status_Effects.md#burn) and you have the [Worshipper Longsword](../Worshipper_Longsword.md) and [Worshipper Shield](../Worshipper_Shield.md) equipped alongside this Outfit.
     -   Gain 25% damage reduction and adds Flamecharm scaling to your [Belief](../Worshipper_Longsword.md) while active. This increases your Belief's damage by +0.05 for every 1 Flamecharm investment you have, capping to +5 additional damage at 100 Flamecharm.
     -   Though unlisted in the Talent description, this Talent makes your [Flame Within](../Talents.md#flame-within) immune to the effects of [Nullifying Clarity](../Talents.md#nullifying-clarity), preventing the additional damage taken and the burn from extinguishing. This of course only works if the full Flame Worshipper set is equipped.
     -   Turns your [Medium Weapon Mantras](../Attunement-less.md#medium-weapon-mantras) orange while active. This does not change color based on your Flamecharm path.

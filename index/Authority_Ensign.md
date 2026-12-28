@@ -260,7 +260,6 @@ _This section is transcluded from [Talents § Battle Readiness](Talents.md#battl
         
 
 -   **Crossguard** \[Battle Readiness • Faction Talent\] - If you are using a [sword](Swords.md), you gain 10% chip against other opponents wielding swords.
-    
     -   Prerequisites: Promotion reward from the **Authority Ensign** Origin  
         
 
@@ -283,7 +282,6 @@ _This section is transcluded from [Talents § Battle Readiness](Talents.md#battl
         
 
 -   **Steel Tread** \[Battle Readiness • Faction Talent\] - Gain a bit of knockback resistance as well as damage resistance against attacks that ragdoll you.
-    
     -   Prerequisites: Promotion reward from the **Authority Ensign** Origin  
         
 
@@ -345,7 +343,6 @@ _This section is transcluded from [Talents § Dread Imperium](Talents.md#dread-i
         
 
 -   **Officer's Training** \[Dread Imperium • Faction Talent\] - While using a [Sword](Swords.md) or [Rapier](Rapiers.md), take 30% less posture damage from criticals.
-    
     -   Prerequisites: Promotion reward from the **Authority Ensign** Origin, [Command Division](Authority_Ensign.md#command-division)  
         
 
@@ -476,7 +473,6 @@ _This section is transcluded from [Talents § Inquisitive Lethality](Talents.md#
         
 
 -   **Flanking Maneuvers** \[Inquisitive Lethality • Faction Talent\] - Enemies you assassinate take more PEN from your squadmates in your party.
-    
     -   Prerequisites: [Inquisition Division](Authority_Ensign.md#inquisition-division), Promotion reward from the **Authority Ensign** Origin  
         
 

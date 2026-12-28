@@ -89,7 +89,8 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
     -   Lasts for 4 seconds.
     -   Procs by pressing Y (Works even if you only have one Fist Style)
     -   There is an 8 Second cooldown between style changes.
-    -   This Talent does not work with [Jus Karita](Jus_Karita.md).  
+    -   This Talent does not work with [Jus Karita](Jus_Karita.md).
+    -   This Talent is eligible for the **Fists** PvE effect. See [Fists](#pve-mechanic) for more information.  
         
     -   Prerequisites: Any [Fist Style](Fists.md#styles)  
         
@@ -97,7 +98,8 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 -   **Dirty Boxing** \[Scoundrel • Rare Talent\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](Status_Effects.md#sluggish)**. (+1 Passive Agility)
     -   8 second cooldown.
     -   This Talent also works with [Jus Karita](Jus_Karita.md).
-    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.  
+    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.
+    -   This Talent is eligible for the **Fists** PvE effect. See [Fists](#pve-mechanic) for more information.  
         
     -   Prerequisites: 25 Agility, and **Fists** weapon equipped  
         
@@ -105,15 +107,17 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 -   **Pocket Sand** \[Scoundrel • Common Talent\] - Fist Feinting into an uppercut blinds, applies **[Stagger](Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](Status_Effects.md#dazed)** briefly. We're even now, right?
     -   30 second cooldown.
     -   Procs through Block/Parry/Dodge, and applies to all uppercut Mantras (ex: Rising Flame).
+    -   This Talent does not work with [Jus Karita](Jus_Karita.md).
     -   The Stagger status effect makes your opponent take 33% more posture damage.
-    -   This Talent **does not** work with [Jus Karita](Jus_Karita.md).  
+    -   This Talent is eligible for the **Fists** PvE effect. See [Fists](#pve-mechanic) for more information.  
         
     -   Prerequisites: 20 Strength, 35 Light Weapon  
         
 
 -   **Captain Etrea** \[Navaen Nomad • Common Talent\] - Fists Moving while blocking with a shield no longer slows you down.
     -   Works with [Jus Karita](Jus_Karita.md).
-    -   Despite the Talent description saying "With a shield", blocking without a shield equipped will still make the Talent work, thus removing slowdown on blocking completely.  
+    -   Despite the Talent description saying "With a shield", blocking without a shield equipped will still make the Talent work, thus removing slowdown on blocking completely.
+    -   This Talent is eligible for the **Fists** PvE effect. See [Fists](#pve-mechanic) for more information.  
         
     -   Prerequisites: [Moving Fortress](Talents.md#moving-fortress), 30 Strength, 20 Fortitude, [Shield](Shields.md) Equipped, any [Fist Style](Fists.md#styles) Talent  
         
@@ -121,8 +125,9 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 -   **Fists of Fortitude** \[Navaen Nomad • Rare Talent\] - Every 6 hits with your fists builds up a shield of endurance reducing incoming damage by 15%.
     -   On proc, gain a yellow bubble around your character for 10s, with a 70s CD once the buff ends.
     -   Only procs from landing M1s and criticals with the M1 tag on Fist weapons.
-        -   [Wraithclaw](Wraithclaw.md)'s neutral critical is extremely good for this Talent due to it being a multihit.  
-            
+        -   [Wraithclaw](Wraithclaw.md)'s neutral critical is extremely good for this Talent due to it being a multihit.
+    -   This Talent is eligible for the **Fists** PvE effect. See [Fists](#pve-mechanic) for more information.  
+        
     -   Prerequisites: 20 Fortitude, 20 Light Weapon, **Fists** equipped  
         
     -   Mutual Exclusives: [Orbital Ice](Talents.md#orbital-ice)
@@ -186,7 +191,6 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Flying Swiftkick** \[Justicar • Common Talent\] - Hitting a [Jus Karita](Jus_Karita.md) critical attack while [Swiftkick Prodigy](Talents.md#swiftkick-prodigy) is active will greatly slow your enemy, and consume your speed boost.
-    
     -   Prerequisites: [Jus Karita](Talents.md#jus-karita), [Swiftkick Prodigy](Talents.md#swiftkick-prodigy)  
         
 

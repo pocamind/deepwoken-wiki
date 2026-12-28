@@ -26,12 +26,10 @@ _This section is transcluded from [Talents § Hammer Rage](Talents.md#hammer-rag
         
 
 -   **Dispatch** \[Hammer Rage • Common Talent\] - Clubs Bear Trapped targets deal 20% less posture. **[Dazed](Status_Effects.md#daze)** targets deal 20% less posture. This can stack.
-    
     -   Prerequisites: [Bear Trap](Talents.md#bear-trap), 55 Medium Weapon, [Club](Clubs.md) equipped  
         
 
 -   **Hammerfall** \[Hammer Rage • Common Talent\] - Clubs Aerial attacks do 25% more posture damage when blocked.
-    
     -   Prerequisites: 35 Medium Weapon, [Club](Clubs.md) equipped  
         
 
@@ -41,7 +39,7 @@ The Clubs weapon class comes with a set of default weapon animations.
 
 ## Default Critical
 
-Clubs uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, a cooldown of **5 seconds**, and an innate **15%** penetration. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.
+Clubs uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, an innate +**15%** armor penetration, and a cooldown of **5 seconds**. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.
 
 ## Weapons
 

@@ -1,6 +1,6 @@
 ---
 title: "Moon's Eyrie"
-revid: 237890
+revid: 238661
 source: https://deepwoken.fandom.com/wiki/Moon's_Eyrie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Locations, Locations in the Eastern Luminant, Voidzones]
@@ -78,7 +78,7 @@ Exhaustive Loot Table
     <li><b>Medium Weapons</b>: <a href="Cavalry_Saber.md">Cavalry Saber</a>, <a href="Iron_Twinblade.md">Iron Twinblade</a>, <a href="Katana.md">Katana</a>, <a href="Nocturne.md">Nocturne</a>, <a href="Ritual_Spear.md">Ritual Spear</a>, <a href="Rifle_Spear.md">Rifle Spear</a>, <a href="Rosen's_Peacemaker.md">Rosen's Peacemaker</a>, <a href="Scalesplitter.md">Scalesplitter</a>, <a href="Shattered_Katana.md">Shattered Katana</a>, <a href="Summer_Rifle.md">Summer Rifle</a>, <a href="Toothed_Club.md">Toothed Club</a>, <a href="Warden_Ceremonial_Sword.md">Warden Ceremonial Sword</a></li>
     <li><b>Heavy Weapons</b>: <a href="Darksteel_Greatsword.md">Darksteel Greatsword</a>, <a href="Quartztone_Pickaxe.md">Quartztone Pickaxe</a></li>
   </ol></li>
-    <li><b>Offhand Weapons</b>: <a href="Ethiron_Curseshield.md">Ethiron Curseshield</a>, <a href="Parrying_Dagger.md">Parrying Dagger</a>, <a href="Worshipper's_Shield.md">Worshipper's Shield</a></li>
+    <li><b>Offhand Weapons</b>: <a href="Ethiron_Curseshield.md">Ethiron Curseshield</a>, <a href="Parrying_Dagger.md">Parrying Dagger</a>, <a href="Worshipper_Shield.md">Worshipper Shield</a></li>
   </ul></td>
 </tr>
 <tr>

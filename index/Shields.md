@@ -37,7 +37,8 @@ _This section is transcluded from [Talents § Shieldmaster](Talents.md#shieldmas
 
 -   **Captain Etrea** \[Navaen Nomad • Common Talent\] - Fists Moving while blocking with a shield no longer slows you down.
     -   Works with [Jus Karita](Jus_Karita.md).
-    -   Despite the Talent description saying "With a shield", blocking without a shield equipped will still make the Talent work, thus removing slowdown on blocking completely.  
+    -   Despite the Talent description saying "With a shield", blocking without a shield equipped will still make the Talent work, thus removing slowdown on blocking completely.
+    -   This Talent is eligible for the [Fists](Fists.md) PvE effect. See [Fists](Fists.md#pve-mechanic) for more information.  
         
     -   Prerequisites: [Moving Fortress](Talents.md#moving-fortress), 30 Strength, 20 Fortitude, [Shield](Shields.md) Equipped, any [Fist Style](Fists.md#styles) Talent  
         
@@ -95,7 +96,7 @@ Please view the [related page](Attunement-less.md) for more info.
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
+  <td><b><a href="Worshipper_Shield.md">Worshipper Shield</a></b></td>
   <td>40 FTD</td>
   <td>6</td>
   <td><b>✓</b></td>

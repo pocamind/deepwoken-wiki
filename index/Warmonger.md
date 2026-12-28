@@ -1,6 +1,6 @@
 ---
 title: Warmonger
-revid: 236239
+revid: 238558
 source: https://deepwoken.fandom.com/wiki/Warmonger
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vaulted Content, Weapons, Named Weapons, Weapons with Talents, Greathammers, Heavy Weapons, Legendary Weapons]
@@ -28,10 +28,10 @@ categories: [Vaulted Content, Weapons, Named Weapons, Weapons with Talents, Grea
 | rarity | Named |
 | selling price | 100 |
 | weight | 2 |
-| bankable | Yes |
-| droppable | Yes |
+| bankable | No |
+| droppable | No |
 | enchantable | No |
-| pass down | Yes |
+| pass down | No |
 | obtainment | War Mode |
 | description | Warmonger hate. Warmonger destroy. Warmonger kill. |
 

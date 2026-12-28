@@ -1,6 +1,6 @@
 ---
 title: Paralytic Dust
-revid: 237696
+revid: 238615
 source: https://deepwoken.fandom.com/wiki/Paralytic_Dust
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Resonances]
@@ -37,7 +37,7 @@ If Paralytic Dust is Corrupted, it will apply **[Blindness](Status_Effects.md#bl
 
 -   **Throw Variant**: Throw dust in front of you, applying the Paralysis and Daze status effects to players hit by this Resonance for **5 seconds**.
 
--   **Self Cast Variant**: Create a cloud of dust around you that affects everyone in a wide area. This dust applies the Paralysis and Dazed status effect for **5 seconds** to everyone caught in the range, including yourself. Additionally, this will heal for 5% of your maximum health over the duration of the Paralysis effect.
+-   **Self Cast Variant**: Create a cloud of dust around you that affects everyone in a wide area. This dust applies the Paralysis and Dazed status effect for **5 seconds** to everyone caught in the range, including yourself.
 
 ## Notes
 

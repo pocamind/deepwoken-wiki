@@ -1,6 +1,6 @@
 ---
 title: Etherbound Codex
-revid: 237665
+revid: 238645
 source: https://deepwoken.fandom.com/wiki/Etherbound_Codex
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Ingredients]
@@ -39,6 +39,7 @@ The Etherbound Codex can craft into several items using the [Lost Forge](Lost_Fo
     -   [Blizzard Ring](Blizzard_Ring.md): 1x [Frost Ring](Frost_Ring.md) + 1x [Gale Enhanced Ring](Gale_Enhanced_Ring.md) + 1x Etherbound Codex.
     -   [Ossified Black Pauldrons](Ossified_Black_Pauldrons.md): 1 [Blacksteel Pauldrons](Blacksteel_Pauldrons.md) + 1 Etherbound Codex + 1 [Ethereal Osseous Plate](Ethereal_Osseous_Plate.md)
     -   [Ossified Black Helm](Ossified_Black_Helm.md): 1 [Blacksteel Helm](Blacksteel_Helm.md) + 1 Etherbound Codex + 1 [Ethereal Osseous Plate](Ethereal_Osseous_Plate.md)
+    -   [Jester's Beret](<Jester's_Beret.md>): [Tillian's Beret](<Tillian's_Beret.md>) + 1x Etherbound Codex + 1x [Trickster Dust](Trickster_Dust.md)
 
 ## Trivia
 

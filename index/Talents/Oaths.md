@@ -193,10 +193,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
-    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Damage Buff\] \[Mantra\]
+    -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Damage Buff\] (Base DMG Increase) \[Mantra\]
 
 -   **Arc Module: Guard** \[Arcwarder • Oath Talent\] - In Arc Suit You can block attacks from any direction and cannot be backstabbed.
-    
     -   Prerequisites: [Oath: Arcwarder](../Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](../Oath%253A_Arcwarder.md) for more information  
         
     -   Tags: \[[Arcwarder](../Oath%253A_Arcwarder.md)\] \[Backhit\] \[Block\] \[Mantra\]
@@ -362,7 +361,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Chainwarden](../Oath%253A_Chainwarden.md), progress the Chainwarden Oath; see [Oath: Chainwarden](../Oath%253A_Chainwarden.md) for more information  
         
-    -   Tags: \[[Chainwarden](../Oath%253A_Chainwarden.md)\] \[Damage Buff\] \[Mantra\]
+    -   Tags: \[[Chainwarden](../Oath%253A_Chainwarden.md)\] \[Damage Buff\] (Flat Bonus DMG) \[Mantra\]
 
 -   **Chainlash** \[Chainwarden • Oath Talent\] - On flourish, gain the ability to summon a chain on an enemy for 5 seconds by right clicking. This lets you whip your chain to seize and yank enemies towards you, setting them up for a crushing kick.
     -   Pressing M2 after landing a flourish will apply [Enchained](../Status_Effects.md#enchained) to your opponent, pulling them to you. M1ing after the pull will perform a Crushing Kick, dealing high damage.
@@ -423,14 +422,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), progress the Dawnwalker Oath; see [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more information  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] (DMG Modifier) \[Mantra\]
 
 -   **Luminous Flash** \[Dawnwalker • Oath Talent\] - After dealing a certain amount of damage in Absolute Radiance, gain a chance to empower your strikes with pure light.
     -   During Absolute Radiance, your M1 attacks have a small chance to proc Luminous Flash, increasing their damage by 50% in PvP or 75% in PvE (the damage modifier hardcap).  
         
     -   Prerequisites: [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md), progress the Dawnwalker Oath; see [Oath: Dawnwalker](../Oath%253A_Dawnwalker.md) for more information  
         
-    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\] \[Weapon Attack\]
+    -   Tags: \[[Dawnwalker](../Oath%253A_Dawnwalker.md)\] \[Damage Buff\] (DMG Modifier) \[Mantra\] \[Weapon Attack\]
 
 ### Fadetrimmer
 
@@ -528,12 +527,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Jetstriker](../Oath%253A_Jetstriker.md), progress the Jetstriker Oath; see [Oath: Jetstriker](../Oath%253A_Jetstriker.md) for more information  
         
-    -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[+Health\] \[+Passive Agility\] \[Mobility\]
+    -   Tags: \[[Jetstriker](../Oath%253A_Jetstriker.md)\] \[+Health\] \[+Passive Agility\] \[Climb\] \[Mobility\]
 
 ### Oathless
 
 -   **Oath: Oathless** \[Oathless • Oath Talent\] - You [vow](../Glossary.md#vows) to never be bound to any Oath; to live your life free of restraint. If free will is an illusion, why not make it a convincing one? (+10 Health, +5% PEN, +3 Wildcard Mantra Slots, +20% Oath Armor, +20% Monster Armor)
-    
     -   Prerequisites: 10 minutes of playtime on your character, Talk to [Cerulean](../Cerulean.md) in the cave near [Miner's Landing](<../Miner's_Landing.md>) docks  
         
     -   Tags: \[[Oathless](../Oath%253A_Oathless.md)\] \[+Health\] \[+PEN\] \[+Mantra Slots\] \[+Oath Armor\] \[+Monster Armor\]
@@ -592,7 +590,7 @@ _This section is transcluded from [Talents § Sage of Wisps](../Talents.md#sage-
             
     -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more information  
         
-    -   Tags: \[[Saintsworn](../Oath%253A_Saintsworn.md)\] \[Damage Buff\] \[Debuff\] \[Flourish\] \[Guardbreak\] \[Mantra\] \[Parry\] \[Uppercut\] \[Weapon Attack\]
+    -   Tags: \[[Saintsworn](../Oath%253A_Saintsworn.md)\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Flourish\] \[Guardbreak\] \[Mantra\] \[Parry\] \[Uppercut\] \[Weapon Attack\]
 
 -   **Saint's Negation** \[Saintsworn • Oath Talent\] - Once per stance cycle you can fully block an attack that matches your Saint Stance.
     -   Allows you to fully negate the damage of one attack that has a damage type that corresponds with your current Saint Stance.
@@ -792,7 +790,7 @@ _This section is transcluded from [Talents § Sage of Wisps](../Talents.md#sage-
         -   **Yunshul method**: Additional requirements: very high Ally reputation with [Etris](../Etris.md), a [Resonance](../Resonance.md), and have a Yun'shul Wish. **Obtainment method**: Step 1: Talk to [Theadre](../Theadre.md) about The King being a God. Step 2: Talk to [Bookkeeper Andros](../Bookkeeper_Andros.md) about The King's Ardour. Step 3: Go to [Yun'shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and unlock it "For now I am one, but I wish to be three."
         -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<../Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](../Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<../Sinner's_Ash.md>) in [Duke Erisia's Manor](<../Duke_Erisia's_Manor.md>) before you get teleported out.  
             
-    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] \[Rhythm\] \[Tacet\]
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Rhythm\] \[Tacet\]
 
 -   **Soul Infusion** \[Soulbreaker • Oath Talent\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
     -   Reduces Ardour Scream's minimum Ether to cast from 100% ether to 40%. It will still drain all of your Ether however.
@@ -841,7 +839,7 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
         
     -   Mutual Exclusives: [Murmur: Rhythm](../Talents.md#murmur-rhythm), [Murmur: Tacet](../Talents.md#murmur-tacet) (Unless the player is a [Soulbreaker](../Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
+    -   Tags: \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Murmur • Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.
@@ -856,7 +854,7 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Broodplate Set](../Broodplate_Helmet.md)  
         
-    -   Tags: \[Strength\] \[Willpower\] \[+Sanity\] \[Ardour\] \[Damage Buff\] \[Debuff\] \[Posture Damage Buff\] \[Tool\]
+    -   Tags: \[Strength\] \[Willpower\] \[+Sanity\] \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Posture Damage Buff\] \[Tool\]
 
 -   **Murmur: Rhythm** \[Murmur • Common Talent\] - An application of your Soul [Murmur](../Murmur.md) that enables the user to perceive the subtle murmur emanating from all things. Press G while crouched.
     -   Pings the location of all nearby Monsters, NPC's, and Players, even through walls, with a colored circle. Also gray-scales your screen while active.
@@ -905,11 +903,11 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
 -   **Death From Above** \[Starkindred • Oath Talent\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
-    -   Deals moderate Slash damage and posture damage per hit.  
+    -   Cannot be used during [Pale Briar](../Pale_Briar.md)'s critical attack.  
         
     -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Dodhe\] \[Feint\]
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Dodge\]
 
 -   **Ichor Imbuement** \[Starkindred • Oath Talent\] - Using a Starkindred mantra while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.
@@ -917,7 +915,7 @@ _This section is transcluded from [Talents § Murmur](../Talents.md#murmur). To 
         
     -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] Damage Buff\] \[Mantra\]
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Damage Buff\] (Base DMG Increase) \[Mantra\]
 
 ### Visionshaper
 

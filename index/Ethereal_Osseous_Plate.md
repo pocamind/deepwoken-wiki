@@ -1,6 +1,6 @@
 ---
 title: Ethereal Osseous Plate
-revid: 236433
+revid: 238646
 source: https://deepwoken.fandom.com/wiki/Ethereal_Osseous_Plate
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Craftable, Ingredients, Items]
@@ -35,4 +35,5 @@ The Ethereal Osseous Plate can be used to craft into other items with the [Lost 
     -   [Ossified Black Pauldrons](Ossified_Black_Pauldrons.md): [Blacksteel Pauldrons](Blacksteel_Pauldrons.md) + 1x Ethereal Osseous Plate +1x [Etherbound Codex](Etherbound_Codex.md)
     -   [Ossified Simple Pauldrons](Ossified_Simple_Pauldrons.md): [Simple Pauldrons](Simple_Pauldrons.md) + 1x Ethereal Osseous Plate + 1x [Etherbound Codex](Etherbound_Codex.md)
     -   [Ossified Phalanx Boots](Ossified_Phalanx_Boots.md): [Phalanx Heavy Boots](Phalanx_Heavy_Boots.md) + 1x Ethereal Osseous Plate + 1x [Etherbound Codex](Etherbound_Codex.md)
+    -   [Ossified Barrel Helm](Ossified_Barrel_Helm.md): [Barrel Helm](Barrel_Helm.md) + 1x Ethereal Osseous Plate + 1x [Etherbound Codex](Etherbound_Codex.md)
     -   [Ossified Blood Earrings](Ossified_Blood_Earrings.md): [Old Blood Earrings](Old_Blood_Earrings.md) + 1x Ethereal Osseous Plate

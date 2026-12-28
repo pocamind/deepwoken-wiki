@@ -1,6 +1,6 @@
 ---
 title: "Vice-Warden"
-revid: 229773
+revid: 238555
 source: https://deepwoken.fandom.com/wiki/Vice-Warden
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Enemies, Enemies with Oaths, Central Authority Enemies, Enemies that can wield Enchantments]
@@ -200,3 +200,4 @@ The Vice-Warden pins their opponent down and slits their throat with their Curve
 -   Only one of their enchants shows visually, the rest are hidden in the VFX of the Curved Blade of Winds.
 -   Prior to the release of [Vow of Iron](Vow_of_Iron.md), their attack "Windfall" was a Galebreathe Mantra that was exclusive only to the Vice-Warden in the Detainment Core Dungeon.
 -   Their name is a typo, as Vice Warden is not meant to have a hyphen.
+-   Their existence itself is a contradiction to Deepwoken's lore, as there is only one Curved Blade of Winds in existence, wielded by [Friid](Friid,_Master_of_Gale.md).

@@ -1,6 +1,6 @@
 ---
 title: Ether
-revid: 225838
+revid: 238602
 source: https://deepwoken.fandom.com/wiki/Ether
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Character, Mantras]
@@ -16,16 +16,24 @@ categories: [Character, Mantras]
 
 -   It is raised by [Intelligence](Attributes.md#int) (+2 per point), [Charisma](Attributes.md#cha) (+1.5 per point), [Erudition](Traits.md#erudition) (+25 per point), [Equipment](Equipment.md) stats, and certain [Talents](Talents.md).
 -   Regenerates faster with higher [Tempo](Combat_Mechanics.md#tempo), regenerates **VERY** slowly at 0 tempo.
--   Excluding Ether gained from [Equipment](Equipment.md), the maximum obtainable Ether is 750 (120 base, 200 from Intelligence, 150 from Charisma, 150 from Erudition, and up to 130 from [Devastating Power](Talents.md#devastating-power) (not 140 because you lack 25 points for charisma if you get [Chorus Of Souls](https://deepwoken.fandom.com/wiki/Talents#:~:text=Sage%20of%20Wisps-,Chorus%20of%20Souls,-%5BAdvanced%20Talent%2C)).
+-   Excluding Ether gained from [Equipment](Equipment.md), the maximum obtainable Ether is 750 (120 base, 200 from [Intelligence](Attributes.md#int), 150 from [Charisma](Attributes.md#cha), 150 from [Erudition](Traits.md#erudition), and up to 130 from [Devastating Power](Talents.md#devastating-power) (not 140 because you lack 25 points for charisma if you get [Chorus Of Souls](https://deepwoken.fandom.com/wiki/Talents#:~:text=Sage%20of%20Wisps-,Chorus%20of%20Souls,-%5BAdvanced%20Talent%2C)).
     -   [Devastating Power](Talents.md#devastating-power) talent can give 140 ether with [Saintsworn](Oath%253A_Saintsworn.md) and [Chorus Of Souls](https://deepwoken.fandom.com/wiki/Talents#:~:text=Sage%20of%20Wisps-,Chorus%20of%20Souls,-%5BAdvanced%20Talent%2C).
-    -   [Contractor](Oath%253A_Contractor.md) or [Saintsworn](Oath%253A_Saintsworn.md) must be used, as they benefit the most from [Devastating Power](Talents.md#devastating-power).
+    -   [Contractor](Oath%253A_Contractor.md) or [Saintsworn](Oath%253A_Saintsworn.md) must be used, as they benefit the most from [Devastating Power](Talents.md#devastating-power) / give most ether.
 -   Maximum ether obtainable increases if you have not bought [Multifaceted](https://deepwoken.fandom.com/wiki/Echoes#Unlocks:~:text=500%20Echoes-,Multifaceted,-The%20Attribute%20points) [Echo modifier](Echoes.md).
     -   The [aspect](Aspects.md) that can get the most ether from not getting [Multifaceted](https://deepwoken.fandom.com/wiki/Echoes#Unlocks:~:text=500%20Echoes-,Multifaceted,-The%20Attribute%20points) is [Celtor](Celtor.md) with a whopping 8.5 additional ether.
--   Currently (04/07/2026) maximum ether is 1173, reaching this amount is not reccomended unless you wish to cast [Mantras](Mantras.md) that are modified to the limit.
+-   [Blue gems](Blue_Gem.md) and [Warped blue gems](Warped_Blue_Gem.md) can be used to decrease the ether cost of [mantras](Mantras.md). (Does only work upon casting, mantras that drain constantly do not get it applied for the full duration)
+-   [Modifying mantras](Mantra_Lectern.md) adds extra ether cost (See [Mantra Modifiers](Mantra_Modifiers.md) for specifics).
+    -   [Leveling up](Mantra_Lectern.md) guard break [mantras](Mantras.md) to level 5 increases their ether cost slightly.
 
 ## **Trivia**
 
--   Maximum ether used to be 1195, however changes to [Ring](Equipment.md) stacking and [Erudition](Traits.md) reduced this number.
+-   In the past, instead of tempo existed another resource called [Reservoir](Reservoir.md) which affected your ether regeneration.
+
+-   Maximum ether used to be 1195 for a while.
+-   Currently (28/12/2026) maximum ether is unknown, though it is about **1300** ether, reaching this amount is not reccomended unless you wish to cast [Mantras](Mantras.md) that are modified to the limit, keep in mind that sacrifices have to be made
+
+-   1255 ether has been reached, as of \[28/12/2026}
+
 -   Certain [Talents](Talents.md) used to give ether, however most have lost that right.
     -   The talent that gave most ether was [Ether Kit](<https://deepwoken.fandom.com/wiki/Cut_Content#:~:text=Health%2C%20%2B4%20Sanity)-,Ether%20Kit,-%5BCommon%20Talent%5D%20%2D%20It%27s>).
 -   The only talent currently that gives ether is from the [Contractor oath](Oath%253A_Contractor.md).

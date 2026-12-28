@@ -1,6 +1,6 @@
 ---
 title: "Klaris Llfiend, Mother of Lights"
-revid: 232015
+revid: 238550
 source: https://deepwoken.fandom.com/wiki/Klaris_Llfiend%2C_Mother_of_Lights
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Individuals with She/her pronouns, Pathfinder Exclusive, Vendors, NPCs, NPCs located in the First Layer, Oath Trainer, Black Divers]
@@ -736,6 +736,7 @@ Radiant Teachings
         -   This update added the option to craft [Enchant Stones](Enchant_Stone.md) that were previously uncraftable. (Barring [Traan Zakshun](Traan_Zakshun.md)'s black market) Klaris used to be the sole provider of the (one-time use) [Deepshore Fossil](Deepshore_Fossil.md) through a questline, which allowed you to enchant your weapons with most enchants. All of the enchants that the Deepshore Fossil gave was made craftable, and thus the item became obsolete, and was therefore removed from the game along with its questline.
         -   Alongside Deepshore Fossil's removal are also the removal of certain questline-specific items: [Diver Journal, I](Diver_Journal,_I.md), [Diver Journal, II](Diver_Journal,_II.md), and [Diver Journal, III](Diver_Journal,_III.md), with them being replaced by new books.
 -   As stated by Arch mage, Klaris has a wife.[\[6\]](#cite-note-6)
+-   If you have the [Simple](Boons_and_Flaws.md) flaw, it is better to purchase knowledge one at a time instead of all at once
 
 ## References
 

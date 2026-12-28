@@ -1,6 +1,6 @@
 ---
 title: "Oath: Silentheart"
-revid: 237326
+revid: 238557
 source: https://deepwoken.fandom.com/wiki/Oath%3A_Silentheart
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Oaths]
@@ -128,7 +128,7 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
 -   Obtained after killing 2 Attunement trainers.
 
 -   **Mayhem** - Initiate a special dash attack by pressing M1 during the start of your dodge.
-    -   16s CD per weapon type, 6s CD if feinted.
+    -   16s CD per weapon type, 9s CD if feinted.
     -   Can be feinted by pressing M2 during its windup.
     -   Movesets differ depending on the weapon type. Cooldowns are per weapon type; using Light and switching to Heavy will allow you to immediately use the Heavy variant.
     -   All variants are capable of auto-gripping with Flow State active.
@@ -138,8 +138,8 @@ _Silentheart **cannot** be reobtained if you [Oathbreak](Oaths.md#oathbreaker---
 -   Obtained after killing 5 Attunement trainers.
 
 -   **Relentless Hunt** - M1 while doing an Aerial Attack to initiate a special gap closer attack.
-    -   20s CD per weapon type, 6s CD if feinted.
-    -   Can be feinted by pressing M2 during its windup.
+    -   20s CD per weapon type.
+    -   Can be feinted by pressing M2 during its windup, but it will go on full cooldown.
     -   Mostly used as a gap closer.
     -   Movesets differ depending on the weapon type.
     -   Has lower windup with Flow State active. The delay can trick opponents.

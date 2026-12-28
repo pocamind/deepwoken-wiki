@@ -1,6 +1,6 @@
 ---
 title: The Endless Wave
-revid: 229400
+revid: 238553
 source: https://deepwoken.fandom.com/wiki/The_Endless_Wave
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Weapons, Greatswords, Weapons with Unique Criticals, Weapons with Unique Animations, Heavy Weapons, Weapons with multiple Criticals, "Weapons with Multi-Hit Criticals"]
@@ -50,3 +50,4 @@ The cooldown for either critical is **10 seconds**.
 ## Trivia
 
 -   This weapon is wielded by the [Shogun of the Prophet's Guard](<Shogun_of_the_Prophet's_Guard.md>) found in the [Vow of Iron](Vow_of_Iron.md) gamemode.
+-   This weapon is essentially a much stronger version of the [Wyrmtooth](Wyrmtooth.md).

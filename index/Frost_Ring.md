@@ -1,6 +1,6 @@
 ---
 title: Frost Ring
-revid: 236689
+revid: 238644
 source: https://deepwoken.fandom.com/wiki/Frost_Ring
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment, Rings, Relics, Equipment Relics, Craftable]
@@ -35,6 +35,7 @@ Using both the Frost Ring and [Blizzard Ring](Blizzard_Ring.md) will only apply 
 
 -   [Equipment](Equipment.md)
     -   [Blizzard Ring](Blizzard_Ring.md): 1x Frost Ring + 1x [Gale Enhanced Ring](Gale_Enhanced_Ring.md) + 1x [Etherbound Codex](Etherbound_Codex.md) at the [Lost Forge of Leiuna](Lost_Forge_of_Leiuna.md)
+    -   [Saint Jay's Ring](<Saint_Jay's_Ring.md>): 1x [Dazed Band](Dazed_Band.md) + 1x [Frost Essence](Frost_Essence.md) + 1x Frost Ring at the [Lost Forge of Leiuna](Lost_Forge_of_Leiuna.md)
 
 ## Vow of Iron
 

@@ -83,7 +83,6 @@ This section is transcluded from [a different page](Talents.md#saboteur). To cha
         
 
 -   **Explosive Efficiency** \[Saboteur • Common Talent\] - Crafting a bomb will yield two bombs. Chance to make three.
-    
     -   Prerequisites: [Hot Potato](Talents.md#hot-potato)  
         
 

@@ -1,6 +1,6 @@
 ---
 title: Saramaed Hollow
-revid: 237758
+revid: 238660
 source: https://deepwoken.fandom.com/wiki/Saramaed_Hollow
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Dungeons, Locations, Locations in the Eastern Luminant]
@@ -107,7 +107,7 @@ Exhaustive Loot Table
     <li><b>Light Weapons</b>: <a href="Champion's_Dagger.md">Champion's Dagger</a>, <a href="Gilded_Knife.md">Gilded Knife</a>, <a href="Silver_Dagger.md">Silver Dagger</a>, <a href="Inquisitor's_Thorn.md">Inquisitor's Thorn</a>, <a href="Tanto.md">Tanto</a>, <a href="Dawnshot.md">Dawnshot</a>, <a href="Dragoon.md">Dragoon</a>, <a href="Repeater.md">Repeater</a>, <a href="Iron_Cestus.md">Iron Cestus</a>, <a href="Legion_Cestus.md">Legion Cestus</a>, <a href="Flamekeeper_Cestus.md">Flamekeeper Cestus</a>, <a href="Anklets_of_Alsin.md">Anklets of Alsin</a></li>
     <li><b>Medium Weapons</b>: <a href="Rosen's_Peacemaker.md">Rosen's Peacemaker</a>, <a href="Summer_Rifle.md">Summer Rifle</a>, <a href="Iron_Blunderbuss.md">Iron Blunderbuss</a>, <a href="Trident_Spear.md">Trident Spear</a>, <a href="Ritual_Spear.md">Ritual Spear</a>, <a href="Gremorian_Longspear.md">Gremorian Longspear</a>, <a href="Rifle_Spear.md">Rifle Spear</a>, <a href="Katana.md">Katana</a>, <a href="Cavalry_Saber.md">Cavalry Saber</a>, <a href="Razor_Cutlass.md">Razor Cutlass</a>, <a href="Officer_Saber.md">Officer Saber</a>, <a href="Champion's_Sword.md">Champion's Sword</a>, <a href="Serpent's_Edge.md">Serpent's Edge</a>, <a href="Forgotten_Gladius.md">Forgotten Gladius</a>, <a href="Sacred_Hammer.md">Sacred Hammer</a>, <a href="Pernach.md">Pernach</a>, <a href="Morning_Star.md">Morning Star</a>, <a href="Toothed_Club.md">Toothed Club</a></li>
     <li><b>Heavy Weapons</b>: <a href="Darksteel_Greatsword.md">Darksteel Greatsword</a>, <a href="Markor's_Inheritor.md">Markor's Inheritor</a>, <a href="Quartztone_Pickaxe.md">Quartztone Pickaxe</a>, <a href="Sovereign's_Punishment.md">Sovereign's Punishment</a>, <a href="Pale_Morning.md">Pale Morning</a>, <a href="Canorian_Axe.md">Canorian Axe</a>, <a href="Iron_Birch.md">Iron Birch</a>, <a href="Forge_Greathammer.md">Forge Greathammer</a>, <a href="Master_Hawk's_Handaxe.md">Master Hawk's Handaxe</a></li>
-    <li><b>Offhand Weapons</b>: <a href="Old_World_Greatshield.md">Old World Greatshield</a>, <a href="Worshipper's_Shield.md">Worshipper's Shield</a>, <a href="The_Path's_Defender.md">The Path's Defender</a></li>
+    <li><b>Offhand Weapons</b>: <a href="Old_World_Greatshield.md">Old World Greatshield</a>, <a href="Worshipper_Shield.md">Worshipper Shield</a>, <a href="The_Path's_Defender.md">The Path's Defender</a></li>
   </ul></td>
 </tr>
 <tr>

@@ -168,7 +168,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 30 Medium Weapon, Using a [Spear](../Iron_Spear.md)  
         
-    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Damage Buff\] \[Spear\] \[Weapon Attack\]
+    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Damage Buff\] (DMG Modifier) \[Spear\] \[Weapon Attack\]
 
 -   **Defensive Sweep** \[Common Talent\] - Spears Posture breaking an opponent grants you +50% PEN for 3 seconds.
     -   The PEN buff only applies to M1s.
@@ -187,7 +187,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Medium Weapon\] \[Critical Attack\] \[Posture Damage Buff\] \[Spear\] \[Weapon Attack\]
 
 -   **Lancer's Impale** \[Common Talent\] - Spears Hitting an enemy after a perfect dodge makes your next attack deal bleed damage. If that attack would already bleed, it adds +10% chip damage instead. (+4 Passive Agility)
-    
     -   Prerequisites: 30 Medium Weapon, Using a [Spear](../Iron_Spear.md)  
         
     -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Bleed\] \[Chip Damage\] \[Dodge\] \[Spear\] \[Weapon Attack\]
@@ -205,7 +204,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Eruption Path: Lava Serpent** \[Common Talent\] - Your fire abilities no longer proc burn and instead proc an eruption under the enemies feet.
     -   Instead of setting your target on fire when landing abilities that apply Burn, create an eruption after a 1.25 second delay, with a 3 second cooldown. Eruption damage scales with your Flamecharm investment.
-        -   Eruptions have 15 base Flamecharm damage with 5 Flamecharm Scaling. Formula to calculate damage here: "15 × (1 + 0.005 × Flamecharm Investment)"
+        -   Eruptions have 15 base Flamecharm damage with 5 Flamecharm Scaling. Formula to calculate damage here: "15 × (1 + 5/1000 × Flamecharm Investment)"
     -   Using the [Deepfire Ring](../Deepfire_Ring.md) reduces the eruption delay by 20%; from 1.25s to 1s.
     -   The [Azure Flames](../Talents.md#azure-flames) Talent changes the eruption color to blue, while increasing their size and posture damage. The lava from [The Floor is Lava](../Talents.md#the-floor-is-lava) is unaffected by the color change.
     -   Despite what the Talent description says, you can still apply burn with Eruption Path.
@@ -224,14 +223,14 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Eruption Path: Lava Serpent](../Talents.md#eruption-path-lava-serpent), 50 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
+    -   Tags: \[Flamecharm\] \[Critical Attack\] \[Damage Buff\] (Base DMG Increase) \[Weapon Attack\]
 
 -   **Flash Point** \[Common Talent\] - Block breaking an opponent causes your Eruptions to be Empowered for the next 10s. 45s CD. Block breaking an opponent with a Fire Mantra procs Burning.
     -   Empowered eruptions have +50% range and damage.  
         
     -   Prerequisites: [Eruption Path: Lava Serpent](../Talents.md#eruption-path-lava-serpent), 55 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Burn\] \[Damage Buff\] \[Debuff\] \[Guardbreak\] \[Mantra\]
+    -   Tags: \[Flamecharm\] \[Burn\] \[Damage Buff\] (Base DMG Increase) \[Debuff\] \[Guardbreak\] \[Mantra\]
 
 -   **The Floor is Lava** \[Advanced Talent\] - Your Eruptions leave lethal pools of lava beneath them. Don't fall in.
     -   Has slight Flamecharm scaling for its damage.
@@ -301,10 +300,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Bleed\] \[Chip Damage\] \[Dodge\] \[Weapon Attack\]
 
 -   **Pressure Break** \[Common Talent\] - Breaking an enemy's posture will cause them to take intense wind pressure, increasing the attack's damage by +15% and flinging the enemy backwards. (+2 Passive Agility)
-    
     -   Prerequisites: [Air Pressure](../Talents.md#air-pressure), 30 Strength // 30 Agility, 65 Galebreathe  
         
-    -   Tags: \[Strength\] \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Damage Buff\] \[Guardbreak\]
+    -   Tags: \[Strength\] \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Damage Buff\] (DMG Modifier) \[Guardbreak\]
 
 -   **Wind Step** \[Common Talent\] - Create a step of wind below you when jumping in the air. Jumping while sliding down a slope or off a cliff launches you forwards.
     -   Press Space while in the air to double jump. This leaves a small tornado behind that someone else can jump into to also double jump.
@@ -352,7 +350,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 35 Willpower  
         
-    -   Tags: \[Willpower\] \[+Sanity\] \[Damage Buff\]
+    -   Tags: \[Willpower\] \[+Sanity\] \[Damage Buff\] (DMG Modifier)
 
 -   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras require no ether to cast for 11 seconds. \[60s CD\] (+10 Sanity)
     -   Lasts 30 seconds with a 90 second cooldown, despite what the description states.  
@@ -404,18 +402,16 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Lone Warrior](../Lone_Warrior.md) Origin, complete the [Trial of One](../Trial_of_One.md)  
         
-    -   Tags: \[[Lone Warrior](../Lone_Warrior.md)\] \[Combat Tag\] \[Damage Buff\]
+    -   Tags: \[[Lone Warrior](../Lone_Warrior.md)\] \[Combat Tag\] \[Damage Buff\] (DMG Modifier)
 
 ### Marauder
 
 -   **Old Habits Die Hard** \[Common Talent\] - Blocking an attack with your lingering block frames after failing a parry will cause the attack to deal 15% less posture damage. (+5 Health)
-    
     -   Prerequisites: 20 Willpower  
         
     -   Tags: \[Willpower\] \[+Health\] \[Block\] \[Posture Resistance\]
 
 -   **Thresher Claws** \[Rare Talent\] - Grants +5% Weapon PEN. (+5% Weapon PEN)
-    
     -   Prerequisites: [Power](../Power.md) 13  
         
     -   Tags: \[+PEN\]
@@ -437,7 +433,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 80 Medium Weapon, Rifle equipped  
         
-    -   Tags: \[Medium Weapon\] \[Critical Attack\] \[Debuff\] \[Rifle\] \[Slow\] \[Weapon Attack\]
+    -   Tags: \[Medium Weapon\] \[Critical Attack\] \[Debuff\] \[PvE Effect\] \[Rifle\] \[Slow\] \[Weapon Attack\]
 
 -   **Stock Bash** \[Common Talent\] - Rifles Your running attacks now apply a brief amount of daze and **[Stagger](../Status_Effects.md#stagger)** PvE enemies.
     -   Applies daze for one second.
@@ -445,7 +441,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 25 Strength, 55 Medium Weapon, Rifle equipped  
         
-    -   Tags: \[Strength\] \[Medium Weapon\] \[Debuff\] \[Rifle\] \[Running Attack\] \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Medium Weapon\] \[Debuff\] \[PvE Effect\] \[Rifle\] \[Running Attack\] \[Weapon Attack\]
 
 -   **Tactical Reload** \[Rare Talent\] - Rifles Activate to make your rifle shoot bullets for 15 seconds. \[90s CD\]
     -   90 second cooldown.
@@ -461,7 +457,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Meditative Trance
 
 -   **Impervious Slumber** \[Rare Talent\] - Getting hit while **[Unconscious](../Status_Effects.md#unconscious)** no longer resets your time **[Unconscious](../Status_Effects.md#unconscious)**.
-    
     -   Prerequisites: 35 Fortitude  
         
     -   Tags: \[Fortitude\] \[Knock\]
@@ -556,7 +551,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Prerequisites: Defeat any [boss](../Bosses.md) solo without taking any damage.
         -   Once you have obtained this Talent on any character, you will receive this Talent automatically on all subsequent characters.  
             
-    -   Tags: \[Quest Talent\] \[Damage Buff\]
+    -   Tags: \[Quest Talent\] \[Damage Buff\] (Final DMG Mult)
 
 ### Mindbreaker
 
@@ -580,7 +575,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Thrall of Enmity](../Thrall_of_Enmity.md) and [Ringing Scholar's Garb](<../Ringing_Scholar's_Garb.md>)  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[+Sanity\] \[Damage Buff\] \[Sanity\]
+    -   Tags: \[Strength\] \[Fortitude\] \[+Sanity\] \[Damage Buff\] (DMG Modifier) \[Sanity\]
 
 -   **Piercing Will** \[Rare Talent\] - When your sanity is below 35%, gain up to +15% PEN on your attacks. Starting at 5% PEN, the lower your sanity, the higher your PEN.
     -   Grants a 10% PEN bonus at full insanity despite what the description states.
@@ -611,7 +606,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Strength\] \[Fortitude\] \[Damage Resistance\] \[Knock\]
 
 -   **Careful Handling** \[Quest Talent\] - Reduce your chances of dropping ingredients on death.
-    
     -   Prerequisites: Complete [Suri](../Suri.md)'s quest  
         
     -   Tags: \[Grip\]
@@ -625,7 +619,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Mantra\] \[Uppercut\]
 
 -   **Full Reset** \[Common Talent\] - Knocking an enemy resets your [resonance](../Resonance.md) cooldowns. This effect has a 60 second cooldown.
-    
     -   Prerequisites: [Power](../Power.md) 16, have a [Resonance](../Resonance.md)  
         
     -   Tags: \[Knock\] \[[Resonance](../Resonance.md)\]
@@ -641,12 +634,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[+Carry Load\] \[+Posture\] \[Food\]
 
 -   **Heavy Haul** \[Common Talent\] - Enemies who carry you move significantly slower. Take slightly less posture damage from large enemies. Takes one to know one.
-    
     -   Prerequisites: 15 Strength  
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Grand Authority Plate](../Grand_Authority_Plate.md)  
         
-    -   Tags: \[Strength\] \[Debuff\] \[Posture Resistance\] \[Slow\]
+    -   Tags: \[Strength\] \[Debuff\] \[Posture Resistance\] \[PvE Effect\] \[Slow\]
 
 -   **Martyr** \[Common Talent\] - When you're knocked **[Unconscious](../Status_Effects.md#unconscious)**, enemies gain less health and posture, and allies around you are granted **[Martyrdom](../Status_Effects.md#martyrdom)** for 20s.
     -   Martyrdom grants +20% damage and damage reduction for 20 seconds.
@@ -656,7 +648,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Power](../Power.md) 3  
         
-    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Knock\] \[Posture Recovery\] \[Support\]
+    -   Tags: \[Anti-Sustain\] \[Damage Buff\] (DMG Modifier) \[Damage Resistance\] \[Knock\] \[Posture Recovery\] \[Support\]
 
 -   **Pleeksty's Will** \[Quest Talent\] - You gain significantly more ether from consuming elemental ingredients.
     -   Consuming [Gale Stones](../Gale_Stone.md), [Heartstars](../Heartstar.md), [Dying Embers](../Dying_Embers.md), [Spark Glands](../Spark_Gland.md), and [Frigid Prisms](../Frigid_Prism.md) gives significantly more Ether.
@@ -668,7 +660,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Charisma\] \[Flamecharm\]
 
 -   **Polite Awakening** \[Common Talent\] - Upon recovering from being **[Unconscious](../Status_Effects.md#unconscious)**, your health is restored up to a minimum of 15% of your max health. (+1 Passive Agility)
-    
     -   Prerequisites: None  
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Legion Pauldrons](../Legion_Pauldrons.md) and [Woodland Pauldrons](../Woodland_Pauldrons.md)  
@@ -676,7 +667,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[+Passive Agility\] \[Knock\] \[Sustain\]
 
 -   **Ready or Not** \[Common Talent\] - The first attack to hit you while out of combat has its damage cut in half.
-    
     -   Prerequisites: 20 Fortitude  
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Royal Pathfinder](../Royal_Pathfinder.md)  
@@ -712,7 +702,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Mutual Exclusives: [Murmur: Rhythm](../Talents.md#murmur-rhythm), [Murmur: Tacet](../Talents.md#murmur-tacet) (Unless the player is a [Soulbreaker](../Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
+    -   Tags: \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Investment Scaling\] \[M1 Tag\] \[[Murmur](../Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.
@@ -727,7 +717,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Broodplate Set](../Broodplate_Helmet.md)  
         
-    -   Tags: \[Strength\] \[Willpower\] \[+Sanity\] \[Ardour\] \[Damage Buff\] \[Debuff\] \[Posture Damage Buff\] \[Tool\]
+    -   Tags: \[Strength\] \[Willpower\] \[+Sanity\] \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Posture Damage Buff\] \[Tool\]
 
 -   **Murmur: Rhythm** \[Common Talent\] - An application of your Soul [Murmur](../Murmur.md) that enables the user to perceive the subtle murmur emanating from all things. Press G while crouched.
     -   Pings the location of all nearby Monsters, NPC's, and Players, even through walls, with a colored circle. Also gray-scales your screen while active.
@@ -794,23 +784,25 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 -   **Captain Etrea** \[Common Talent\] - Fists Moving while blocking with a shield no longer slows you down.
     -   Works with [Jus Karita](../Jus_Karita.md).
-    -   Despite the Talent description saying "With a shield", blocking without a shield equipped will still make the Talent work, thus removing slowdown on blocking completely.  
+    -   Despite the Talent description saying "With a shield", blocking without a shield equipped will still make the Talent work, thus removing slowdown on blocking completely.
+    -   This Talent is eligible for the [Fists](../Fists.md) PvE effect. See [Fists](../Fists.md#pve-mechanic) for more information.  
         
     -   Prerequisites: [Moving Fortress](../Talents.md#moving-fortress), 30 Strength, 20 Fortitude, [Shield](../Shields.md) Equipped, any [Fist Style](../Fists.md#styles) Talent  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[Block\] \[Fist\] \[Mobility\] \[Shield\]
+    -   Tags: \[Strength\] \[Fortitude\] \[Block\] \[Fist\] \[Mobility\] \[PvE Effect\] \[Shield\]
 
 -   **Fists of Fortitude** \[Rare Talent\] - Every 6 hits with your fists builds up a shield of endurance reducing incoming damage by 15%.
     -   On proc, gain a yellow bubble around your character for 10s, with a 70s CD once the buff ends.
     -   Only procs from landing M1s and criticals with the M1 tag on Fist weapons.
-        -   [Wraithclaw](../Wraithclaw.md)'s neutral critical is extremely good for this Talent due to it being a multihit.  
-            
+        -   [Wraithclaw](../Wraithclaw.md)'s neutral critical is extremely good for this Talent due to it being a multihit.
+    -   This Talent is eligible for the [Fists](../Fists.md) PvE effect. See [Fists](../Fists.md#pve-mechanic) for more information.  
+        
     -   Prerequisites: 20 Fortitude, 20 Light Weapon, [Fists](../Fists.md) equipped  
         
     -   Mutual Exclusives: [Orbital Ice](../Talents.md#orbital-ice)
         -   The mutual exclusive can be bypassed by gaining Orbital Ice from the [Icebringer's Vestments](<../Icebringer's_Vestments.md>) Outfit.  
             
-    -   Tags: \[Fortitude\] \[Light Weapon\] \[Damage Resistance\] \[Fist\] \[M1 Tag\] \[Weapon Attack\]
+    -   Tags: \[Fortitude\] \[Light Weapon\] \[Damage Resistance\] \[Fist\] \[M1 Tag\] \[PvE Effect\] \[Weapon Attack\]
 
 -   **Way of Navae** \[Quest Talent\] - Gain the ability to use fist combat against weapons. Including the ability to block weapons with your hands using Ether.
     -   Allows you to use the [Way of Navae](../Way_of_Navae.md) [fist style](../Fists.md).
@@ -818,12 +810,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: Bring a [Navaen Hostage](../Navaen_Hostage.md) to [Beiruul](../Beiruul.md), [Cheral](../Cheral.md), or the [Eastern Nomad Leader](../Eastern_Nomad_Leader.md)  
         
-    -   Tags: \[Fist\] \[[Fist Style](../Fists.md#styles)\]
+    -   Tags: \[Fist\] \[[Fist Style](../Fists.md#styles)\] \[Tool\]
 
 ### Needle
 
 -   **Defensive Stance** \[Common Talent\] - Rapier Gain more parry frames the lower your health is.
-    
     -   Prerequisites: 50 Light Weapon, [Rapier](../Rapiers.md) equipped  
         
     -   Tags: \[Light Weapon\] \[Parry\] \[Rapier\]
@@ -878,7 +869,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Oathless
 
 -   **Oath: Oathless** \[Oath Talent\] - You [vow](../Glossary.md#vows) to never be bound to any Oath; to live your life free of restraint. If free will is an illusion, why not make it a convincing one? (+10 Health, +5% PEN, +3 Wildcard Mantra Slots, +20% Oath Armor, +20% Monster Armor)
-    
     -   Prerequisites: 10 minutes of playtime on your character, Talk to [Cerulean](../Cerulean.md) in the cave near [Miner's Landing](<../Miner's_Landing.md>) docks  
         
     -   Tags: \[[Oathless](../Oath%253A_Oathless.md)\] \[+Health\] \[+PEN\] \[+Mantra Slots\] \[+Oath Armor\] \[+Monster Armor\]
@@ -886,7 +876,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Omniscient
 
 -   **All Knowing** \[Rare Talent\] - Your prediction now ignores the range requirement to reflect attacks.
-    
     -   Prerequisites: 60 Intelligence, [Prediction](../Attunement-less.md#prediction) (Mantra)  
         
     -   Tags: \[Intelligence\] \[Mantra\]
@@ -945,10 +934,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Outlaw
 
 -   **Lock n Load** \[Common Talent\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
-    
     -   Prerequisites: 60 Light Weapon, using a Pistol  
         
-    -   Tags: \[Light Weapon\] \[Damage Buff\] \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
+    -   Tags: \[Light Weapon\] \[Damage Buff\] (DMG Modifier) \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
 
 -   **Rapid Fire** \[Common Talent\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](../Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
     -   The Rapid Fire status effect entirely removes your Pistol critical cooldown for its duration, allowing you to spam it.

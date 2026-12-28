@@ -1,6 +1,6 @@
 ---
 title: Worshipper Longsword
-revid: 227002
+revid: 238663
 source: https://deepwoken.fandom.com/wiki/Worshipper_Longsword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, Swords, Medium Weapons, The Covenant of Flame]
@@ -57,4 +57,4 @@ This critical has the M1 tag, allowing it to proc M1-exclusive [Talents](Talents
 
 ## Trivia
 
--   Using this weapon alongside the [Flame Worshipper Armor](Flame_Worshipper_Armor.md) and [Worshipper's Shield](<Worshipper's_Shield.md>) will activate the Flame Worshipper Armor's [One With Flame](Talents.md#one-with-flame) Talent, providing several bonuses if the user is currently on [fire](Status_Effects.md#burn). While active, you'll gain 25% damage reduction, your [Medium Weapon Mantras](Attunement-less.md#medium-weapon-mantras) will turn orange, and your Mantras will apply [Burn](Status_Effects.md#burn) on hit.
+-   Using this weapon alongside the [Flame Worshipper Armor](Flame_Worshipper_Armor.md) and [Worshipper Shield](Worshipper_Shield.md) will activate the Flame Worshipper Armor's [One With Flame](Talents.md#one-with-flame) Talent, providing several bonuses if the user is currently on [fire](Status_Effects.md#burn). While active, you'll gain 25% damage reduction, your [Medium Weapon Mantras](Attunement-less.md#medium-weapon-mantras) will turn orange, and your Mantras will apply [Burn](Status_Effects.md#burn) on hit.

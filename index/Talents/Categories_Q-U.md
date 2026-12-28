@@ -170,7 +170,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: Complete [Beiruul](../Beiruul.md)'s quest  
         
-    -   Tags: \[Damage Buff\] \[Reputation\]
+    -   Tags: \[Damage Buff\] (DMG Modifier) \[Reputation\]
 
 -   **Kj's Courage** \[Quest Talent\] - Gain 10% more [Knowledge](../Knowledge.md) from all sources, rounded down.
     -   This will only affect you if you gain 10 or more Knowledge in one instance.  
@@ -180,13 +180,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Economy\]
 
 -   **Nanji's Training** \[Quest Talent\] - Nanji shows you a better way to properly block attacks using a weapon, granting you 1 Posture. (+1 Posture)
-    
     -   Prerequisites: Complete [Nanji](../Nanji.md)'s quest  
         
     -   Tags: \[+Posture\]
 
 -   **Supernatural Sense** \[Quest Talent\] - After dealing with real actual literal ghosts, you feel emboldened. (+10 Sanity)
-    
     -   Prerequisites: Complete [Suyuan](../Suyuan.md)'s quest  
         
     -   Tags: \[+Sanity\]
@@ -337,7 +335,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Family Recipe](../Talents.md#family-recipe)  
         
-    -   Tags: \[Burn\] \[Damage Buff\] \[Debuff\]
+    -   Tags: \[Burn\] \[Damage Buff\] (DMG Modifier) \[Debuff\]
 
 -   **Sulphur Surprise** \[Common Talent\] - Your cooldown for throwing bombs will be shortened after your first bomb damages an enemy.
     -   Reduces the bomb throw cooldown from 5 seconds to 4 seconds. This only applies to the bomb thrown directly after this Talent procs, not on the bomb that procced this Talent.
@@ -355,7 +353,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[+Passive Agility\] \[Speed Boost\]
 
 -   **Explosive Efficiency** \[Common Talent\] - Crafting a bomb will yield two bombs. Chance to make three.
-    
     -   Prerequisites: [Hot Potato](../Talents.md#hot-potato)  
         
 
@@ -428,7 +425,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
             
     -   Prerequisites: [Oath: Saintsworn](../Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](../Oath%253A_Saintsworn.md) for more information  
         
-    -   Tags: \[[Saintsworn](../Oath%253A_Saintsworn.md)\] \[Damage Buff\] \[Debuff\] \[Flourish\] \[Guardbreak\] \[Mantra\] \[Parry\] \[Uppercut\] \[Weapon Attack\]
+    -   Tags: \[[Saintsworn](../Oath%253A_Saintsworn.md)\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Flourish\] \[Guardbreak\] \[Mantra\] \[Parry\] \[Uppercut\] \[Weapon Attack\]
 
 -   **Saint's Negation** \[Oath Talent\] - Once per stance cycle you can fully block an attack that matches your Saint Stance.
     -   Allows you to fully negate the damage of one attack that has a damage type that corresponds with your current Saint Stance.
@@ -554,7 +551,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\] \[Guardbreak\] \[Investment Scaling\] \[Mantra\] \[Scale-down\]
 
 -   **Sharing is Caring** \[Common Talent\] - **[Charmed](../Status_Effects.md#charm)** on opponents also slightly increases your blood drain against them.
-    
     -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 30 Charisma, 50 Bloodrend  
         
     -   Tags: \[Charisma\] \[Bloodrend\] \[Charm\]
@@ -574,21 +570,23 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 -   **Dirty Boxing** \[Rare Talent\] - Fist Enemies hit after you feint them with your fist suffer slight bleed and have their vision obscured slightly and makes PvE enemies **[Sluggish](../Status_Effects.md#sluggish)**. (+1 Passive Agility)
     -   8 second cooldown.
     -   This Talent also works with [Jus Karita](../Jus_Karita.md).
-    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.  
+    -   The Sluggish status effect grants 15% damage reduction against the target, lasting for the duration of the slow that procced it.
+    -   This Talent is eligible for the [Fists](../Fists.md) PvE effect. See [Fists](../Fists.md#pve-mechanic) for more information.  
         
     -   Prerequisites: 25 Agility, and [Fists](../Fists.md) weapon equipped  
         
-    -   Tags: \[Agility\] \[+Passive Agility\] \[Debuff\] \[Feint\] \[Fist\] \[Weapon Attack\]
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Debuff\] \[Feint\] \[Fist\] \[PvE Effect\] \[Weapon Attack\]
 
 -   **Pocket Sand** \[Common Talent\] - Fist Feinting into an uppercut blinds, applies **[Stagger](../Status_Effects.md#stagger)** to PvE enemies and also applies **[Dazed](../Status_Effects.md#dazed)** briefly. We're even now, right?
     -   30 second cooldown.
     -   Procs through Block/Parry/Dodge, and applies to all uppercut Mantras (ex: Rising Flame).
+    -   This Talent does not work with [Jus Karita](../Jus_Karita.md).
     -   The Stagger status effect makes your opponent take 33% more posture damage.
-    -   This Talent **does not** work with [Jus Karita](../Jus_Karita.md).  
+    -   This Talent is eligible for the [Fists](../Fists.md) PvE effect. See [Fists](../Fists.md#pve-mechanic) for more information.  
         
     -   Prerequisites: 20 Strength, 35 Light Weapon  
         
-    -   Tags: \[Strength\] \[Light Weapon\] \[Debuff\] \[Feint\] \[Fist\] \[Uppercut\] \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Light Weapon\] \[Debuff\] \[Feint\] \[Fist\] \[PvE Effect\] \[Uppercut\] \[Weapon Attack\]
 
 ### Scrapsinger
 
@@ -620,7 +618,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Artisan's Blade](../Talents.md#artisans-blade), 60 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Damage Buff\] \[Debuff\]
+    -   Tags: \[Ironsing\] \[Damage Buff\] (DMG Modifier) \[Debuff\]
 
 -   **Refine and Reuse** \[Common Talent\] - Consuming rods with Scrapsinger reduces incoming PEN against you for 14 seconds. Each rod reduces PEN by 5% multiplicatively.
     -   This is calculated with the following formula: 0.95^R = PEN resistance, with R being the quantity of Rods consumed.
@@ -632,7 +630,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Ironsing\] \[PEN\]
 
 -   **Songs Unforged** \[Common Talent\] - Your weapon criticals will now activate scrapsinger.
-    
     -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), 50 Ironsing  
         
     -   Tags: \[Ironsing\] \[Critical Attack\] \[Weapon Attack\]
@@ -645,7 +642,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Gilded Path: Scrapsinger](../Talents.md#gilded-path-scrapsinger), [Artisan's Blade](../Talents.md#artisans-blade), [Masterwork](../Talents.md#masterwork), [Refine and Reuse](../Talents.md#refine-and-reuse),[Songs Unforged](../Talents.md#songs-unforged), 70 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] \[Scale-down\]
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] (DMG Modifier) \[Scale-down\]
 
 ### Septicemia
 
@@ -658,13 +655,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Blood Poison\] \[Mantra\] \[Temporary Health\]
 
 -   **Hemolysis** \[Common Talent\] - Deal 20% more critical attack damage to opponents with over 25% blood poisoning.
-    
     -   Prerequisites: 25 Strength, 40 Bloodrend  
         
-    -   Tags: \[Strength\] \[Bloodrend\] \[Blood Poison\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Bloodrend\] \[Blood Poison\] \[Critical Attack\] \[Damage Buff\] (DMG Modifier) \[Weapon Attack\]
 
 -   **Hemolytic Transfusion** \[Common Talent\] - Guardbreaking an enemy with a Bloodrend mantra increases the amount of blood poison from the attack.
-    
     -   Prerequisites: 65 Bloodrend  
         
     -   Tags: \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Guardbreak\] \[Mantra\]
@@ -684,7 +679,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Bloodrend\] \[Blood Poison\] \[Mantra\]
 
 -   **Tainted Ground** \[Common Talent\] - Enemies who stand in blood pools do not decay blood poison and gain 15% more blood poisoning.
-    
     -   Prerequisites: 30 Bloodrend  
         
     -   Tags: \[Bloodrend\] \[Blood Poison\]
@@ -695,12 +689,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 35 Intelligence, 40 Bloodrend  
         
-    -   Tags: \[Intelligence\] \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Deep Gem\]
+    -   Tags: \[Intelligence\] \[Bloodrend\] \[Blood Poison\] \[Debuff\] \[Deep Gem\] \[PvE Effect\]
 
 ### Shadowcaster
 
 -   **Shadowcaster** \[Mantra Level Talent\] - Grants you the ability to command shadows as a Shadowcaster.
-    
     -   Prerequisites: Obtained at 1 Shadowcast  
         
     -   Tags: \[Common Talent\] \[Shadowcast\]
@@ -727,7 +720,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Common Talent\] \[Shadowcast\] \[+Health\] \[Hard Requirements\]
 
 -   **Blossoming Darkness** \[Common Talent\] - The more Ether you drain during Shadow Roar, the bigger it gets.
-    
     -   Prerequisites: [Shadow Roar](../Shadowcast.md#shadow-roar) (Mantra), 40 Shadowcast  
         
     -   Tags: \[Shadowcast\] \[Mantra\]
@@ -769,7 +761,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Mutual Exclusives: [Singularity](../Talents.md#singularity)  
         
-    -   Tags: \[Shadowcast\] \[Debuff\] \[Guardbreak\]
+    -   Tags: \[Shadowcast\] \[Debuff\] \[Guardbreak\] \[PvE Effect\]
 
 -   **Singularity** \[Common Talent\] - Enemies will briefly hang in place immediately after being hit by a shadow move.
     -   Also procs [Shaky Block](../Combat_Mechanics.md#posture).  
@@ -969,7 +961,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Charisma\] \[Damage Resistance\] \[Investment Scaling\] \[Scale-down\] \[Support\]
 
 -   **Snake Oil** \[Common Talent\] - Gain 40% more Notes from selling items. This is getting downright criminal. But I'm just a talent description, I can't stop you.
-    
     -   Prerequisites: 30 Charisma  
         
     -   Tags: \[Charisma\] \[Economy\]
@@ -1043,7 +1034,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 90 Intelligence  
         
-    -   Tags: \[Intelligence\] \[PEN\] \[Scale-down\]
+    -   Tags: \[Intelligence\] \[Mantra\] \[PEN\] \[Scale-down\]
 
 ### Soulbreaker
 
@@ -1056,7 +1047,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         -   **Yunshul method**: Additional requirements: very high Ally reputation with [Etris](../Etris.md), a [Resonance](../Resonance.md), and have a Yun'shul Wish. **Obtainment method**: Step 1: Talk to [Theadre](../Theadre.md) about The King being a God. Step 2: Talk to [Bookkeeper Andros](../Bookkeeper_Andros.md) about The King's Ardour. Step 3: Go to [Yun'shul](<../Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and unlock it "For now I am one, but I wish to be three."
         -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<../Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](../Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<../Sinner's_Ash.md>) in [Duke Erisia's Manor](<../Duke_Erisia's_Manor.md>) before you get teleported out.  
             
-    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] \[Rhythm\] \[Tacet\]
+    -   Tags: \[[Soulbreaker](../Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Rhythm\] \[Tacet\]
 
 -   **Soul Infusion** \[Oath Talent\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
     -   Reduces Ardour Scream's minimum Ether to cast from 100% ether to 40%. It will still drain all of your Ether however.
@@ -1124,7 +1115,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 50 Galebreathe  
         
-    -   Tags: \[Galebreathe\] \[Debuff\]
+    -   Tags: \[Galebreathe\] \[Debuff\] \[Investment Scaling\] \[Scale-down\] \[Suffocation\]
 
 -   **Phantom Step** \[Common Talent\] - Press X to begine running at high speeds. While in Phantom Step, your dashes transform into Gale Dashes. (Must have at least 10% Spectral Gauge)
     -   Has a 3 second cooldown on activation.
@@ -1139,7 +1130,6 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
     -   Tags: \[Galebreathe\] \[Dodge\] \[Speed Boost\]
 
 -   **Vanishing Wraith** \[Rare Talent\] - Your 'Aerial Attacks' while in Phantom Step will now teleport you behind your target.
-    
     -   Prerequisites: [Phantom Step](../Talents.md#phantom-step), 60 Galebreathe  
         
     -   Tags: \[Galebreathe\] \[Aerial Attack\] \[Weapon Attack\]
@@ -1150,7 +1140,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Haunted Path: Specter](../Talents.md#haunted-path-specter), 75 Galebreathe  
         
-    -   Tags: \[Galebreathe\] \[Chip Damage\] \[Posture Damage Buff\]
+    -   Tags: \[Galebreathe\] \[Chip Damage\] \[Mantra\] \[Posture Damage Buff\]
 
 ### Starkindred
 
@@ -1164,11 +1154,11 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 -   **Death From Above** \[Oath Talent\] - Upon cancelling your Air Dash, reveal your wings and strike your enemy.
     -   Cancelling an Air Dash without your wings grows your wings without having to use any Starkindred Mantras.
     -   Cancelling an Air Dash with your wings out makes you perform three large slashes with your weapon.
-    -   Deals moderate Slash damage and posture damage per hit.  
+    -   Cannot be used during [Pale Briar](../Pale_Briar.md)'s critical attack.  
         
     -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Dodhe\] \[Feint\]
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Dodge\]
 
 -   **Ichor Imbuement** \[Oath Talent\] - Using a Starkindred mantra while your wings are not out increases the damage they deal by 2 times.
     -   Doubles the damage of your Starkindred Mantras if they are casted without your wings out.
@@ -1176,7 +1166,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Starkindred](../Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](../Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] Damage Buff\] \[Mantra\]
+    -   Tags: \[[Starkindred](../Oath%253A_Starkindred.md)\] \[Damage Buff\] (Base DMG Increase) \[Mantra\]
 
 ### Static Weaver
 
@@ -1265,10 +1255,9 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 ### Superconductor
 
 -   **Voltaic Conductor** \[Common Talent\] - Your Thundercall Mantras deal 30% chip damage against enemies with conductor rods.
-    
-    -   Prerequisites: [Rending Needle: Conductor](../Talents.md#rending-needle-conductor) 75 Ironsing, 40 Thundercall  
+    -   Prerequisites: [Rending Needle: Conductor](../Talents.md#rending-needle-conductor), 75 Ironsing, 40 Thundercall  
         
-    -   Tags: \[Ironsing\] \[Thundercall\] \[Chip Damage\] \[Mantra\]
+    -   Tags: \[Ironsing\] \[Thundercall\] \[Chip Damage\] \[Mantra\] \[Multi-Attunement\]
 
 ### Survival Kit
 
@@ -1301,257 +1290,385 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
 
 ### Swiftshade
 
--   _**Dustlunge**_ \[Advanced Talent, Agility\] - You can now assassinate your enemies from much farther, shadestepping to their location if they're too far. Assassinating an enemy will automatically assassinate other nearby enemies. (+1 Passive Agility)
-    -   Your assassination range is greatly extended, teleporting you to your target when outside the standard assassination range. (The teleport near for assassination is disabled when in combat)
+-   **Dustlunge** \[Advanced Talent\] - You can now assassinate your enemies from much farther, shadestepping to their location if they're too far. Assassinating an enemy will automatically assassinate other nearby enemies. (+1 Passive Agility)
+    -   Your assassination range is greatly extended, teleporting you to your target when outside the standard assassination range.
     -   Has reduced range if you have under 90 Agility.
-    -   When you assassinate a player, everyone else nearby gets backstabbed by a shadow. These apply all your backstab Talents.
-    -   The user of the Dustlunge talent can assassinate while in combat, unlike the Unseen Threat talent.
-    -   Prerequisites: All Assassin Talents, 90 Agility
+    -   When you assassinate a target, everyone else nearby gets backstabbed by a shadow. These apply all your backstab Talents.
+    -   This Talent also allows you to assassinate targets while in combat, however the teleportation aspect of this Talent will be disabled. This does not work in the [Chime of Conflict](../Chime_of_Conflict.md).  
+        
+    -   Prerequisites: [Deep Wound](../Talents.md#deep-wound), [Lights Out](../Talents.md#lights-out), [Lowstride](../Talents.md#lowstride), [Unseen Threat](../Talents.md#unseen-threat), 90 Agility  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Assassination\] \[Mobility\] \[Scale-down\]
 
--   None Left Behind \[Common Talent, Agility\] - You can now shadestep to pick up **[Unconscious](../Status_Effects.md#unconscious)** humanoids far away from you. (+1 Passive Agility)
+-   **None Left Behind** \[Common Talent\] - You can now shadestep to pick up **[Unconscious](../Status_Effects.md#unconscious)** humanoids far away from you. (+1 Passive Agility)
     -   15 second cooldown.
-    -   Utilizing the 'Carry' (V) action on a knocked entity who's in close/medium range teleports you to them.
-    -   Can be used to go through walls if you can aim at the knocked entity through it.
-    -   Prerequisites: Dustlunge, 100 Agility
+    -   Utilizing the 'Carry' (V) action on an Unconscious entity who's in close/medium range teleports you to them.
+    -   Can be used to go through walls if you can aim at the knocked entity through it.  
+        
+    -   Prerequisites: [Dustlunge](../Talents.md#dustlunge), 100 Agility  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Knock\] \[Mobility\]
 
 ### Tactician
 
--   Foolish Outburst \[Common Talent, Intelligence\] - Blocking or parrying a vent will absorb the Tempo cost of the vent. A Tactician steadies the course of battle.
+-   **Foolish Outburst** \[Common Talent\] - Blocking or parrying a vent will absorb the Tempo cost of the vent. A Tactician steadies the course of battle.
     -   Steals 40% of the Tempo used.
-    -   Every point in Intelligence below 50 will reduce the Tempo steal by 0.66%, having a minimum of 23.33% of the Tempo absorbed with 25 Intelligence.
-        -   When obtained via the [Veteran Adventurer](../Veteran_Adventurer.md) Outfit, this has an absolute minimum of 20% Tempo stolen, when at ≤20 Intelligence.
-    -   Prerequisite: 50 Intelligence
-    -   The [Veteran Adventurer](../Veteran_Adventurer.md) Outfit has this Talent.
+    -   Every point in Intelligence below 50 will reduce the Tempo steal by 0.66%, having a minimum of 23.33% of the Tempo absorbed with 25 Intelligence. This has an absolute minimum of 20% at ≤20 Intelligence.  
+        
+    -   Prerequisites: 50 Intelligence  
+        
+    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Veteran Adventurer](../Veteran_Adventurer.md)  
+        
+    -   Tags: \[Intelligence\] \[Block\] \[Parry\] \[Tempo\] \[Vent\]
 
--   Hard Read \[Common Talent, Intelligence\] - Hitting your opponent during a feint will cause them to be **[Dazed](../Status_Effects.md#daze)** for 3 seconds.
-    -   Prerequisite: 20 Intelligence
+-   **Hard Read** \[Common Talent\] - Hitting your opponent during a feint will cause them to be **[Dazed](../Status_Effects.md#daze)** for 3 seconds.
+    -   Prerequisites: 20 Intelligence  
+        
+    -   Tags: \[Intelligence\] \[Debuff\] \[Feint\]
 
--   _Punishing Blow_ \[Rare Talent, Heavy Weapon\] - Heavy Weapons Daze opponents for 3s and **[Stagger](../Status_Effects.md#stagger)** PvE enemies for 2s when you interrupt their Basic Attack / actions with your own.
+-   **Punishing Blow** \[Rare Talent\] - Heavy Weapons Daze opponents for 3s and **[Stagger](../Status_Effects.md#stagger)** PvE enemies for 2s when you interrupt their Basic Attack / actions with your own.
     -   If you M1 your opponent during their M1 animation, they will be dazed for 3 seconds.
     -   Also procs if you land a critical with the M1 tag during their M1 animation.
-    -   The Stagger status effect makes your opponent take 33% more posture damage.
-    -   Prerequisite: 20 Heavy Weapon
+    -   The Stagger status effect makes your opponent take 33% more posture damage.  
+        
+    -   Prerequisites: 20 Heavy Weapon  
+        
+    -   Tags: \[Heavy Weapon\] \[Debuff\] \[M1 Tag\] \[PvE Effect\] \[Weapon Attack\]
 
--   Target Switch \[Common Talent, Intelligence\] - Parrying an opponent then hitting someone else makes your next mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\] free.
+-   **Target Switch** \[Common Talent\] - Parrying an opponent then hitting someone else makes your next mantra free.
     -   This effect is signalled by a yellow halo.
     -   Has a 4 second activation window with a 10 second duration.
-    -   This talent will still proc if you hit a knocked enemy.
-    -   Prerequisite: 20 Intelligence
+    -   This talent will still proc if you hit an Unconscious enemy.  
+        
+    -   Prerequisites: 20 Intelligence  
+        
+    -   Tags: \[Intelligence\] \[Mantra\] \[Parry\]
 
--   Water off a Duck's Back \[Common Talent, Intelligence\] - Venting will shift any elemental status effects affecting you onto those hit by your vent. Will also remove potion splash statuses on vent.
-    -   Transfers [Suffocation](../Status_Effects.md#suffocation), [Winded](../Status_Effects.md#winded), [Chill](../Status_Effects.md#chill), [Shock](../Status_Effects.md#shock), [Burn](../Status_Effects.md#burn), and [potion](../Alchemy.md) effects from yourself to your enemy on vent.
-    -   Prerequisite: 50 Intelligence
+-   **Water off a Duck's Back** \[Common Talent\] - Venting will shift any elemental status effects affecting you onto those hit by your vent. Will also remove potion splash statuses on vent.
+    -   Transfers [Suffocation](../Status_Effects.md#suffocation), [Winded](../Status_Effects.md#winded), [Chill](../Status_Effects.md#chill), [Shock](../Status_Effects.md#shock), [Burn](../Status_Effects.md#burn), and [potion](../Alchemy.md) effects from yourself to your enemy on vent.  
+        
+    -   Prerequisites: 50 Intelligence  
+        
+    -   Tags: \[Intelligence\] \[Debuff\] \[Vent\]
 
 ### Tamed Flame
 
--   Controlled Combustion \[Common Talent, Charisma, Flamecharm\] - Your Agitating Spark no longer spreads to your allies. All-Consuming Flame no longer applies against allies.
-    -   Your Agitating Spark no longer spreads to yourself too.
-    -   Makes Emperor Flame unusable.
+-   **Controlled Combustion** \[Common Talent\] - Your Agitating Spark no longer spreads to your allies. All-Consuming Flame no longer applies against allies.
+    -   Your Agitating Spark no longer spreads to yourself too. This completely prevents you from gaining [Emperor Flame](../Talents.md#emperor-flame) stacks.
     -   In some places, this Talent doesn't work well, spreading to your allies if they are too close to the target.
-    -   "All-Consuming Flame" is an old Talent that was merged into [Corpse Explosion](../Talents.md#corpse-explosion); this Talent disables the halved incineration timer effect of your Corpse Explosion against your allies.
-    -   Prerequisites: [Agitating Spark](../Talents.md#agitating-spark), 40 Charisma
+    -   "[All-Consuming Flame](../Cut_Content.md#all-consuming-flame)" is an old Talent that was merged into [Corpse Explosion](../Talents.md#corpse-explosion); this Talent disables the halved incineration timer effect of your Corpse Explosion against your allies.  
+        
+    -   Prerequisites: [Agitating Spark](../Talents.md#agitating-spark), 40 Charisma  
+        
+    -   Tags: \[Charisma\] \[Flamecharm\] \[Burn\] \[Status Resistance\] \[Support\]
 
 ### Tavernkeep
 
--   Artisan Chef \[Common Talent, Intelligence, Charisma\] - The food you cook now becomes Artisan food, increasing its hunger and thirst gained by +25%.
-    -   Increases the nutritional value of food items you cook by 25%.
+-   **Artisan Chef** \[Common Talent\] - The food you cook now becomes Artisan food, increasing its hunger and thirst gained by +25%.
+    -   Increases the nutritional value of food items you cook by 25%. These buffed food items can be given to other players, where they'll retain the amplified effects.
+    -   All food you create will have the "Artisan" prefix on their item names (e.g. Artisan [Mushroom Bisque](../Mushroom_Bisque.md)).
     -   Increases the amount of health regenerated by [Fondant Splitter's](../Fondant_Splitter.md) critical by a flat +1.25 on each tick, totaling to +2.5 Health. This stacks additively with the healing increase on all other Tavernkeep Talents.
-        -   Having all Tavernkeep will increase the healing amount from [Fondant Splitter's](../Fondant_Splitter.md) critical from a flat 15 to a flat 24.
+        -   Having all Tavernkeep will increase the healing amount from [Fondant Splitter's](../Fondant_Splitter.md) critical from a flat 15 to a flat 24.  
+            
     -   Prerequisites: 25 Intelligence, 15 Charisma, Cooked 50 [Food](../Food.md) items
-        -   The food items must be cooked individually to count; bulk crafting will **not** count as multiple food items cooked. Additionally, any craftable food item works.
+        -   The food items must be cooked individually to count; bulk crafting will **not** count as multiple food items cooked. Additionally, any craftable food item works.  
+            
+    -   Tags: \[Intelligence\] \[Charisma\] \[Food\]
 
--   Master Chef \[Common Talent, Intelligence, Charisma\] - Buffs applied by food you cook now have their buff effects amplified by +30%.
-    -   Increases the duration of food buffs from food you cook by 30%.
+-   **Master Chef** \[Common Talent\] - Buffs applied by food you cook now have their buff effects amplified by +30%.
+    -   Increases the 'duration' of food buffs from food you cook by 30%. These buffed food items can be given to other players, where they'll retain the amplified effects.
+    -   Because the 'duration' of food buffs is tied to how much of the food bar you can occupy, you can forego this Talent in favor of consuming more items with the same food buff effect. This may prove to be much more time consuming, however.
     -   Increases the amount of health regenerated by [Fondant Splitter's](../Fondant_Splitter.md) critical by a flat +1.25 on each tick, totaling to +2.5 Health. This stacks additively with the healing increase on all other Tavernkeep Talents.
-        -   Having all Tavernkeep Talents will increase the healing amount from [Fondant Splitter's](../Fondant_Splitter.md) critical from a flat 15 to a flat 24.
+        -   Having all Tavernkeep Talents will increase the healing amount from [Fondant Splitter's](../Fondant_Splitter.md) critical from a flat 15 to a flat 24.  
+            
     -   Prerequisites: 25 Intelligence, 15 Charisma, Cooked 50 [Food](../Food.md) items
-        -   The food items must be cooked individually to count; bulk crafting will **not** count as multiple food items cooked. Additionally, any craftable food item works.
+        -   The food items must be cooked individually to count; bulk crafting will **not** count as multiple food items cooked. Additionally, any craftable food item works.  
+            
+    -   Tags: \[Intelligence\] \[Charisma\] \[Food\]
 
 ### The Demon Blade
 
--   Explosive Finish \[Common Talent, Flamecharm\] - If an enemy is on fire when you flourish, blast them away with a fire blast.
-    -   Deals 5 Flamecharm damage.
+-   **Explosive Finish** \[Common Talent\] - If an enemy is on fire when you flourish, blast them away with a fire blast.
+    -   Causes an explosion that deals 5 Flamecharm damage.
     -   Upon proccing Emperor Flame, this Talent will be put on a 3s cd.
-    -   Though this can't be procced on [Unconscious](../Status_Effects.md#unconscious) targets, the explosion can autoexecute. This applies to [Emperor Flame](../Talents.md#emperor-flame) as well.
-    -   Prerequisite: 45 Flamecharm
+    -   Though this can't be procced on [Unconscious](../Status_Effects.md#unconscious) targets, the explosion can autoexecute.
+    -   This does a check for if the target is burning _after_ [Immolation](../Talents.md#immolation) applies its burn. This allows you to proc Explosive Finish on every flourish when used in coordination with [Flaming Flourish](../Talents.md#flaming-flourish), assuming Explosive Finish isn't on cooldown.  
+        
+    -   Prerequisites: 45 Flamecharm  
+        
+    -   Tags: \[Flamecharm\] \[Burn\] \[Flourish\] \[Grip\] \[Weapon Attack\]
 
--   Flaming Flourish \[Common Talent, Flamecharm\] - Set enemies on fire when you flourish or uppercut them.
-    -   You also apply burn on enemies by swinging uppercut nearby. Aka doesn't have to be a hit to apply burn.
-    -   Prerequisite: 30 Flamecharm
+-   **Flaming Flourish** \[Common Talent\] - Set enemies on fire when you flourish or uppercut them.
+    Applies burn to closeby targets when you use an uppercut; the uppercut does not need to land directly for the burn to apply.  
+    -   Prerequisites: 30 Flamecharm  
+        
+    -   Tags: \[Flamecharm\] \[Burn\] \[Debuff\] \[Flourish\] \[Uppercut\] \[Weapon Attack\]
 
 ### The Emperor's Blade
 
--   Emperor Flame \[Common Talent, Flamecharm\] - Absorb fire produced by you, once you reach 5 stacks your next attack will be an automatic Explosive Finish flourish. This flourish will deal additional damage and proc Wither, reducing your opponent's maximum health temporarily.
-    -   Landing a basic attack while you have the Emperor Flame status effect will proc the flourish, dealing 15 Flamecharm damage, 25 Wither damage, and applying burn to the victim and anyone else nearby. This cannot proc on knocked enemies and does not proc Dazing Finisher.
+-   **Emperor Flame** \[Common Talent\] - Absorb fire produced by you, once you reach 5 stacks your next attack will be an automatic Explosive Finish flourish. This flourish will deal additional damage and proc Wither, reducing your opponent's maximum health temporarily.
+    -   Landing a basic attack while you have the Emperor Flame status effect will proc the flourish, dealing 15 Flamecharm damage, 25 [Wither](../Status_Effects.md#wither), and applying burn to the victim and anyone else nearby. This cannot proc [Dazing Finisher](../Talents.md#dazing-finisher).
     -   The [Emperor Flame](../Status_Effects.md#emperor-flame) status effect lasts 10 seconds or until you land a basic attack. Emperor Flame has a 30 second cooldown.
     -   Hitting enemies with attacks that apply burn will grant Emperor Flame stacks. This will proc regardless of if the target is currently burning or not. There is a 2 second cooldown for stack gain.
     -   Emperor Flame extinguishes burn applied to yourself through [Agitating Spark](../Talents.md#agitating-spark). If Emperor Flame is on cooldown, your self applied burn will not be extinguished.
-    -   Though this can't be procced on [Unconscious](../Status_Effects.md#unconscious) targets, the explosion can autoexecute. This applies to [Explosive Finish](../Talents.md#explosive-finish) as well.
-    -   Prerequisites: [Agitating Spark](../Talents.md#agitating-spark), 60 Flamecharm
+    -   Though this can't be procced on [Unconscious](../Status_Effects.md#unconscious) targets, the explosion can autoexecute.  
+        
+    -   Prerequisites: [Agitating Spark](../Talents.md#agitating-spark), 60 Flamecharm  
+        
+    -   Tags: \[Flamecharm\] \[Burn\] \[Debuff\] \[Flourish\] \[Weapon Attack\] \[Wither\]
 
--   _Mirage Clone_ \[Rare Talent, Flamecharm\] - Successfully dodging leaves behind a heat mirage clone that sets enemies that swung at you on fire.
+-   **Mirage Clone** \[Rare Talent\] - Successfully dodging leaves behind a heat mirage clone that sets enemies that swung at you on fire.
     -   Has a 20s Cooldown.
     -   Mirage Clone makes an "attack" to apply its burn. This can be parried, blocked, or dodged, preventing the burn application.
-    -   With eruption path, it will cause an eruption instead.
-    -   Prerequisite: 65 Flamecharm
+    -   With eruption path, it will cause an eruption instead. If your eruptions are on cooldown, this Talent won't do anything if the mirage hits its target, and will go on cooldown anyways.  
+        
+    -   Prerequisites: 65 Flamecharm  
+        
+    -   Tags: \[Flamecharm\] \[Burn\] \[Debuff\] \[Dodge\]
 
 ### The Knives of Eylis
 
--   _Grasp of Eylis_ \[Origin Talent\] - You can temporarily teleport to locations near your bounty target, if one can be found. However, you must stay close, or be desynchronized.
+-   **Grasp of Eylis** \[Origin Talent\] - You can temporarily teleport to locations near your bounty target, if one can be found. However, you must stay close, or be desynchronized.
     -   Grants a Talent tool that can only be used in the [Voidheart](../Voidheart.md).
     -   After picking up a [bounty](../Bounty_Hunting.md), you can use this tool to select your bounty hunt method; stealth or ferocity.
         -   Stealth: Teleport near, but far away from your target. The bounty indication will be hidden.
         -   Ferocity: Teleport close to your target, highlighting them through walls briefly. Your character will be enveloped in shadows, signifying that you have a bounty.
-    -   Grasp of Eylis can only be used on bounties targets that are less than 4 levels lower than you.
-    -   You cannot use [Chime of Dwelling](../Chime_of_Dwelling.md) while on a bounty hunt.
-    -   Prerequisites: [Voidwalker](../Voidwalker.md) Origin
+    -   Note: Players of low [Experience Tiers](../Experience_Tier.md) and players who are less than Power 5 are unable to be bounty hunted. Additionally, players may avoid being bounty hunting by having high enough [reputation](../Reputation.md) with relevant factions.
+    -   Grasp of Eylis can only be used on bounty targets that are 0-4 levels less than you.
+    -   You cannot use [Chime of Dwelling](../Chime_of_Dwelling.md) while on a bounty hunt.  
+        
+    -   Prerequisites: [Voidwalker](../Voidwalker.md) Origin  
+        
+    -   Tags: \[[Voidwalker](../Voidwalker.md)\] \[Tool\]
 
--   _Voideye_ \[Origin Talent\] - Voidmother's blessing, the method to travel back to the Voidheart.
+-   **Voideye** \[Origin Talent\] - Voidmother's blessing, the method to travel back to the Voidheart.
     -   Grants a Talent tool that teleports you back to the [Voidheart](../Voidheart.md) on use.
     -   Has a short animation that can be interrupted.
-    -   1 minute cooldown.
-    -   Prerequisites: [Voidwalker](../Voidwalker.md) Origin
+    -   1 minute cooldown.  
+        
+    -   Prerequisites: [Voidwalker](../Voidwalker.md) Origin  
+        
+    -   Tags: \[[Voidwalker](../Voidwalker.md)\] \[Tool\]
 
--   _Voidwalker Contract_ \[Origin Talent\] - You progress much faster from completing bounties, and less from events. Gain access to the Voidheart, and factions have a negative outlook on you.
-    -   Gain increased EXP from [bounties](../Bounty_Hunting.md) of all kinds, but gain reduced EXP from all other sources.
-    -   Prerequisites: [Voidwalker](../Voidwalker.md) Origin
+-   **Voidwalker Contract** \[Origin Talent\] - You progress much faster from completing bounties, and less from events. Gain access to the Voidheart, and factions have a negative outlook on you.
+    -   Gain increased EXP from [bounties](../Bounty_Hunting.md) of all kinds, but gain reduced EXP from all other sources.  
+        
+    -   Prerequisites: [Voidwalker](../Voidwalker.md) Origin  
+        
+    -   Tags: \[[Voidwalker](../Voidwalker.md)\]
 
 ### The Path, Unveiled
 
--   **Justicar's Adaptation** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Jus Karita running attacks and criticals can now proc Jus Karita talents even if you arent currently using [Jus Karita](../Jus_Karita.md). Your Jus Karita running attacks can now also proc fist talents.
-    -   Having the Justicar's Technique Talent allows you to have the Jus Karita running attack on any weapon. This allows you to proc Jus Karita and Fist exclusive Talents on any weapon via the running attack.
-    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward
+_Not to be confused of [the Talent](../Talents.md#the-path-unveiled-talent) of the same name._
 
--   **Justicar's Preference** - Replace your critical with the [Jus Karita](../Jus_Karita.md) critical attack.
-    -   Regardless of your currently equipped weapon, this will replace your critical attack with [Jus Karita](../Jus_Karita.md)'s.
-    -   The Jus Karita critical will adopt your equipped weapon's scaling stat.
-    -   Having the Vanguard Style Talent will override this Talent, allowing you to use the Vanguard Style critical on any weapon instead of the Jus Karita one.
-    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward
+-   **Justicar's Adaptation** \[Faction Talent\] - Jus Karita running attacks and criticals can now proc Jus Karita talents even if you arent currently using [Jus Karita](../Jus_Karita.md). Your Jus Karita running attacks can now also proc fist talents.
+    -   Having the Justicar's Technique Talent allows you to have the Jus Karita running attack on any weapon. This allows you to proc Jus Karita and Fist exclusive Talents on any weapon via the running attack.  
+        
+    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward  
+        
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Critical Attack\] \[Running Attack\] \[Weapon Attack\]
 
--   **Justicar's Technique** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Replace your running light attack with the Jus Karita running light attack. With the Justicar's Training, your legs extend the range of this running attack by an extra 0.5.
-    -   Replaces your weapon's running attack animation with the Jus Karita one, and adds 0.5 range to your running attacks.
-    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward
+-   **Justicar's Preference** \[Faction Talent\] - Replace your critical with the [Jus Karita](../Jus_Karita.md) critical attack.
+    -   Regardless of your currently equipped weapon, this will replace your critical attack with [Jus Karita](../Jus_Karita.md)'s. This replaces _all_ critical attacks on the weapon, with very few exceptions.
+    -   The Jus Karita critical will deal 20 flat damage with no investment scaling, and will have an 8 second cooldown if you are not using a Jus Karita weapon.
+    -   Having the [Vanguard Style](../Talents.md#vanguard-style) Talent will override this Talent, allowing you to use the Vanguard Style critical on any weapon instead of the Jus Karita one.  
+        
+    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward  
+        
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Critical Attack\]
 
--   **Swiftfoot** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Reduce all slows you recieve by 10%.
-    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward
+-   **Justicar's Technique** \[Faction Talent\] - Replace your running light attack with the Jus Karita running light attack. With the Justicar's Training, your legs extend the range of this running attack by an extra 0.5.
+    -   Replaces your weapon's running attack animation with the Jus Karita one, and adds 0.5 range to your running attacks.  
+        
+    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward  
+        
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Range\]
 
--   **Trained legs** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - Slightly increase your climb strength.
-    -   Increases how high you can climb.
-    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward
+-   **Swiftfoot** \[Faction Talent\] - Reduce all slows you recieve by 10%.
+    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward  
+        
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Status Resistance\]
 
--   **Marked Descent** \[Faction Talent, [Justicar](<../Justicar_(Origin).md>) Exclusive\] - When your [marked](../Status_Effects.md#justicars-mark) target takes damage, they are revealed. Using your [Karita Divebomb](../Attunement-less.md#karita-divebomb) will target them.
+-   **Trained Legs** \[Faction Talent\] - Slightly increase your climb strength.
+    -   Increases how high you can climb.  
+        
+    -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward  
+        
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Climb\] \[Mobility\]
+
+-   **Marked Descent** \[Faction Talent\] - When your [marked](../Status_Effects.md#justicars-mark) target takes damage, they are revealed. Using your [Karita Divebomb](../Attunement-less.md#karita-divebomb) will target them.
     -   Targets the enemy who hit your [marked](../Status_Effects.md#justicars-mark) ally, not the marked ally themselves.
-    -   Prerequisites: Justicar's Mark, [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)
+    -   Essentially allows you to leap into action and protect your marked ally.  
+        
+    -   Prerequisites: [Justicar's Mark](../Talents.md#justicars-mark), [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)  
+        
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Mantra\]
 
 ### Thief
 
--   Cap Artist \[Common Talent, Agility, Charisma\] - Pressing CapArtist while crouching allows you to fake being dead. You also take a bit less damage from PvE while ragdolled as well. (+2 Passive Agility)
-    -   Innately bound to Comma (unbound on Console).
-    -   Your eyes are still open, your name is still visible and you do not leave a loot bag.
+-   **Cap Artist** \[Common Talent\] - Pressing CapArtist while crouching allows you to fake being dead. You also take a bit less damage from PvE while ragdolled as well. (+2 Passive Agility)
+    -   Innately bound to Comma.
+    -   Your eyes are still open, your name is still visible and you do not leave a loot bag. This Talent only ragdolls your character on command.
     -   Cap Artist's activation keybind can be configured in settings.
-    -   Cancelled by pressing the activation key again.
-    -   Using Cap artist in the depths makes you have normal gravity.
-    -   **Disabled with Brick Wall.**
-    -   Prerequisites: 25 Agility, 5 Charisma
-    -   The [Tillian's Beret](<../Tillian's_Beret.md>) equipment has this Talent.
+    -   Can be cancelled by pressing the activation key again.
+    -   Using Cap artist in [Scyphozia](../First_Layer.md) makes you have normal gravity.
+    -   Can be used to avoid damage from [Flamecharm](../Flamecharm.md) Mantras and other abilities that cannot hit Ragdolled targets. They may still apply their status effects (e.g. Burn), however.
+    -   Cannot be used if you have [Brick Wall](../Talents.md#brick-wall).  
+        
+    -   Prerequisites: 25 Agility, 5 Charisma  
+        
+    -   The following [Equipment](../Equipment.md) and [Outfit](../Outfits.md) items grant this Talent when equipped: [Jester's Beret](<../Jester's_Beret.md>), [Tillian's Beret](<../Tillian's_Beret.md>), and [Trickster's Beret](<../Trickster's_Beret.md>)  
+        
+    -   Tags: \[Agility\] \[Charisma\] \[+Passive Agility\]
 
--   Pickpocket \[Common Talent, Agility, Charisma\] - Gain the ability to pickpocket by pressing N. Deal a little more damage the more notes you have against PvE opponents as well. (+2 Passive Agility)
-    -   The target needs to be Unconscious to be pickpocket-able.
-    -   The Pickpocket keybind can be configured in settings.
-    -   Gain +0.0002% PvE damage for every 1 you have. At 15,000 Notes, this provides a 3% damage buff.
-    -   Prerequisites: 5 Agility, 10 Charisma
+-   **Pickpocket** \[Common Talent\] - Gain the ability to pickpocket by pressing N. Deal a little more damage the more notes you have against PvE opponents as well.
+-   Pickpocket can be used on [Unconscious](../Status_Effects.md#unconscious) targets by pressing its keybind to steal a percentage of their Notes.
+-   Gain +0.0002% PvE damage for every 1 Note you have. At 15,000 Notes, this provides a 3% damage buff. (+2 Passive Agility)
+    -   Prerequisites: 5 Agility, 10 Charisma  
+        
+    -   Tags: \[Agility\] \[Charisma\] \[+Passive Agility\] \[Knock\] \[PvE Effect\]
 
--   _**Another Man's Trash**_ \[Advanced Talent, Agility, Charisma\] - Take unequipped [equipment](../Equipment.md) when mugging a player. Gain a little more damage against PvE the more you are currently carrying. (+2 Passive Agility)
+-   **Another Man's Trash** \[Advanced Talent\] - Take unequipped [equipment](../Equipment.md) when mugging a player. Gain a little more damage against PvE the more you are currently carrying. (+2 Passive Agility)
     -   If the player you are mugging doesn't have any Notes, you will still take any unequipped equipment.
     -   Does not take enchanted or Soulbound items.
-    -   Gain +0.01% PvE damage for every 1 [weight](../Carry_Load.md) in your inventory. Every 100 weight equates to +1% damage.
-    -   Prerequisites: 10 Agility, 35 Charisma, All Thief Talents.
+    -   Gain +0.01% PvE damage for every 1 current [weight](../Carry_Load.md) in your inventory. Every 100 weight equates to +1% damage. This can scale past your maximum carry load if you are over encumbered.  
+        
+    -   Prerequisites: [Cap Artist](../Talents.md#cap-artist), [Pickpocket](../Talents.md#pickpocket), 10 Agility, 35 Charisma
+        -   Keep in mind that [Cap Artist](../Talents.md#cap-artist) requires 25 Agility (and 5 Charisma).  
+            
+    -   Tags: \[Agility\] \[Charisma\] \[+Passive Agility\] \[Knock\] \[PvE Effect\]
 
 ### Thunderblade
 
--   Static Blade \[Common Talent, Thundercall, Medium Weapon\] - Medium Weapons Hitting blocks, blocking or parrying hits will now generate an electric charge in your blade, granting a small speed buff. Charges can stack up to 5 times.
+-   **Static Blade** \[Common Talent\] - Medium Weapons Hitting blocks, blocking or parrying hits will now generate an electric charge in your blade, granting a small speed buff. Charges can stack up to 5 times.
     -   Grants stacks when you **get parried**, not when you parry attacks. Also grants stacks when you hit blocks or block attacks.
     -   Each stack lasts for 15 seconds and refresh upon gaining another, including when you're at max stacks. You can be at max stacks indefinitely.
-    -   Each stack grants an ~2.35% speed boost, totaling to ~11.75% speed at max stacks. The duration of this speed boost is effectively indefinite, as gaining stacks can be done very easily just by playing the game.
-        -   This speed boost can proc speed boost Talents, like Speed Demon or Cheap Shot.
-    -   Prerequisites: 40 Thundercall, 20 Medium Weapon, Medium Weapon equipped
+    -   Each stack grants an ~2.35% speed boost, totaling to ~11.75% speed at max stacks. The duration of this speed boost is effectively indefinite, as gaining stacks can be done very easily just by playing the game.  
+        
+    -   Prerequisites: 40 Thundercall, 20 Medium Weapon, Medium Weapon equipped  
+        
+    -   Tags: \[Thundercall\] \[Medium Weapon\] \[Block\] \[Parry\] \[Speed Boost\]
 
--   Gathering Electricity \[Common Talent, Strength // Agility, Thundercall\] - Medium Weapons Reaching 5 Static Blade charges will now consume the stacks and apply a lightning buff to your blade. 60 second cooldown.
+-   **Gathering Electricity** \[Common Talent\] - Medium Weapons Reaching 5 Static Blade charges will now consume the stacks and apply a lightning buff to your blade. 60 second cooldown.
     -   Clears all Static Blade stacks on proc.
-    -   You can still gain Static Blade stacks while Gathering Electricity is active.
-    -   For 15 seconds, this increases the base damage on your weapon attacks, including criticals by 3.
-        -   +3 base damage might not seem like a large buff, but due to how Deepwoken's damage calculation works, this is very significant.
-    -   Prerequisites: 65 Thundercall, 25 Strength // 25 Agility, Static Blade, Medium Weapon equipped
+    -   You can still gain Static Blade stacks while Gathering Electricity is active, but Gathering Electricity cannot be refreshed while active.
+    -   For 15 seconds, this increases the base damage on your weapon attacks by 3. This is applied before all damage calculations, including: weapon damage stars, investment scaling, and the scaled damage multiplier on critical attacks.  
+        
+    -   Prerequisites: [Static Blade](../Talents.md#static-blade), 25 Strength // 25 Agility, 65 Thundercall, Medium Weapon equipped  
+        
+    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Medium Weapon\] \[Damage Buff\] (Base DMG Increase) \[Weapon Attack\]
 
--   Overcharge \[Common Talent, Thundercall\] - Your next dash after activating Static Blade is enhanced by lightning.
-    -   Lightning Dashes increase your dash distance travelled by 2.3x and the duration of i-frames from rolling, but will end early if you attack.
-    -   Prerequisite: Gathering Electricity
+-   **Overcharge** \[Common Talent\] - Your next dash after activating Static Blade is enhanced by lightning.
+    -   Applies after triggering [Gathering Electricity](../Talents.md#gathering-electricity), not [Static Blade](../Talents.md#static-blade).
+    -   Lightning Dashes increase your dash distance travelled by 2.3x and the duration of i-frames from rolling, but will end early if you attack.  
+        
+    -   Prerequisites: [Gathering Electricity](../Talents.md#gathering-electricity)  
+        
+    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Dodge\]
 
 ### Thunder Brawler
 
--   Discharge \[Common Talent, Thundercall, Light Weapon\] - Light Weapons On 5th successful attack you will discharge static dealing lightning damage to those nearby.
-    -   Deals 5 Thundercall damage with 5 Thundercall scaling, gaining 0.025 damage per point in Thundercall.
-    -   Applies Shock or 1 Surge Rod on proc.
-    -   Prerequisites: 20 Light Weapon, 15 Thundercall
+-   **Discharge** \[Common Talent\] - Light Weapons On 5th successful attack you will discharge static dealing lightning damage to those nearby.
+    -   Only procs on weapon attacks, and only weapon attacks grant stacks.
+    -   Deals 5 Thundercall damage with 5 Thundercall scaling, gaining 0.025 damage per point in Thundercall. The formula is as follows: 5 × (1 + 5/1000 × Thundercall investment).
+    -   Applies [Shock](../Status_Effects.md#shock) or 1 [Surge Rod](../Status_Effects.md#surge-rod) on proc.  
+        
+    -   Prerequisites: 20 Light Weapon, 15 Thundercall  
+        
+    -   Tags: \[Light Weapon\] \[Thundercall\] \[Debuff\] \[Investment Scaling\] \[Scale-down\] \[Weapon Attack\]
 
 ### Thundercaller
 
--   Thundercaller \[Mantra Level Talent, Thundercall\] - Grants you the ability to command Lightning as a Thundercaller.
-    -   Obtained at 1 Thundercall
+-   **Thundercaller** \[Mantra Level Talent\] - Grants you the ability to command Lightning as a Thundercaller.
+    -   Prerequisites: Obtained at 1 Thundercall  
+        
+    -   Tags: \[Common Talent\] \[Thundercall\]
 
--   Adept Thundercaller \[Mantra Level Talent, Thundercall\] - You can now obtain 1-star Thundercaller mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   **Adept Thundercaller** \[Mantra Level Talent\] - You can now obtain 1-star Thundercaller mantras.
     -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Turns the [Storm](../Storm.md) enchantment yellow. This recolor will be overriden if you have the Surge path.
-    -   Obtained at 20 Thundercall
+    -   Turns the [Storm](../Storm.md) enchantment yellow. This recolor will be overriden if you have [Surge Path: Unstable Capacitor](../Talents.md#surge-path-unstable-capacitor).  
+        
+    -   Prerequisites: Obtained at 20 Thundercall  
+        
+    -   Tags: \[Common Talent\] \[Thundercall\] \[Hard Requirements\]
 
--   Expert Thundercaller \[Mantra Level Talent, Thundercall\] - You can now obtain 2-star Thundercaller mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 30 Thundercall
+-   **Expert Thundercaller** \[Mantra Level Talent\] - You can now obtain 2-star Thundercaller mantras.
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 30 Thundercall  
+        
+    -   Tags: \[Common Talent\] \[Thundercall\] \[Hard Requirements\]
 
--   Master Thundercaller \[Mantra Level Talent, Thundercall\] - You can now obtain 3-star Thundercaller mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\]. (+5 Health)
-    -   This Talent will be removed from you if you no longer meet its requirements.
-    -   Obtained at 50 Thundercall
+-   **Master Thundercaller** \[Mantra Level Talent\] - You can now obtain 3-star Thundercaller mantras. (+5 Health)
+    -   This Talent will be removed from you if you no longer meet its requirements.  
+        
+    -   Prerequisites: Obtained at 50 Thundercall  
+        
+    -   Tags: \[Common Talent\] \[Thundercall\] \[+Health\] \[Hard Requirements\]
 
--   Discovery of Fire \[Common Talent, Thundercall\] - Flints and Flamecharm are for simpletons.
+-   **Discovery of Fire** \[Common Talent\] - Flints and Flamecharm are for simpletons.
     -   Using this ability will consume 20 Ether to cause a lightning strike that lights nearby entities aflame including campfires, players, and monsters.
     -   Has a 1 second delay between usage and the lightning bolt striking, potentially allowing for movestacks.
     -   15 second cooldown. This cooldown starts when the lightning bolt strikes.
-    -   Deals 3 flat Thundercall damage on impact, applying [burn](../Status_Effects.md#burn) with **no hitstun** and 1.08x PvE scaling.
+    -   Deals 3 flat Thundercall damage on impact, applying [burn](../Status_Effects.md#burn) with **no hitstun** nor PvE scaling.
     -   Discovery of Fire can be parried and blocked, applying parry stun to the caster if parried, and dealing 0 posture damage if blocked.
-    -   Does not have hitregistry in [Chime of Conflict](../Chime_of_Conflict.md).
-    -   Prerequisite: 50 Thundercall
+    -   Does not have hitregistry in [Chime of Conflict](../Chime_of_Conflict.md).  
+        
+    -   Prerequisites: 50 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Burn\] \[Debuff\] \[Tool\]
 
--   Shocking Finish \[Common Talent, Thundercall\] - Following a flourish up with a lightning beam causes it to be casted instantly.
-    -   Prerequisite: [Lightning Beam](../Thundercall.md#lightning-beam) (Mantra), 30 Thundercall
+-   **Shocking Finish** \[Common Talent\] - Following a flourish up with a lightning beam causes it to be casted instantly.
+    -   Prerequisites: [Lightning Beam](../Thundercall.md#lightning-beam) (Mantra), 30 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Flourish\] \[Mantra\] \[Weapon Attack\]
 
--   _Static Fakeout_ \[Rare Talent, Agility, Thundercall\] - Roll cancelling immediately after a parry will cause you to teleport behind your opponent.
-    -   Prerequisites: 30 Agility, 35 Thundercall
+-   **Static Fakeout** \[Rare Talent\] - Roll cancelling immediately after a parry will cause you to teleport behind your opponent.
+    -   Prerequisites: 30 Agility, 35 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Dodge\] \[Parry\]
 
--   Static Flash Clone \[Common Talent, Agility, Thundercall\] - When using lightning clones you instead disappear leaving behind a static clone for a short duration.
-    -   Prerequisites: [Lightning Clones](../Thundercall.md#lightning-clones) (Mantra), 30 Agility, 35 Thundercall
+-   **Static Flash Clone** \[Common Talent\] - When using lightning clones you instead disappear leaving behind a static clone for a short duration.
+    -   Whenever you cast Lightning Clones, leave behind a singular clone at your location and turn invisible briefly. If the clone is hit, it will die instantly, triggering the Blast Spark variant's on death explosion.  
+        
+    -   Prerequisites: [Lightning Clones](../Thundercall.md#lightning-clones) (Mantra), 30 Agility, 35 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Mantra\]
 
--   Stratoshock \[Common Talent, Thundercall\] - Your lightning deals an additional +5% damage when in the rain.
+-   **Stratoshock** \[Common Talent\] - Your lightning deals an additional +5% damage when in the rain.
     -   Thundercall damage innately gains a 5% damage buff during rain, with Stratoshock increasing this to +10% damage.
-    -   Prerequisite: 35 Thundercall
+    -   Like the above mentioned innate buff, this applies to all instances of Thundercall damage, not just Mantras.
+    -   Also applies during rain from the [Rain](<../Rain_(enchantment).md>) equipment enchantment.  
+        
+    -   Prerequisites: 35 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Damage Buff\] (DMG Modifier)
 
 ### Thunder Caster
 
--   Rain of Static \[Common Talent, Thundercall\] - After successfully casting lightning impact, strike down countless thunder at those below. In return your Lightning Impact will require more time to cast.
-    -   When casting Lightning Impact, hover above the ground and fire 4 thunder projectiles. Afterward, you strike down normally.
-    -   Prerequisite: [Lightning Impact](../Thundercall.md#lightning-impact) (Mantra)
+-   **Rain of Static** \[Common Talent\] - After successfully casting lightning impact, strike down countless thunder at those below. In return your Lightning Impact will require more time to cast.
+    -   When casting Lightning Impact, hover above the ground and fire 4 thunder projectiles. Afterward, you strike down normally.  
+        
+    -   Prerequisites: [Lightning Impact](../Thundercall.md#lightning-impact) (Mantra)  
+        
+    -   Tags: \[Thundercall\] \[Mantra\]
 
--   Windup Battery \[Common Talent, Intelligence, Thundercall\] - Landing 3 Thundercall Mantras without whiffing reduces the windup of your next Mantra by 10%.
-    -   Applies this bonus to non-Thundercall Mantras.
-    -   Requirement: 30 Thundercall, 30 Intelligence
-    -   The old Jolt Cast Talent was reworked into this.
+-   **Windup Battery** \[Common Talent\] - Landing 3 Thundercall Mantras without whiffing reduces the windup of your next Mantra by 10%.
+    -   Applies this bonus to non-Thundercall Mantras as well.
+    -   There is no visual or auditory effect when stacks are gained or the effect is applied, making it generally difficult to tell when it activates and making it harder to utilize sufficiently.
+    -   The old [Jolt Cast](../Cut_Content.md#jolt-cast) Talent was reworked into this.  
+        
+    -   Prerequisites: 30 Intelligence, 30 Thundercall  
+        
+    -   Tags: \[Intelligence\] \[Thundercall\] \[Mantra\]
 
 ### Toxic Personality
 
--   Elemental Mentalist \[Common Talent, Intelligence, Charisma\] - Empower your [Overcharm](../Status_Effects.md#overcharm), allowing you and your allies to bring forth your high stat attunement's elemental effect into your light attacks when overcharmed.
+-   **Elemental Mentalist** \[Common Talent\] - Empower your [Overcharm](../Status_Effects.md#overcharm), allowing you and your allies to bring forth your high stat attunement's elemental effect into your light attacks when overcharmed.
     -   When you Overcharm yourself, your light attacks apply the status effect of your highest invested Attunement for the duration of the Overcharm. While your allies are Overcharmed by you, their light attacks apply the status effect of _their_ highest invested attunements.
     -   Procs on criticals with the M1 tag.
     -   Overcharm can be applied through the following Talents: [Narcissist](../Talents.md#narcissist) (self only), [Rule Through Fear](../Talents.md#rule-through-fear) (self and allies), and [Propagandist](../Talents.md#propagandist) (allies only).
-    -   This deals 0.1 elemental damage on proc as hitregistry for the status effects. This triggers your opponent's [Everchanging Aegis](../Talents.md#everchanging-aegis).
+    -   This deals 0.1 elemental damage on proc as hitregistry for the status effects. This triggers your opponent's [Everchanging Aegis](../Talents.md#everchanging-aegis) and other effects that require elemental damage.
     -   Applies the following effects:
         -   **[Flamecharm](../Flamecharm.md)**: [Burn](../Status_Effects.md#burn)/create an Eruption (Lava Serpent)/[spawn Puppets](../Status_Effects.md#puppet-burn) (Twisted Puppets)
         -   **[Frostdraw](../Frostdraw.md)**: [Chill](../Status_Effects.md#chill)/1 [Crystal](../Status_Effects.md#crystal) (Crystallization)
@@ -1561,27 +1678,37 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         -   **[Ironsing](../Ironsing.md)**: 1 [Metal Rod](../Status_Effects.md#metal-rod)/applies [Composite Alloy](../Status_Effects.md#composite-alloy) (Alloyblood)
         -   **[Bloodrend](../Bloodrend.md)**: [Blood Poisoning](../Status_Effects.md#blood-poisoning)/applies [Composite Alloy](../Status_Effects.md#composite-alloy) (Alloyblood). Additionally, your basic attacks become eligible to proc [Gruesome Harvest](../Talents.md#gruesome-harvest) and apply Blood Loss.
         -   If the Overcharmed person has multiple Attunements at the same investment, it will use the leftmost one in this priority list: Thundercall > Bloodrend > Ironsing > Shadowcast > Flamecharm > Galebreathe > Frostdraw.
-        -   If the Overcharmed person does not have an Attunement, this Talent **will not work**.
-        -   If the Overcharmed person would already proc an elemental effect on a basic attack, like the using an elemental weapon or Enchantment, the elemental effect will proc twice in total. This is extremely useful for stack-based status effects, but is fairly inconsequential otherwise.
-    -   Mutual Exclusives: [Tough Love](../Talents.md#tough-love)
-    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 40 Intelligence, 80 Charisma
+    -   If the Overcharmed person does not have an Attunement, this Talent **will not work**.
+    -   If the Overcharmed person would already proc an elemental effect on a basic attack, like the using an elemental weapon or Enchantment, the elemental effect will proc twice in total. This is extremely useful for stack-based status effects, but is fairly inconsequential otherwise.  
+        
+    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 40 Intelligence, 80 Charisma  
+        
+    -   Mutual Exclusives: [Tough Love](../Talents.md#tough-love)  
+        
+    -   Tags: \[Intelligence\] \[Charisma\] \[Debuff\] \[Overcharm\] \[M1 Tag\] \[Support\]
 
--   Manipulator \[Common Talent, Charisma\] - Deal 20% more critical attack damage to charmed enemies, but the effect is removed on impact.
+-   **Manipulator** \[Common Talent\] - Deal 20% more critical attack damage to charmed enemies, but the effect is removed on impact.
     -   10 second cooldown.
-    -   Works insanely well with Unnecessary Theatrics and [Overcharm](../Status_Effects.md#overcharm) as they reapply the charm after the charm is removed on the same hit.
-        -   Will not allow you to proc Manipulator twice as it has a cooldown.
-    -   Tough Love and Manipulator proc at the same time, allowing for a 30% damage bonus.
-    -   Manipulator is inherently weaker on multihit criticals, but that doesn't mean it's always bad.
-        -   The effectiveness of Manipulator on multihitting criticals depends entirely on the critical itself, with its hit count and scaled damage multipliers being very important factors, as well as whether or not you expect to even land the whole thing. Sometimes front loading the critical proves more effective than having a more consistently applied damage multiplier.
-    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 60 Charisma
+    -   Works insanely well with [Unnecessary Theatrics](../Talents.md#unnecessary-theatrics) and [Overcharm](../Status_Effects.md#overcharm) as they reapply the charm after the charm is removed, on the same hit. Although, Manipulator has a cooldown, so you won't be able to benefit from it multiple times per critical.
+    -   Tough Love and Manipulator proc at the same time.
+    -   Manipulator is inherently less effective on multihit criticals, especially due to it consuming Charm and disallowing your [Tough Love](../Talents.md#tough-love) from applying without a Charm reapplicator, but that doesn't mean it's always bad.
+        -   The effectiveness of Manipulator on multihitting criticals depends entirely on the critical itself, with its hit count and scaled damage multipliers being very important factors, as well as whether or not you expect to even land the whole thing. Sometimes front loading the critical proves more effective than having a more consistently applied damage modifier.  
+            
+    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 60 Charisma  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[Critical Attack\] \[Damage Buff\] (DMG Modifier) \[Weapon Attack\]
 
--   Narcissist \[Common Talent, Charisma\] - Charming an already Charmed opponent Overcharms you briefly. Guess you really were always that great.
+-   **Narcissist** \[Common Talent\] - Charming an already Charmed opponent Overcharms you briefly. Guess you really were always that great.
     -   Overcharms yourself for 4 seconds.
-    -   Charms yourself for 8 seconds (halved to 4s if you have Disbelief).
-        -   The self Charm proc reduces self damage taken by 10% and allows you to benefit from Charismatic Cast's secondary effect, which reduces your time knocked by 50%.
-    -   Landing M1s and criticals while Overcharmed charms your opponent for 5 seconds (halved to 2.5s if they have Disbelief). Additionally, Overcharm grants a 10% damage bonus to melee attacks when hitting charmed opponents.
-    -   Mutual Exclusives: [Tough Love](../Talents.md#tough-love)
-    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 60 Charisma
+    -   Charms yourself for 8 seconds (halved to 4s if you have [Disbelief](../Talents.md#disbelief)).
+        -   The self Charm proc reduces self damage taken by 10% and allows you to benefit from [Charismatic Cast](../Talents.md#charismatic-cast)'s secondary effect, which reduces your time knocked by 50%.
+    -   Landing M1s and criticals while Overcharmed charms your opponent for 5 seconds (halved to 2.5s if they have Disbelief). Additionally, Overcharm grants a 10% damage bonus to melee attacks when hitting charmed opponents.  
+        
+    -   Prerequisites: [Charismatic Cast](../Talents.md#charismatic-cast), 60 Charisma  
+        
+    -   Mutual Exclusives: [Tough Love](../Talents.md#tough-love)  
+        
+    -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Overcharm\] \[Weapon Attack\]
 
 ### Transitory Vitality
 

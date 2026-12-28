@@ -83,26 +83,35 @@ As you can only gain a maximum of 4 promotions which includes Path promotions, y
 
 _This section is transcluded from [Talents § The Path, Unveiled](Talents.md#the-path-unveiled). To change it, please edit the transcluded page._
 
--   **Justicar's Adaptation** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Jus Karita running attacks and criticals can now proc Jus Karita talents even if you arent currently using [Jus Karita](Jus_Karita.md). Your Jus Karita running attacks can now also proc fist talents.
-    -   Having the Justicar's Technique Talent allows you to have the Jus Karita running attack on any weapon. This allows you to proc Jus Karita and Fist exclusive Talents on any weapon via the running attack.
-    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
+-   **Justicar's Adaptation** \[The Path, Unveiled • Faction Talent\] - Jus Karita running attacks and criticals can now proc Jus Karita talents even if you arent currently using [Jus Karita](Jus_Karita.md). Your Jus Karita running attacks can now also proc fist talents.
+    -   Having the Justicar's Technique Talent allows you to have the Jus Karita running attack on any weapon. This allows you to proc Jus Karita and Fist exclusive Talents on any weapon via the running attack.  
+        
+    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward  
+        
 
--   **Justicar's Preference** - Replace your critical with the [Jus Karita](Jus_Karita.md) critical attack.
-    -   Regardless of your currently equipped weapon, this will replace your critical attack with [Jus Karita](Jus_Karita.md)'s.
-    -   The Jus Karita critical will adopt your equipped weapon's scaling stat.
-    -   Having the Vanguard Style Talent will override this Talent, allowing you to use the Vanguard Style critical on any weapon instead of the Jus Karita one.
-    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
+-   **Justicar's Preference** \[The Path, Unveiled • Faction Talent\] - Replace your critical with the [Jus Karita](Jus_Karita.md) critical attack.
+    -   Regardless of your currently equipped weapon, this will replace your critical attack with [Jus Karita](Jus_Karita.md)'s. This replaces _all_ critical attacks on the weapon, with very few exceptions.
+    -   The Jus Karita critical will deal 20 flat damage with no investment scaling, and will have an 8 second cooldown if you are not using a Jus Karita weapon.
+    -   Having the [Vanguard Style](Talents.md#vanguard-style) Talent will override this Talent, allowing you to use the Vanguard Style critical on any weapon instead of the Jus Karita one.  
+        
+    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward  
+        
 
--   **Justicar's Technique** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Replace your running light attack with the Jus Karita running light attack. With the Justicar's Training, your legs extend the range of this running attack by an extra 0.5.
-    -   Replaces your weapon's running attack animation with the Jus Karita one, and adds 0.5 range to your running attacks.
-    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
+-   **Justicar's Technique** \[The Path, Unveiled • Faction Talent\] - Replace your running light attack with the Jus Karita running light attack. With the Justicar's Training, your legs extend the range of this running attack by an extra 0.5.
+    -   Replaces your weapon's running attack animation with the Jus Karita one, and adds 0.5 range to your running attacks.  
+        
+    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward  
+        
 
--   **Swiftfoot** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Reduce all slows you recieve by 10%.
-    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
+-   **Swiftfoot** \[The Path, Unveiled • Faction Talent\] - Reduce all slows you recieve by 10%.
+    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward  
+        
 
--   **Trained legs** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Slightly increase your climb strength.
-    -   Increases how high you can climb.
-    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward
+-   **Trained Legs** \[The Path, Unveiled • Faction Talent\] - Slightly increase your climb strength.
+    -   Increases how high you can climb.  
+        
+    -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward  
+        
 
 ## Paths
 
@@ -236,9 +245,12 @@ _This section is transcluded from [Talents § Warder Techniques](Talents.md#ward
 -   **Righteous Violence** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Landing a Critical Attack heals your [marked](Status_Effects.md#justicars-mark) ally. Landing a [Jus Karita](Jus_Karita.md) critical or [Karita Swap](<Justicar_(Origin).md#karita-swap>) heals your [marked](Status_Effects.md#justicars-mark) ally even more.
     -   Prerequisites: Justicar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
 
--   **Marked Descent** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - When your [marked](Status_Effects.md#justicars-mark) target takes damage, they are revealed. Using your [Karita Divebomb](Attunement-less.md#karita-divebomb) will target them.
+-   **Marked Descent** \[• Faction Talent\] - When your [marked](Status_Effects.md#justicars-mark) target takes damage, they are revealed. Using your [Karita Divebomb](Attunement-less.md#karita-divebomb) will target them.
     -   Targets the enemy who hit your [marked](Status_Effects.md#justicars-mark) ally, not the marked ally themselves.
-    -   Prerequisites: Justicar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
+    -   Essentially allows you to leap into action and protect your marked ally.  
+        
+    -   Prerequisites: [Justicar's Mark](Talents.md#justicars-mark), [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)  
+        
 
   
 

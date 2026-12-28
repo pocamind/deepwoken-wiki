@@ -19,12 +19,10 @@ Typically, these weapons can freely swap between the One and Two-Handed stances.
 _This section is transcluded from [Talents](Talents.md). To change it, please edit the transcluded page._
 
 -   **Crossguard** \[Battle Readiness • Faction Talent\] - If you are using a **sword**, you gain 10% chip against other opponents wielding swords.
-    
     -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin  
         
 
 -   **Officer's Training** \[Dread Imperium • Faction Talent\] - While using a **Sword** or [Rapier](Rapiers.md), take 30% less posture damage from criticals.
-    
     -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Command Division](Authority_Ensign.md#command-division)  
         
 

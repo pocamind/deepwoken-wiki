@@ -455,7 +455,6 @@ _This section is transcluded from [Talents § Gunslinger](Talents.md#gunslinger)
 _This section is transcluded from [Talents § Outlaw](Talents.md#outlaw). To change it, please edit the transcluded page._
 
 -   **Lock n Load** \[Outlaw • Common Talent\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
-    
     -   Prerequisites: 60 Light Weapon, using a Pistol  
         
 

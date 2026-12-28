@@ -1,6 +1,6 @@
 ---
 title: Weird Trader
-revid: 237113
+revid: 238662
 source: https://deepwoken.fandom.com/wiki/Weird_Trader
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Ganymede NPCs, NPCs, Vendors, NPCs located in the Etrean Luminant, NPCs located in the Eastern Luminant, Individuals with unspecified pronouns]
@@ -61,7 +61,7 @@ The Weird Trader will request three items total, with each item coming from the 
     <li><b>Medium Weapons</b>: <a href="Cavalry_Saber.md">Cavalry Saber</a>, <a href="Champion's_Sword.md">Champion's Sword</a>, <a href="Falchion.md">Falchion</a>, <a href="Gremorian_Longspear.md">Gremorian Longspear</a>, <a href="Iron_Blunderbuss.md">Iron Blunderbuss</a>, <a href="Iron_Spear.md">Iron Spear</a>, <a href="Messer.md">Messer</a>, <a href="Morning_Star.md">Morning Star</a>, <a href="Officer_Saber.md">Officer Saber</a>, <a href="Pernach.md">Pernach</a>, <a href="Razor_Cutlass.md">Razor Cutlass</a>, <a href="Rifle_Spear.md">Rifle Spear</a>, <a href="Rosen's_Peacemaker.md">Rosen's Peacemaker</a>, <a href="Scimitar.md">Scimitar</a>, <a href="Serpent's_Edge.md">Serpent's Edge</a>, <a href="Shattered_Katana.md">Shattered Katana</a>, <a href="Shotel.md">Shotel</a>, <a href="Summer_Rifle.md">Summer Rifle</a>, <a href="Toothed_Club.md">Toothed Club</a>, <a href="Warden_Ceremonial_Sword.md">Warden Ceremonial Sword</a>, <a href="Worshipper_Longsword.md">Worshipper Longsword</a></li>
     <li><b>Heavy Weapons</b>: <a href="Adretian_Axe.md">Adretian Axe</a>, <a href="Canorian_Axe.md">Canorian Axe</a>, <a href="Forge_Greathammer.md">Forge Greathammer</a>, <a href="Halberd.md">Halberd</a>, <a href="Iron_Birch.md">Iron Birch</a>, <a href="Pale_Morning.md">Pale Morning</a>, <a href="Steel_Maul.md">Steel Maul</a>, <a href="Zweihander.md">Zweihander</a></li>
   </ol></li>
-    <li><b>Offhand Weapons</b>: <a href="Ethiron_Curseshield.md">Ethiron Curseshield</a>, <a href="Old_World_Greatshield.md">Old World Greatshield</a>, <a href="The_Path's_Defender.md">The Path's Defender</a>, <a href="Worshipper's_Shield.md">Worshipper's Shield</a></li>
+    <li><b>Offhand Weapons</b>: <a href="Ethiron_Curseshield.md">Ethiron Curseshield</a>, <a href="Old_World_Greatshield.md">Old World Greatshield</a>, <a href="The_Path's_Defender.md">The Path's Defender</a>, <a href="Worshipper_Shield.md">Worshipper Shield</a></li>
   </ul></td>
 </tr>
 </tbody>

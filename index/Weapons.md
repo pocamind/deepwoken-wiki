@@ -14325,7 +14325,7 @@ Soulwrought [Crazy Slots](Crazy_Slots.md)
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
+  <td><b><a href="Worshipper_Shield.md">Worshipper Shield</a></b></td>
   <td>40 FTD</td>
   <td>6</td>
   <td><b>✓</b></td>
@@ -14570,7 +14570,7 @@ Shields
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
+  <td><b><a href="Worshipper_Shield.md">Worshipper Shield</a></b></td>
   <td>40 FTD</td>
   <td>6</td>
   <td><b>✓</b></td>
@@ -24271,7 +24271,7 @@ Shields are defensive tools that when wielded in your offhand, apply their postu
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
+  <td><b><a href="Worshipper_Shield.md">Worshipper Shield</a></b></td>
   <td>40 FTD</td>
   <td>6</td>
   <td><b>✓</b></td>
@@ -24528,7 +24528,7 @@ For more in-depth info about the weapon class, see [Pistols](Pistols.md).
   <td><b>✗</b></td>
 </tr>
 <tr>
-  <td><b><a href="Worshipper's_Shield.md">Worshipper's Shield</a></b></td>
+  <td><b><a href="Worshipper_Shield.md">Worshipper Shield</a></b></td>
   <td>40 FTD</td>
   <td>6</td>
   <td><b>✓</b></td>

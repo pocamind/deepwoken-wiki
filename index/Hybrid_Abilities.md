@@ -863,7 +863,6 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Burnout** \[Exotherm • Common Talent\] - Igniting enemies reduces their damage by 4% per Black Blood stack, up to a maximum of 12%.
-    
     -   Prerequisites: [Exotherm Path: Sanguine Blaze](Talents.md#exotherm-path-sanguine-blaze), 60 Bloodrend, 65 Flamecharm  
         
 
@@ -942,7 +941,6 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Retained Hemoglobin** \[Alloyblood • Common Talent\] - Using an alloyblood mantra reduces the composite plasma cost of your next alloyblood mantra by 20%. This effect lasts for 10 seconds and can be stacked.
-    
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 60 Bloodrend, 60 Ironsing  
         
 
@@ -960,14 +958,12 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Blood and Iron** \[Bloodsong • Common Talent\] - Pulling [rods](Status_Effects.md#metal-rods) out of your opponent now replenishes an equivalent amount of blood.
-    
     -   Prerequisites: 40 Bloodrend, 40 Ironsing  
         
 
 **Shadowcast:**
 
 -   **Malevolent Sapper** \[Bloodsong • Common Talent\] - The more blood poisoning your opponent has, the more [ether](Ether.md) your shadow mantras steal from your opponent.
-    
     -   Prerequisites: 40 Bloodrend, 40 Shadowcast  
         
 
@@ -1002,7 +998,6 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Burnout** \[Exotherm • Common Talent\] - Igniting enemies reduces their damage by 4% per Black Blood stack, up to a maximum of 12%.
-    
     -   Prerequisites: [Exotherm Path: Sanguine Blaze](Talents.md#exotherm-path-sanguine-blaze), 60 Bloodrend, 65 Flamecharm  
         
 
@@ -1374,7 +1369,6 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Retained Hemoglobin** \[Alloyblood • Common Talent\] - Using an alloyblood mantra reduces the composite plasma cost of your next alloyblood mantra by 20%. This effect lasts for 10 seconds and can be stacked.
-    
     -   Prerequisites: [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood), 60 Bloodrend, 60 Ironsing  
         
 
@@ -1392,15 +1386,13 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
         
 
 -   **Blood and Iron** \[Bloodsong • Common Talent\] - Pulling [rods](Status_Effects.md#metal-rods) out of your opponent now replenishes an equivalent amount of blood.
-    
     -   Prerequisites: 40 Bloodrend, 40 Ironsing  
         
 
 **Thundercall:**
 
 -   **Voltaic Conductor** \[Superconductor • Common Talent\] - Your Thundercall Mantras deal 30% chip damage against enemies with conductor rods.
-    
-    -   Prerequisites: [Rending Needle: Conductor](Talents.md#rending-needle-conductor) 75 Ironsing, 40 Thundercall  
+    -   Prerequisites: [Rending Needle: Conductor](Talents.md#rending-needle-conductor), 75 Ironsing, 40 Thundercall  
         
 
 **Shadowcast:**
@@ -1408,7 +1400,6 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 **Bloodrend:**
 
 -   **Malevolent Sapper** \[Bloodsong • Common Talent\] - The more blood poisoning your opponent has, the more [ether](Ether.md) your shadow mantras steal from your opponent.
-    
     -   Prerequisites: 40 Bloodrend, 40 Shadowcast  
         
 
@@ -1528,8 +1519,7 @@ This section is transcluded from [a different page](Talents.md#talents). To chan
 **Ironsing:**
 
 -   **Voltaic Conductor** \[Superconductor • Common Talent\] - Your Thundercall Mantras deal 30% chip damage against enemies with conductor rods.
-    
-    -   Prerequisites: [Rending Needle: Conductor](Talents.md#rending-needle-conductor) 75 Ironsing, 40 Thundercall  
+    -   Prerequisites: [Rending Needle: Conductor](Talents.md#rending-needle-conductor), 75 Ironsing, 40 Thundercall  
         
 
 **Shadowcast:**

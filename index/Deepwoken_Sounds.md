@@ -1,6 +1,6 @@
 ---
 title: Deepwoken Sounds
-revid: 235047
+revid: 238609
 source: https://deepwoken.fandom.com/wiki/Deepwoken_Sounds
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [OutdatedPages, Deepwoken]
@@ -72,7 +72,7 @@ Missing numerous sound effects added in updates released after 2024.
 |  | 1.4s | Lock Item (Full) |
 |  | 1.1s | [Notes](Notes.md) Gained (Sell) |
 |  | 1.3s | [Notes](Notes.md) Lost (Buy) |
-|  | 1.6s | [Encyclopedia](Training_Gear.md#attribute-training-gears) Page Flip |
+|  | 1.6s | [Encyclopedia (Training Gear)](Training_Gear.md#attribute-training-gears) Page Flip |
 |  | 2.2s | [Pure Heart](Training_Gear.md#attunement-training-gears) / [Bloodless Gem](Bloodless_Gem.md) Proc |
 |  | 9.0s | [Self-Conducting Loop](Training_Gear.md#attunement-training-gears) |
 |  | 1.9s | [Hearthgem](Training_Gear.md#attunement-training-gears) |

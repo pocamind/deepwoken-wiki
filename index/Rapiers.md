@@ -23,7 +23,6 @@ Using a weapon attack within 1 second of parrying an attack will riposte your op
 _This section is transcluded from [Talents § Needle](Talents.md#needle). To change it, please edit the transcluded page._
 
 -   **Defensive Stance** \[Needle • Common Talent\] - Rapier Gain more parry frames the lower your health is.
-    
     -   Prerequisites: 50 Light Weapon, [Rapier](Rapiers.md) equipped  
         
 
@@ -48,7 +47,6 @@ _This section is transcluded from [Talents § Needle](Talents.md#needle). To cha
         
 
 -   **Officer's Training** \[Dread Imperium • Faction Talent\] - While using a [Sword](Swords.md) or [Rapier](Rapiers.md), take 30% less posture damage from criticals.
-    
     -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Command Division](Authority_Ensign.md#command-division)  
         
 

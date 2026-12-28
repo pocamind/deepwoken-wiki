@@ -44,4 +44,4 @@ The **Kyrsmas Miracle** is a festive club covered in Deepwoken printed wrapping 
 
 ## Critical
 
-Kyrsmas Miracle uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, a cooldown of **5 seconds**, and an innate **15%** penetration. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.
+Kyrsmas Miracle uses the default Club critical, an overhead swing. It has a scaled damage multiplier of **1x**, an innate +**15%** armor penetration, and a cooldown of **5 seconds**. On hit, it **[dazes](Status_Effects.md#daze)** opponents and will instantly guardbreak them if they attempt to block it.

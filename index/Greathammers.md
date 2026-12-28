@@ -21,7 +21,6 @@ After parrying an attack, your next light attack will gain **[Hyperarmor](Status
 _This section is transcluded from [Talents](Talents.md). To change it, please edit the transcluded page._
 
 -   **Unstoppable Force** \[Collosus • Rare Talent\] - Greathammer You take 15% less posture damage when parried. (+1 Posture)
-    
     -   Prerequisites: [Unwavering Resolve](Talents.md#unwavering-resolve), 25 Strength, 40 Heavy Weapon, Use a [Greathammer](Greathammers.md)  
         
 
