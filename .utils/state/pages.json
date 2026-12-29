@@ -100,8 +100,8 @@
     "lastrevid": 232078
   },
   "904": {
-    "title": "Worshipper's Shield",
-    "lastrevid": 221473
+    "title": "Worshipper Shield",
+    "lastrevid": 238654
   },
   "909": {
     "title": "Voidsea",
@@ -165,7 +165,7 @@
   },
   "1034": {
     "title": "Etris",
-    "lastrevid": 234040
+    "lastrevid": 238667
   },
   "1041": {
     "title": "Gigamed",
@@ -453,7 +453,7 @@
   },
   "1500": {
     "title": "Duke Ishamon Erisia",
-    "lastrevid": 238308
+    "lastrevid": 238666
   },
   "1502": {
     "title": "Ministry Necromancer",
@@ -537,7 +537,7 @@
   },
   "1741": {
     "title": "Dread Serpent",
-    "lastrevid": 238112
+    "lastrevid": 238665
   },
   "1742": {
     "title": "Nautilodaunt",
@@ -593,7 +593,7 @@
   },
   "1875": {
     "title": "Talents",
-    "lastrevid": 238674
+    "lastrevid": 238679
   },
   "1880": {
     "title": "Razor Cutlass",
@@ -849,7 +849,7 @@
   },
   "2603": {
     "title": "Flame Worshipper Armor",
-    "lastrevid": 237181
+    "lastrevid": 238664
   },
   "2604": {
     "title": "Summer Company Uniform",
@@ -885,7 +885,7 @@
   },
   "2625": {
     "title": "Luminants",
-    "lastrevid": 237881
+    "lastrevid": 238700
   },
   "2627": {
     "title": "Deep Gems",
@@ -2425,7 +2425,7 @@
   },
   "5892": {
     "title": "Chaser, Scholar of the Crimson Contract",
-    "lastrevid": 238649
+    "lastrevid": 238699
   },
   "5894": {
     "title": "The Hidden Grove",
@@ -3577,7 +3577,7 @@
   },
   "9610": {
     "title": "Bloodsworn Effigy",
-    "lastrevid": 237470
+    "lastrevid": 238722
   },
   "9618": {
     "title": "Kaide, the Drowned Light",
@@ -5145,7 +5145,7 @@
   },
   "15580": {
     "title": "Kyrsmas Hat",
-    "lastrevid": 238339
+    "lastrevid": 238718
   },
   "15588": {
     "title": "Chorus of Agonies",
@@ -6609,7 +6609,7 @@
   },
   "19385": {
     "title": "Settings",
-    "lastrevid": 232661
+    "lastrevid": 238697
   },
   "19412": {
     "title": "Prisoner",
@@ -7273,7 +7273,7 @@
   },
   "20869": {
     "title": "Stars",
-    "lastrevid": 236949
+    "lastrevid": 238687
   },
   "20870": {
     "title": "Zhatarn",
@@ -7509,7 +7509,7 @@
   },
   "21237": {
     "title": "Abandoned Diver (Journeyman Skeli)",
-    "lastrevid": 225509
+    "lastrevid": 238688
   },
   "21250": {
     "title": "Fading Book",
@@ -8717,7 +8717,7 @@
   },
   "23076": {
     "title": "Purge Shrine",
-    "lastrevid": 233699
+    "lastrevid": 238724
   },
   "23080": {
     "title": "Marrowmade Boots",
@@ -9649,7 +9649,7 @@
   },
   "26118": {
     "title": "Rangescraper",
-    "lastrevid": 236235
+    "lastrevid": 238683
   },
   "26120": {
     "title": "Captain Rendez",
@@ -10069,7 +10069,7 @@
   },
   "27221": {
     "title": "Khambay",
-    "lastrevid": 235086
+    "lastrevid": 238704
   },
   "27233": {
     "title": "Chantage",
@@ -10189,43 +10189,43 @@
   },
   "27685": {
     "title": "Kyrsmas Treesword",
-    "lastrevid": 238323
+    "lastrevid": 238715
   },
   "27689": {
     "title": "Kyrsmas Miracle",
-    "lastrevid": 238376
+    "lastrevid": 238714
   },
   "27690": {
     "title": "Sparkler Headband",
-    "lastrevid": 238332
+    "lastrevid": 238720
   },
   "27693": {
     "title": "Mint Piercer",
-    "lastrevid": 238377
+    "lastrevid": 238716
   },
   "27695": {
     "title": "Kyrsmas Gift",
-    "lastrevid": 238434
+    "lastrevid": 238713
   },
   "27697": {
     "title": "Spearmint Shield",
-    "lastrevid": 237813
+    "lastrevid": 238717
   },
   "27699": {
     "title": "Peppermint Earrings",
-    "lastrevid": 237782
+    "lastrevid": 238719
   },
   "27700": {
     "title": "Kyrsan Gingerbread",
-    "lastrevid": 237623
+    "lastrevid": 238721
   },
   "27702": {
     "title": "Deep Gem Gummies",
-    "lastrevid": 237622
+    "lastrevid": 238712
   },
   "27741": {
     "title": "Raeva",
-    "lastrevid": 238004
+    "lastrevid": 238689
   },
   "27742": {
     "title": "Celestial",
@@ -10234,5 +10234,9 @@
   "27767": {
     "title": "Cake Hat",
     "lastrevid": 238185
+  },
+  "27803": {
+    "title": "Ardenstar",
+    "lastrevid": 238691
   }
 }

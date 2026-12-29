@@ -1,6 +1,6 @@
 ---
 title: "Chaser, Scholar of the Crimson Contract"
-revid: 238649
+revid: 238699
 source: https://deepwoken.fandom.com/wiki/Chaser%2C_Scholar_of_the_Crimson_Contract
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Enemies, Bosses, Black Divers, Voiced Characters, Ministry Enemies, Humanoid Bosses]
@@ -28,11 +28,13 @@ This content is not accessible outside of this gamemode.
 
 Chaser, Scholar of the Crimson Contract is a humanoid [Boss](Bosses.md) that is fought in Floor 1 of the [Second Layer](Second_Layer/The_Ethironal_Shrine.md). He is found within [The Maw of Ethiron](The_Maw_of_Ethiron.md), specifically in the [Cathedral of Ethiron](Cathedral_of_Ethiron.md). He is also a Black Diver, though in reality an operative serving [The Ministry](The_Ministry.md).
 
-According to [Carrion](Carrion,_Father_of_Evolution.md), Chaser graduated as one of the strongest Divers, only surpassed by [Klaris](Klaris_Llfiend,_Mother_of_Lights.md) and [Akira](Akira.md).[\[1\]](#cite-note-1) Eventually, he betrayed the Divers, joining the Ministry instead. He served as an apprentice for and was gifted the ability of a [Bloodrend](Bloodrend.md)\-based Oath by the Ministry's Second Prophet, during which he developed the [Flareblood Kamas](Flareblood_Kamas.md).[\[2\]](#cite-note-2) Funnily enough, Chaser does not use the Flareblood Kamas at all during the fight.
+According to [Carrion](Carrion,_Father_of_Evolution.md), Chaser graduated as one of the strongest Divers, only surpassed by [Klaris](Klaris_Llfiend,_Mother_of_Lights.md) and [Akira](Akira.md).[\[1\]](#cite-note-1) Chaser has also served for the Ministry under the Second Prophet, and swore a [Bloodrend](Bloodrend.md)\-based Oath during which he developed the [Flareblood Kamas](Flareblood_Kamas.md).[\[2\]](#cite-note-2)[\[3\]](#cite-note-3) Due to the loopholes within the Oath, he created his own variant.[\[4\]](#cite-note-4)
 
-Chaser lead an expedition into the [Eternal Gale](Second_Layer.md) with around 20 Divers in search of [New Kyrsa](Second_Layer/New_Kyrsa.md).[\[3\]](#cite-note-3) During this time, he betrayed and presumably killed many of the Divers in the expedition. Apprentice Diver Azel recorded his fears and suspicions before being killed by Bounders.[\[4\]](#cite-note-4) Another Apprentice, Hero, wrote in his journal that Chaser refused to let the group near the [Ignition Union's nearby holdout](The_Frontier_Furnace.md) before breaking off on his own.[\[5\]](#cite-note-5) Additionally, Journeyman Skeli wrote in his journal that he heard from the locals about a Diver that took residence in the Cathedral of Ethiron, assuming that it was Chaser.[\[6\]](#cite-note-6)
+At one point, Chaser helped [Coldheart Fortinbras](Coldheart_Fortinbras.md) in saving his lover Deirdre by having him seek out Bloodrend.[\[5\]](#cite-note-5)
 
-Appearance-wise, he is a young male greymarch [Adret](Adret.md) characterized by his unique eye color and facial markings. He also has a [Resonance](Resonance.md) that allows him to extract power from the effigies of the dead,[\[7\]](#cite-note-7) with the multiple bells on his hips representing those effigies. However, he is incapable of using them. His eyes are blood red and have a swirl pattern, likely as a result of his own variant of the Oath.
+Chaser lead an expedition into the [Eternal Gale](Second_Layer.md) with around 20 Divers in search of [New Kyrsa](Second_Layer/New_Kyrsa.md).[\[6\]](#cite-note-6) During this time, he betrayed and presumably killed many of the Divers in the expedition. Apprentice Diver Azel recorded his fears and suspicions before being killed by Bounders.[\[7\]](#cite-note-7) Another Apprentice, Hero, wrote in his journal that Chaser refused to let the group near the [Ignition Union's nearby holdout](The_Frontier_Furnace.md) before breaking off on his own.[\[8\]](#cite-note-8) Additionally, Journeyman Skeli, who was part of another expedition team, heard from the locals about a Diver that took residence in the Cathedral of Ethiron, suspecting that the Diver is Chaser.[\[9\]](#cite-note-9)
+
+Appearance-wise, he is a young male Greymarch [Adret](Adret.md) characterized by faded bright blue skin, a dark blue charmer haircut, and a heavy stubble across his face. His eyes are blood red and have a swirl pattern, likely as a result of his own variant of the Oath. He also has a [Resonance](Resonance.md) that allows him to extract power from the effigies of the dead,[\[10\]](#cite-note-10) with the multiple bells on his hips representing those effigies. However, he is incapable of using them. In addition, he carries an old pocket watch.
 
 ## Moveset
 
@@ -418,7 +420,7 @@ Exhaustive Loot Table
 ## Trivia
 
 -   The music of his bossfight is [A God, Manufactured](https://soundcloud.com/naktigonis/a-god-manufactured) by Naktigonis.
--   Chaser is voiced by YouTuber [redpetal](https://www.youtube.com/@akirascorner) (previously known as DemStormz).[\[8\]](#cite-note-8)
+-   Chaser is voiced by YouTuber [redpetal](https://www.youtube.com/@akirascorner) (previously known as DemStormz).[\[11\]](#cite-note-11)
 -   Chaser sets fire to his blood during the **Burning Blood Explosion** attack, implying he uses [Flamecharm](Flamecharm.md).
 -   Despite having visual armor, he has 0% resistance which making PEN stat useless against him.
 -   There was a period of time where rumors claimed that this boss was called Minerva or that it was the Avatar of Ethiron, however these were debunked, Verse 2 revealing the boss' name to be Chaser.
@@ -426,13 +428,13 @@ Exhaustive Loot Table
 -   The Triple Blood Wave move used by Chaser closely resembles the Lava Waves used by Ignis Meam in the roblox game Raid Boss Destiny, a game previously played by Agamatsu and developers during the development of Verse 2.
 -   Prior to the update of 1/30/23, he did not have a second phase, instead dying after all the jars were broken. As a result, he was viewed as the easiest boss in the game, and could even be beaten at any point in game.
 -   Chaser's body does not initially despawn after breaking the ground, and continues to fall downwards for a bit before reaching the bottom of the pit, then despawns.
--   According to ragoozer, Chaser was planned to have a proper Phase 2, however, he didn't have enough time to work on it prior to the release of Verse 2. It's unknown if this is the same phase 2 that he has now.[\[9\]](#cite-note-9)
+-   According to ragoozer, Chaser was planned to have a proper Phase 2, however, he didn't have enough time to work on it prior to the release of Verse 2. It's unknown if this is the same phase 2 that he has now.[\[12\]](#cite-note-12)
 -   Chaser does not spawn if: The generator is not powered on, if the Bounder nest has not been triggered, or if one of the two doors at spawn has not been opened.
 -   Much like the Ferryman, if Chaser is set on fire at a certain threshold, he can be gripped like any normal NPC.
 -   Chaser had two name changes. At first, his name was changed from "Chaser, Scholar of the Crimson Contract" to "Chaser, Scholar of the Burning Blood". In September 2024 it was changed back to "Chaser, Scholar of the Crimson Contract".
 -   His hair ID is 77799954 & the beard ID is 4995497755
 -   Chaser's Hex Code Colors: #8f9ea3 Skin | #001926 Hair | (Pupils can be found in the 'Gallery' above) | #000000 Facial Marking | #5d4545, #404d54, #645d43, #504a53 Left Leg Resonances | #5d4545, #475349, #45465a, #37525d Right Leg Resonances
--   Chaser's Body Slam used to be an animation. However, exploiters could copy the animation, activate it on themselves, and clip into the floor, thereby allowing them to attack people through the floor at no risk. Therefore, it was changed to being a physics constraint.[\[10\]](#cite-note-10)
+-   Chaser's Body Slam used to be an animation. However, exploiters could copy the animation, activate it on themselves, and clip into the floor, thereby allowing them to attack people through the floor at no risk. Therefore, it was changed to being a physics constraint.[\[13\]](#cite-note-13)
 -   Due to Chaser's attacks ignoring armor damage resistance, the only additional threat he presents to W Rank players is the doubled damage from Fragile Heart.
 -   Chaser's old laugh used to be the same as the [Duke's](Duke_Ishamon_Erisia.md) but lower pitched and echoed.
 -   According to [Vyrelda](Vyrelda,_Master_of_Blood.md), Chaser has his own unique oath variant that created by himself. The oath variant is also perfectly matching with his resonance that can extract the power from effigies of the dead. The stolen bells is the effigies that Chaser used.
@@ -442,14 +444,23 @@ Exhaustive Loot Table
 
 1.  [↑](#cite-ref-1) NPC dialogue: [Carrion, Father of Evolution](Carrion,_Father_of_Evolution.md)  
     _\[Chaser\]'s probably one of the strongest Divers that the Citadel has ever produced, save for Akira and Klaris._
-2.  [↑](#cite-ref-2) [Flareblood Kamas](Flareblood_Kamas.md) description
-3.  [↑](#cite-ref-3) NPC dialogue: [Klaris Llfiend, Mother of Lights](Klaris_Llfiend,_Mother_of_Lights.md)  
+2.  [↑](#cite-ref-2) NPC dialogue: [Vyrelda, Master of Blood](Vyrelda,_Master_of_Blood.md)  
+    _Chaser? Yeah. Guess you could call him a classmate. We both studied under the Second Prophet._
+3.  [↑](#cite-ref-3) [Flareblood Kamas](Flareblood_Kamas.md) description
+4.  [↑](#cite-ref-4) NPC dialogue: [Vyrelda, Master of Blood](Vyrelda,_Master_of_Blood.md)  
+    _Chaser created his own variant of the Oath, that's why he's known as the Crimson Scholar._
+5.  [↑](#cite-ref-5) [Book](Books.md): [Coldheart's Journal](<Coldheart's_Journal.md>)  
+    _He did a lot in getting me that recommendation, but... You never liked those sorts did you?_
+6.  [↑](#cite-ref-6) NPC dialogue: [Klaris Llfiend, Mother of Lights](Klaris_Llfiend,_Mother_of_Lights.md)  
     _We sent one of our Black Divers, Chaser, down with about 20 experienced Divers._
-4.  [↑](#cite-ref-4) [Diver's Journal: Apprentice Azel](<Diver's_Journal%253A_Apprentice_Azel.md>)
-5.  [↑](#cite-ref-5) [Diver's Journal: Apprentice Hero](<Diver's_Journal%253A_Apprentice_Hero.md>)
-6.  [↑](#cite-ref-6) [Diver's Journal: Journeyman Skeli](<Diver's_Journal%253A_Journeyman_Skeli.md>)
-7.  [↑](#cite-ref-7) NPC dialogue: [Vyrelda, Master of Blood](Vyrelda,_Master_of_Blood.md)  
+7.  [↑](#cite-ref-7) [Book](Books.md): [Diver's Journal: Apprentice Azel](<Diver's_Journal%253A_Apprentice_Azel.md>)  
+    
+8.  [↑](#cite-ref-8) [Book](Books.md): [Diver's Journal: Apprentice Hero](<Diver's_Journal%253A_Apprentice_Hero.md>)  
+    _This is the third day without food. Chaser refuses to let us near the Ignition Union's settlement here. I understand we're at odds with the Union, but... I'm hungry. I'm cold. \[...\] A few members of the expedition got fed up with Chaser, and tried to sneak away, but they weren't in their bunks the following morning. \[...\] The fourth day has come. I broke off from the group. Chaser's determined to let us all starve. I won't die for his ego._
+9.  [↑](#cite-ref-9) [Book](Books.md): [Diver's Journal: Journeyman Skeli](<Diver's_Journal%253A_Journeyman_Skeli.md>)  
+    _According to the locals, a Diver has taken residence in the tower above. Chaser, I'm sure of it. When a man like that volunteers to lead the first team, it can't mean anything good. And if he's the only one left alive, I can only imagine what became of the others._
+10.  [↑](#cite-ref-10) NPC dialogue: [Vyrelda, Master of Blood](Vyrelda,_Master_of_Blood.md)  
     _\[Chaser\]'s Resonance lets him extract power from the effigies of the dead, which made the Oath a perfect match for his particular set of abilities._
-8.  [↑](#cite-ref-8) [https://www.youtube.com/watch?v=VedRxDf8QNs](https://www.youtube.com/watch?v=VedRxDf8QNs)
-9.  [↑](#cite-ref-9)
-10.  [↑](#cite-ref-10)
+11.  [↑](#cite-ref-11) [https://www.youtube.com/watch?v=VedRxDf8QNs](https://www.youtube.com/watch?v=VedRxDf8QNs)
+12.  [↑](#cite-ref-12)
+13.  [↑](#cite-ref-13)

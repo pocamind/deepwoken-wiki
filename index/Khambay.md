@@ -1,6 +1,6 @@
 ---
 title: Khambay
-revid: 235086
+revid: 238704
 source: https://deepwoken.fandom.com/wiki/Khambay
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Etrean NPCs, Individuals with She/her pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Etrean Luminant, Reputation]
@@ -38,7 +38,7 @@ Khambay is located along the outskirts of the [Etrean Wilds](Etrean_Wilds.md) ne
   <td>Begin Dialogue</td>
 </tr>
 <tr>
-  <td></td>
+  <td><i>*The guard smirks at you, wry.*</i> I'm keeping watch, stranger... But, if you find yourself in trouble with the law around these parts, you know who to look for...</td>
 </tr>
 <tr>
   <td>[End Dialogue]</td>
@@ -106,3 +106,7 @@ Khambay is located along the outskirts of the [Etrean Wilds](Etrean_Wilds.md) ne
 </tr>
 </tbody>
 </table>
+
+## Trivia
+
+-   Khambay's name is likely a pun for "come by".

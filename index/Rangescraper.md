@@ -1,6 +1,6 @@
 ---
 title: Rangescraper
-revid: 236235
+revid: 238683
 source: https://deepwoken.fandom.com/wiki/Rangescraper
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vaulted Content, Weapons, Named Weapons, Weapons with Talents, "Weapons with Multi-Hit Criticals", Daggers, Light Weapons, Legendary Weapons]
@@ -28,10 +28,10 @@ categories: [Vaulted Content, Weapons, Named Weapons, Weapons with Talents, "Wea
 | rarity | Named |
 | selling price | 100 |
 | weight | 2 |
-| bankable | Yes |
-| droppable | Yes |
+| bankable | No |
+| droppable | No |
 | enchantable | No |
-| pass down | Yes |
+| pass down | No |
 | obtainment | Heart of Enmity |
 | description | Passing from one hand to another, the phantom of this blade seems to have been captured by the void. The uncanny way that it distorts the space around it no doubt contributes to it's fragility, though however many times it's shattered, it always reemerges. |
 

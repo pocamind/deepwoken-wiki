@@ -1,6 +1,6 @@
 ---
 title: Spearmint Shield
-revid: 237813
+revid: 238717
 source: https://deepwoken.fandom.com/wiki/Spearmint_Shield
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Shields, Event Item, Kyrsmas, Offhand]
@@ -29,11 +29,11 @@ YesterDoor
 
 **This page contains Event Exclusive Content**
 
-This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
+This page contains content that is only present within, or obtainable from, the [Kyrsmas](Kyrsmas.md) Event.
 
 ## Description
 
-Requiring 50 Fortitude to equip, this [mint](https://en.wikipedia.org/wiki/Mint)\-themed [shield](Weapons.md#offhands) grants the user 7 additional posture.
+Requiring 50 Fortitude to equip, this mint-themed [shield](Weapons.md#offhands) grants the user 7 additional posture.
 
 The **Max Posture Bonus** stat can be increased with **Weight** Quality Stars.
 

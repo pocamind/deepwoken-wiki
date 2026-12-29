@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Miracle
-revid: 238376
+revid: 238714
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Miracle
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Clubs, Event Item, Kyrsmas, Medium Weapons]
@@ -36,7 +36,7 @@ YesterDoor
 
 **This page contains Event Exclusive Content**
 
-This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
+This page contains content that is only present within, or obtainable from, the [Kyrsmas](Kyrsmas.md) Event.
 
 ## Description
 

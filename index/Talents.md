@@ -1,9 +1,9 @@
 ---
 title: Talents
-revid: 238674
+revid: 238679
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages where template include size is exceeded, In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
+categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
 ---
 
 # Talents
@@ -3214,7 +3214,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         -   This Stealth multiplier affects the [Obvious](Boons_and_Flaws.md#obvious) Flaw's -20% Stealth and [Sly](Boons_and_Flaws.md#unlockable-boons) Boon's +15% Stealth, with the former reducing your starting Stealth by -24.
     -   Gain bonus climb height when climbing on all kind of [surfaces](Terrains.md), not only wooden ones.  
         
-    -   Tags: \[Innate • Race Talent\] \[[Felinor](Felinor.md)\] \[Aspect\] \[Mobility\]
+    -   Tags: \[Innate • Race Talent\] \[[Felinor](Felinor.md)\] \[Aspect\] \[Climb\] \[Mobility\]
 
 -   **Deepfolk**: [Ganymede](Ganymede.md) - The secrets of the Deep are easier for you to unravel. Your mind is sturdier against its effects, as well as using less Knowledge in Knowledge exchanges.
     -   Grants a 1.2x Sanity gain multiplier, affecting all sources of maximum Sanity increases.
@@ -3532,7 +3532,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Mutual Exclusives: [Amplified Rage](#amplified-rage)  
         
-    -   Tags: \[Thundercall\] \[Mobility\]
+    -   Tags: \[Thundercall\] \[Climb\] \[Mobility\]
 
 -   **Amplified Rage** \[Common Talent\] - Amped now grants you an additional +10% weapon damage. Also self-damage and cooldown by 3x.
     -   Increases **[Amped](Status_Effects.md#amped)**'s weapon damage buff from +10% to +20%.
@@ -5856,7 +5856,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward  
         
-    -   Tags: \[[Justicar](<Justicar_(Origin).md>)\] \[Range\]
+    -   Tags: \[[Justicar](<Justicar_(Origin).md>)\] \[Range\] \[Running Attack\] \[Weapon Attack\]
 
 -   **Swiftfoot** \[Faction Talent\] - Reduce all slows you recieve by 10%.
     -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward  
@@ -5876,7 +5876,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Justicar's Mark](#justicars-mark), [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)  
         
-    -   Tags: \[[Justicar](<Justicar_(Origin).md>)\] \[Mantra\]
+    -   Tags: \[[Justicar](<Justicar_(Origin).md>)\] \[Mantra\] \[Support\]
 
 ### Thief
 
@@ -6852,7 +6852,7 @@ Certain Talents are given when a specific Equipment or Outfit is worn. Multiple 
 -   **Arachnid Surge**: [Familiar Arachnid's Cloak](<Familiar_Arachnid's_Cloak.md>) - Gives you a brief window of very powerful climbing, at the cost of wearing out your ankles.
     -   Grants a Talent tool that massively increases climb height for a few seconds on use. Once this effect ends, you will be briefly unable to move.  
         
-    -   Tags: \[Outfit • Common Talent\] \[Outfit\] \[Mobility\] \[Tool\]
+    -   Tags: \[Outfit • Common Talent\] \[Outfit\] \[Climb\] \[Mobility\] \[Tool\]
 
 -   **Ardenstar Rage**: [Harvestman's Halo](<Harvestman's_Halo.md>) - When below 50% health, reduce all mantra cooldowns by 50%. When below 20% health, all mantras set your opponent on cursed fire. Consistently lose health while wearing this halo in combat.
     -   Cooldown reduction stacks with [Blessed Gems](Blessed_Gem.md) for 75% cooldown reduction.
@@ -7596,11 +7596,11 @@ Certain Talents cannot be obtained through Roll 2, as they come with significant
 
 ## [Vow of Iron](Vow_of_Iron.md) Exclusive Talents
 
-Many Talents are exclusive to the [Vow of Iron](Vow_of_Iron.md), though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the Template:Iv [version of this page](Talents/Vow_of_Iron.md).
+Many Talents are exclusive to the [Vow of Iron](Vow_of_Iron.md), though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the [Vow of Iron](Vow_of_Iron.md) [version of this page](Talents/Vow_of_Iron.md).
 
 ## Trivia
 
--   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play Template:W.
+-   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play [ULTRAKILL](https://en.wikipedia.org/wiki/ULTRAKILL).
     -   Ironically, it then proceeds to write the name of the game incorrectly, as ULTRAKILL is meant to be written in all capitals.
 -   If you have a very few amount of cards you are capable of rolling, instead of being dealt a hand when you power up you will be met with the message "A hand has not yet been dealt, but another hand will be dealt after your next hand."
 -   The Pocket Sand Talent, especially its description, is a reference to Rogue Lineage. Paying [Tal](https://rogue-lineage.fandom.com/wiki/Pocket_Sand) 20 Silver to "learn some tricks" results in them using pocket sand on you. Catching up to them results in you gaining an ability similar to the Talent in this game, and speaking to them afterwards yields the same dialogue as found in the Talent description, "So... We're even now, right?"

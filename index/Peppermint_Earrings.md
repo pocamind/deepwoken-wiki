@@ -1,6 +1,6 @@
 ---
 title: Peppermint Earrings
-revid: 237782
+revid: 238719
 source: https://deepwoken.fandom.com/wiki/Peppermint_Earrings
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Event Only Content, Equipment, Ears, Kyrsmas, Event Item]
@@ -29,7 +29,7 @@ YesterDoor
 
 **This page contains Event Exclusive Content**
 
-This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
+This page contains content that is only present within, or obtainable from, the [Kyrsmas](Kyrsmas.md) Event.
 
 ## Description
 

@@ -1,9 +1,9 @@
 ---
 title: Kyrsmas Gift
-revid: 238434
+revid: 238713
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Gift
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
+categories: [Pathfinder Exclusive, Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
 ---
 
 # Kyrsmas Gift
@@ -22,11 +22,15 @@ categories: [Event Only Content, Items, Tools, Relics, Kyrsmas, Event Item]
 | desc | To help morale in Scyphozia, some of the Divers decided to give each presents back at Castle Light. This would turn into a holiday celebrated by the lower brass of the Divers, of which they called this holiday "Kyrsmas". |
 | obtainment | Any chest during the Kyrsmas event (more common from World Boss chests) |
 
+**[Pathfinder](Pathfinder.md) Exclusive**  
+This page describes content that is exclusive to the **Pathfinder** gamemode.  
+This content is not accessible outside of this gamemode.
+
 YesterDoor
 
 **This page contains Event Exclusive Content**
 
-This page contains content that was only present during an event, and was removed after. It may come back during seasonal times or re-runs.
+This page contains content that is only present within, or obtainable from, the [Kyrsmas](Kyrsmas.md) Event.
 
 ## Description
 

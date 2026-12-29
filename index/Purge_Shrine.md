@@ -1,6 +1,6 @@
 ---
 title: Purge Shrine
-revid: 233699
+revid: 238724
 source: https://deepwoken.fandom.com/wiki/Purge_Shrine
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Floor 2]
@@ -35,16 +35,21 @@ The Purge Shrine is an interactable tower that can be found atop a small cliff n
   <td colspan="2">Begin Dialogue</td>
 </tr>
 <tr>
-  <td colspan="8"><i>*A beacon to something unfathomable stands before you. Like any shrine, it may be used to call forth something, to beckon it closer.*</i></td>
+  <td colspan="2"><i>*A beacon to something unfathomable stands before you. Like any shrine, it may be used to call forth something, to beckon it closer.*</i></td>
 </tr>
 <tr>
-  <td colspan="8">[Call out]</td>
+  <td colspan="2">[Call out]</td>
 </tr>
 <tr>
-  <td colspan="8"><i>*Your voice resounds outwards. The shrine's patron was already close. You have brought it closer.*</i></td>
+  <td>[Activated]</td>
+  <td>[Unactivated]</td>
 </tr>
 <tr>
-  <td colspan="8">[End Dialogue]</td>
+  <td><i>*Your voice resounds outwards. The shrine's patron was already close. You have brought it closer.*</i></td>
+  <td><i>*Your voice is drowned out by the wind. Your prayer goes unheard. Greater strength may be required.*</i></td>
+</tr>
+<tr>
+  <td colspan="2">[End Dialogue]</td>
 </tr>
 </tbody>
 </table>

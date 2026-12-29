@@ -1,6 +1,6 @@
 ---
 title: Raeva
-revid: 238004
+revid: 238689
 source: https://deepwoken.fandom.com/wiki/Raeva
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Content not present in-game", Individuals with It/they pronouns, Celestials, The Heavens]
@@ -21,11 +21,13 @@ E.G. a character mentioned in a book doesn't exist as an interactible NPC.
 
 ## Descriptions
 
-Not to be confused with [Raeva Ferash Kenestos](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) (the Kyrsgarde Champion), Raeva is a [Celestial](Celestial.md), specifically a one that presided over [Constellia](Constellia.md) before [Kaide](Kaide,_the_Drowned_Light.md) came to rule the city.[\[1\]](#cite-note-0-1)
+Not to be confused with [Raeva Ferash Kenestos](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) (the Kyrsgarde Champion)
+
+Raeva is a [Celestial](Celestial.md), specifically a one that presided over [Constellia](Constellia.md) before [Kaide](Kaide,_the_Drowned_Light.md) came to rule the city.[\[1\]](#cite-note-0-1)
 
 Their appearance is described as an "Essence named light" by the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa's_Star.md>), overall being blinding yet beautiful.[\[2\]](#cite-note-1-2)
 
-Raeva managed to break free the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) out of [Ethiron's](<Ethiron,_The_Maelstrom's_Eye.md>) control, that granted the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) an ultimate goal to avenge [Constellia](Constellia.md) and [New Kyrsa](Second_Layer/New_Kyrsa.md), as well as to adopt Raeva's name into his own.[\[2\]](#cite-note-1-2)
+Raeva managed to break free the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) out of [Ethiron's](<Ethiron,_The_Maelstrom's_Eye.md>) control. That granted the [Kyrsgarde Champion](<Kyrsgarde_Champion,_Kyrsa's_Star.md>) freedom, as well as the ultimate goal to avenge [Constellia](Constellia.md) and [New Kyrsa](Second_Layer/New_Kyrsa.md), adopting Raeva's name into his own.[\[2\]](#cite-note-1-2)
 
 ## Trivia
 

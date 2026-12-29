@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Hat
-revid: 238339
+revid: 238718
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Hat
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Equipment, Head, Hats, Event Item, Kyrsmas]
@@ -28,7 +28,7 @@ YesterDoor
 
 **This page contains Event Exclusive Content**
 
-This item is only obtainable during the [Kyrsmas](Kyrsmas.md) event.
+This page contains content that is only present within, or obtainable from, the [Kyrsmas](Kyrsmas.md) Event.
 
 ## Description
 

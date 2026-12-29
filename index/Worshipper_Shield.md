@@ -1,12 +1,12 @@
 ---
-title: "Worshipper's Shield"
-revid: 221473
-source: https://deepwoken.fandom.com/wiki/Worshipper's_Shield
+title: Worshipper Shield
+revid: 238654
+source: https://deepwoken.fandom.com/wiki/Worshipper_Shield
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Shields, Offhand, The Covenant of Flame]
 ---
 
-# Worshipper's Shield
+# Worshipper Shield
 
 | Worshipper's Shield | |
 |---|---|
@@ -28,13 +28,13 @@ categories: [Weapons, Weapons with Talents, Shields, Offhand, The Covenant of Fl
 
 ## Description
 
-The Worshipper's Shield is a [Offhand](Weapons.md) in the [Shields](Weapons.md#offhand) category. The requirement to wield it is 40 Fortitude.
+The Worshipper Shield is a [Offhand](Weapons.md) in the [Shields](Weapons.md#offhand) category. The requirement to wield it is 40 Fortitude.
 
 The **Max Posture Bonus** stat can be increased with **Weight** Quality Stars.
 
 ## Talents
 
-Equipping the Worshipper's Shield grants its unique [weapon Talent](Talents.md#weapon-talents)(s). Weapon Talents will be lost upon equipping any other weapon, including ability-bound weapons, like from the [Crazy Slots](Crazy_Slots.md) Resonance.
+Equipping the Worshipper Shield grants its unique [weapon Talent](Talents.md#weapon-talents)(s). Weapon Talents will be lost upon equipping any other weapon, including ability-bound weapons, like from the [Crazy Slots](Crazy_Slots.md) Resonance.
 
 [**Worshipper's Tolerance**](Talents.md#worshippers-tolerance) reduces [Burn](Status_Effects.md#burn) damage taken by 15%. Additionally, if you are currently [burning](Status_Effects.md#burn), parrying your opponent will set them [on fire](Status_Effects.md#burn), 45 second cooldown.
 

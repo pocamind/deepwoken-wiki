@@ -1,6 +1,6 @@
 ---
 title: Etris
-revid: 234040
+revid: 238667
 source: https://deepwoken.fandom.com/wiki/Etris
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Etrean Luminant, Territory of Etrea]
@@ -102,7 +102,7 @@ Etris is the capital of the Kingdom of [Etrea](Etrea.md), being on top of a tall
 
 -   [Lance Leshi](Lance.md) and [Ms Stick](Ms_Stick.md) can be found selling [Mushroom Omelettes](Mushroom_Omelette.md) for 15, [Megurgers](Megurger.md) for 15, and [Mushroom Bisque](Mushroom_Bisque.md) for 20.
 -   [Ploom](Ploom.md) can be found reading "The Eternal Flame and the Failure of Man. Amorus Pleeksty"
--   Inside the shop the [Worshipper's Shield](<Worshipper's_Shield.md>) can be purchased for 45.
+-   Inside the shop the [Worshipper Shield](Worshipper_Shield.md) can be purchased for 45.
 -   Inside the shop the [Flame Worshipper Armor](Flame_Worshipper_Armor.md) can be purchased for 60.
 
 ### Etris Palace

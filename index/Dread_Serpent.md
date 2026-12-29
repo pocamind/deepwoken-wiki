@@ -1,6 +1,6 @@
 ---
 title: Dread Serpent
-revid: 238112
+revid: 238665
 source: https://deepwoken.fandom.com/wiki/Dread_Serpent
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Monsters, Bosses, "Non-humanoid Bosses"]
@@ -126,7 +126,7 @@ Exhaustive Loot Table
     <li><b>Medium Weapons</b>: <a href="Champion's_Sword.md">Champion's Sword</a>, <a href="Falchion.md">Falchion</a>, <a href="Gremorian_Longspear.md">Gremorian Longspear</a>, <a href="Iron_Blunderbuss.md">Iron Blunderbuss</a>, <a href="Iron_Twinblade.md">Iron Twinblade</a>, <a href="Katana.md">Katana</a>, <a href="Morning_Star.md">Morning Star</a>, <a href="Nocturne.md">Nocturne</a>, <a href="Officer_Saber.md">Officer Saber</a>, <a href="Pernach.md">Pernach</a>, <a href="Razor_Cutlass.md">Razor Cutlass</a>, <a href="Rifle_Spear.md">Rifle Spear</a>, <a href="Ritual_Spear.md">Ritual Spear</a>, <a href="Rosen's_Peacemaker.md">Rosen's Peacemaker</a>, <a href="Scalesplitter.md">Scalesplitter</a>, <a href="Serpent's_Edge.md">Serpent's Edge</a>, <a href="Shattered_Katana.md">Shattered Katana</a>, <a href="Shotel.md">Shotel</a>, <a href="Trident_Spear.md">Trident Spear</a>, <a href="Vigil_Longsword.md">Vigil Longsword</a> <a href="Warden_Ceremonial_Sword.md">Warden Ceremonial Sword</a>, <a href="Worshipper_Longsword.md">Worshipper Longsword</a>, <a href="Wyrmtooth.md">Wyrmtooth</a></li>
     <li><b>Heavy Weapons</b>: <a href="Adretian_Axe.md">Adretian Axe</a>, <a href="Canorian_Axe.md">Canorian Axe</a>, <a href="Darksteel_Greatsword.md">Darksteel Greatsword</a>, <a href="Forge_Greathammer.md">Forge Greathammer</a>, <a href="Halberd.md">Halberd</a>, <a href="Pale_Morning.md">Pale Morning</a>, <a href="Petra's_Anchor.md">Petra's Anchor</a>, <a href="Summer_Hullwrecker.md">Summer Hullwrecker</a>, <a href="Zweihander.md">Zweihander</a></li>
   </ol></li>
-    <li><b>Offhand Weapons</b>: <a href="Parrying_Dagger.md">Parrying Dagger</a>, <a href="The_Path's_Defender.md">The Path's Defender</a>, <a href="Worshipper's_Shield.md">Worshipper's Shield</a></li>
+    <li><b>Offhand Weapons</b>: <a href="Parrying_Dagger.md">Parrying Dagger</a>, <a href="The_Path's_Defender.md">The Path's Defender</a>, <a href="Worshipper_Shield.md">Worshipper Shield</a></li>
   </ul></td>
 </tr>
 <tr>

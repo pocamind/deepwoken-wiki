@@ -1,6 +1,6 @@
 ---
 title: Luminants
-revid: 237881
+revid: 238700
 source: https://deepwoken.fandom.com/wiki/Luminants
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Map, Locations]
@@ -28,7 +28,7 @@ The islands of the Etrean Luminant seemingly drift in and out of the [Voidsea](V
 
 A Luminant under the rule of the iron-fisted [Central Authority](The_Central_Authority.md). This Luminant is also inhabited by [The Knives of Eylis](The_Knives_of_Eylis.md), also known as the Whalers. Markor, a large savannah where [Felinors](Felinor.md) originated from, is located in the Central Luminant alongside the [Markor Citadel](The_Citadel_of_Markor.md), the headquarters of the Divers, as well as the home of Lumen's largest research facility.
 
-Away from Markor's shores are the [Lullaby Isles](Lullaby_Isles.md), a collection of islands in a rocky archipelago predominantly occupied by [Chrysids](Chrysid.md), and controlled by [The Moonlit Faith](The_Moonlit_Faith.md); a religion that worships [The Moonseye](Moonseye.md) with a conservative reverence. Each island pays tribute to both the [The Moonlit Faith](The_Moonlit_Faith.md)'s leader, [The Lady Confessor](The_Lady_Confessor.md), and the largest isle in the archipelago, [The Echelon](Echelon.md), as a sign of faith.
+Away from Markor's shores are the [Lullaby Isles](Lullaby_Isles.md), a collection of islands in a rocky archipelago predominantly occupied by [Chrysids](Chrysid.md), and controlled by [The Moonlit Faith](The_Moonlit_Faith.md); a religion that worships [The Moonseye](Moonseye.md) with a conservative reverence. Each island pays tribute to both the [The Moonlit Faith](The_Moonlit_Faith.md)'s leader, [The Lady Confessor](The_Lady_Confessor.md), and the largest isle in the archipelago, the [Echelon](Echelon.md), as a sign of faith.
 
 ## Western Luminant
 
@@ -42,9 +42,9 @@ This is where the [Battle Royale](Battle_Royale.md) game-mode takes place.
 
 ## Southern Luminant
 
-The Southern Luminant, what used to be a Luminant brimmed with temperate forest, ended up being the most damned victim of both The Submergence and The Great Drowning, with nearly the entire luminant sinking below the waves from the oceans rising, or from [great horrors dragging its lands below](Glossary.md#the-great-drowning-of-celtor); [The City of Celtor](City_of_Celtor.md) and [Caerantil](Caeranthil.md) are two examples of the latter, with them being sunken by [The Celtorian Horror](The_Celtorian_Horror.md) and [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) respectively.
+The Southern Luminant, what used to be a Luminant brimmed with temperate forest, ended up being the most damned victim of both The Submergence and The Great Drowning, with nearly the entire luminant sinking below the waves from the oceans rising. The [City of Celtor](City_of_Celtor.md) and [Caeranthil](Caeranthil.md) are two examples of the latter, with them being sunken by [The Celtorian Horror](The_Celtorian_Horror.md) and [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) respectively.
 
-There once existed an aggressive species of Giant Clam in this region, that were often farmed and harvested for their [pearls](Dark_Pearls.md) to produce jewelry. They have since vanished, and are seemingly extinct as a side-effect of The Submergance.
+There once existed an aggressive species of Giant Clam in this region, that were often farmed and harvested for their [pearls](Dark_Pearls.md) to produce jewelry. They have since vanished, and are seemingly extinct as a side-effect of The Submergence.
 
 The developers have said that they will not add it to the game due to it mostly being [Voidsea](Voidsea.md).
 
