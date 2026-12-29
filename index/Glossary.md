@@ -1,6 +1,6 @@
 ---
 title: Glossary
-revid: 237602
+revid: 238732
 source: https://deepwoken.fandom.com/wiki/Glossary
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Encyclopedia, Mechanics]
@@ -66,7 +66,7 @@ Dialogue: [Kaide](Kaide,_the_Drowned_Light.md)
 -   Amorus [Pleeksty](#amorus-pleeksty) is a known Deepwoken, having taken on a flower of [Korilfiend](#korilfiend-the-infernos-provenance).
 -   Many believe that the First Prophet of the Ministry may be a Deepwoken.
 
-Dialogue: [Jeremiah](Jeremiah.md) when giving a [Deepwoken Hood](Faircloth_Hood.md) | Books: | Glossary Entries: [Amorus Pleeksty](#amorus-pleeksty), [Immortality](#immortality)
+Dialogue: | Books: | Glossary Entries: [Amorus Pleeksty](#amorus-pleeksty), [Immortality](#immortality)
 
 ### The Drowned Gods
 

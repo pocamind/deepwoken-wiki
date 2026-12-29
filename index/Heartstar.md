@@ -1,6 +1,6 @@
 ---
 title: Heartstar
-revid: 236380
+revid: 238736
 source: https://deepwoken.fandom.com/wiki/Heartstar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Elemental Ingredients]
@@ -41,3 +41,5 @@ Heartstars can drop from enemies that use the [Bloodrend](Bloodrend.md) attuneme
 -   Eating Heartstars if you have [Bloodrend](Bloodrend.md) will give EXP for [Bloodrend](Bloodrend.md), thus training it.
 -   Holding it emits a pulsing red glow and blood particles.
 -   You can lighthook with Heartstars in your inventory.
+
+Heartstars are most easily obtained by talking to Vyrelda and then going outside of the Derelict Highchurch and killing the Ministry Bloodrenders that spawn. This can be repeated over and over by serverhopping. You do NOT need to obtain Bloodrend afterward, you can simply kill them and log.

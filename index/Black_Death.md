@@ -1,6 +1,6 @@
 ---
 title: Black Death
-revid: 230932
+revid: 238733
 source: https://deepwoken.fandom.com/wiki/Black_Death
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Pathfinder Exclusive, Weapons, Weapons with Talents, Criticals with M1 tag, Reforged Weapons, Spears, Medium Weapons, Weapons with Unique Criticals, Weapons with Unique Animations, "Attunement-based Weapons", "Core-Attribute based weapons", Legendary Weapons, "Weapons with Multi-Hit Criticals", Weapons with multiple Criticals, Weapons of The Ministry]
@@ -45,11 +45,11 @@ This content is not accessible outside of this gamemode.
 
 The **Black Death** is the sister of its [red counterpart](Red_Death.md), a tool of the Ministry which does not care about the mess it leaves behind.
 
-## Talents
+## Talent
 
 Equipping the Black Death grants its unique [weapon Talent](Talents.md#weapon-talents)(s). Weapon Talents will be lost upon equipping any other weapon, including ability-bound weapons, like from the [Crazy Slots](Crazy_Slots.md) Resonance.
 
-[**Corporeal Dissolution**](Talents.md#corporeal-dissolution) applies [Wither](Status_Effects.md#wither) on any attack that drains Ether, with the amount applied scaling on the amount of Ether drained. This is capped at 10 Wither per proc.
+[**Corporeal Dissolution**](Talents.md#corporeal-dissolution) applies [Wither](Status_Effects.md#wither) on any Mantra or weapon attack that drains Ether, with the amount applied scaling on the amount of Ether drained. This is capped at 10 Wither per proc.
 
 ## Critical
 
