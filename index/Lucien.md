@@ -1,6 +1,6 @@
 ---
 title: Lucien
-revid: 223705
+revid: 238770
 source: https://deepwoken.fandom.com/wiki/Lucien
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Felinor NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant, Quests]
@@ -52,7 +52,7 @@ Lucien is located at Songseeker Wilds, sitting outside of the mineshaft.
   <td colspan="12">What happened?</td>
 </tr>
 <tr>
-  <td colspan="12">Those... mudskippers -- no. These are worse. These are the worst of the worst. These... mineskippers barged into the mine from under the rubble, while we were minding our own business! They came on in, made themselves at home, killed my friends, ate my best friend Ash, and now the whole place is a mess!..</td>
+  <td colspan="12">Those... mudskippers-- no. These are worse. These are the worst of the worst. These... mineskippers barged into the mine from under the rubble, while we were minding our own business! They came on in, made themselves at home, killed my friends, ate my best friend Ash, and now the whole place is a mess!..</td>
 </tr>
 <tr>
   <td colspan="12">Are they still there?</td>
@@ -65,7 +65,7 @@ Lucien is located at Songseeker Wilds, sitting outside of the mineshaft.
   <td colspan="6">I'll clear the mineskippers out. For Meemaw.</td>
 </tr>
 <tr>
-  <td colspan="6"><i>*He grunts.*</i> Ugh... I have! They told me somethin' about how they'll 'get to it', 'eventually'... But they haven't done a darn thing! Haven't moved a <i>finger!</i> They just look at those fancy telescopes o' theirs, and keep drawin' something! An' that one lady keeps lookin' at me something funny, all sad-like... Some help they are... Bah!</td>
+  <td colspan="6"><i>*He grunts.*</i> Ugh... I have! They told me somethin' about how they'll 'get to it', 'eventually'... But they haven't done a darn thing! Haven't moved a <i>finger!</i> Now since they've agitated the mines, more mineskippers jus' keep crawling out of the woodwork! Some help they were... Bah!</td>
   <td colspan="6">Yeah... YEAH! That's what I'm talkin' about! Get on in there, they're... festering. All disgusting-like. Oh, oh I got an idea! If you can clear out those <i>RATS</i>, I'll teach 'ya one of my ol' Meemaw's recipes! She was a great cook, ya know.</td>
 </tr>
 <tr>
@@ -103,7 +103,7 @@ Lucien is located at Songseeker Wilds, sitting outside of the mineshaft.
 </tr>
 <tr>
   <td colspan="6">Aw, shucks... I'll be here. Waitin', I guess... I'm tellin ya', Meemaw's recipe is worth it!..</td>
-  <td colspan="6">Oh my!.. You've really done it! Aw, I can't wait to get home and tell Pa about this one! Now, like I promised... here's my Meemaw's <i>best</i> recipe: Iron Bombs. All it takes is two pieces of iron, and a piece of coal for a night of fun! Just like ol' Meemaw used to make..,</td>
+  <td colspan="6">Oh my!.. You've really done it! Aw, I can't wait to get home and tell Pa about this one! Now, like I promised... here's my Meemaw's <i>best</i> recipe: Iron Bombs. All it takes is two pieces of iron, and a piece of coal for a night of fun! Just like ol' Meemaw used to make...</td>
 </tr>
 <tr>
   <td colspan="6">[End Dialogue]</td>

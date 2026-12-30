@@ -1,6 +1,6 @@
 ---
 title: Monastery of Mur
-revid: 237889
+revid: 238779
 source: https://deepwoken.fandom.com/wiki/Monastery_of_Mur
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Locations, Locations in the Eastern Luminant, Voidzones]
@@ -16,7 +16,7 @@ LocationLMonastery of MurLocationR
 
 Voidzone
 
-The remnants of a sacred site, discarded by the diminishment of Etrean territory, and the ruinous ravages of civil strife.
+A former beacon to an Etrean faith, this sacred site now lingers only as a ruin - a scar of history upon the face of Aratel.
 
   
 

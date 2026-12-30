@@ -1,6 +1,6 @@
 ---
 title: Hive Construct
-revid: 225120
+revid: 238775
 source: https://deepwoken.fandom.com/wiki/Hive_Construct
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Monsters, The Hive, Hive Enemies, Ambush Enemies]
@@ -76,7 +76,7 @@ Dodge
 
  | The Construct screams, signifying that **Meteor Punch** is off cooldown and can be used again.
 
--   Stay cautious of the Meteor Punch attack after he uses this move.
+-   Stay cautious of the Meteor Punch attack after it uses this move.
 
 -   ☕︎ Harmless
 -   «» Misc.

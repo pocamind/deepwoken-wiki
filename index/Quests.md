@@ -1,6 +1,6 @@
 ---
 title: Quests
-revid: 236554
+revid: 238778
 source: https://deepwoken.fandom.com/wiki/Quests
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [SpoilerPages, Quests, Mechanics]
@@ -517,19 +517,6 @@ The following quests grant the _Bravery_ Talent hand on top of their other rewar
 ### Miscellaneous
 
 The following quests do not grant Bravery, Compassion, nor Curiosity, but often grant more tangible rewards, such as EXP, items, or Talents.
-
-#### Forgotten Villagers
-
-<table>
-<tbody>
-<tr>
-  <td><div><p><b>Quest Location</b>: Church of Erisor (Erisia)<br>
-  <b>Guide</b>: Talk to the <a href="A_Vagrant.md">Forgotten Villagers</a> in the Church of Erisor. Help them through the waves of monsters and bandit leaders.<br>
-  <b>Reward(s)</b>: Chest</p></div></td>
-  <td><figure><figcaption><p></p><div><a href="A_Vagrant.md">Forgotten Villagers</a></div><p></p></figcaption></figure></td>
-</tr>
-</tbody>
-</table>
 
 #### Fort Merit Rescue
 

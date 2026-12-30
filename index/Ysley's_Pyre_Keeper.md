@@ -1,6 +1,6 @@
 ---
 title: "Ysley's Pyre Keeper"
-revid: 237146
+revid: 238782
 source: https://deepwoken.fandom.com/wiki/Ysley's_Pyre_Keeper
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Talents, Criticals with M1 tag, Greatswords, "Attunement-based Weapons", Legendary Weapons, Weapons with Unique Criticals, Weapons with Unique Animations, "Weapons with Multi-Hit Criticals", "Multi-Weapon Scaling", Heavy Weapons, Weapons with multiple Criticals, Weapons of The Hive]
@@ -69,6 +69,7 @@ These criticals have the M1 tag, allowing them to proc M1-exclusive [Talent](Tal
 ## Trivia
 
 -   The weapon is a reference to the [Farron Greatsword](https://darksouls.fandom.com/wiki/Farron_Greatsword) from _Dark Souls III_, an arsenal consisting of a large greatsword and an accompanying dagger to use as a pivot. Its fire-infused state is a reference to the [Abyss Watchers](https://darksouls.fandom.com/wiki/Abyss_Watchers) who, as Lords of Cinder, imbue their form and weapon with fire in the second phase of their fight.
+    -   The greatsword bears a striking resemblance to the [Dios Blade](https://monsterhunterworld.wiki.fextralife.com/Dios_Blade) / [Lightbreak Blade](https://monsterhunterworld.wiki.fextralife.com/Lightbreak_Blade) from _Monster Hunter World: Iceborne_, though this may just be a coincidence.
 -   This weapon is currently the only thing in the game to change colors if the user has Eruption Path: Lava Serpent.
 -   This weapon was originally hidden from testers, explaining how strong it was on release.
 -   The blades are named "Callow & Verdant". This used to be visible when observing the stats of the weapon at a [campfire](Campfire_Pit.md), but the removal of this feature has also removed the ability to actually see what the weapon is called.

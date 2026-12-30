@@ -1,6 +1,6 @@
 ---
 title: Job Boards
-revid: 231249
+revid: 238764
 source: https://deepwoken.fandom.com/wiki/Job_Boards
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Quests, Mechanics]
@@ -50,7 +50,7 @@ _Jobs relating to [Erisia](Erisia.md) can be given by [Etrea](Etrea.md) [Etreaic
     -   Note: Killing the Knife of Eylis' will reduce your [Knives of Eylis](The_Knives_of_Eylis.md) [reputation](Reputation.md). Additionally, the hostage spawned from this Job can be turned in to [Cheral](Cheral.md) from the [Way of Navae](Way_of_Navae.md) [fist style](Fists.md#styles).
 
 -   (From: [Etreaiconfaction](Etrea.md) [Authorityiconfaction](The_Central_Authority.md) ) [Etreaiconfaction](Etrea.md) [Authorityiconfaction](The_Central_Authority.md) **The Eastern Conflict** : _"The Authority have mounted an assault but have been ambushed by a contingent of Etrean soldiers. Lend your blade."_
-    -   Tasks the player with defeating two enemy soldiers, either two [Authority Officers](Authority_Officer.md) or two [Etrean Soldiers](Etrean_Soldier.md).
+    -   Tasks the player with defeating two enemy soldiers, either two [Authority Captains](Authority_Captain.md) or two [Etrean Captains](Etrean_Captain.md).
     -   Rewards: A chest of the **TBA** [loot pool](Loot_Tables.md), positive [reputation](Reputation.md) from the [faction](Factions_&_Groups.md) who assigned the job, and 50.
 
 ## Eastern Luminant

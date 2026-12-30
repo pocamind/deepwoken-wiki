@@ -1,6 +1,6 @@
 ---
 title: Rogue Construct
-revid: 228449
+revid: 238776
 source: https://deepwoken.fandom.com/wiki/Rogue_Construct
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Monsters]
@@ -74,7 +74,7 @@ Dodge
 
  | The Construct screams, signifying that **Meteor Punch** is off cooldown and can be used again.
 
--   Stay cautious of the Meteor Punch attack after he uses this move.
+-   Stay cautious of the Meteor Punch attack after it uses this move.
 
 -   ☕︎ Harmless
 -   «» Misc.

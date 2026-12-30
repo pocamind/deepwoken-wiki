@@ -1,6 +1,6 @@
 ---
 title: "Champion's Helmet"
-revid: 236480
+revid: 238780
 source: https://deepwoken.fandom.com/wiki/Champion's_Helmet
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Equipment with Styles, Stub pages with reason, StubPages, Equipment, Head, Helmets]
@@ -24,7 +24,7 @@ categories: [Equipment with Styles, Stub pages with reason, StubPages, Equipment
 | droppable | No |
 | enchantable | Yes |
 | pass down | Yes |
-| obtainment | Sold by Raudra, the Winged Lion for 25 |
+| obtainment | Sold by Raudra, the Winged Lion for 10 |
 | description | ... |
 
 Inprogress-temp

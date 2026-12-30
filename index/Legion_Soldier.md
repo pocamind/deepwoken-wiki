@@ -1,6 +1,6 @@
 ---
 title: Legion Soldier
-revid: 225058
+revid: 238767
 source: https://deepwoken.fandom.com/wiki/Legion_Soldier
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enemies, The Hundred Legions, The Hundred Legions Enemies]
@@ -99,9 +99,3 @@ A Legion Soldier executes its opponent after knocking them:
 \[[Ritual Spear](Ritual_Spear.md)\] Pins down opponent before impaling them through the chest with their spear.
 
  |
-
-## Trivia
-
--   The two Legion soldiers at Legion Camp inside the Viper's Jaw are not equipped with Khan shields, except if they aggro you.
--   They are hostile towards [Forgotten Villagers](A_Vagrant.md).
--   The two soldiers stationed in the The Viper's Jaw camp have a chance to engage in a conversation.
