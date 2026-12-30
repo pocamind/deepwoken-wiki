@@ -1,6 +1,6 @@
 ---
 title: Nightmare Thresher
-revid: 236616
+revid: 238763
 source: https://deepwoken.fandom.com/wiki/Nightmare_Thresher
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Cut Content, Monsters]
@@ -121,3 +121,4 @@ Dodge
 -   Originally, they were just Thresher reskins, until Deepwoken YouTuber Agamatsu requested unique moves for it.
 -   Apparently, part of a series of Nightmare mobs, though Nightmare Threshers are the only existing variant.
 -   Previously, they had eyes with black sclera's, green irises and beams protruding throughout their bodies and a green-and-black smoky flame emanating from their orbital region.
+-   Though originally cut in ways, they now appear as a job for Songseeker in Vow of Iron

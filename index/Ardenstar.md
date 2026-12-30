@@ -1,6 +1,6 @@
 ---
 title: Ardenstar
-revid: 238691
+revid: 238748
 source: https://deepwoken.fandom.com/wiki/Ardenstar
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: ["Content not present in-game", The Heavens]
@@ -14,15 +14,7 @@ E.G. a character mentioned in a book doesn't exist as an interactible NPC.
 
 ## Description
 
-The Ardenstar is described to be a brilliant [Star](Stars.md) of the night sky, believed to be the [Harvestman's](The_Harvestman.md) home.[\[1\]](#cite-note-0-1)
-
-## Notable Figures
-
-[Ardenstar Family](Ardenstar_family.md): A noble family of [Lightborn](Lightborn.md), little is known about them.
-
-[Silas Ardenstar](Silas_Ardenstar.md): The head of the [Ardenstar family](Ardenstar_family.md), present in a state of a mummified, severed head.
-
-[The Harvestman](The_Harvestman.md): Associated with the Ardenstar itself, as well as a popular belief being that it is the home of [The Harvestman](The_Harvestman.md) himself.[\[1\]](#cite-note-0-1)
+The Ardenstar is described as a brilliant star in the night sky, believed to be the home of [the Harvestman](The_Harvestman.md). However, whether the Harvestman truly originated from the star or is merely folklore is unknown.[\[1\]](#cite-note-1) It may be another city within the [Nightsea](Nightsea.md), as suggested by the existence of the [Ardenstar family](Ardenstar_family.md) bearing the same name.
 
 ## Trivia
 
@@ -30,4 +22,4 @@ The Ardenstar is described to be a brilliant [Star](Stars.md) of the night sky, 
 
 ## References
 
-1.  ↑ [1.0](#cite-ref-0-1-0) [1.1](#cite-ref-0-1-1) [Harvestman's Halo](<Harvestman's_Halo.md>) (Description)
+1.  [↑](#cite-ref-1) [Harvestman's Halo](<Harvestman's_Halo.md>) description

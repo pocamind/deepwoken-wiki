@@ -1,6 +1,6 @@
 ---
 title: Glossary
-revid: 238732
+revid: 238754
 source: https://deepwoken.fandom.com/wiki/Glossary
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Encyclopedia, Mechanics]
@@ -603,7 +603,7 @@ Dialogue: [Samael](Samael.md)
 
 Dialogue: [Amethyst](<Amethyst_(NPC).md>), [Artus](Artus.md), [Chud Steel](Chud_Steel.md), [Ishan](Ishan.md), [Karliah](Karliah.md), [Kayla](Kayla.md), [Yakob](Yakob.md) | Books: [The Gideshu March](The_Gideshu_March.md), [The Hammer's Call](<The_Hammer's_Call.md>), [Vows by the Sea: Inheritance](Vows_by_the_Sea%253A_Inheritance.md) | Glossary Entries: [Adret / Adretian](#adret--adretian), [The Adretian Empire](#the-adretian-empire), [The Sovereign Drallis Ehr](#the-sovereign-drallis-ehr)
 
-### Canor
+### Canor / Canorian
 
 -   An [Aspect](#aspects) with canine features and lion-like strength, often sporting a mane of hair on their head. Culturally, many Canor wear a form of eyeshadow in striking colours.
 -   They are known for their fierce loyalty, and frequently for their ferocity and combat prowess - lending them a reputation as powerful warriors. Often found as guards, generals, and loyal servants of the powerful.

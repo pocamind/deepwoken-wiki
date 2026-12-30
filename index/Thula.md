@@ -1,6 +1,6 @@
 ---
 title: Thula
-revid: 235806
+revid: 238753
 source: https://deepwoken.fandom.com/wiki/Thula
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Celtor NPCs, Individuals with She/her pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant]
@@ -137,6 +137,24 @@ This dialogue is unlocked if the player has reached ally [Reputation](Reputation
 </tr>
 <tr>
   <td>[See first instance]</td>
+</tr>
+</tbody>
+</table>
+
+**Company Enemy:**
+
+This dialogue is unlocked if the player has reached negative [Reputation](Reputation.md) with the [The Summer Company](The_Summer_Company.md).
+
+<table>
+<tbody>
+<tr>
+  <td>Begin Dialogue</td>
+</tr>
+<tr>
+  <td><i>*The Celtor lady squints at your approach, her hand slowly shifting towards her weapons.*</i> Hey, buddy. If you wanna go snooping around, go do it somewhere else. This windmill here is invitation only, and you're <i>not</i> on the guest list.</td>
+</tr>
+<tr>
+  <td>[End Dialogue]</td>
 </tr>
 </tbody>
 </table>

@@ -1,6 +1,6 @@
 ---
 title: Harnessed Thresher
-revid: 224794
+revid: 238757
 source: https://deepwoken.fandom.com/wiki/Harnessed_Thresher
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant]
@@ -50,7 +50,7 @@ The Harnessed Thresher is located at [The Starswept Valley](The_Starswept_Valley
 </tr>
 <tr>
   <td><i>*The Thresher grumbles and sniffs at you, then continues lounging...*</i></td>
-  <td><i>*<font>The Thresher snaps at you</font>, ripping through you with ease... maybe you ought to leave it alone.*</i><br>
+  <td><i><font>*The Thresher snaps at you</font>, ripping through you with ease... maybe you ought to leave it alone.*</i><br>
   <font>[Player takes damage]</font></td>
 </tr>
 <tr>

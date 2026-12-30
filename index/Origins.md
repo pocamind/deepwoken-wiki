@@ -1,6 +1,6 @@
 ---
 title: Origins
-revid: 234444
+revid: 238751
 source: https://deepwoken.fandom.com/wiki/Origins
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Pathfinder Exclusive, Character, Mechanics, Creation, Origins, Features absent in Vow of Iron]
@@ -108,6 +108,7 @@ The player starts out having only the **[Castaway](Castaway.md)** origin, with t
     -   Authority Ensigns can equip Authority-related equipments and weapons without needing to meet their baseline requirements, which is a major benefit.
     -   Authority Ensigns also gain exclusive access to purchase various weapons and items in the Fort Merit Armory.
     -   Authority Ensigns have access to [Rank Promotions](Authority_Ensign.md#promotions) and [Divisions](Authority_Ensign.md#divisions). This is much like Justicar's Paths.
+    -   Authority Ensigns are immune to voidwalkers until they are exiled.
         -   Authority Ensigns can do [Authority Missions](Authority_Ensign.md#progression) to progress. This gives ample experience points, alongside some Full Training points, and increases promotion points, earning a Rank Promotion with enough points.
         -   Each promotion will give an Ensign one free generic [authority ensign-exclusive promotion talent](Authority_Ensign.md#enlistment-talents).
         -   With enough promotions and other requirements, Ensigns unlock the choice to join a division.
@@ -116,12 +117,13 @@ The player starts out having only the **[Castaway](Castaway.md)** origin, with t
         -   Each rank has its own insignia, appearing on top of the name of every Ensigns, which is only viewable by other Ensigns.
     -   While this all seems well, it comes with many costs:
         -   Authority Ensigns no longer have access to their [Chime of Dwelling](Chime_of_Dwelling.md) if they are in a [Guild](Guilds.md).
-        -   Authority Ensigns cannot gain reputation with [Etrea](Etrea.md) (which puts out bounties) and [The Children of Navae](The_Children_of_Navae.md) (doesn't put out bounties), which means that they will always be open to being hunted by Voidwalkers.
+        -   Authority Ensigns cannot gain reputation with [Etrea](Etrea.md) and [The Children of Navae](The_Children_of_Navae.md).
         -   Authority Ensigns will have their reputation with [The Hundred Legions](The_Hundred_Legions.md) **capped** at high 'Ally'. The cap is low enough so that they are unable to get the [Legion Intelligence](Legion_Intelligence.md) quest item or [Blightsurger](Oath%253A_Blightsurger.md) [Oath](Oaths.md), unless the Ensign is a [Khan](Khan.md) or have the [Celebrity](Talents.md#celebrity) Talent.
         -   Authority Ensigns cannot equip or craft any other [Outfit](Outfits.md) to wear, for [Transmogging](Transmogrification.md) or otherwise.
         -   If an Authority Ensign has yet to join a division, they will be subject to the AWOL (absent without leave) timer, which counts down from 15 minutes whenever they leave an authority controlled territory. Once it reaches 0, they will be branded a deserter and **exiled**. Other exceptions from this include being on a mission, in a [Dungeon](Dungeons.md), in [The Depths](The_Depths.md), and etc.
         -   If an Authority Ensign kills another Authority Ensign member of equal or higher rank, they will be branded a traitor and **exiled**.
-        -   Being **[Exiled](Authority_Ensign.md#exile)** will make an Ensign lose all previously mentioned effects and benefits, although they will still keep their exclusive talents, weapons, outfits, and mantras that they gained. It will also remove the restriction on reputation, outfit crafting, and not being able to use chime of dwelling.
+        -   Being **[Exiled](Authority_Ensign.md#exile)** will make an Ensign lose all previously mentioned effects and benefits, although they will still keep their exclusive talents, weapons, outfits, and mantras that they gained. It will also remove the restriction on reputation but add a villain rep-cap with the authority, outfit crafting, respawn locations, and not being able to use chime of dwelling.
+        -   You can only spawn at merit.(It still prompts you to spawn at guild, ship or a town but will spawn you in merit regardless.)
     -   Authority Ensigns spawn directly and only in [Port Merit](Port_Merit.md), which is near [Fort Merit](Fort_Merit.md), and they are affiliated with [The Central Authority](The_Central_Authority.md).
 
 -   [Justicar](<Justicar_(Origin).md>): An origin centered around helping players, especially those who cannot defend themselves. It is the Voidwalker origin's counterpart.

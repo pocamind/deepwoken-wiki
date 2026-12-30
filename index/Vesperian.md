@@ -1,6 +1,6 @@
 ---
 title: Vesperian
-revid: 236829
+revid: 238747
 source: https://deepwoken.fandom.com/wiki/Vesperian
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Aspects]

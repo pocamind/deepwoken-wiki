@@ -1,6 +1,6 @@
 ---
 title: Amethyst (NPC)
-revid: 225494
+revid: 238752
 source: https://deepwoken.fandom.com/wiki/Amethyst_(NPC)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Adret NPCs, Individuals with She/her pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant]
@@ -59,6 +59,26 @@ Amethyst is located in a small opening of the mineshaft going up the [Songseeker
 </table>
 
 **Unlockable Dialogue:**
+
+**Company Enemy:**
+
+This dialogue is unlocked if the player has reached negative [Reputation](Reputation.md) with the [The Summer Company](The_Summer_Company.md).
+
+<table>
+<tbody>
+<tr>
+  <td>Begin Dialogue</td>
+</tr>
+<tr>
+  <td><i>*The <a href="Glossary.md#adret">Adret</a> glares at you.*</i> Hey! Don't go meddling with Company business in the mines, you hear? Or things will get ugly.</td>
+</tr>
+<tr>
+  <td>[End Dialogue]</td>
+</tr>
+</tbody>
+</table>
+
+**Ignition Delver:**
 
 This dialogue is unlocked if the player is an [Ignition Delver](Ignition_Delver.md).
 

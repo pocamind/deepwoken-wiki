@@ -1,6 +1,6 @@
 ---
 title: Clint
-revid: 231257
+revid: 238756
 source: https://deepwoken.fandom.com/wiki/Clint
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Etrean NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant]
@@ -64,6 +64,26 @@ Clint is located inside of the windmill at [Songseeker Wilds](Songseeker_Wilds.m
 </table>
 
 **Unlockable Dialogue:**
+
+**Company Enemy:**
+
+This dialogue is unlocked if the player has reached negative [Reputation](Reputation.md) with the [The Summer Company](The_Summer_Company.md).
+
+<table>
+<tbody>
+<tr>
+  <td>Begin Dialogue</td>
+</tr>
+<tr>
+  <td><i>*The gunslinger squints at your approach.*</i> Did my colleagues chase you up the window? You're below my paygrade, buddy. Buzz off.</td>
+</tr>
+<tr>
+  <td>[End Dialogue]</td>
+</tr>
+</tbody>
+</table>
+
+**Ignition Delver:**
 
 This dialogue is unlocked if the player is an [Ignition Delver](Ignition_Delver.md).
 

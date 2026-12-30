@@ -1,6 +1,6 @@
 ---
 title: Bandit Leader
-revid: 226203
+revid: 238760
 source: https://deepwoken.fandom.com/wiki/Bandit_Leader
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Enemies, Enemies that can wield Enchantments, Bandits, Ambush Enemies]
@@ -17,7 +17,7 @@ categories: [Enemies, Enemies that can wield Enchantments, Bandits, Ambush Enemi
 
 ## Description
 
-Bandit Leaders can only be found at [Erisia](Erisia.md) or [Summer Isle](Summer_Isle.md). They have a static spawn at the bandit village in Lower Erisia. They can be found in the following events:
+Bandit Leaders can only be found at [Erisia](Erisia.md) or [Summer Isle](Summer_Isle.md). They can be found in the following events:
 
 -   Bandit Ambush- 1 Bandit Leader and 2 Lowly Bandits
 -   Bandit Camp- 1 Bandit Leader and 2 Lowly Bandits

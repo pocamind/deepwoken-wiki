@@ -1,6 +1,6 @@
 ---
 title: Void Spire
-revid: 237661
+revid: 238745
 source: https://deepwoken.fandom.com/wiki/Void_Spire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Relics, Items, Spires]
@@ -40,6 +40,6 @@ The **Void Spire** is a reusable [Relic](Relics.md) similar in design to the [Ra
 -   The Void Spire can send people who were knocked before it was placed to The Depths.
 -   You can't place Void Spire in [the Interstice](The_Interstice.md).
 -   When put in [Voidsea](Voidsea.md), it inverts the normal colors.
--   In it's original design, the Void Spire allowed you to chase players killed within its radius into the Depths, forcing them into a long combat tag and being highlighted for the pursuers to be found. This was cut before the addition of the Void Spire to the game however.
+-   In its original design, the Void Spire allowed you to chase players killed within its radius into the Depths, forcing them into a long combat tag and being highlighted for the pursuers to be found. This was cut before the addition of the Void Spire to the game however.
 -   Void Spire can be placed in [the Depths](The_Depths.md), although it has no use.
 -   After completing [the Vat](The_Vat.md), you can trade 25 Void Spires and 10 to [The Gaunt Man](The_Gaunt_Man.md) to receive the [Curse of Void](Curse_of_Void.md) enchantment.

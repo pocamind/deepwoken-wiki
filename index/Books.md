@@ -1,6 +1,6 @@
 ---
 title: Books
-revid: 236314
+revid: 238759
 source: https://deepwoken.fandom.com/wiki/Books
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Items, Books]
@@ -22,7 +22,7 @@ Some books are obtained in specific areas only, and cannot be found outside of i
 -   Neatly Embelished Notebook: [Greathive Aratel](Greathive_Aratel.md).
 -   Operation 'Distant Light' Report: [Fort Merit](Fort_Merit.md).
 -   Operation 'Puppet Master' Report: [Fort Merit](Fort_Merit.md).
--   Ossuary Maintenance: [Greathive Aratel](Greathive_Aratel.md).
+-   Ossuary Maintenance: [Greathive Aratel](Greathive_Aratel.md), [Meteor Isle](Meteor_Isle.md).
 -   Our Fortress (Of Smoke And Steel): [Summer Isle](Summer_Isle.md).
 -   The Song of Fathoms / Oscillation: [Castle Light](Castle_Light.md), [Fort Merit](Fort_Merit.md).
 -   Strange Missives: [Greathive Aratel](Greathive_Aratel.md).
@@ -76,7 +76,7 @@ Currently there are 32 books and book collections:
 -   [O Pardoner of Mine](O_Pardoner_of_Mine.md) 419 words, 2m reading time.
 -   [Operation 'Distant Light' Report](<Operation_'Distant_Light'_Report.md>) 1,861 words, 9m reading time.
 -   [Operation 'Puppet Master' Report](<Operation_'Puppet_Master'_Report.md>) 865 words, 4m reading time.
--   [Ossuary Maintenance](Ossuary_Maintenance.md)
+-   [Ossuary Maintenance](Ossuary_Maintenance.md) 332 words, 1m reading time.
 -   [Our Fortress (Of Smoke And Steel)](<Our_Fortress_(Of_Smoke_And_Steel).md>)
 -   [The Song of Fathoms / Oscillation](The_Song_of_Fathoms_/_Oscillation.md): Playable on [Instruments](Instruments.md). ~2,600 words.
 -   [Strange Missives](Strange_Missives.md)

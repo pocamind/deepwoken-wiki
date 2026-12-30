@@ -1,6 +1,6 @@
 ---
 title: Ignacio
-revid: 235298
+revid: 238755
 source: https://deepwoken.fandom.com/wiki/Ignacio
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Canor NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, NPCs, NPCs located in the Eastern Luminant]
@@ -127,6 +127,24 @@ This dialogue is unlocked if the player has reached ally [Reputation](Reputation
 </tr>
 <tr>
   <td></td>
+  <td>[End Dialogue]</td>
+</tr>
+</tbody>
+</table>
+
+**Company Enemy:**
+
+This dialogue is unlocked if the player has reached negative [Reputation](Reputation.md) with the [The Summer Company](The_Summer_Company.md).
+
+<table>
+<tbody>
+<tr>
+  <td>Begin Dialogue</td>
+</tr>
+<tr>
+  <td><i>*The man shoots an annoyed glare your way.*</i> Don't mess with Company business, buddy. If you interrupt my work any further, I'll turn you into <a href="Glossary.md#canorian">Canorian</a> cheese in the blink of an eye myself. Go on your way now.</td>
+</tr>
+<tr>
   <td>[End Dialogue]</td>
 </tr>
 </tbody>
