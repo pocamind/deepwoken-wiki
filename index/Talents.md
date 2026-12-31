@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 238824
+revid: 238839
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -6414,6 +6414,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
     -   Prerequisites: Justcar's Mark, [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
 
 -   **Kindness** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Whenever you heal another player, heal 5 health yourself.
+    -   This has no cooldown, and procs for every tick of green healing you give to someone.
     -   Prerequisites: [Justicar](<Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<Justicar_(Origin).md#warder-path>)
 
 -   **Mark Mastery** \[Faction Talent, [Justicar](<Justicar_(Origin).md>) Exclusive\] - Reduce the amount of extra damage you receive while your ally is marked with the [Justicar's Mark](Status_Effects.md#justicars-mark) from 20% to 5%.

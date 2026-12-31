@@ -1,6 +1,6 @@
 ---
 title: YUM YUM BAR
-revid: 236591
+revid: 238827
 source: https://deepwoken.fandom.com/wiki/YUM_YUM_BAR
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Food]
@@ -37,3 +37,6 @@ It is a type of **Meat/Plant/Yum**.
 ### Effect
 
 When consumed, it replenishes 50% Stomach and 50% Water.
+
+  
+yum

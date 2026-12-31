@@ -1,6 +1,6 @@
 ---
 title: Bloodfouler
-revid: 235922
+revid: 238831
 source: https://deepwoken.fandom.com/wiki/Bloodfouler
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons that cannot be equipped on Silentheart, Weapons, Weapons with Talents, "Attunement-based Weapons", Weapons with Unique Criticals, Weapons with Unique Animations, Legendary Weapons, Heavy Weapons, Weapons of The Ministry]
@@ -60,7 +60,7 @@ Equipping the Bloodfouler grants its unique [weapon Talent](Talents.md#weapon-ta
 
 For the **standing** critical, the user moves forward in the direction they are facing doing a 360° sweep, striking the opponent and applying Blood Poisoning and briefly ragdolling them. The standing critical has the following stats: 1.4x scaled damage multiplier, inflicts 10% Blood Poisoning, and has a 1 second windup.
 
-For the **running** critical, the user rushes forward and performs a much quicker sweep before striking the opponent, applying Blood Poisoning. The running critical has the following stats: 1.15x scaled damage multiplier, inflicts 10% Blood Poisoning, has a 0.75 second windup is jump avoidable and deals 35+ posture
+For the **running** critical, the user rushes forward and performs a much quicker sweep before striking the opponent, applying Blood Poisoning. The running critical has the following stats: 1.15x scaled damage multiplier, inflicts 10% Blood Poisoning, has a 0.75 second windup is jump avoidable and DOES deal 35+ posture, however; this will never be beneficial as you cannot instantly Guardbreak with the Bloodfouler Critical.
 
 The cooldown for both criticals is **10 seconds**.
 

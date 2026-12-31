@@ -1,6 +1,6 @@
 ---
 title: "Jester's Garb"
-revid: 229779
+revid: 238837
 source: https://deepwoken.fandom.com/wiki/Jester's_Garb
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Outfits, Outfits with Talents, "Outfits with Non-exclusive Talents", Outfits with Exclusive Talents]
@@ -12,7 +12,7 @@ categories: [Unique Outfits, Outfits, Outfits with Talents, "Outfits with Non-ex
 |---|---|
 | caption | A lovely three-piece suit reminiscent of opulence, yet suggestions of prankish intention linger, woven within the argyle. At least if you make a fool of yourself, you're dressed for the part! |
 | tier | Unique |
-| crafting_req | x7 Cloth, x5 Fiber, x10 VIbrant Gem |
+| crafting_req | x7 Cloth, x5 Fiber, x10 Vibrant Gem |
 | price | 400 |
 | stat_req | Power 12 |
 | bankable | Yes |

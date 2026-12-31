@@ -1,6 +1,6 @@
 ---
 title: Boundary (Vow of Iron)
-revid: 228278
+revid: 238840
 source: https://deepwoken.fandom.com/wiki/Boundary_(Vow_of_Iron)
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Vow of Iron Exclusive, Mechanics]
@@ -25,8 +25,8 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 ## List of Boundaries
 
 | 
- | Boundary | Image | Map Location |
-| --- | --- | --- | --- |
+ | Boundary | Image | Map Location | Notable Feature |
+| --- | --- | --- | --- | --- |
 | 
 
  | Aratel Temple  
@@ -34,7 +34,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Aratel Wilderness  
@@ -42,7 +42,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Blade Temple  
@@ -50,7 +50,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Crypt Log  
@@ -58,7 +58,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Estate Blue  
@@ -66,7 +66,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | [Etris Flask](Etris_Flask.md), [Frost Gauntlets](Frost_Gauntlets.md) and Power 15 Jobs to [Etris](Etris.md) |
 | 
 
  | Estate  
@@ -74,7 +74,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | [Etris Flask](Etris_Flask.md) |
 | 
 
  | Etrea Home  
@@ -82,7 +82,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | Closest boundary to Etris |
 | 
 
  | Ferrymans Watch  
@@ -92,7 +92,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
 (Start at the side of the island with the boat spawner and Petris. Head straight towards Ferryman, turn right, then go into the ruined tower.)
 
- |
+ | Quick access to [The Ferryman](The_Ferryman.md) |
 | 
 
  | Fish Hut  
@@ -100,7 +100,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Golden Rat Den  
@@ -108,7 +108,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | Quick access to [Dravik, The Rat King](Dravik,_The_Rat_King.md) |
 | 
 
  | Hidden Authority Camp  
@@ -116,7 +116,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Hidden Cave  
@@ -124,7 +124,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | Strange Sigil at the Entropy Catalyst |
 | 
 
  | Hive Cave  
@@ -134,7 +134,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
 (The boundary is located underneath the Lordsgrove.)
 
- |
+ | N/A |
 | 
 
  | Hive Statue  
@@ -142,7 +142,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Legion Camp  
@@ -150,7 +150,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Legion Ship  
@@ -158,7 +158,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | Quick access to [General Titus Juventius](General_Titus_Juventius.md) |
 | 
 
  | Log  
@@ -166,7 +166,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | [Pleeksty's Inferno](<Pleeksty's_Inferno.md>) in Saramaed Summit |
 | 
 
  | Merit Keep  
@@ -174,7 +174,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Merit Town  
@@ -182,14 +182,14 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | [Meteor Isle](Meteor_Isle.md) | 
 
  | 
 
- |
+ | Quick access to a job board for [The Starswept Valley](The_Starswept_Valley.md) and [Bluster Rift](Bluster_Rift.md) |
 | 
 
  | Miner Cave  
@@ -197,7 +197,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Miner's Landing Inn  
@@ -205,7 +205,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Moon Boundary  
@@ -215,7 +215,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
 (You can go to the small land patch below the [Viridian Sanctuary Ruins](Viridian_Sanctuary_Ruins.md) and essentially sail straight from there. You also may be able to see a shadow of Moon's Eyrie from said land patch)
 
- |
+ | Quick access to the [Moon's Eyrie](<Moon's_Eyrie.md>) |
 | 
 
  | Paw  
@@ -223,7 +223,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | Quick access to [The Monkey's Paw](<The_Monkey's_Paw.md>) |
 | 
 
  | Prison Tower  
@@ -231,7 +231,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Scarlet Citadel  
@@ -239,7 +239,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | [Etris Flask](Etris_Flask.md) |
 | 
 
  | Songseeker Bell  
@@ -247,7 +247,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Songseeker Church  
@@ -255,7 +255,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Songseeker Mines  
@@ -263,7 +263,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Summer Abandoned Building  
@@ -271,7 +271,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | Strange Sigil in the Abandonned Building |
 | 
 
  | Summer Castle  
@@ -279,7 +279,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | Summer Inn  
@@ -287,7 +287,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | N/A |
 | 
 
  | [Temple of Mur](Temple_of_Mur.md) | 
@@ -296,7 +296,7 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
 (To reach the boundary, enter the Temple of Mur, turn right, then follow the path down the stairs.)
 
- |
+ | Quick access to the [Shogun of the Prophet's Guard (Temple of Mur)](<Shogun_of_the_Prophet's_Guard_(Temple_of_Mur).md>) |
 | 
 
  | Trial  
@@ -304,4 +304,4 @@ Boundaries are the way for the player to teleport in and out of [the Cerebral Sp
 
  | 
 
- |
+ | Quick access to the [Trial of One](Trial_of_One.md) |
