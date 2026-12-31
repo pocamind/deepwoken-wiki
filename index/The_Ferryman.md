@@ -1,6 +1,6 @@
 ---
 title: The Ferryman
-revid: 238102
+revid: 238807
 source: https://deepwoken.fandom.com/wiki/The_Ferryman
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [NPCs, Humanoid Bosses, Bosses, Voiced Characters]
@@ -90,7 +90,7 @@ _For a visual guide consider watching [this video](https://youtu.be/HWThb2Qrn-I)
  |
 | 
 
-**Lightning Strikes**  
+**Ferryman's Strike**  
 (★☆☆)
 
  | The Ferryman spins around, triggering a long attack opportunity while raining down multiple bolts of thunder from the skies upon the battlefield, dealing high damage and an incredibly long stun to anybody hit.

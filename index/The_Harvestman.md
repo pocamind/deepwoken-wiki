@@ -30,7 +30,7 @@ This page contains content that is only present within, or obtainable from, the 
 
 The Harvestman is a [Hallowtide](Hallowtide.md) [World Boss](Bosses.md#world-bosses) that spawns in [the Harvest Ritual](The_Harvest_Ritual.md), accessible by his [World Event](World_Events.md) every 30 minutes at XX:22 and XX:52.
 
-He is a towering scarecrow made from dried straws of [Ichorgrass](Ichorgrass.md)[\[2\]](#cite-note-2), donning a long, ragged black robe tied together by a red cloth, alongside a cloak with pumpkin shoulder pads and numerous layers of tattered cloth. His head is a pile of straw emanating an orange glow, while having a radiating yellow halo at floating above it. He also has a second pair of mechanical arms. It is believed that he originates from the star known as the Ardenstar.[\[1\]](#cite-note-hh-1)
+He is a towering scarecrow made from dried straws of [Ichorgrass](Ichorgrass.md)[\[2\]](#cite-note-2), donning a long, ragged black robe tied together by a red cloth, alongside a cloak with pumpkin shoulder pads and numerous layers of tattered cloth. His head is a pile of straw emanating an orange glow, while having a radiating yellow halo at floating above it. He also has a second pair of mechanical arms. It is believed that he originates from the star known as the [Ardenstar](Ardenstar.md).[\[1\]](#cite-note-hh-1)
 
 Unlike all bosses, this boss involves a unique gimmick where the player is only allowed to fight using the [Pumpkin Pitch](Pumpkin_Pitch.md) Mantra. This boss is intended to be fought like a bullet hell, where the only way to avoid attacks is to move around them.
 

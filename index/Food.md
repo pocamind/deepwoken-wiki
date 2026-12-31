@@ -152,14 +152,14 @@ Health Regeneration +25% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfi
 |   
 [Deep Gem Gummies](Deep_Gem_Gummies.md) | +35% Stomach  
 +35% Water  
-Brain +40% | Generic | [Kyrsmas](Kyrsmas.md) Exclusive |
+Deep Gem Effectiveness +40% | Generic | [Kyrsmas](Kyrsmas.md) Exclusive |
 |   
 [Dentifilo](Dentifilo.md) | +5% Stomach  
 +2% Water | Generic | Foraged from the grass and ground |
 |   
 [Dread Filet](Dread_Filet.md) | +50% Stomach  
 +20% Water  
-Throat +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+Taunt & Command: Fight duration +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
 1 [Dread Flesh](Dread_Flesh.md) |
 |   
 [Dread Flesh](Dread_Flesh.md) | +50% Stomach  
@@ -222,12 +222,12 @@ Deep Gem Effectiveness +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCam
 |   
 [Heavy Steak](Heavy_Steak.md) | +100% Stomach  
 +15% Water  
-Scale +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+PEN Resistance +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
 1 [Raw Heavy Meat](Raw_Heavy_Meat.md) |
 |   
 [Kyrsan Gingerbread](Kyrsan_Gingerbread.md) | +35% Stomach  
 +35% Water  
-Scale +40% | Generic | [Kyrsmas](Kyrsmas.md) Exclusive |
+PEN Resistance +40% | Generic | [Kyrsmas](Kyrsmas.md) Exclusive |
 |   
 [Kyrsdog](Kyrsdog.md) | +50% Stomach  
 +20% Water | Meat | 1 [Bread](Bread.md)  
@@ -290,14 +290,14 @@ Weapon Damage +20% | Plant | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](C
 |   
 [Pumpkin Pie](Pumpkin_Pie.md) | +50% Stomach  
 +20% Water  
-Heal +35% | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+Health Regeneration +35% | Generic | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
 1 [Egg](Egg.md) / [Thresher Egg](Thresher_Egg.md)  
 1 [Gathered Wheat](Gathered_Wheat.md)  
 2 [Pumpkins](Pumpkin.md) |
 |   
 [Primal Cutlet](Primal_Cutlet.md) | +50% Stomach  
 +20% Water  
-Strength +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
+Weapon Posture +15% | Meat | (@ [Campfire](Campfire_Pit.md) [CraftingCampfire](Campfire_Pit.md))  
 1 [Primal Slab](Primal_Slab.md) |
 |   
 [Primal Slab](Primal_Slab.md) | +75% Stomach  

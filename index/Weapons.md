@@ -1,6 +1,6 @@
 ---
 title: Weapons
-revid: 238380
+revid: 238805
 source: https://deepwoken.fandom.com/wiki/Weapons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons]
@@ -14862,9 +14862,9 @@ Pressing Y will change your stance, changing the way you wield your weapon.
 -   **Weight:** Posture damage dealt. Weapons deal 10% more posture damage when two-handed.
 -   **Range:** The reach of a weapon.
     -   Weapon range comes in 2 forms: **Sweep** (most melees), and **Lunge** (piercing weapons, such as rapiers and spears, and also bows)
-    -   Both **Sweep** and **Lunge** have a "rectangular" hitbox, with the difference between the two being how they're calculated. **Sweep** first does a spherical check around the attacker, and then calculates a rectangle inside said sphere, from the attacker's root to the edges of said sphere. Due to this, the horizontal reach of sweep scales with your range. **Lunge** on the other hand seems to have a set width.
-    -   The formula for forward range on a weapon is: Range in studs \= 3.25 + Range {\\displaystyle {\\text{Range in studs}}=3.25+{\\text{Range}}} {\\displaystyle {\\text{Range in studs}}=3.25+{\\text{Range}}} (+ 0.1 studs if Lunge)
-    -   When M1ing 2+ targets, your hitbox is reduced by 1.5 studs (~1.75 if Lunge).
+    -   Both **Sweep** and **Lunge** have a "forward" hitbox, with the difference between the two being how they're calculated. **Sweep** does 2 spherical checks forward of the attacker [\[1\]](#cite-note-1). **Lunge** on the other hand has 2 rectangular checks[\[2\]](#cite-note-1-2)
+    -   The formula for forward range on a weapon is: Range in studs \= 3.25 + Range {\\displaystyle {\\text{Range in studs}}=3.25+{\\text{Range}}} {\\displaystyle {\\text{Range in studs}}=3.25+{\\text{Range}}}
+    -   When M1ing a target, your hitbox is reduced by 1.5 studs (~1.75 if Lunge) if landed upclose. This is because your M1 is actually comprised of 2 hitboxes[\[3\]](#cite-note-0-3), where your 2nd one disappears if your 1st one catches a target.
 -   **Swing Speed:** Speed multiplier of basic weapon attacks (M1s), in reference to the default [Sword](<Sword_(weapon).md>) swing speed of 1x.
     -   Flourishes have a set 1x swing speed and 0.1s endlag, regardless of the weapon's swing speed. Weapon endlag is counted towards the flourish (e.g. 0.1 + 0.05s from Chorus of Agonies = 0.15s)
     -   Aerial attacks follow your weapon's swing speed.
@@ -29707,9 +29707,11 @@ Swing speed in Deepwoken is calculated as a multiplier of the base values. Howev
 
 The base formula for swing speed is as follows:
 
-AttackWindup \= 0.475 SwingSpeed {\\displaystyle {\\text{AttackWindup}}={\\frac {0.475}{\\text{SwingSpeed}}}} {\\displaystyle {\\text{AttackWindup}}={\\frac {0.475}{\\text{SwingSpeed}}}}, where 'AttackWindup' is the time it takes for your m1 to actually land
+AttackWindup \= 0.475 SwingSpeed {\\displaystyle {\\text{AttackWindup}}={\\frac {0.475}{\\text{SwingSpeed}}}} {\\displaystyle {\\text{AttackWindup}}={\\frac {0.475}{\\text{SwingSpeed}}}}, where 'AttackWindup' is the time it takes for your m1 to actually land.
 
-AttackDuration \= 0.7 SwingSpeed + Endlag {\\displaystyle {\\text{AttackDuration}}={\\frac {0.7}{\\text{SwingSpeed}}}+{\\text{Endlag}}} {\\displaystyle {\\text{AttackDuration}}={\\frac {0.7}{\\text{SwingSpeed}}}+{\\text{Endlag}}}, where 'AttackDuration' is the time it takes from start to finish, before another M1 can start
+This can be pretty inconsistent, as hitting from a range will delay it[\[3\]](#cite-note-0-3), alongside the game just being really slow. 0.475/swing is when the "airswing" VFX appears, making it the most consistent formula.
+
+AttackDuration \= 0.7 SwingSpeed + Endlag {\\displaystyle {\\text{AttackDuration}}={\\frac {0.7}{\\text{SwingSpeed}}}+{\\text{Endlag}}} {\\displaystyle {\\text{AttackDuration}}={\\frac {0.7}{\\text{SwingSpeed}}}+{\\text{Endlag}}}, where 'AttackDuration' is the time it takes from start to finish, before another M1 can start.
 
 ### Miscellaneous
 
@@ -29752,9 +29754,15 @@ m is your current stat and r is your weapon's requirements [calculator here](htt
 -   The [Saintsblade](Oath%253A_Saintsworn.md#saintsblade), [Sovereign Bangle](Oath%253A_Blightsurger.md#sovereign-bangle), [Metal Greatsword](Metal_Greatsword.md), [Handcuffs](Handcuffs.md), and [Formless Shard](Formless_Shard.md) are the only weapons to lack a scaling stat. To make up for this, Saintsblade, Metal Greatsword, and Sovereign Bangle have very high base damage; Formless Shard and Handcuffs on the other hand...
     -   The above weapons are also the only weapons in the game that do not naturally benefit from [Proficiency](Traits.md#proficiency)'s weapon scaling increase buff. Scaling Rings will still benefit from your Proficiency even on these weapons, however.
 -   Medium has both the highest individual weapon count, as well as the highest amount of weapon categories, out of all three weapon stats.
--   Despite the base (1x) SwingSpeed attack duration displaying as 0.6s, it is actually 0.7s; This means that the game either has a hidden extra endlag added on M1s, or it is not calculated correctly.
+-   Despite the base (1x) SwingSpeed attack duration displaying as 0.6s, it is actually 0.7s; This means that the game either has a hidden extra endlag added on M1s, or it is not calculated correctly. Despite this, greycasting when your M1 feints are on cooldown only waits 0.575s (x1 swingspeed) from the start of the M1, rather than 0.6s.
 -   Your own hurtbox (the one that counts you as a target) is affected by animations, meaning that, when attacking, an enemy's range against you is technically increased. This also somewhat makes some weapons worse to use compared to others.
--   Lunge used to be shorter in front compared to Sweep range, slowly going from 1+ to 1 to 0.25 studs shorter, and eventually 0.1 studs longer than sweep on the same number value. It was supposedly "fixed" a grand total of 3 times, on the following updates: 25th of August 2023, 15th of December 2023, and 1st of November 2025, with a 4th update on the 15th of December 2026 increasing most spears' range by +0.5, and shadow-patching the range bug on top of it.
+-   Lunge used to be shorter in front compared to Sweep range, slowly going from 1+ to 1 to 0.25 studs shorter. It was supposedly "fixed" a grand total of 3 times, on the following updates: 25th of August 2023, 15th of December 2023, and 1st of November 2025, with a 4th update on the 15th of December 2026 increasing most spears' range by +0.5.
 -   Your M1's hitbox can actually get delayed by how far you are from your target, for some reason. Notably, an 8 range sword can swing up to 0.1s later if you hit a target near the edge of your hitbox.
--   The "Shot" attack (from rifles and dual guns) can increase in range by 0.25 studs if you tilt your camera slightly left/right from your target, instead of directly looking at them. This is most likely a bug. Additionally, calculating shot range is way different from sweep/lunge, as there is a (moderately low) chance of your shooting M1s to be longer, even by looking directly at your opponent.
--   The flourish range on dual guns changes depending on either the weapon's range or the weapon itself. Through testing, a dragoon (11 range) had a flourish range of 12 studs, whereas a repeater (12 range) had a flourish range of 10 studs.
+-   The "Shot" attack (from rifles and dual guns) and Rapier/Spear hitboxes can increase in range if you tilt your camera slightly left/right from your target, instead of directly looking at them. This is because lunge hitboxes are rectangular[\[2\]](#cite-note-1-2)
+-   The flourish range on dual guns changes depending on either the weapon's range or the weapon itself, although it seems hardcoded. Through testing, a dragoon (11 range) had a flourish range of 12 studs, whereas a repeater (12 range) had a flourish range of 10 studs.
+
+## References
+
+1.  [↑](#cite-ref-1)
+2.  ↑ [2.0](#cite-ref-1-2-0) [2.1](#cite-ref-1-2-1)
+3.  ↑ [3.0](#cite-ref-0-3-0) [3.1](#cite-ref-0-3-1)

@@ -1,6 +1,6 @@
 ---
 title: Dungeons
-revid: 230821
+revid: 238796
 source: https://deepwoken.fandom.com/wiki/Dungeons
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mechanics, Dungeons, Locations]

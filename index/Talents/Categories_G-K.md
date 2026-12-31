@@ -780,7 +780,7 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
         -   This Stealth multiplier affects the [Obvious](../Boons_and_Flaws.md#obvious) Flaw's -20% Stealth and [Sly](../Boons_and_Flaws.md#unlockable-boons) Boon's +15% Stealth, with the former reducing your starting Stealth by -24.
     -   Gain bonus climb height when climbing on all kind of [surfaces](../Terrains.md), not only wooden ones.  
         
-    -   Tags: \[Innate • Race Talent\] \[[Felinor](../Felinor.md)\] \[Aspect\] \[Mobility\]
+    -   Tags: \[Innate • Race Talent\] \[[Felinor](../Felinor.md)\] \[Aspect\] \[Climb\] \[Mobility\]
 
 -   **Deepfolk**: [Ganymede](../Ganymede.md) - The secrets of the Deep are easier for you to unravel. Your mind is sturdier against its effects, as well as using less Knowledge in Knowledge exchanges.
     -   Grants a 1.2x Sanity gain multiplier, affecting all sources of maximum Sanity increases.
@@ -1098,7 +1098,7 @@ Talents granted from your [Aspect](../Aspects.md). If you are playing the [Vow o
         
     -   Mutual Exclusives: [Amplified Rage](../Talents.md#amplified-rage)  
         
-    -   Tags: \[Thundercall\] \[Mobility\]
+    -   Tags: \[Thundercall\] \[Climb\] \[Mobility\]
 
 -   **Amplified Rage** \[Common Talent\] - Amped now grants you an additional +10% weapon damage. Also self-damage and cooldown by 3x.
     -   Increases **[Amped](../Status_Effects.md#amped)**'s weapon damage buff from +10% to +20%.

@@ -1482,7 +1482,7 @@ _Not to be confused of [the Talent](../Talents.md#the-path-unveiled-talent) of t
         
     -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward  
         
-    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Range\]
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Range\] \[Running Attack\] \[Weapon Attack\]
 
 -   **Swiftfoot** \[Faction Talent\] - Reduce all slows you recieve by 10%.
     -   Prerequisites: [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward  
@@ -1502,7 +1502,7 @@ _Not to be confused of [the Talent](../Talents.md#the-path-unveiled-talent) of t
         
     -   Prerequisites: [Justicar's Mark](../Talents.md#justicars-mark), [Justicar](<../Justicar_(Origin).md>) Origin, promotion reward from the [Warder Path](<../Justicar_(Origin).md#warder-path>)  
         
-    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Mantra\]
+    -   Tags: \[[Justicar](<../Justicar_(Origin).md>)\] \[Mantra\] \[Support\]
 
 ### Thief
 

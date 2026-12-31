@@ -883,6 +883,10 @@
     "to": "Deepwoken OST",
     "fragment": "Catwhisker"
   },
+  "Cauterize": {
+    "to": "Hybrid Abilities",
+    "fragment": "Cauterize"
+  },
   "Ceaseless Slashes": {
     "to": "Attunement-less",
     "fragment": "Ceaseless Slashes"
@@ -1044,6 +1048,10 @@
   },
   "Combat Training": {
     "to": "Training Mode"
+  },
+  "Combustion Tide": {
+    "to": "Hybrid Abilities",
+    "fragment": "Combustion Tide"
   },
   "Command Division": {
     "to": "Authority Ensign",
@@ -1863,6 +1871,10 @@
     "to": "Hybrid Abilities",
     "fragment": "Flashfire Sweep"
   },
+  "Flashfusion": {
+    "to": "Hybrid Abilities",
+    "fragment": "Flashfusion"
+  },
   "Flask of Agility": {
     "to": "Attribute Flasks",
     "fragment": "Flask of Agility"
@@ -1956,6 +1968,10 @@
   "Frigate": {
     "to": "Ships & Sailing",
     "fragment": "List of Ships"
+  },
+  "Frigid Embrace": {
+    "to": "Hybrid Abilities",
+    "fragment": "Frigid Embrace"
   },
   "Friid": {
     "to": "Friid, Master of Gale"
@@ -3461,6 +3477,10 @@
   "Nostor": {
     "to": "Nostor, Master of Shadow"
   },
+  "Numbing Adagio": {
+    "to": "Hybrid Abilities",
+    "fragment": "Numbing Adagio"
+  },
   "OG": {
     "to": "Deepwoken OG"
   },
@@ -3700,6 +3720,10 @@
   },
   "Pips": {
     "to": "Equipment"
+  },
+  "Pirouette": {
+    "to": "Hybrid Abilities",
+    "fragment": "Pirouette"
   },
   "Pistol": {
     "to": "Pistols"
@@ -4028,6 +4052,10 @@
   },
   "Rifles": {
     "to": "Category:Rifles"
+  },
+  "Rime Rising": {
+    "to": "Hybrid Abilities",
+    "fragment": "Rime Rising"
   },
   "Rimefall": {
     "to": "Seasons",

@@ -246,8 +246,9 @@ Not to be confused with Talents that have a weapon requirement, these Talents wi
     -   Each stack is counted separately from eachother with their own durations. Stack gain has a 1.5 second cooldown.
     -   [Desmos calculator](https://www.desmos.com/calculator/qlbcvgz9yr)
 
--   Corporeal Dissolution: [Black Death](../Black_Death.md) - Applies [Wither](../Status_Effects.md#wither) on any weapon attack that drains Ether, and scales on the amount of Ether drain.
+-   Corporeal Dissolution: [Black Death](../Black_Death.md) - Any attacks that drain ether now [withers](../Status_Effects.md#wither) them based on the amount of drain as well.
     -   This is capped at 10 Wither per proc.
+    -   Only applies on Mantras and weapon attacks.
 
 -   Cruel Counter: [Krulian Knife](../Krulian_Knife.md) - When using your initial charge up on your Krulian Knife, if you interrupt someone's attack with it apply Cruel Counter on them, massively increasing the damage they take from your critical attacks.
     -   If you interrupt someone's attack with the shock from your [Krulian Charge](../Krulian_Knife.md) critical, apply the Cruel Counter status effect to your opponent, increasing all damage taken by critical attacks for 20 seconds.
