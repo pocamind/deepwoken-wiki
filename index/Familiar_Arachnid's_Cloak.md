@@ -1,6 +1,6 @@
 ---
 title: "Familiar Arachnid's Cloak"
-revid: 236267
+revid: 238809
 source: https://deepwoken.fandom.com/wiki/Familiar_Arachnid's_Cloak
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Unique Outfits, Event Only Content]
@@ -45,7 +45,7 @@ This Outfit costs 5,000 and requires five (5) [Cloth](Cloth.md), five (5) [Fiber
 
 This Outfit has 3500 durability and grants +20% Physical resistance ResistancePhysical, +15% Elemental resistance [ResistanceElemental](Attunements.md), +10% Shadow Armor [ResistanceShadowcast](Shadowcast.md), and +40% Ether Regen [IconEther](Ether.md). Additionally, it provides the [Arachnid Surge](Talents.md#arachnid-surge) Talent.
 
--   Because related resistances from non-[Equipment](Equipment.md) stat sources are combined multiplicatively, and not additively, the total resistances are: 20% Physical ResistancePhysical, 23.5% Shadowcast [ResistanceShadowcast](Shadowcast.md), 15% Elemental [ResistanceBloodrend](Bloodrend.md) [ResistanceFlamecharm](Flamecharm.md) [ResistanceFrostdraw](Frostdraw.md) [ResistanceGalebreathe](Galebreathe.md) [ResistanceIronsing](Ironsing.md) [ResistanceThundercall](Thundercall.md)..
+-   Because related resistances from non-[Equipment](Equipment.md) stat sources are combined multiplicatively, and not additively, the total resistances are: 20% Physical ResistancePhysical, 23.5% Shadowcast [ResistanceShadowcast](Shadowcast.md), 15% Elemental [ResistanceBloodrend](Bloodrend.md) [ResistanceFlamecharm](Flamecharm.md) [ResistanceFrostdraw](Frostdraw.md) [ResistanceGalebreathe](Galebreathe.md) [ResistanceIronsing](Ironsing.md) [ResistanceThundercall](Thundercall.md).
 
 The [Arachnid Surge](Talents.md#arachnid-surge) Talent grants a Talent tool that upon activation gives you a brief window of very powerful climbing, at the cost of wearing out your ankles. This gives you a heavy slow after Arachnid Surge ends.
 
