@@ -1,6 +1,6 @@
 ---
 title: Void Spire
-revid: 238745
+revid: 238823
 source: https://deepwoken.fandom.com/wiki/Void_Spire
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Relics, Items, Spires]
@@ -35,7 +35,7 @@ The **Void Spire** is a reusable [Relic](Relics.md) similar in design to the [Ra
 -   Void Spire can be placed in [Chime of Conflict](Chime_of_Conflict.md), but it won't function against the opponent.
 -   Void Spire is one of the two [Relics](Relics.md) that has infinite uses. The other one being [Rain Spire](Rain_Spire.md).
 -   The theme that plays in the Void Spire is the same one that plays in the [Fragments of Self](Fragments_of_Self.md), that being _The End._ by Naktigonis.
--   Similarly to the Void Spire, when trying to place it during its cooldown, dialogue appears saying "The Spire has not yet reformed."
+-   Similarly to the Rain Spire, when trying to place it during its cooldown, dialogue appears saying "The Spire has not yet reformed."
 -   Void Spire isn't placeable in Towns. When attempting to do so, dialogue appears saying "You cannot conjure this Spire here."
 -   The Void Spire can send people who were knocked before it was placed to The Depths.
 -   You can't place Void Spire in [the Interstice](The_Interstice.md).

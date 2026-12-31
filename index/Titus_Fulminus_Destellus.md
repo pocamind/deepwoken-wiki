@@ -1,6 +1,6 @@
 ---
 title: Titus Fulminus Destellus
-revid: 234877
+revid: 238822
 source: https://deepwoken.fandom.com/wiki/Titus_Fulminus_Destellus
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Khan NPCs, Individuals with He/him pronouns, Pathfinder Exclusive, Humanoid Bosses, Enemies, NPCs, Bosses, Enemies with Oaths, The Hundred Legions Enemies, Humanoids with Unobtainable Outfits]
@@ -58,6 +58,7 @@ Upon his capture, he intentionally let his guard down to get captured by [Sentin
 -   These moves are typically slow and can often lead to the player missing a parry.
 -   Because he has the effect of Commander's Rage and throughout the entire second phase, this attack becomes Unparryable being telegraphed.
 -   If in Commander's Rage his basic attacks will apply wither, blightshock and deal 20 posture.
+-   Knocks back enemies regardless if parried.
 
 -   𓆩✧𓆪 Parryable
 -   ⛊ Blockable
@@ -140,6 +141,7 @@ Parry
 
 -   This move can cause debris to fall.
 -   Titus does not need to activate this move to enter Sovereign State but him using it will put him in Sovereign State.
+-   Knocks enemies back even if parried.
 
 _Uses Telegraph_
 

@@ -1,6 +1,6 @@
 ---
 title: Talents
-revid: 238735
+revid: 238824
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
@@ -5116,6 +5116,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Shadow Travel** \[Rare Talent\] - Teleport to a location in exchange for Ether cost. Certain ranges will require a health sacrifice. Be careful as this technique can prove lethal to the user.
     -   Grants a Talent tool that allows you to turn into a shadow and fly towards your set cursor location. This will consume Ether and Health based on the distance travelled.
     -   Deals 0.25 self damage damage per stud teleported. If your travel distance is less than 300 studs, you will not take damage however. This **can** kill you if you don't have enough health to survive the teleport. The self damage can be reduced through [Deepscorn Casque](Deepscorn_Casque.md)'s [Already Dead](#already-dead) Talent.
+        -   The self damage does not affect regular armor, but does deplete natural armor.
     -   Drains 100 Ether on use, with each stud travelled increasing this Ether cost by 0.2.
     -   The maximum distance you can travel is based on your Ether. Subtract your Ether by 100 and multiply the result by 5 to get the maximum amount of studs you can travel.
     -   Studs teleported calculations are directly based on your starting position (where you **casted** Shadow Travel) and your end position, meaning that height and length aren't calculated separately.
