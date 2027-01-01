@@ -1,6 +1,6 @@
 ---
 title: Glossary
-revid: 238766
+revid: 238863
 source: https://deepwoken.fandom.com/wiki/Glossary
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Encyclopedia, Mechanics]
@@ -253,7 +253,7 @@ Dialogue: [Hiri](Hiri.md), [Liviu](Liviu.md) | Books: [O Pardoner of Mine](O_Par
 
 -   The highest form of government within the [Lullaby Isles](#the-lullaby-isles), consisting of a handful of the greatest philosophical, theological, and academic members of the [Lullaby Isles](#the-lullaby-isles). Their purpose is to put the Lady [Confessor's](#the-lady-confessor) decrees into action and ensure the operations within the [Echelon](#the-echelon) and wider archipelago run smoothly.
 
-Dialogue: | Books: [Strange Missives](Strange_Missives.md) | Glossary Entries: [The Echelon](#the-echelon)
+Dialogue: | Books: [Neatly Embelished Notebook](Neatly_Embelished_Notebook.md), [Strange Missives](Strange_Missives.md)| Glossary Entries: [The Echelon](#the-echelon)
 
 ### The Sovereign Drallis Ehr
 

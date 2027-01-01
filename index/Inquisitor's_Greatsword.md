@@ -1,6 +1,6 @@
 ---
 title: "Inquisitor's Greatsword"
-revid: 234861
+revid: 238860
 source: https://deepwoken.fandom.com/wiki/Inquisitor's_Greatsword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Authority Faction Item, Weapons, Weapons with Talents, Greatswords, Heavy Weapons, Weapons of The Central Authority]
