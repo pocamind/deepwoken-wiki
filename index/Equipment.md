@@ -1,12 +1,14 @@
 ---
 title: Equipment
-revid: 238730
+revid: 238852
 source: https://deepwoken.fandom.com/wiki/Equipment
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Stub pages with reason, StubPages, In progress with reason, InProgressPages, Equipment, In progress with VOI reason]
 ---
 
 # Equipment
+
+_Need help editing? Go to [this page](Equipment/Editing.md)._
 
 Inprogress-temp
 
@@ -556,7 +558,7 @@ _+Talent: [**Jester's Ruse**](Talents.md#jesters-ruse)_
 [Tillian's](#tillians-beret) & [Jester's](#jesters-beret) |
 |   
 [Kyrsmas Hat](Kyrsmas_Hat.md)  
-(**Limited Time Event**)  
+(**Kyrsmas**)  
 (**Unique**) | +10 Health IconHealth  
 +1 Posture [IconPosture](Combat_Mechanics.md#posture)  
 +1 Legendary Pip [PipsLegendaryEEHP](Equipment.md#pips) | N/A |
@@ -732,6 +734,12 @@ _+Talent: [**Simmerbloom**](Talents.md#simmerbloom)_
 Head: [Smith's Bandana](<Smith's_Bandana.md>)  
 Arms: [Smith's Gloves](<Smith's_Gloves.md>)  
 Face: [Smith's Goggles](<Smith's_Goggles.md>) |
+|   
+[Sparkler Headband](Sparkler_Headband.md)  
+(**Kyrsmas**)  
+(**Mythical**) | +12 Health IconHealth  
++1 Posture [IconPosture](Combat_Mechanics.md#posture)  
++1 Legendary Pip [PipsLegendaryEEHP](Equipment.md#pips) | N/A |
 |   
 [Specialist Helmet](Specialist_Helmet.md)  
 (**Styles**)  
@@ -2864,10 +2872,6 @@ Cannot deal more than 70% of a player's maximum health in one sheathe.
 +2% Elemental Armor [ResistanceElemental](Attunements.md)  
 +2% Ice Armor [ResistanceFrostdraw](Frostdraw.md)  
 +2% Wind Armor [ResistanceGalebreathe](Galebreathe.md) |
-
-  
-
-re
 
 ## Trivia
 

@@ -2117,7 +2117,7 @@
   },
   "5126": {
     "title": "Equipment",
-    "lastrevid": 238730
+    "lastrevid": 238852
   },
   "5135": {
     "title": "Discussion Moderators",
@@ -10238,5 +10238,9 @@
   "27803": {
     "title": "Ardenstar",
     "lastrevid": 238748
+  },
+  "27823": {
+    "title": "Equipment/Editing",
+    "lastrevid": 238843
   }
 }
