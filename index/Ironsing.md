@@ -1,6 +1,6 @@
 ---
 title: Ironsing
-revid: 232318
+revid: 238885
 source: https://deepwoken.fandom.com/wiki/Ironsing
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -555,7 +555,7 @@ Metal [ResistanceIronsing](Ironsing.md) + [Bleed](Status_Effects.md#bleed)
 
 **Effect:** _Form a large spiky iron rod before slamming it down forwards._
 
--   Has a base damage of 35/38.5/42/45.5/49 per level with innate [Bleed](Status_Effects.md#bleed) damage and 2.75 Ironsing scaling.
+-   Has a base damage of 20/23.5/27/30.5/34 per level with innate [Bleed](Status_Effects.md#bleed) damage and 2.75 Ironsing scaling.
 -   Deals 16.5 posture damage at levels 1-4, guard breaks at level 5.
 -   Has a windup of 0.73 seconds with a cooldown of 18 seconds.
 -   Has 9.18X PvE scaling (58.6 DMG + 17.5 [Bleed](Status_Effects.md#bleed) PVP, 537.98 DMG + 161.4 [Bleed](Status_Effects.md#bleed) PVE)

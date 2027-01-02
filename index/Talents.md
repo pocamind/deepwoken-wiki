@@ -1,9 +1,9 @@
 ---
 title: Talents
-revid: 238839
+revid: 238891
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
+categories: [Pages where template include size is exceeded, In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
 ---
 
 # Talents
@@ -6085,187 +6085,276 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Overcharm\] \[Weapon Attack\]
 
-## Temporary
-
 ### Transitory Vitality
 
--   _Sow and Mend_ \[Rare Talent, Bloodrend\] - Sacrifice 35% of your blood for [temporary health](Status_Effects.md#temporary-health). (30s CD)
-    -   Gives 25 flat Temporary Health on use.
-    -   Prerequisites: 60 Bloodrend, Master Bloodrender
+-   **Sow and Mend** \[Rare Talent\] - Sacrifice 35% of your blood for [temporary health](Status_Effects.md#temporary-health). (30s CD)
+    -   Gives 25 flat Temporary Health on use.  
+        
+    -   Prerequisites: [Master Bloodrender](#master-bloodrender), 60 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Temporary Health\] \[Tool\]
 
--   Cyclical Exsanguination \[Common Talent, Bloodrend\] - Whenever you deal more than 20 damage to an enemy in an instance, pause your [temporary health](Status_Effects.md#temporary-health) decay for 3 seconds.
+-   **Cyclical Exsanguination** \[Common Talent\] - Whenever you deal more than 20 damage to an enemy in an instance, pause your [temporary health](Status_Effects.md#temporary-health) decay for 3 seconds.
     -   8 second cooldown.
-    -   This can proc on self damage.
-    -   Prerequisite: 65 Bloodrend, Sow and Mend
+    -   This can proc on self damage. It can also proc while you don't have any Temporary Health, placing it on cooldown with no benefit.  
+        
+    -   Prerequisites: [Sow and Mend](#sow-and-mend), 65 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Temporary Health\]
 
--   Embolism \[Common Talent, Bloodrend\] - If an enemy is guardbroken while you have [temporary health](Status_Effects.md#temporary-health), convert your temporary health into additional damage.
-    -   Prerequisite: 65 Bloodrend, Sow and Mend
+-   **Embolism** \[Common Talent\] - If an enemy is guardbroken while you have [temporary health](Status_Effects.md#temporary-health), convert your temporary health into additional damage.
+    -   Prerequisites: [Sow and Mend](#sow-and-mend), 65 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Guardbreak\] \[Temporary Health\]
 
--   Hypovolemic Focus \[Common Talent\] - While you have [temporary health](Status_Effects.md#temporary-health), your opponent regains far less posture from parrying you
-    -   The opponent restores 20% less posture from parrying you.
-    -   Prerequisite: 65 Bloodrend, Sow and Mend
+-   **Hypovolemic Focus** \[Common Talent\] - While you have [temporary health](Status_Effects.md#temporary-health), your opponent regains far less posture from parrying you
+    -   The opponent restores 20% less posture from parrying you.  
+        
+    -   Prerequisites: [Sow and Mend](#sow-and-mend), 65 Bloodrend  
+        
+    -   Tags: \[Bloodrend\] \[Posture Recovery\] \[Parry\] \[Temporary Health\]
 
 ### Trickster
 
--   _Cheap Shot_ \[Rare Talent, Agility\] - Your attacks gain 10% PEN multiplicatively when you have an active speed boost. (+6 Passive Agility)
+-   **Cheap Shot** \[Rare Talent\] - Your attacks gain 10% PEN multiplicatively when you have an active speed boost. (+6 Passive Agility)
     -   It multiplies your PEN by 1.1x. IE: if you are at 30% PEN, Cheap Shot will give you an additional 3% PEN.
-    -   Cheap Shot cannot bypass the PEN cap.
-    -   Cheap Shot's PEN multiplier will be reduced by 0.11% for every point in Agility below 65, having a minimum multiplier of +7.22% PEN (or 1.072x PEN) at 40 Agility.
-    -   Prerequisite: 65 Agility
+    -   Cheap Shot cannot bypass the PEN cap. You will need [Million Ton Piercer](#million-ton-piercer) or [Ether Overdrive](#ether-overdrive) for Cheap Shot to do anything while at 50% respective PEN.
+    -   Cheap Shot's PEN multiplier will be reduced by 0.11% for every point in Agility below 65, having a minimum multiplier of +7.22% PEN (or 1.072x PEN) at 40 Agility.  
+        
+    -   Prerequisites: 65 Agility  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[PEN\] \[Scale-down\] \[Speed Boost\]
 
--   _**Crippling Comeuppance**_ \[Advanced Talent, Agility\] - Landing Revenge puts your opponent's Mobility slot Mantras on CD and applies **[Sluggish](Status_Effects.md#sluggish)** to PvE enemies for 15s. (+1 Passive Agility)
+-   **Crippling Comeuppance** \[Advanced Talent\] - Landing Revenge puts your opponent's Mobility slot Mantras on CD and applies **[Sluggish](Status_Effects.md#sluggish)** to PvE enemies for 15s. (+1 Passive Agility)
     -   30 second cooldown.
-    -   For every point of Agility below 100, Crippling Comeuppance's duration is reduced by 0.1 seconds, having a minimum duration of 12.5 seconds at 75 Agility.
-    -   Prerequisites: [Revenge](Attunement-less.md#revenge) (Mantra), 100 Agility
+    -   For every point of Agility below 100, Crippling Comeuppance's duration is reduced by 0.1 seconds, having a minimum duration of 12.5 seconds at 75 Agility.  
+        
+    -   Prerequisites: [Revenge](Attunement-less.md#revenge) (Mantra), 100 Agility  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Debuff\] \[Mantra\] \[PvE Effect\] \[Scale-down\]
 
--   Down Comes the Claw \[Common Talent, Agility\] - Landing a Critical while you have a speed boost prevents your opponent from being able to dodge twice in a row for 5s. (+1 Passive Agility)
+-   **Down Comes the Claw** \[Common Talent\] - Landing a Critical while you have a speed boost prevents your opponent from being able to dodge twice in a row for 5s. (+1 Passive Agility)
     -   Down Comes the Claw cannot be reapplied while it's currently active.
-    -   Lasts 6.5 seconds.
-    -   For every point in Agility under 75, Down Comes the Claw loses 0.055 seconds of duration, capping at a minimum of 5.11 seconds with 50 Agility.
-    -   Prerequisite: 75 Agility
+    -   Lasts 6.5 seconds, not 5.
+    -   For every point in Agility under 75, Down Comes the Claw loses 0.055 seconds of duration, capping at a minimum of 5.11 seconds with 50 Agility.  
+        
+    -   Prerequisites: 75 Agility  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Critical Attack\] \[Debuff\] \[Dodge\] \[Scale-down\] \[Speed Boost\] \[Weapon Attack\]
 
--   Maiming Claws \[Common Talent, Agility\] - Down Comes the Claw now disables your opponent's posture regeneration for 6s on proc. (+1 Passive Agility)
-    -   Applies to passive posture regeneration, Steady Nerves, and posture restoration from parrying. All other sources of posture restoration ignore Maiming Claws entirely.
-    -   Cannot be reapplied while Down Comes the Claw is currently active.
-    -   Maiming Claws' duration will be shortened if you do not meet its requirements.
-    -   Prerequisites: 100 Agility, Down Comes the Claw
+-   **Maiming Claws** \[Common Talent\] - Down Comes the Claw now disables your opponent's posture regeneration for 6s on proc. (+1 Passive Agility)
+    -   Applies to passive posture regeneration, [Steady Nerves](#steady-nerves), and parrying. All other sources of posture restoration **ignore Maiming Claws entirely**.
+    -   Cannot be reapplied while [Down Comes the Claw](#down-comes-the-claw) is currently active.
+    -   Maiming Claws' duration will be shortened if you do not meet its requirements.  
+        
+    -   Prerequisites: [Down Comes the Claw](#down-comes-the-claw), 100 Agility  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Critical Attack\] \[Debuff\] \[Posture Recovery\] \[Scale-down\] \[Weapon Attack\]
 
--   Pursuit \[Common Talent, Agility\] - If you land your Revenge, clear the cooldown immediately. (25s cooldown) (+1 Passive Agility)
+-   **Pursuit** \[Common Talent\] - If you land your Revenge, clear the cooldown immediately. (25s cooldown) (+1 Passive Agility)
     -   Procs even if Revenge is blocked, parried, dodged, or vented.
-    -   For every point in Agility below 90, Pursuit will gain +0.375 seconds to its cooldown, capping at 29.375 seconds with 65 Agility.
-    -   Prerequisites: [Revenge](Attunement-less.md#revenge) (Mantra), 90 Agility
+    -   For every point in Agility below 90, Pursuit will gain +0.375 seconds to its cooldown, capping at 29.375 seconds with 65 Agility.  
+        
+    -   Prerequisites: [Revenge](Attunement-less.md#revenge) (Mantra), 90 Agility  
+        
+    -   Tags: \[Agility\] \[+Passive Agility\] \[Mantra\] \[Scale-down\]
 
 ### Twinblade
 
--   _Face Cutter_ \[Rare Talent, Medium Weapon\] \[Twinblades\] - Your Spine Cutter now deals an additional hit. (+2 Passive Agility)
+-   **Face Cutter** \[Rare Talent\] - Your Spine Cutter now deals an additional hit. (+2 Passive Agility)
     -   Grants an additional hit to your Spine Cutter that deals 25% of your weapon's scaled damage.
-    -   Similarly to Spine Cutter, the damage this deals cannot be buffed, and the attack has no PEN.
-    -   Prerequisites: Spine Cutter, 75 Medium Weapon, Twinblade equipped.
+    -   Similarly to Spine Cutter, the damage this deals cannot be buffed, and the attack has no PEN.  
+        
+    -   Prerequisites: [Spine Cutter](#spine-cutter), 75 Medium Weapon, Twinblade equipped  
+        
+    -   Tags: \[Strength\] \[Agility\] \[Medium Weapon\] \[+Passive Agility\] \[Backhit\] \[Dodge\] \[Twinblade\] \[Weapon Attack\]
 
--   _Turning of the Wheel_ \[Rare Talent, Medium Weapon\] \[Twinblades\] - After perfect dodging a swing or critical attack, step backwards and ramp up your swingspeed.
-    -   Prerequisites: 75 Medium Weapon, Twinblade equipped.
+-   **Turning of the Wheel** \[Rare Talent\] - After perfect dodging a swing or critical attack, step backwards and ramp up your swingspeed.
+    -   Your next M1 used immediately after dodging a weapon attack has increased swing speed. This has a tlight proc window.
+    -   Has a unique animation where you backstep and then attack in front of you.  
+        
+    -   Prerequisites: 75 Medium Weapon, Twinblade equipped  
+        
+    -   Tags: \[Medium Weapon\] \[Dodge\] \[Twinblade\] \[Weapon Attack\]
 
 ### Twisted Puppets
 
--   Wraith Path: Twisted Puppets \[Common Talent, Dual Attunement, Flamecharm, Shadowcast\] - Your Flamecharm mantras summon puppets of shadow and flame. Your flames are now black.
-    -   Turns the models and critical attacks of most Flamecharm weapons and all Flamecharm Mantras black. Additionally, the orange on the [Hero Blade of Flame](<Hero's_Blade_of_Flame.md>) to grey and [Pleeksty's Inferno](<Pleeksty's_Inferno.md>) to purple.
+-   **Wraith Path: Twisted Puppets** \[Common Talent\] - Your Flamecharm mantras summon puppets of shadow and flame. Your flames are now black.
+    -   Turns the colors of the models and critical attacks of most Flamecharm weapons and all Flamecharm Mantras black. Additionally, the orange on the [Hero Blade of Flame](<Hero's_Blade_of_Flame.md>) to grey and [Pleeksty's Inferno](<Pleeksty's_Inferno.md>) to purple.
     -   Twisted Puppets has two different burn types. They both look identical and they **both** scale on your Flamecharm investment, deal Flamecharm damage, and _drain_ 6.25 Ether per tick from affected players.
         -   Shadow damage from any source applies **[Shadow Burn](Status_Effects.md#shadow-burn)**. Shadow Burn does 75% less damage than base Flamecharm burn. This burn type cannot be applied to knocked targets.
         -   Anything that would normally apply burn applies **[Puppet Burn](Status_Effects.md#puppet-burn)**. Puppet Burn does 87.5% less damage than base Flamecharm burn. Puppet Burn spawns Twisted Puppets every 4 seconds, that travel to where the target initially was when the Puppet was spawned.
     -   Puppets deal 20 **typeless** damage with **no** innate investment scaling. Because Puppets deal typeless damage, they **bypass** armor resistances and aren't affected by [Everchanging Aegis](#everchanging-aegis).
     -   Puppet damage can be increased with damage modifiers. Additionally, Puppet damage is reduced when it's raining unless you have the Unyielding Inferno Talent.
     -   Puppets deal 10 posture damage.
-    -   Increases the uptime of your [Flame of Denial](Flamecharm.md#flame-of-denial) by 25%, from 25 seconds to 31.25.
-    -   Prerequisites: 40 Flamecharm & 40 Shadowcast
-    -   Mutual Exclusives: Eruption Path: Lava Serpent, Exotherm Path: Sanguine Blaze, Azure Flames, Flashboil
+    -   Increases the uptime of your [Flame of Denial](Flamecharm.md#flame-of-denial) by 25%, from 25 seconds to 31.25.  
+        
+    -   Prerequisites: 40 Flamecharm, 40 Shadowcast  
+        
+    -   Mutual Exclusives: [Azure Flames](#azure-flames), [Eruption Path: Lava Serpent](#eruption-path-lava-serpent), [Exotherm Path: Sanguine Blaze](#exotherm-path-sanguine-blaze), [Flashboil](#flashboil)  
+        
+    -   Tags: \[Flamecharm\] \[Bloodrend\] \[Attunement Path\] \[Burn\] \[Debuff\] \[Multi-Attunement\]
 
--   Burning Puppets \[Common Talent, Dual Attunement, Flamecharm, Shadowcast\] - Your puppets can now inflict burn and fire-based Talents when they explode.
+-   **Burning Puppets** \[Common Talent\] - Your puppets can now inflict burn and fire-based Talents when they explode.
     -   Grants Puppets 5 Flamecharm scaling, increasing their damage by 0.1 per point in Flamecharm, up to 30 at 100 Flamecharm.
-    -   Your Puppets apply Puppet burn, allowing you to spawn more Puppets.
-    -   Prerequisites: Wraith Path: Twisted Puppets, 40 Flamecharm & 40 Shadowcast
+    -   Your Puppets apply Puppet burn, allowing you to spawn more Puppets.  
+        
+    -   Prerequisites: [Wraith Path: Twisted Puppets](#wraith-path-twisted-puppets), 40 Flamecharm, 40 Shadowcast  
+        
+    -   Tags: \[Flamecharm\] \[Frostdraw\] \[Burn\] \[Debuff\] \[Investment Scaling\] \[Scale-down\] \[Multi-Attunement\]
 
--   _Burning Sacrifice_ \[Rare Talent, Dual Attunement, Flamecharm, Shadowcast\] - Sacrifice puppets who have been alive for half of their lifetime and burn purple for Emperor Flame Stacks, a damage boost per puppet, and a slight speed boost.
+-   **Burning Sacrifice** \[Rare Talent\] - Sacrifice puppets who have been alive for half of their lifetime and burn purple for Emperor Flame Stacks, a damage boost per puppet, and a slight speed boost.
     -   Gives you a Talent tool that must be actively used to proc this Talent.
     -   Grants +4% basic attack damage and a speed boost per Puppet for 6s. Caps off at +12% damage.
-    -   Puppets turn purple after being alive for 15 seconds.
-    -   15 second cooldown if at least one Puppet is successfully sacrificed, 1 second cooldown if not.
-    -   Prerequisites: Wraith Path: Twisted Puppets, 40 Flamecharm & 40 Shadowcast, Emperor Flame
+    -   Puppets turn purple after being alive for 15 seconds. This happens innately, even without this Talent.
+    -   15 second cooldown if at least one Puppet is successfully sacrificed, 1 second cooldown if not.  
+        
+    -   Prerequisites: [Wraith Path: Twisted Puppets](#wraith-path-twisted-puppets), [Emperor Flame](#emperor-flame), 40 Flamecharm, 40 Shadowcast  
+        
+    -   Tags: \[Flamecharm\] \[Shadowcast\] \[Damage Buff\] (DMG Modifier) \[Multi-Attunement\] \[Speed Boost\] \[Tool\]
 
--   Explosive Rage \[Common Talent, Dual Attunement, Flamecharm, Shadowcast\] - Causing explosion will make your puppets go into a frenzy, speeding up and dealing 50% more damage.
+-   **Explosive Rage** \[Common Talent\] - Causing explosion will make your puppets go into a frenzy, speeding up and dealing 50% more damage.
     -   The buff is signified by an orange swirling aura around your Puppets.
     -   Buffs all currently alive Puppets and all Puppets that spawn within the next 10 seconds.
         -   The damage buff only applies to newly created Puppets, unlike the movement speed buff, which affects both old and new Puppets.
-    -   The following abilities and Talents proc Explosive Rage: [Explosive Finish](#explosive-finish), [Emperor Flame](#emperor-flame), [The Final Act](#the-final-act), [Scorchblood](#scorchblood), and the [Detonation](Detonation.md) enchant.
-    -   Prerequisites: Wraith Path: Twisted Puppets, 40 Flamecharm & 40 Shadowcast
+    -   The following abilities and Talents proc Explosive Rage: [Explosive Finish](#explosive-finish), [Emperor Flame](#emperor-flame), [The Final Act](#the-final-act), [Scorchblood](#scorchblood), and the [Detonation](Detonation.md) enchant.  
+        
+    -   Prerequisites: [Wraith Path: Twisted Puppets](#wraith-path-twisted-puppets), 40 Flamecharm, 40 Shadowcast  
+        
+    -   Tags: \[Flamecharm\] \[Shadowcast\] \[Damage Buff\] (Base DMG Increase) \[Multi-Attunement\]
 
--   Moths to a Flame \[Common Talent, Dual Attunement, Flamecharm, Shadowcast\] - Your Twisted Puppets now home towards burning enemies.
-    -   Your Puppets home onto the closest entity (excluding yourself) who is burning from either of the Twisted Puppets burn types. This can include allies.
-    -   Puppets move significantly faster when they get close to a burning target.
-    -   Prerequisites: Wraith Path: Twisted Puppets, 40 Flamecharm & 40 Shadowcast
+-   **Moths to a Flame** \[Common Talent\] - Your Twisted Puppets now home towards burning enemies.
+    -   Your Puppets home onto the closest entity (excluding yourself, but including allies) who is burning from either of the Twisted Puppets burn types.
+    -   Puppets move significantly faster when they get close to a burning target.  
+        
+    -   Prerequisites: [Wraith Path: Twisted Puppets](#wraith-path-twisted-puppets), 40 Flamecharm, 40 Shadowcast  
+        
+    -   Tags: \[Flamecharm\] \[Shadowcast\] \[Burn\] \[Mutli-Attunement\]
 
 ### Tyrant
 
--   _**Audacity**_ \[Advanced Talent, Strength, Charisma\] - Once you've brought down your prey, instill fear into all those who would separate you from claiming it. Charmed or nearby enemies will fear for longer. Nearby allies gain a 10% damage buff (40s). (+1 Posture)
+-   **Audacity** \[Advanced Talent\] - Once you've brought down your prey, instill fear into all those who would separate you from claiming it. Charmed or nearby enemies will fear for longer. Nearby allies gain a 10% damage buff (40s). (+1 Posture)
     -   25 second cooldown.
     -   Audacity's buff duration will be reduced by 0.1 seconds for every point of Charisma and Strength you are below its requirements, capping at 35 seconds with 75 Charisma and 25 Strength.
-    -   You create an AoE stun and slow around you when you start gripping someone.
-    -   Makes you immune to Stay of Execution when it procs. (Bugged on NPCS)
-    -   The damage buff is indicated by a white glowing halo effect surrounding the affected player's head.
-    -   Prerequisites: 100 Charisma, 50 Strength
+    -   You create an AoE stun and slow around you when you start manually executing someone, indicated with a white eyes vfx above your head.
+    -   Makes you immune to [Stay of Execution](#stay-of-execution) when it procs. (Bugged on NPCS)
+    -   The damage buff is indicated by a white glowing halo effect surrounding the affected player's head.  
+        
+    -   Prerequisites: 50 Strength, 100 Charisma  
+        
+    -   Tags: \[Strength\] \[Charisma\] \[+Posture\] \[Damage Buff\] (DMG Modifier) \[Grip\] \[Scale-down\] \[Support\]
 
--   No Survivors \[Common Talent, Strength, Charisma\] - Your allies and yourself execute faster when affected by Overcharm.
-    -   Reduces grip time by 0.5 seconds (16.67% faster)
-    -   Prerequisites: 80 Charisma, 45 Strength
+-   **No Survivors** \[Common Talent\] - Your allies and yourself execute faster when affected by Overcharm.
+    -   Reduces execution time by 0.5 seconds (16.67% faster)  
+        
+    -   Prerequisites: 45 Strength, 80 Charisma  
+        
+    -   Tags: \[Strength\] \[Charisma\] \[Grip\] \[Overcharm\]
 
--   _Rule Through Fear_ \[Rare Talent, Strength, Charisma\] - Executing an enemy applies Overcharm to nearby allies and yourself.
+-   **Rule Through Fear** \[Rare Talent\] - Executing an enemy applies Overcharm to nearby allies and yourself.
     -   Overcharms for 10 seconds.
-    -   Landing M1s and criticals while Overcharmed charms your opponent for 5 seconds (halved to 2.5s if they have Disbelief). Additionally, Overcharm grants a 10% damage bonus to melee attacks when hitting charmed opponents. This bonus does not stack with Tough Love.
-    -   Prerequisites: 85 Charisma, 50 Strength
+    -   Landing M1s and criticals while Overcharmed charms your opponent for 5 seconds. Additionally, Overcharm grants a 10% damage bonus to melee attacks when hitting charmed opponents. This bonus does not stack with [Tough Love](#tough-love).  
+        
+    -   Prerequisites: 50 Strength, 85 Charisma  
+        
+    -   Tags: \[Strength\] \[Charisma\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Grip\] \[Overcharm\] \[Support\] \[Weapon Attack\]
 
 ### Undying Ember
 
--   _Denial Repulse_ \[Rare Talent, Flamecharm, Willpower\] - You now emit a delayed burst of flames after coming close to death.
+-   **Denial Repulse** \[Rare Talent\] - You now emit a delayed burst of flames after coming close to death.
     -   When [Flame of Denial](Flamecharm.md#flame-of-denial) activates, release an explosion around you.
     -   This explosion deals 20 Flamecharm damage with 5 Flamecharm scaling, adding up to 30 Flamecharm damage at 100 Flamecharm.
     -   This cannot be parried nor dodged, but can be blocked, dealing 5 posture damage.
-    -   This has a windup of 0.6 seconds.
-    -   Prerequisite: 40 Willpower, 40 Flamecharm, [Flame of Denial](Flamecharm.md#flame-of-denial) (Mantra)
+    -   This has a windup of 0.6 seconds.  
+        
+    -   Prerequisites: [Flame of Denial](Flamecharm.md#flame-of-denial) (Mantra), 40 Willpower, 40 Flamecharm  
+        
+    -   Tags: \[Willpower\] \[Flamecharm\] \[Investment Scaling\] \[Mantra\] \[Scale-down\]
 
--   _Undying Flame_ \[Rare Talent, Flamecharm, Willpower\] - Your [Graceful Flame](Flamecharm.md#graceful-flame) burns brightly even underwater. Those that gather around it are soothed and regain sanity.
+-   **Undying Flame** \[Rare Talent\] - Your [Graceful Flame](Flamecharm.md#graceful-flame) burns brightly even underwater. Those that gather around it are soothed and regain sanity.
     -   Graceful Flame can now be casted in the [First Layer](First_Layer.md). It cannot be used in the [Diluvian Mechanism](The_Diluvian_Mechanism.md) or [Depths Trials](Cathedral_of_the_Interstice.md#difficulty-calculation), however.
     -   Graceful Flame now passively restores sanity and health to those around it.
-    -   Merged with the old Soundness of Mind Talent.
-    -   Prerequisites: 40 Willpower, 40 Flamecharm, [Graceful Flame](Flamecharm.md#graceful-flame) (Mantra)
+    -   Merged with the old [Soundness of Mind](Cut_Content.md#soundness-of-mind) Talent.  
+        
+    -   Prerequisites: [Graceful Flame](Flamecharm.md#graceful-flame) (Mantra), 40 Willpower, 40 Flamecharm  
+        
+    -   Tags: \[Willpower\] \[Flamecharm\] \[Mantra\] \[Sanity\]
 
 ### Unstable Capacitor
 
--   Surge Path: Unstable Capacitor \[Common Talent, Thundercall\] - Your lightning no longer applies Shock, instead apply Surge. At maximum stacks of Surge, your opponents will Overload, sending arcs of lightning in every direction.
+-   **Surge Path: Unstable Capacitor** \[Common Talent\] - Your lightning no longer applies Shock, instead apply Surge. At maximum stacks of Surge, your opponents will Overload, sending arcs of lightning in every direction.
     -   Turns all Thundercall Mantras, [Electrify](#electrify), the [Storm](Storm.md) enchantment, and most Thundercall-attuned weapons blurple.
     -   Each Surge Rod has an independant 30 second duration.
     -   You need to apply 5 Surge Rod and then land another attack that would apply a Surge Rod to cause an Overload. This can be reduced to 4 Rods with the [Charged Ring](Charged_Ring.md), although the Overload damage scales on the amount of Rods applied.
     -   Surge Overload deals 2.5 Thundercall damage per Surge Rod with 5 Thundercall scaling to Overloaded target, as direct damage to the target who was Overloaded. This additionally has a small AoE that deals 2 Thundercall damage per Surge Rod Overloaded, with no investment scaling. The AoE does not hit the target who was Overloaded.
-    -   Surge Rods are a global status effect, meaning anyone with Surge path can utilize them, with the effects changing based on who caused the Overload.
-    -   Prerequisite: 40 Thundercall
+    -   Surge Rods are a global status effect, meaning anyone with Surge path can utilize them, with the effects changing based on who caused the Overload.  
+        
+    -   Prerequisites: 40 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Attunement Path\] \[Debuff\] \[Investment Scaling\] \[Scale-down\]
 
--   Battery Sapper \[Common Talent, Dual Attunement, Shadowcast, Thundercall\] - If your Human Battery targets have Ether, it will drain their Ether to help pay for your Mantras.
-    -   10s cooldown.
-    -   This Talent is currently bugged and does nothing.
-    -   Prerequisites: Surge Path: Unstable Capacitor, 60 Thundercall, 25 Shadowcast
+-   **Battery Sapper** \[Common Talent\] - If your Human Battery targets have Ether, it will drain their Ether to help pay for your Mantras.
+    -   10s cooldown.  
+        
+    -   Prerequisites: [Surge Path: Unstable Capacitor](#surge-path-unstable-capacitor), 25 Shadowcast, 60 Thundercall  
+        
+    -   Tags: \[Shadowcast\] \[Thundercall\] \[Mantra\] \[Multi-Attunement\]
 
--   Catalytic Strike \[Common Talent, Thundercall\] - Posture breaking an enemy will Overload their Surge stack.
-    -   Prerequisites: Surge Path: Unstable Capacitor, 50 Thundercall
+-   **Catalytic Strike** \[Common Talent\] - Posture breaking an enemy will Overload their Surge stack.
+    -   Prerequisites: [Surge Path: Unstable Capacitor](#surge-path-unstable-capacitor), 50 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Guardbreak\]
 
--   Closed Circuit \[Common Talent, Thundercall\] - Surge Overloads that fail to arc to other opponents will deal additional damage to the Overloaded enemy.
-    -   Adds 5 damage to the Overload with 5 Thundercall scaling.
-    -   Prerequisites: Surge Path: Unstable Capacitor, 50 Thundercall
+-   **Closed Circuit** \[Common Talent\] - Surge Overloads that fail to arc to other opponents will deal additional damage to the Overloaded enemy.
+    -   Adds 5 damage to the Overload with 5 Thundercall scaling.  
+        
+    -   Prerequisites: [Surge Path: Unstable Capacitor](#surge-path-unstable-capacitor), 50 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Damage Buff\] \[Investment Scaling\] \[Scale-down\]
 
--   Fried Circuits \[Common Talent, Thundercall\] - Overloading an enemy applies Sapped for 5s.
-    -   Sapped effect causes the duration of Mantra cooldowns to increase, which acts similar to [Thunder Wisp](Thundercall.md).
-    -   Prerequisites: Surge Path: Unstable Capacitor, 60 Thundercall
+-   **Fried Circuits** \[Common Talent\] - Overloading an enemy applies Sapped for 5s.
+    -   Sapped effect causes the duration of Mantra cooldowns to increase, which acts similar to [Thunder Wisp](Thundercall.md#thunder-wisp).  
+        
+    -   Prerequisites: [Surge Path: Unstable Capacitor](#surge-path-unstable-capacitor), 60 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Debuff\] \[Mantra\]
 
--   Human Battery \[Common Talent, Thundercall\] - When you are out of Ether, convert the Surge stacks of nearby enemies into Ether to pay the cost of your Mantras.
+-   **Human Battery** \[Common Talent\] - When you are out of Ether, convert the Surge stacks of nearby enemies into Ether to pay the cost of your Mantras.
     -   Every Surge stack equates to 10 Ether.
     -   Works on Surge stacks that weren't applied by you.
-    -   Does not work on Surge stacks applied to yourself.
-    -   Prerequisites: Surge Path: Unstable Capacitor, 60 Thundercall
+    -   Does not work on Surge stacks applied to yourself.  
+        
+    -   Prerequisites: [Surge Path: Unstable Capacitor](#surge-path-unstable-capacitor), 60 Thundercall  
+        
+    -   Tags: \[Thundercall\] \[Mantra\]
+
+## Temporary
 
 ### Vanguard Arts
 
--   Both Ends \[Common Talent, Medium Weapon\] - Staffs Pressing M2 after landing a light attack with the staff performs a follow-up swing from the opposite end.
+-   **Both Ends** \[Common Talent\] - Staffs Pressing M2 after landing a light attack with the staff performs a follow-up swing from the opposite end.
     -   This attack comes out much faster, and deals 135% of your weapon damage.
     -   This has the M1 tag, allowing it to proc M1-exclusive Talents and [Enchantment](Enchantments.md) effects.
     -   This can also be used after landing most [Silentheart](Oath%253A_Silentheart.md) abilities.
-    -   This has a 1 second cooldown. This cooldown is shared with [Counter Spin](#counter-spin).
-    -   Prerequisites: [Staff](Staves.md) equipped, 30 Medium Weapon
+    -   This has a 1 second cooldown. This cooldown is shared with [Counter Spin](#counter-spin).  
+        
+    -   Prerequisites: [Staff](Staves.md) equipped, 30 Medium Weapon  
+        
+    -   Tags: \[Staff\] \[Medium Weapon\] \[Weapon Attack\] \[M1 Tag\]
 
--   Counter Spin \[Common Talent, Medium Weapon\] - Staffs After blocking an attack, press M2 to counter with your staff.
+-   **Counter Spin** \[Common Talent\] - Staffs After blocking an attack, press M2 to counter with your staff.
     -   On proc, swiftly thrust the back-end of your Staff forwards, dealing 45% of your weapon's damage on hit.
     -   This has the M1 tag, allowing it to proc M1-exclusive Talents and [Enchantment](Enchantments.md) effects.
-    -   This has a 1 second cooldown. This cooldown is shared with [Both Ends](#both-ends).
-    -   Prerequisites: [Staff](Staves.md) equipped, 35 Medium Weapon
+    -   This has a 1 second cooldown. This cooldown is shared with [Both Ends](#both-ends).  
+        
+    -   Prerequisites: [Staff](Staves.md) equipped, 35 Medium Weapon  
+        
+    -   Tags: \[Staff\] \[Medium Weapon\] \[Weapon Attack\] \[M1 Tag\]
 
--   Pressure Strike \[Common Talent, Medium Weapon\] - Staffs Reduce [Both Ends](#both-ends)' staff strike base damage by 50%, but double its posture damage. Guardbreaking an opponent with a Both Ends staff strike adds an extra 20 damage to the attack.
-    -   Prerequisites: [Staff](Staves.md) equipped, [Both Ends](#both-ends), 90 Medium Weapon
+-   **Pressure Strike** \[Common Talent\] - Staffs Reduce [Both Ends](#both-ends)' staff strike base damage by 50%, but double its posture damage. Guardbreaking an opponent with a Both Ends staff strike adds an extra 20 damage to the attack.
+    -   Prerequisites: [Staff](Staves.md) equipped, [Both Ends](#both-ends), 90 Medium Weapon  
+        
+    -   Tags: \[Staff\] \[Medium Weapon\] \[Guardbreak\] \[Weapon Attack\] \[Damage Buff\] (Flat Bonus DMG)
 
 ### Vanguard Techniques
 
@@ -7545,65 +7634,78 @@ Certain Talents are given when you equip a full equipment set, though not all eq
 -   Enforcer's Pull: Hardened Enforcer Set / Reinforced Enforcer Set - Your [Enforcer's Pull](Monster_Mantras.md#enforcer-pull) is improved. Land a flourish to make it even stronger.
     
     -   Hardened Enforcer Set: [Hardened Enforcer Plate](Hardened_Enforcer_Plate.md), [Hardened Enforcer Boots](Hardened_Enforcer_Boots.md)
-    -   Reinforced Enforcer Set: [Reinforced Enforcer Plate](Reinforced_Enforcer_Plate.md), [Reinforced Enforcer Boots](Reinforced_Enforcer_Boots.md)
+    -   Reinforced Enforcer Set: [Reinforced Enforcer Plate](Reinforced_Enforcer_Plate.md), [#switch: Reinforced Enforcer Boots](#switch-reinforced-enforcer-boots)
 
--   Etherguard: Blustone Set - Warped Blue Gems now provide a bonus effect when landed using a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\], Etherguard. This effect gives extra resistances to mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] based on how much ether they cost to cast + gain elemental protection against PvE.
-    -   When landing a Mantra with a [Warped Blue Gem](Warped_Blue_Gem.md) equipped, gain the [Etherguard](Status_Effects.md#etherguard) status effect, granting you damage reduction to Mantras. This damage reduction scales on the Ether cost of the Mantra you got hit by.
+Template:Ulid
+
+-   Etherguard: Blustone Set - Warped Blue Gems now provide a bonus effect when landed using a mantra Template:Sic, Etherguard. This effect gives extra resistances to mantras Template:Sic based on how much ether they cost to cast + gain elemental protection against PvE.
+    -   When landing a Mantra with a [Warped Blue Gem](Warped_Blue_Gem.md) equipped, gain the Template:Status status effect, granting you damage reduction to Mantras. This damage reduction scales on the Ether cost of the Mantra you got hit by.
     -   In PvE, Etherguard additionally grants elemental damage reduction.
-    -   Bluestone Set: [Bluestone Pauldrons](Bluestone_Pauldrons.md), [Bluestone Boots](Bluestone_Boots.md)
+    -   Bluestone Set: [Bluestone Pauldrons](Bluestone_Pauldrons.md), [Bluestone Boots](Bluestone_Boots.md)Template:Ulid
 
--   Lasting Trauma: Reinforced War Set - Anytime you land a [Wrath Gem](Wrath_Gem.md), your opponent becomes fearful, being unable to use their critical for a few seconds after you land it. This also buffs [Fatal Strike](#fatal-strike), causing it to deal 15 true damage on proc.
-    -   This applies the [Fearful](Status_Effects.md#fearful) status effect for 19 seconds.
+Template:Ulid
+
+-   Lasting Trauma: Reinforced War Set - Anytime you land a [Wrath Gem](Wrath_Gem.md), your opponent becomes fearful, being unable to use their critical for a few seconds after you land it. This also buffs Template:T, causing it to deal 15 true damage on proc.
+    -   This applies the Template:Status status effect for 19 seconds.
     -   Wrath gems have a 10 second cooldown, meaning you can potentially disable your opponent's ability to use their critical indefinitely.
     -   Deal 15 extra true damage whenever you guardbreak with a [Strength Mantra](Attunement-less.md#strength-mantras) that has a Wrath Gem on it.
-    -   Reinforced War Set: [Reinforced War Helmet](Reinforced_War_Helmet.md), [Reinforced War Plate](Reinforced_War_Plate.md), [Reinforced War Boots](Reinforced_War_Boots.md)
+    -   Reinforced War Set: [Reinforced War Helmet](Reinforced_War_Helmet.md), [Reinforced War Plate](Reinforced_War_Plate.md), [Reinforced War Boots](Reinforced_War_Boots.md)Template:Ulid
+
+Template:Ulid
 
 -   Momentum: Blademaster Set - Speed boosts now give you a bit of extra chip based on how fast the speed boosts are making you.
     -   The Speed Boost -> Chip Damage conversion is 10:1. For example, having the [Wind Gem](Wind_Gem.md)'s 40% speed boost active will provide +4% Chip Damage.
     -   Chip Damage cannot receive any PEN, and does not benefit from most damage modifiers.
-    -   Blademaster Set: [Blademaster's Robe](<Blademaster's_Robe.md>), [Geta](Geta.md)
+    -   Blademaster Set: [Blademaster's Robe](<Blademaster's_Robe.md>), [Geta](Geta.md)Template:Ulid
 
--   Offensive Recovery: Ascended Outlaw Set - If all your mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] have [Might Gems](Might_Gem.md) equipped, lose posture any time you hit opponents block with a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+Template:Ulid
+
+-   Offensive Recovery: Ascended Outlaw Set - If all your mantras Template:Sic have [Might Gems](Might_Gem.md) equipped, lose posture any time you hit opponents block with a mantra Template:Sic.
     -   If **all** of your Mantras have a [Might Gem](Might_Gem.md) equipped, hitting your opponent's block with Mantras will restore your posture.
     -   This functions somewhat similarly to Arcwarder Mantras while in Arc suit.
-    -   Ascended Outlaw Set: Any combination of 3 of the following items - [Ascended Outlaw Hat](Ascended_Outlaw_Hat.md), [Ascended Outlaw Robes](Ascended_Outlaw_Robes.md), [Ascended Outlaw Breeches](Ascended_Outlaw_Breeches.md), [Ascended Outlaw Mask](Ascended_Outlaw_Mask.md)
+    -   Ascended Outlaw Set: Any combination of 3 of the following items - [Ascended Outlaw Hat](Ascended_Outlaw_Hat.md), [Ascended Outlaw Robes](Ascended_Outlaw_Robes.md), [Ascended Outlaw Breeches](Ascended_Outlaw_Breeches.md), [Ascended Outlaw Mask](Ascended_Outlaw_Mask.md)Template:Ulid
 
--   Second Nature: Broodplate Set - [Ardour Scream](#ardour-scream) no longer consumes ether and now instead adds 10 seconds to its cooldown.
-    -   This set also grants the [Ardour Scream](#ardour-scream) Talent. See above.
-    -   Broodplate Set: [Broodplate Helmet](Broodplate_Helmet.md), [Broodplate Cuirass](Broodplate_Cuirass.md), [Broodplate Sabatons](Broodplate_Sabatons.md)
+Template:Ulid
 
--   Shock Trooper Specialist: Specialist Set - Empower the mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] taught to you by your Legion Specialist Captain. You also now conjure a storm strike on your opponent by landing Gale and Thundercall mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
+-   Second Nature: Broodplate Set - Template:T no longer consumes ether and now instead adds 10 seconds to its cooldown.
+    -   This set also grants the Template:T Talent. See above.
+    -   Broodplate Set: [Broodplate Helmet](Broodplate_Helmet.md), [Broodplate Cuirass](Broodplate_Cuirass.md), [Broodplate Sabatons](Broodplate_Sabatons.md)Template:Ulid
+
+Template:Ulid
+
+-   Shock Trooper Specialist: Specialist Set - Empower the mantras Template:Sic taught to you by your Legion Specialist Captain. You also now conjure a storm strike on your opponent by landing Gale and Thundercall mantras Template:Sic.
     -   To proc Shock Trooper Specialist, you must meet the a damage threshold of 600 damage dealt with Thunder and Gale Mantras. Each point in Galebreathe or Thundercall reduces this threshold by 1, capping at 400 damage dealt for a Storm Strike with 100 Gale and Thunder.
     -   The damage threshold does not consider damage multipliers, but it _does_ consider resistances, making it harder to proc the higher Wind/Lightning res your opponent has.
     -   The Storm Strikes deal 40 Thundercall damage.
     -   Shock Trooper Specialist has no cooldown, proccing on almost every hit in PvE due to the PvE damage multipliers. However, this only has 1.08x PvE scaling.
     -   Additionally, this turns your [Electro Carve](Thundercall.md#electro-carve), [Grand Javelin](Thundercall.md#grand-javelin), and [Thunder Kick](Thundercall.md#thunder-kick) green, and your [Astral Wind](Galebreathe.md#astral-wind), [Champion's Whirlthrow](Galebreathe.md#champions-whirlthrow), and [Gale Lunge](Galebreathe.md#gale-lunge) yellow. These Mantras will gain a 15% damage buff to their base damage (not a damage modifier) as well.
     -   The storm strikes proc Grounding Bolt.
-    -   Specialist Set: [Specialist Helmet](Specialist_Helmet.md), [Specialist Plate](Specialist_Plate.md), [Specialist Boots](Specialist_Boots.md)
+    -   Specialist Set: [Specialist Helmet](Specialist_Helmet.md), [Specialist Plate](Specialist_Plate.md), [Specialist Boots](Specialist_Boots.md)Template:Ulid
 
--   Sorcerer's Supply: Ether Refined Set / Sorcerer Set - Increase the amount of [Tempo](Combat_Mechanics.md#tempo) you have by 10/30.
-    
+Template:Ulid
+
+-   Sorcerer's Supply: Ether Refined Set / Template:Iv - Increase the amount of [Tempo](Combat_Mechanics.md#tempo) you have by 10/30.
     -   Increases your Tempo by 10 in [Pathfinder](Pathfinder.md) and 30 in [Vow of Iron](Vow_of_Iron.md).
     -   Ether Refined Set: [Ether Refined Brim](Ether_Refined_Brim.md), [Ether Refined Mantle](Ether_Refined_Mantle.md)
-    -   Sorcerer Set: [Sorcerer's Brim](<Sorcerer's_Brim.md>), [Sorcerer's Mantle](<Sorcerer's_Mantle.md>)
+    -   Sorcerer Set: Template:Iv, Template:IvTemplate:Ulid
 
 ## Blacklisted Talents
 
 Certain Talents cannot be obtained through Roll 2, as they come with significant drawbacks, are mutually exclusive with other Talents, or could otherwise break certain builds.
 
--   Any **Rare** Talent unless it has been [frozen](Aces.md).
+-   Any Talent unless it has been [frozen](Aces.md).
 -   Any attunement path's starting Talent (e.g. Wraith Path: Twisted Puppets, Eruption Path: Lava Serpent, or Glass Path: Crystallization)
--   [Dancing Steps](#dancing-steps) - Fire mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now move you forward slightly.
+-   [Dancing Steps](#dancing-steps) - Fire mantras Template:Sic now move you forward slightly.
 -   [Nullifying Clarity](#nullifying-clarity) - Deal more damage to enemies with status effects on them with your Basic Attacks but remove the effect on hit.
 -   [Agitating Spark](#agitating-spark) - If you hit an opponent that you've lit on fire, it spreads to yourself and others around you.
 
 ## [Vow of Iron](Vow_of_Iron.md) Exclusive Talents
 
-Many Talents are exclusive to the [Vow of Iron](Vow_of_Iron.md), though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the [Vow of Iron](Vow_of_Iron.md) [version of this page](Talents/Vow_of_Iron.md).
+Many Talents are exclusive to the Template:Iv, though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the Template:Iv [version of this page](Talents/Vow_of_Iron.md).
 
 ## Trivia
 
--   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play [ULTRAKILL](https://en.wikipedia.org/wiki/ULTRAKILL).
+-   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play Template:W.
     -   Ironically, it then proceeds to write the name of the game incorrectly, as ULTRAKILL is meant to be written in all capitals.
 -   If you have a very few amount of cards you are capable of rolling, instead of being dealt a hand when you power up you will be met with the message "A hand has not yet been dealt, but another hand will be dealt after your next hand."
 -   The Pocket Sand Talent, especially its description, is a reference to Rogue Lineage. Paying [Tal](https://rogue-lineage.fandom.com/wiki/Pocket_Sand) 20 Silver to "learn some tricks" results in them using pocket sand on you. Catching up to them results in you gaining an ability similar to the Talent in this game, and speaking to them afterwards yields the same dialogue as found in the Talent description, "So... We're even now, right?"

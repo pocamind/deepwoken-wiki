@@ -1,6 +1,6 @@
 ---
 title: Alloyblood Daggers
-revid: 236738
+revid: 238883
 source: https://deepwoken.fandom.com/wiki/Alloyblood_Daggers
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, "Weapons with Multi-Hit Criticals", Daggers, Light Weapons, "Attunement-based Weapons", Alloyblood Weapons, "Weapons with Multi-Attunement Scaling", "Dual-wielded Weapons"]
@@ -46,8 +46,7 @@ This weapon can only be obtained by using the [Infused Slash](Hybrid_Abilities.m
 
 This weapon can be further enhanced through the [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood) Talents:
 
--   [Stored Plasma](Talents.md#stored-plasma) and [Retained Hemoglobin](Talents.md#retained-hemoglobin) increase the duration of the Alloyblood Daggers, after the player feints or casts a different Alloyblood Weapon Mantra, respectively.
--   [Ultrafiltration](Talents.md#ultrafiltration) allows the weapon attacks on Alloyblood Daggers to apply the [Metal Rods](Status_Effects.md#metal-rods) and [Blood Poison](Status_Effects.md#blood-poison) status effects. These status effects are normally replaced with [Composite Plasma](Status_Effects.md#composite-plasma) with this Attunement Path, so this is very impactful.
+-   [Stored Plasma](Talents.md#stored-plasma) increase the duration of the Alloyblood Daggers to 20s, after the player feints a different Alloyblood Weapon Mantra.
 -   [Plasma Refresh](Talents.md#plasma-refresh) refreshes your critical attack cooldown upon using an Alloyblood Mantra, allowing you to use your weapon critical again immediately after swapping to the Alloyblood weapon. Additionally, it allows the Alloyblood weapons to apply [Composite Plasma](Status_Effects.md#composite-plasma) buildup on critical attacks.
 
 ## Talents

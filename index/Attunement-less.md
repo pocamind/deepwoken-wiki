@@ -1,6 +1,6 @@
 ---
 title: "Attunement-less"
-revid: 238532
+revid: 238890
 source: https://deepwoken.fandom.com/wiki/Attunement-less
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Attunement]
@@ -712,6 +712,8 @@ Blunt ResistanceBlunt
 
 **Effect:** _User performs an axe kick and then immediately unleashes a front kick that ragdolls enemies._
 
+-   The first hit has a base damage of 31.9/35.05/38.25/41.4/44.6[/47.8/51/55.15](<Inquisitor's_Thorn.md>) at each level with 1.3 Agility scaling.
+-   The second hit has a base damage of 15/17.5/20/22.5/25[/27.5/30/32.5](<Inquisitor's_Thorn.md>) at each level with no investment scaling.
 -   Feinting after the first attack will instantly use the second.
 -   Only upgrades with Agility and not with Strength.
 

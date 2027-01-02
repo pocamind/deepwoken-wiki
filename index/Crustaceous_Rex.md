@@ -1,6 +1,6 @@
 ---
 title: Crustaceous Rex
-revid: 227624
+revid: 238895
 source: https://deepwoken.fandom.com/wiki/Crustaceous_Rex
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Monsters]
@@ -55,13 +55,13 @@ Crustaceous Rex is a hostile Giant-type mob. Whilst appearing scary, it is one o
 
 _Uses Telegraph_
 
-[DodgeTelegraph](Combat_Mechanics.md#dodge)
+[HighPostureTelegraph](Combat_Mechanics.md#hp)
 
-Dodge
+High posture
 
--   ⚠︎ Unparryable
+-   ☣ Unparryable
 -   ⛊ Blockable
--   ↻ Undodgeable
+-   § Dodgeable
 -   ⤻ Ragdoll
 -   𓂘 Grab
 
@@ -81,7 +81,7 @@ _Uses Telegraph_
 
 Dodge
 
--   ⚠︎ Unparryable
+-   ☣ Unparryable
 -   ⛉ Unblockable
 -   § Dodgeable
 -   ⤻ Ragdoll

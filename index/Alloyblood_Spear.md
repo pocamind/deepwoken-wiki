@@ -1,6 +1,6 @@
 ---
 title: Alloyblood Spear
-revid: 237222
+revid: 238884
 source: https://deepwoken.fandom.com/wiki/Alloyblood_Spear
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Spears, Medium Weapons, "Attunement-based Weapons", Alloyblood Weapons, "Weapons with Multi-Attunement Scaling"]
@@ -47,8 +47,7 @@ This weapon can only be obtained by using the [Spinning Serum](Hybrid_Abilities.
 
 This weapon can be further enhanced through the [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood) Talents:
 
--   [Stored Plasma](Talents.md#stored-plasma) and [Retained Hemoglobin](Talents.md#retained-hemoglobin) increase the duration of the Alloyblood Spear, after the player feints or casts a different Alloyblood Weapon Mantra, respectively.
--   [Ultrafiltration](Talents.md#ultrafiltration) allows the weapon attacks on Alloyblood Spear to apply the [Metal Rods](Status_Effects.md#metal-rods) and [Blood Poison](Status_Effects.md#blood-poison) status effects. These status effects are normally replaced with [Composite Plasma](Status_Effects.md#composite-plasma) with this Attunement Path, so this is very impactful.
+-   [Stored Plasma](Talents.md#stored-plasma) increase the duration of the Alloyblood Spear to 20s, after the player feints a different Alloyblood Weapon Mantra.
 -   [Plasma Refresh](Talents.md#plasma-refresh) refreshes your critical attack cooldown upon using an Alloyblood Mantra, allowing you to use your weapon critical again immediately after swapping to the Alloyblood weapon. Additionally, it allows the Alloyblood weapons to apply [Composite Plasma](Status_Effects.md#composite-plasma) buildup on critical attacks.
 
 ## Talents

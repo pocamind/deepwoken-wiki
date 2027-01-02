@@ -1,6 +1,6 @@
 ---
 title: Monster Mantras
-revid: 231666
+revid: 238873
 source: https://deepwoken.fandom.com/wiki/Monster_Mantras
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Mantras]
@@ -164,7 +164,7 @@ Blunt ResistanceBlunt
 
 -   Has a base of about 100 damage.
     -   Landing direct hits with this Mantra deals less damage than landing the AoE.
--   Applies HEAVY posture damage, almost always guardbreaking.
+-   Applies HEAVY posture damage (upward of 38 and seems to scale with distance), almost always guardbreaking.
 -   Grants hyperarmor during startup.
 -   [Ragdolls](Status_Effects.md#ragdoll) the opponent and flings them on hit.
 -   Has 9.18x PvE scaling.

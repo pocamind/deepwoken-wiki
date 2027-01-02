@@ -1,6 +1,6 @@
 ---
 title: Alloyblood Axe
-revid: 236773
+revid: 238882
 source: https://deepwoken.fandom.com/wiki/Alloyblood_Axe
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Weapons, Weapons with Talents, Greataxes, Heavy Weapons, "Attunement-based Weapons", Alloyblood Weapons, "Weapons with Multi-Attunement Scaling"]
@@ -47,10 +47,8 @@ This weapon can only be obtained by using the [Rising Plasma](Hybrid_Abilities.m
 
 This weapon can be further enhanced through the [Composite Path: Alloyblood](Talents.md#composite-path-alloyblood) Talents:
 
--   [Stored Plasma](Talents.md#stored-plasma) and [Retained Hemoglobin](Talents.md#retained-hemoglobin) increase the duration of the Alloyblood Axe, after the player feints or casts a different Alloyblood Weapon Mantra, respectively.
--   [Ultrafiltration](Talents.md#ultrafiltration) allows the weapon attacks on Alloyblood Axe to apply the [Metal Rods](Status_Effects.md#metal-rods) and [Blood Poison](Status_Effects.md#blood-poison) status effects. These status effects are normally replaced with [Composite Plasma](Status_Effects.md#composite-plasma) with this Attunement Path, so this is very impactful.
+-   [Stored Plasma](Talents.md#stored-plasma) increase the duration of the Alloyblood Axe to 20s, after the player feints a different Alloyblood Weapon Mantra.
 -   [Plasma Refresh](Talents.md#plasma-refresh) refreshes your critical attack cooldown upon using an Alloyblood Mantra, allowing you to use your weapon critical again immediately after swapping to the Alloyblood weapon. Additionally, it allows the Alloyblood weapons to apply [Composite Plasma](Status_Effects.md#composite-plasma) buildup on critical attacks.
--   [Plasma Signal](Talents.md#plasma-signal) highlights your opponent once they reach enough [Composite Plasma](Status_Effects.md#composite-plasma) for you to be able to use Rising Plasma. When this happens, they also gain 10% more Composite Plasma buildup.
 -   [Hypoferritinemia](Talents.md#hypoferritinemia) **replaces** the Alloyblood Greataxe with the [Metal Greatsword](Metal_Greatsword.md), summoning that weapon instead after Rising Plasma is cast. This will also give the Metal Greatsword 75% base Chip Damage, with this value further scaling based on how much [Composite Plasma](Status_Effects.md#composite-plasma) the opponent has.
 
 ## Talent
