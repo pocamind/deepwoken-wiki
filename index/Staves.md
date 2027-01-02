@@ -1,6 +1,6 @@
 ---
 title: Staves
-revid: 231055
+revid: 238905
 source: https://deepwoken.fandom.com/wiki/Staves
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Criticals with M1 tag, "Weapons with Multi-Hit Criticals", Medium Weapons, Staves, Weapon Classes]
@@ -22,21 +22,24 @@ Typically, these weapons can freely swap between the One and Two-Handed stances.
 
 _This section is transcluded from [Talents § Vanguard Arts](Talents.md#vanguard-arts). To change it, please edit the transcluded page._
 
--   Both Ends \[Common Talent, Medium Weapon\] - Staffs Pressing M2 after landing a light attack with the staff performs a follow-up swing from the opposite end.
+-   **Both Ends** \[Vanguard Arts • Common Talent\] - Staffs Pressing M2 after landing a light attack with the staff performs a follow-up swing from the opposite end.
     -   This attack comes out much faster, and deals 135% of your weapon damage.
     -   This has the M1 tag, allowing it to proc M1-exclusive Talents and [Enchantment](Enchantments.md) effects.
     -   This can also be used after landing most [Silentheart](Oath%253A_Silentheart.md) abilities.
-    -   This has a 1 second cooldown. This cooldown is shared with [Counter Spin](Talents.md#counter-spin).
-    -   Prerequisites: [Staff](Staves.md) equipped, 30 Medium Weapon
+    -   This has a 1 second cooldown. This cooldown is shared with [Counter Spin](Talents.md#counter-spin).  
+        
+    -   Prerequisites: [Staff](Staves.md) equipped, 30 Medium Weapon  
+        
 
--   Counter Spin \[Common Talent, Medium Weapon\] - Staffs After blocking an attack, press M2 to counter with your staff.
+-   **Counter Spin** \[Vanguard Arts • Common Talent\] - Staffs After blocking an attack, press M2 to counter with your staff.
     -   On proc, swiftly thrust the back-end of your Staff forwards, dealing 45% of your weapon's damage on hit.
     -   This has the M1 tag, allowing it to proc M1-exclusive Talents and [Enchantment](Enchantments.md) effects.
-    -   This has a 1 second cooldown. This cooldown is shared with [Both Ends](Talents.md#both-ends).
-    -   Prerequisites: [Staff](Staves.md) equipped, 35 Medium Weapon
+    -   This has a 1 second cooldown. This cooldown is shared with [Both Ends](Talents.md#both-ends).  
+        
+    -   Prerequisites: 35 Medium Weapon, [Staff](Staves.md) equipped  
+        
 
--   Pressure Strike \[Common Talent, Medium Weapon\] - Staffs Reduce [Both Ends](Talents.md#both-ends)' staff strike base damage by 50%, but double its posture damage. Guardbreaking an opponent with a Both Ends staff strike adds an extra 20 damage to the attack.
-    -   Prerequisites: [Staff](Staves.md) equipped, [Both Ends](Talents.md#both-ends), 90 Medium Weapon
+{{TalentInfo/Talents|name=Pressure Strike|category=Vanguard Arts|tags=\[Medium Weapon\] \[Damage Buff\] \[Guardbreak\] \[Posture Damage Buff\] \[Staff\] \[Weapon Attack\]|condition=Staffs |description=Reduce [Both Ends](Talents.md#both-ends)' staff strike base damage by 50%, but double its posture damage. Guardbreaking an opponent with a Both Ends staff strike adds an extra 20 damage to the attack. |requirements=[Staff](Staves.md) equipped, [Both Ends](Talents.md#both-ends), 90 Medium Weapon, \[\[Staff\] equipped}}
 
 ## Default Animations
 

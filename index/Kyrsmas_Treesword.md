@@ -1,6 +1,6 @@
 ---
 title: Kyrsmas Treesword
-revid: 238715
+revid: 238898
 source: https://deepwoken.fandom.com/wiki/Kyrsmas_Treesword
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, Weapons with Unique Criticals, "Weapons with Multi-Hit Criticals", Heavy Weapons, Event Item, Kyrsmas]
@@ -27,7 +27,7 @@ categories: [Event Only Content, Weapons, Criticals with M1 tag, Greatswords, We
 | rarity | Legendary |
 | selling price | 50 |
 | weight | 2 |
-| bankable | Yes |
+| bankable | Yes, (it costs 1 to unbank) |
 | droppable | No |
 | enchantable | Yes |
 | pass down | Yes |

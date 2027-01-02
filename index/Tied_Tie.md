@@ -1,6 +1,6 @@
 ---
 title: Tied Tie
-revid: 238866
+revid: 238899
 source: https://deepwoken.fandom.com/wiki/Tied_Tie
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
 categories: [Exclusive, Equipment, Torso, Ties]
@@ -32,6 +32,12 @@ Tied Tie is an unobtainable [Equipment](Equipment.md) item under the "Torso" cat
 
 -   This item is undroppable by the user, and immediately soulbound upon obtainment. Meaning there is no point where it would be droppable by hand or death.
 -   Tied Tie is one of the five [Equipment](Equipment.md) pieces obtained through the Mod Shop. The others being [A Lot of Hats](A_Lot_of_Hats.md), [MICROWAVETM](MICROWAVETM.md), [Moderator Cap](Moderator_Cap.md), and [THE MACHINE](THE_MACHINE.md).
--   A treasure hunt was created by the [Official Deepwoken Twitter](https://twitter.com/Deepwoken) where if you found the Deepwoken Twitter Guy, you'll receive a Tied Tie. [Here's](https://twitter.com/Deepwoken/status/1712139521779806628) the link to that post.
+-   A treasure hunt was created by the [Official Deepwoken Twitter](https://twitter.com/Deepwoken) where if you found the Deepwoken Twitter Guy, you'd receive a Tied Tie.[\[1\]](#cite-note-1)
 -   This item can be dyed and smelted.
 -   When provided to the player, the item has a chance to be starred. This could be true with the 4 other Mod Shop accessories, but it's 100% factual due to the treasure hunt reward.
+
+  
+
+## Navigation
+
+1.  [↑](#cite-ref-1) [https://twitter.com/Deepwoken/status/1712139521779806628](https://twitter.com/Deepwoken/status/1712139521779806628)

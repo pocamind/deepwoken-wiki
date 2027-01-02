@@ -1,9 +1,9 @@
 ---
 title: Talents
-revid: 238891
+revid: 238903
 source: https://deepwoken.fandom.com/wiki/Talents
 license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
-categories: [Pages where template include size is exceeded, In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
+categories: [In progress with reason, InProgressPages, Mechanics, Outfits, Skills, Talents]
 ---
 
 # Talents
@@ -172,7 +172,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 65 Willpower  
         
-    -   Tags: \[Willpower\] \[Combat Tag\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[Willpower\] \[Combat Tag\] \[Damage Buff\]
 
 -   **Emergency Reserves** \[Common Talent\] - When you get hit below 20% health, gain 20% [tempo](Combat_Mechanics.md#tempo) immediately.
     -   Grants 20% of your maximum [Tempo](Combat_Mechanics.md#tempo) on proc.
@@ -244,7 +244,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 60 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\]
 
 -   **Phantom Edge** \[Rare Talent\] - Your weapon M1's have +0.25 range.
     -   It is not recommended to take this Talent, as its effect is objectively, unnoticeably minuscule.
@@ -287,12 +287,12 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Warlock's Mantle](<Warlock's_Mantle.md>), [Ether Refined Mantle](Ether_Refined_Mantle.md), [Sorcerer's Mantle](<Sorcerer's_Mantle.md>)  
         
-    -   Tags: \[Intelligence\] \[Damage Buff\] (DMG Modifier) \[Scale-down\] \[Weapon Attack\]
+    -   Tags: \[Intelligence\] \[Damage Buff\] \[Scale-down\] \[Weapon Attack\]
 
 -   **Perfect Flash** \[Rare Talent\] - Having over 95% health causes your mantras to do +25% damage. This damage bonus will scale down to 10% if your enemies are far away.
     -   Prerequisites: 25 Intelligence  
         
-    -   Tags: \[Intelligence\] \[Damage Buff\] (DMG Modifier) \[Mantra\]
+    -   Tags: \[Intelligence\] \[Damage Buff\] \[Mantra\]
 
 ### Aerial Dancer
 
@@ -302,7 +302,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 15 Strength, 25 Weapon (25 Light // 25 Medium // 25 Heavy)  
         
-    -   Tags: \[Strength\] \[Weapon\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[Strength\] \[Weapon\] \[Damage Buff\]
 
 ### Aeromancer
 
@@ -517,7 +517,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 25 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Burn\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Tool\]
+    -   Tags: \[Flamecharm\] \[Burn\] \[Damage Buff\] \[Debuff\] \[Tool\]
 
 ### Angler
 
@@ -612,7 +612,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
         
-    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Damage Buff\] (Base DMG Increase) \[Mantra\]
+    -   Tags: \[[Arcwarder](Oath%253A_Arcwarder.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Arc Module: Guard** \[Oath Talent\] - In Arc Suit You can block attacks from any direction and cannot be backstabbed.
     -   Prerequisites: [Oath: Arcwarder](Oath%253A_Arcwarder.md), progress the Arcwarder Oath; see [Oath: Arcwarder](Oath%253A_Arcwarder.md) for more information  
@@ -849,7 +849,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 60 Heavy Weapon, Using a [Greatcannon](Greatcannons.md)  
         
-    -   Tags: \[Heavy Weapon\] \[Critical Attack\] \[Damage Buff\] (DMG Modifier) \[Greatcannon\] \[Weapon Attack\]
+    -   Tags: \[Heavy Weapon\] \[Critical Attack\] \[Damage Buff\] \[Greatcannon\] \[Weapon Attack\]
 
 -   **Mortar Mystery** \[Rare Talent\] - Greatcannon Landing a greatcannon critical attack summons mysterious cannonballs from above that target your opponent.
     -   3 mortar projectiles are spawned per critical attack damage instance landed, for each entity hit.
@@ -1091,7 +1091,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 50 Bloodrend  
         
-    -   Tags: \[Bloodrend\] \[Damage Buff\] (DMG Modifier) \[Speed Boost\] \[Tool\]
+    -   Tags: \[Bloodrend\] \[Damage Buff\] \[Speed Boost\] \[Tool\]
 
 -   **Sanguine Siphon** \[Common Talent\] - Landing a critical attack while in a blood pool will consume that pool and empower your next blood mantra.
     -   Buffs the next Mantra's damage by 25% upon proccing, signified by flowing blood out of your hands.
@@ -1099,7 +1099,7 @@ Certain Talents are weighted by RNG upon Powering up, either being more or less 
         
     -   Prerequisites: 40 Bloodrend  
         
-    -   Tags: \[Bloodrend\] \[Critical Attack\] \[Damage Buff\] (DMG Modifier) \[Mantra\] \[Weapon Attack\]
+    -   Tags: \[Bloodrend\] \[Critical Attack\] \[Damage Buff\] \[Mantra\] \[Weapon Attack\]
 
 -   **Blood Bag** \[Common Talent\] - You receive extra blood from knocking an enemy.
     -   Prerequisites: 20 Bloodrend  
@@ -1435,7 +1435,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: [Oath: Chainwarden](Oath%253A_Chainwarden.md), progress the Chainwarden Oath; see [Oath: Chainwarden](Oath%253A_Chainwarden.md) for more information  
         
-    -   Tags: \[[Chainwarden](Oath%253A_Chainwarden.md)\] \[Damage Buff\] (Flat Bonus DMG) \[Mantra\]
+    -   Tags: \[[Chainwarden](Oath%253A_Chainwarden.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Chainlash** \[Oath Talent\] - On flourish, gain the ability to summon a chain on an enemy for 5 seconds by right clicking. This lets you whip your chain to seize and yank enemies towards you, setting them up for a crushing kick.
     -   Pressing M2 after landing a flourish will apply [Enchained](Status_Effects.md#enchained) to your opponent, pulling them to you. M1ing after the pull will perform a Crushing Kick, dealing high damage.
@@ -1489,7 +1489,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Dark Owl Chapeau](Dark_Owl_Chapeau.md)  
         
-    -   Tags: \[Willpower\] \[Damage Buff\] (DMG Modifier) \[Investment Scaling\] \[Scale-down\]
+    -   Tags: \[Willpower\] \[Damage Buff\] \[Investment Scaling\] \[Scale-down\]
 
 ### Charm Caster
 
@@ -1536,7 +1536,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Mutual Exclusives: [Elemental Mentalist](#elemental-mentalist) and [Narcissist](#narcissist)  
         
-    -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Damage Resistance\] \[Debuff\]
+    -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] \[Damage Resistance\] \[Debuff\]
 
 -   **Dazing Finisher** \[Advanced Talent\] - Flourishing enemies that are **[Charmed](Status_Effects.md#charm)** by you cause them to not be knocked back and **[Dazed](Status_Effects.md#daze)** instead.
     -   Applies [Daze](Status_Effects.md#daze) for 3.35 seconds on proc.
@@ -1662,7 +1662,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
             
     -   Prerequisites: 30 Light Weapon, [Dagger](Daggers.md) equipped  
         
-    -   Tags: \[Light Weapon\] \[Dagger\] \[Damage Buff\] (DMG Modifier) \[PvE Effect\] \[Weapon Attack\]
+    -   Tags: \[Light Weapon\] \[Dagger\] \[Damage Buff\] \[PvE Effect\] \[Weapon Attack\]
 
 -   **Decisive Blow** \[Common Talent\] - Hitting an enemy with your Critical Attack immediately after they dodge (or any time against mobs) now procs [Knife's Journey](#knifes-journey). Your Knife's Journey procs do 2x Armor damage.
     -   While the effect is active, gain a red trail on your weapon. The red trail will show up on non-daggers, but will have no effect unless you have the [Switchblade](#switchblade) Talent.
@@ -1808,7 +1808,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 35 Shadowcast  
         
-    -   Tags: \[Shadowcast\] \[Damage Buff\] (DMG Modifier) \[Mantra\]
+    -   Tags: \[Shadowcast\] \[Damage Buff\] \[Mantra\]
 
 -   **Dark Rift** \[Rare Talent\] - Enter a rifted state when you successfully dodge, where you can't be damaged until its duration ends. Can be cancelled early if you attack.
     -   Blocking, parrying, dodging, or sliding will also cancel the effect.
@@ -1866,14 +1866,14 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: [Oath: Dawnwalker](Oath%253A_Dawnwalker.md), progress the Dawnwalker Oath; see [Oath: Dawnwalker](Oath%253A_Dawnwalker.md) for more information  
         
-    -   Tags: \[[Dawnwalker](Oath%253A_Dawnwalker.md)\] \[Damage Buff\] (DMG Modifier) \[Mantra\]
+    -   Tags: \[[Dawnwalker](Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\]
 
 -   **Luminous Flash** \[Oath Talent\] - After dealing a certain amount of damage in Absolute Radiance, gain a chance to empower your strikes with pure light.
     -   During Absolute Radiance, your M1 attacks have a small chance to proc Luminous Flash, increasing their damage by 50% in PvP or 75% in PvE (the damage modifier hardcap).  
         
     -   Prerequisites: [Oath: Dawnwalker](Oath%253A_Dawnwalker.md), progress the Dawnwalker Oath; see [Oath: Dawnwalker](Oath%253A_Dawnwalker.md) for more information  
         
-    -   Tags: \[[Dawnwalker](Oath%253A_Dawnwalker.md)\] \[Damage Buff\] (DMG Modifier) \[Mantra\] \[Weapon Attack\]
+    -   Tags: \[[Dawnwalker](Oath%253A_Dawnwalker.md)\] \[Damage Buff\] \[Mantra\] \[Weapon Attack\]
 
 ### Death Speaker
 
@@ -1979,7 +1979,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin, [Command Division](Authority_Ensign.md#command-division)  
         
-    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Support\]
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Charm\] \[Damage Buff\] \[Support\]
 
 ### Drowned Secret
 
@@ -2078,7 +2078,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
             
     -   Prerequisites: 15 Strength, 20 Willpower  
         
-    -   Tags: \[Strength\] \[Willpower\] \[Damage Buff\] (DMG Modifier) \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Willpower\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Nullifying Clarity** \[Common Talent\] - Deal 10% more damage to enemies with elemental status effects, but remove the status on hit.
     -   Procs if you land an M1 on a target who is affected by any of the following status effects: [Burn](Status_Effects.md#burn), [Chill](Status_Effects.md#chill), [Shock](Status_Effects.md#shock), [Winded](Status_Effects.md#winded), [Suffocation](Status_Effects.md#suffocation), and [Fear the Dark](Status_Effects.md#fear-the-dark) (from [Fear the Dark](#fear-the-dark) and [Night Terror](#night-terror)).
@@ -2089,7 +2089,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 15 Strength, 5 Intelligence  
         
-    -   Tags: \[Strength\] \[Intelligence\] \[Damage Buff\] (DMG Modifier) \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Intelligence\] \[Damage Buff\] \[Weapon Attack\]
 
 ### Empath
 
@@ -2102,11 +2102,11 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: [Taunt](Attunement-less.md#taunt) (Mantra), 85 Charisma  
         
-    -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Guardbreak\] \[Scale-down\]
+    -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] \[Debuff\] \[Guardbreak\] \[Scale-down\]
 
 -   **Give and Take** \[Common Talent\] - Deal less damage to comrades and receive less damage from comrades.
-    -   Take 20% less damage from allies and deal 20% less damage to allies. This does not apply to self damage.
-        -   The [Canor](Canor.md) Aspect's innate Talent, [Loyalty](#loyalty), has a similar effect and they can stack, totaling to 48% damage reduction.
+    -   Take 6% less damage from allies and deal 6% less damage to allies. This does not apply to self damage.
+        -   The [Canor](Canor.md) Aspect's innate Talent, [Loyalty](#loyalty), has a similar effect and they can stack, totaling to 39% damage reduction.
     -   [Guildmates](Guilds.md), your Roblox friends, people who are in a [Vow of Mastery](Vow_of_Mastery.md), or people who are in a [Vow of Allegiance](Combat_Mechanics.md#alliances) with you take less damage from you and deal less damage to you.  
         
     -   Prerequisites: 35 Charisma  
@@ -2154,7 +2154,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Ministry Operative Cloak](Ministry_Operative_Cloak.md)  
         
-    -   Tags: \[Intelligence\] \[Damage Buff\] (DMG Modifier) \[Mantra\]
+    -   Tags: \[Intelligence\] \[Damage Buff\] \[Mantra\]
 
 -   **Mantra Permanence** \[Common Talent\] - Knocking an enemy with a mantra refunds the cost of the mantra.
     -   Prerequisites: 20 Intelligence  
@@ -2451,7 +2451,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Mutual Exclusives: [Exotherm Path: Sanguine Blaze](#exotherm-path-sanguine-blaze), [Wraith Path: Twisted Puppets](#wraith-path-twisted-puppets)  
         
-    -   Tags: \[Willpower\] \[Flamecharm\] \[Burn\] \[Damage Buff\] (DMG Modifier) \[Posture Damage Buff\]
+    -   Tags: \[Willpower\] \[Flamecharm\] \[Burn\] \[Damage Buff\] \[Posture Damage Buff\]
 
 -   **Unyielding Inferno** \[Common Talent\] - Your flames burn just as strong even in the fiercest of storms.
     -   Negates the innate 10% damage debuff Flamecharm Mantras, [First Light](First_Light.md)'s critical, and Twisted Puppets' Puppets receive during the [rain](Environmental_Hazards.md).
@@ -2550,7 +2550,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
             
     -   Prerequisites: 25 Frostdraw  
         
-    -   Tags: \[Frostdraw\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Vent\]
+    -   Tags: \[Frostdraw\] \[Damage Buff\] \[Debuff\] \[Vent\]
 
 ### Frozen Lightning
 
@@ -2674,7 +2674,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: 60 Galebreathe  
         
-    -   Tags: \[Galebreathe\] \[Damage Buff\] (DMG Modifier) \[Ether Proselyte\] \[Feint\] \[Mantra\] \[Speed Boost\] \[Weapon Attack\]
+    -   Tags: \[Galebreathe\] \[Damage Buff\] \[Ether Proselyte\] \[Feint\] \[Mantra\] \[Speed Boost\] \[Weapon Attack\]
 
 ### Genius Intellect
 
@@ -2882,7 +2882,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: [Inhale](#inhale), 40 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Galebreathe\] \[Damage Buff\] (DMG Modifier) \[Mantra\] \[Multi-Attunement\]
+    -   Tags: \[Flamecharm\] \[Galebreathe\] \[Damage Buff\] \[Mantra\] \[Multi-Attunement\]
 
 ### Heretic
 
@@ -3051,7 +3051,7 @@ These Talents [Unbound](Attributes_Unbound.md) their respective attributes, incr
         
     -   Prerequisites: [Glass Path, Crystallization](#glass-path-crystallization), 90 Frostdraw, 90 Weapon (90 Light // 90 Medium // 90 Heavy)  
         
-    -   Tags: \[Frostdraw\] \[Weapon\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[Frostdraw\] \[Weapon\] \[Damage Buff\]
 
 -   **Unyielding Frost** \[Advanced Talent\] - Your **[Chilled](Status_Effects.md#chilled)** can proc through block, with blocked **[Chilled](Status_Effects.md#chill)** procs lasting 80% of the duration.
     -   If you have less than 100 Frostdraw, your chilled duration (when applied through block) will be reduced down to 25% of its original duration instead.
@@ -3328,7 +3328,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
             
     -   Prerequisites: [Inquisition Division](Authority_Ensign.md#inquisition-division), Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin  
         
-    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Backhit\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[[Authority Ensign](Authority_Ensign.md)\] \[Backhit\] \[Damage Buff\]
 
 -   **Flanking Maneuvers** \[Faction Talent\] - Enemies you assassinate take more PEN from your squadmates in your party.
     -   Prerequisites: [Inquisition Division](Authority_Ensign.md#inquisition-division), Promotion reward from the [Authority Ensign](Authority_Ensign.md) Origin  
@@ -3522,7 +3522,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 25 Thundercall  
         
-    -   Tags: \[Thundercall\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Tool\]
+    -   Tags: \[Thundercall\] \[Damage Buff\] \[Debuff\] \[Tool\]
 
 -   **Amplified Reflexes** \[Common Talent\] - Amped now grants enhanced speed and parkour.
     -   During the effects of **[Amped](Status_Effects.md#amped)**, this increases walk speed by 50%, grants an incredibly slight sprint speed increase, and grants a 20% buff to climb height. All other forms of parkour and movement are unaffected by Amplified Reflexes.
@@ -3543,7 +3543,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Mutual Exclusives: [Amplified Reflexes](#amplified-reflexes)  
         
-    -   Tags: \[Thundercall\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[Thundercall\] \[Damage Buff\]
 
 ### Justicar
 
@@ -3613,7 +3613,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 30 Medium Weapon, Using a [Spear](Iron_Spear.md)  
         
-    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Damage Buff\] (DMG Modifier) \[Spear\] \[Weapon Attack\]
+    -   Tags: \[Medium Weapon\] \[+Passive Agility\] \[Damage Buff\] \[Spear\] \[Weapon Attack\]
 
 -   **Defensive Sweep** \[Common Talent\] - Spears Posture breaking an opponent grants you +50% PEN for 3 seconds.
     -   The PEN buff only applies to M1s.
@@ -3668,14 +3668,14 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Eruption Path: Lava Serpent](#eruption-path-lava-serpent), 50 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Critical Attack\] \[Damage Buff\] (Base DMG Increase) \[Weapon Attack\]
+    -   Tags: \[Flamecharm\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Flash Point** \[Common Talent\] - Block breaking an opponent causes your Eruptions to be Empowered for the next 10s. 45s CD. Block breaking an opponent with a Fire Mantra procs Burning.
     -   Empowered eruptions have +50% range and damage.  
         
     -   Prerequisites: [Eruption Path: Lava Serpent](#eruption-path-lava-serpent), 55 Flamecharm  
         
-    -   Tags: \[Flamecharm\] \[Burn\] \[Damage Buff\] (Base DMG Increase) \[Debuff\] \[Guardbreak\] \[Mantra\]
+    -   Tags: \[Flamecharm\] \[Burn\] \[Damage Buff\] \[Debuff\] \[Guardbreak\] \[Mantra\]
 
 -   **The Floor is Lava** \[Advanced Talent\] - Your Eruptions leave lethal pools of lava beneath them. Don't fall in.
     -   Has slight Flamecharm scaling for its damage.
@@ -3747,7 +3747,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Pressure Break** \[Common Talent\] - Breaking an enemy's posture will cause them to take intense wind pressure, increasing the attack's damage by +15% and flinging the enemy backwards. (+2 Passive Agility)
     -   Prerequisites: [Air Pressure](#air-pressure), 30 Strength // 30 Agility, 65 Galebreathe  
         
-    -   Tags: \[Strength\] \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Damage Buff\] (DMG Modifier) \[Guardbreak\]
+    -   Tags: \[Strength\] \[Agility\] \[Galebreathe\] \[+Passive Agility\] \[Damage Buff\] \[Guardbreak\]
 
 -   **Wind Step** \[Common Talent\] - Create a step of wind below you when jumping in the air. Jumping while sliding down a slope or off a cliff launches you forwards.
     -   Press Space while in the air to double jump. This leaves a small tornado behind that someone else can jump into to also double jump.
@@ -3795,7 +3795,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: 35 Willpower  
         
-    -   Tags: \[Willpower\] \[+Sanity\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[Willpower\] \[+Sanity\] \[Damage Buff\]
 
 -   **The Eleventh Hour** \[Common Talent\] - When below 15% health your mantras require no ether to cast for 11 seconds. \[60s CD\] (+10 Sanity)
     -   Lasts 30 seconds with a 90 second cooldown, despite what the description states.  
@@ -3847,7 +3847,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Lone Warrior](Lone_Warrior.md) Origin, complete the [Trial of One](Trial_of_One.md)  
         
-    -   Tags: \[[Lone Warrior](Lone_Warrior.md)\] \[Combat Tag\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[[Lone Warrior](Lone_Warrior.md)\] \[Combat Tag\] \[Damage Buff\]
 
 ### Maestro's Technique
 
@@ -3996,7 +3996,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
     -   Prerequisites: Defeat any [boss](Bosses.md) solo without taking any damage.
         -   Once you have obtained this Talent on any character, you will receive this Talent automatically on all subsequent characters.  
             
-    -   Tags: \[Quest Talent\] \[Damage Buff\] (Final DMG Mult)
+    -   Tags: \[Quest Talent\] \[Damage Buff\]
 
 ### Mindbreaker
 
@@ -4020,7 +4020,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Thrall of Enmity](Thrall_of_Enmity.md) and [Ringing Scholar's Garb](<Ringing_Scholar's_Garb.md>)  
         
-    -   Tags: \[Strength\] \[Fortitude\] \[+Sanity\] \[Damage Buff\] (DMG Modifier) \[Sanity\]
+    -   Tags: \[Strength\] \[Fortitude\] \[+Sanity\] \[Damage Buff\] \[Sanity\]
 
 -   **Piercing Will** \[Rare Talent\] - When your sanity is below 35%, gain up to +15% PEN on your attacks. Starting at 5% PEN, the lower your sanity, the higher your PEN.
     -   Grants a 10% PEN bonus at full insanity despite what the description states.
@@ -4093,7 +4093,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Power](Power.md) 3  
         
-    -   Tags: \[Anti-Sustain\] \[Damage Buff\] (DMG Modifier) \[Damage Resistance\] \[Knock\] \[Posture Recovery\] \[Support\]
+    -   Tags: \[Anti-Sustain\] \[Damage Buff\] \[Damage Resistance\] \[Knock\] \[Posture Recovery\] \[Support\]
 
 -   **Pleeksty's Will** \[Quest Talent\] - You gain significantly more ether from consuming elemental ingredients.
     -   Consuming [Gale Stones](Gale_Stone.md), [Heartstars](Heartstar.md), [Dying Embers](Dying_Embers.md), [Spark Glands](Spark_Gland.md), and [Frigid Prisms](Frigid_Prism.md) gives significantly more Ether.
@@ -4147,7 +4147,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Mutual Exclusives: [Murmur: Rhythm](#murmur-rhythm), [Murmur: Tacet](#murmur-tacet) (Unless the player is a [Soulbreaker](Oath%253A_Soulbreaker.md))  
         
-    -   Tags: \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Investment Scaling\] \[M1 Tag\] \[[Murmur](Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
+    -   Tags: \[Ardour\] \[Damage Buff\] \[Investment Scaling\] \[M1 Tag\] \[[Murmur](Murmur.md)\] \[Posture Damage Buff\] \[Unlockable Talent\] \[Weapon Attack\]
 
 -   **Ardour Scream** \[Common Talent\] - Amplify your shout into a scream using Ardour, dominating weaker foes. Victims take 12.5% more damage and 50% more posture damage for 10s. (+9 Sanity)
     -   Activated by utilizing the Ardour Scream tool in your inventory or holding and releasing your Ardour hotkey (H). 15 second cooldown.
@@ -4162,7 +4162,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Broodplate Set](Broodplate_Helmet.md)  
         
-    -   Tags: \[Strength\] \[Willpower\] \[+Sanity\] \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Posture Damage Buff\] \[Tool\]
+    -   Tags: \[Strength\] \[Willpower\] \[+Sanity\] \[Ardour\] \[Damage Buff\] \[Debuff\] \[Posture Damage Buff\] \[Tool\]
 
 -   **Murmur: Rhythm** \[Common Talent\] - An application of your Soul [Murmur](Murmur.md) that enables the user to perceive the subtle murmur emanating from all things. Press G while crouched.
     -   Pings the location of all nearby Monsters, NPC's, and Players, even through walls, with a colored circle. Also gray-scales your screen while active.
@@ -4381,7 +4381,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Lock n Load** \[Common Talent\] - 1H Guns The first bullet in your gun does more damage when fully loaded. This damage buff scales with the number of bullets up to 15%.
     -   Prerequisites: 60 Light Weapon, using a Pistol  
         
-    -   Tags: \[Light Weapon\] \[Damage Buff\] (DMG Modifier) \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
+    -   Tags: \[Light Weapon\] \[Damage Buff\] \[Pistol\] \[Single Pistol\] \[Weapon Attack\]
 
 -   **Rapid Fire** \[Common Talent\] - 1H Guns When you land a critical shot, gain **[Rapid Fire](Status_Effects.md#rapid-fire)** for 2s. 12s Cooldown.
     -   The Rapid Fire status effect entirely removes your Pistol critical cooldown for its duration, allowing you to spam it.
@@ -4544,7 +4544,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: Complete [Beiruul](Beiruul.md)'s quest  
         
-    -   Tags: \[Damage Buff\] (DMG Modifier) \[Reputation\]
+    -   Tags: \[Damage Buff\] \[Reputation\]
 
 -   **Kj's Courage** \[Quest Talent\] - Gain 10% more [Knowledge](Knowledge.md) from all sources, rounded down.
     -   This will only affect you if you gain 10 or more Knowledge in one instance.  
@@ -4709,7 +4709,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Family Recipe](#family-recipe)  
         
-    -   Tags: \[Burn\] \[Damage Buff\] (DMG Modifier) \[Debuff\]
+    -   Tags: \[Burn\] \[Damage Buff\] \[Debuff\]
 
 -   **Sulphur Surprise** \[Common Talent\] - Your cooldown for throwing bombs will be shortened after your first bomb damages an enemy.
     -   Reduces the bomb throw cooldown from 5 seconds to 4 seconds. This only applies to the bomb thrown directly after this Talent procs, not on the bomb that procced this Talent.
@@ -4799,7 +4799,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
             
     -   Prerequisites: [Oath: Saintsworn](Oath%253A_Saintsworn.md), progress the Saintsworn Oath; see [Oath: Saintsworn](Oath%253A_Saintsworn.md) for more information  
         
-    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Flourish\] \[Guardbreak\] \[Mantra\] \[Parry\] \[Uppercut\] \[Weapon Attack\]
+    -   Tags: \[[Saintsworn](Oath%253A_Saintsworn.md)\] \[Damage Buff\] \[Debuff\] \[Flourish\] \[Guardbreak\] \[Mantra\] \[Parry\] \[Uppercut\] \[Weapon Attack\]
 
 -   **Saint's Negation** \[Oath Talent\] - Once per stance cycle you can fully block an attack that matches your Saint Stance.
     -   Allows you to fully negate the damage of one attack that has a damage type that corresponds with your current Saint Stance.
@@ -4992,7 +4992,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Artisan's Blade](#artisans-blade), 60 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Damage Buff\] (DMG Modifier) \[Debuff\]
+    -   Tags: \[Ironsing\] \[Damage Buff\] \[Debuff\]
 
 -   **Refine and Reuse** \[Common Talent\] - Consuming rods with Scrapsinger reduces incoming PEN against you for 14 seconds. Each rod reduces PEN by 5% multiplicatively.
     -   This is calculated with the following formula: 0.95^R = PEN resistance, with R being the quantity of Rods consumed.
@@ -5016,7 +5016,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Gilded Path: Scrapsinger](#gilded-path-scrapsinger), [Artisan's Blade](#artisans-blade), [Masterwork](#masterwork), [Refine and Reuse](#refine-and-reuse),[Songs Unforged](#songs-unforged), 70 Ironsing  
         
-    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] (DMG Modifier) \[Scale-down\]
+    -   Tags: \[Ironsing\] \[Armor Durability\] \[Damage Buff\] \[Scale-down\]
 
 ### Septicemia
 
@@ -5031,7 +5031,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
 -   **Hemolysis** \[Common Talent\] - Deal 20% more critical attack damage to opponents with over 25% blood poisoning.
     -   Prerequisites: 25 Strength, 40 Bloodrend  
         
-    -   Tags: \[Strength\] \[Bloodrend\] \[Blood Poison\] \[Critical Attack\] \[Damage Buff\] (DMG Modifier) \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Bloodrend\] \[Blood Poison\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Hemolytic Transfusion** \[Common Talent\] - Guardbreaking an enemy with a Bloodrend mantra increases the amount of blood poison from the attack.
     -   Prerequisites: 65 Bloodrend  
@@ -5433,7 +5433,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         -   **Yunshul method**: Additional requirements: very high Ally reputation with [Etris](Etris.md), a [Resonance](Resonance.md), and have a Yun'shul Wish. **Obtainment method**: Step 1: Talk to [Theadre](Theadre.md) about The King being a God. Step 2: Talk to [Bookkeeper Andros](Bookkeeper_Andros.md) about The King's Ardour. Step 3: Go to [Yun'shul](<Shrine_of_Yun'Shul,_Keeper_of_Hearts.md>) and unlock it "For now I am one, but I wish to be three."
         -   **Sinner's Ash method**: Additional requirements: [Sinner's Ash](<Sinner's_Ash.md>). **Obtainment method**: Step 1: Defeat [Duke Ishamon Erisia](Duke_Ishamon_Erisia.md). Step 2: Use [Sinner's Ash](<Sinner's_Ash.md>) in [Duke Erisia's Manor](<Duke_Erisia's_Manor.md>) before you get teleported out.  
             
-    -   Tags: \[[Soulbreaker](Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] (DMG Modifier) \[Rhythm\] \[Tacet\]
+    -   Tags: \[[Soulbreaker](Oath%253A_Soulbreaker.md)\] \[Charisma\] \[Willpower\] \[+Mantra Slots\] \[+PEN\] \[Ardour\] \[Damage Buff\] \[Rhythm\] \[Tacet\]
 
 -   **Soul Infusion** \[Oath Talent\] - Infuse Ardour into your executions. If your execute is interrupted, the opponent remains down for a longer amount of time. Your Ardour Screams are projected further.
     -   Reduces Ardour Scream's minimum Ether to cast from 100% ether to 40%. It will still drain all of your Ether however.
@@ -5541,7 +5541,7 @@ Talents granted from your [Aspect](Aspects.md). If you are playing the [Vow of I
         
     -   Prerequisites: [Oath: Starkindred](Oath%253A_Starkindred.md), progress the Starkindred Oath; see [Oath: Starkindred](Oath%253A_Starkindred.md) for more information  
         
-    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Damage Buff\] (Base DMG Increase) \[Mantra\]
+    -   Tags: \[[Starkindred](Oath%253A_Starkindred.md)\] \[Damage Buff\] \[Mantra\]
 
 ### Static Weaver
 
@@ -5960,7 +5960,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Static Blade](#static-blade), 25 Strength // 25 Agility, 65 Thundercall, Medium Weapon equipped  
         
-    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Medium Weapon\] \[Damage Buff\] (Base DMG Increase) \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Agility\] \[Thundercall\] \[Medium Weapon\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Overcharge** \[Common Talent\] - Your next dash after activating Static Blade is enhanced by lightning.
     -   Applies after triggering [Gathering Electricity](#gathering-electricity), not [Static Blade](#static-blade).
@@ -6035,7 +6035,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: 35 Thundercall  
         
-    -   Tags: \[Thundercall\] \[Damage Buff\] (DMG Modifier)
+    -   Tags: \[Thundercall\] \[Damage Buff\]
 
 ### Toxic Personality
 
@@ -6071,7 +6071,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
             
     -   Prerequisites: [Charismatic Cast](#charismatic-cast), 60 Charisma  
         
-    -   Tags: \[Charisma\] \[Charm\] \[Critical Attack\] \[Damage Buff\] (DMG Modifier) \[Weapon Attack\]
+    -   Tags: \[Charisma\] \[Charm\] \[Critical Attack\] \[Damage Buff\] \[Weapon Attack\]
 
 -   **Narcissist** \[Common Talent\] - Charming an already Charmed opponent Overcharms you briefly. Guess you really were always that great.
     -   Overcharms yourself for 4 seconds.
@@ -6083,7 +6083,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Mutual Exclusives: [Tough Love](#tough-love)  
         
-    -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Overcharm\] \[Weapon Attack\]
+    -   Tags: \[Charisma\] \[Charm\] \[Damage Buff\] \[Debuff\] \[Overcharm\] \[Weapon Attack\]
 
 ### Transitory Vitality
 
@@ -6211,7 +6211,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Wraith Path: Twisted Puppets](#wraith-path-twisted-puppets), [Emperor Flame](#emperor-flame), 40 Flamecharm, 40 Shadowcast  
         
-    -   Tags: \[Flamecharm\] \[Shadowcast\] \[Damage Buff\] (DMG Modifier) \[Multi-Attunement\] \[Speed Boost\] \[Tool\]
+    -   Tags: \[Flamecharm\] \[Shadowcast\] \[Damage Buff\] \[Multi-Attunement\] \[Speed Boost\] \[Tool\]
 
 -   **Explosive Rage** \[Common Talent\] - Causing explosion will make your puppets go into a frenzy, speeding up and dealing 50% more damage.
     -   The buff is signified by an orange swirling aura around your Puppets.
@@ -6221,7 +6221,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Wraith Path: Twisted Puppets](#wraith-path-twisted-puppets), 40 Flamecharm, 40 Shadowcast  
         
-    -   Tags: \[Flamecharm\] \[Shadowcast\] \[Damage Buff\] (Base DMG Increase) \[Multi-Attunement\]
+    -   Tags: \[Flamecharm\] \[Shadowcast\] \[Damage Buff\] \[Multi-Attunement\]
 
 -   **Moths to a Flame** \[Common Talent\] - Your Twisted Puppets now home towards burning enemies.
     -   Your Puppets home onto the closest entity (excluding yourself, but including allies) who is burning from either of the Twisted Puppets burn types.
@@ -6242,7 +6242,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: 50 Strength, 100 Charisma  
         
-    -   Tags: \[Strength\] \[Charisma\] \[+Posture\] \[Damage Buff\] (DMG Modifier) \[Grip\] \[Scale-down\] \[Support\]
+    -   Tags: \[Strength\] \[Charisma\] \[+Posture\] \[Damage Buff\] \[Grip\] \[Scale-down\] \[Support\]
 
 -   **No Survivors** \[Common Talent\] - Your allies and yourself execute faster when affected by Overcharm.
     -   Reduces execution time by 0.5 seconds (16.67% faster)  
@@ -6257,7 +6257,7 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: 50 Strength, 85 Charisma  
         
-    -   Tags: \[Strength\] \[Charisma\] \[Charm\] \[Damage Buff\] (DMG Modifier) \[Debuff\] \[Grip\] \[Overcharm\] \[Support\] \[Weapon Attack\]
+    -   Tags: \[Strength\] \[Charisma\] \[Charm\] \[Damage Buff\] \[Debuff\] \[Grip\] \[Overcharm\] \[Support\] \[Weapon Attack\]
 
 ### Undying Ember
 
@@ -6340,21 +6340,18 @@ _Not to be confused of [the Talent](#the-path-unveiled-talent) of the same name.
         
     -   Prerequisites: [Staff](Staves.md) equipped, 30 Medium Weapon  
         
-    -   Tags: \[Staff\] \[Medium Weapon\] \[Weapon Attack\] \[M1 Tag\]
+    -   Tags: \[Medium Weapon\] \[M1 Tag\] \[Staff\] \[Weapon Attack\]
 
 -   **Counter Spin** \[Common Talent\] - Staffs After blocking an attack, press M2 to counter with your staff.
     -   On proc, swiftly thrust the back-end of your Staff forwards, dealing 45% of your weapon's damage on hit.
     -   This has the M1 tag, allowing it to proc M1-exclusive Talents and [Enchantment](Enchantments.md) effects.
     -   This has a 1 second cooldown. This cooldown is shared with [Both Ends](#both-ends).  
         
-    -   Prerequisites: [Staff](Staves.md) equipped, 35 Medium Weapon  
+    -   Prerequisites: 35 Medium Weapon, [Staff](Staves.md) equipped  
         
-    -   Tags: \[Staff\] \[Medium Weapon\] \[Weapon Attack\] \[M1 Tag\]
+    -   Tags: \[Medium Weapon\] \[Block\] \[M1 Tag\] \[Staff\] \[Weapon Attack\]
 
--   **Pressure Strike** \[Common Talent\] - Staffs Reduce [Both Ends](#both-ends)' staff strike base damage by 50%, but double its posture damage. Guardbreaking an opponent with a Both Ends staff strike adds an extra 20 damage to the attack.
-    -   Prerequisites: [Staff](Staves.md) equipped, [Both Ends](#both-ends), 90 Medium Weapon  
-        
-    -   Tags: \[Staff\] \[Medium Weapon\] \[Guardbreak\] \[Weapon Attack\] \[Damage Buff\] (Flat Bonus DMG)
+{{TalentInfo/Talents|name=Pressure Strike|category=Vanguard Arts|tags=\[Medium Weapon\] \[Damage Buff\] \[Guardbreak\] \[Posture Damage Buff\] \[Staff\] \[Weapon Attack\]|condition=Staffs |description=Reduce [Both Ends](#both-ends)' staff strike base damage by 50%, but double its posture damage. Guardbreaking an opponent with a Both Ends staff strike adds an extra 20 damage to the attack. |requirements=[Staff](Staves.md) equipped, [Both Ends](#both-ends), 90 Medium Weapon, \[\[Staff\] equipped}}
 
 ### Vanguard Techniques
 
@@ -7634,78 +7631,65 @@ Certain Talents are given when you equip a full equipment set, though not all eq
 -   Enforcer's Pull: Hardened Enforcer Set / Reinforced Enforcer Set - Your [Enforcer's Pull](Monster_Mantras.md#enforcer-pull) is improved. Land a flourish to make it even stronger.
     
     -   Hardened Enforcer Set: [Hardened Enforcer Plate](Hardened_Enforcer_Plate.md), [Hardened Enforcer Boots](Hardened_Enforcer_Boots.md)
-    -   Reinforced Enforcer Set: [Reinforced Enforcer Plate](Reinforced_Enforcer_Plate.md), [#switch: Reinforced Enforcer Boots](#switch-reinforced-enforcer-boots)
+    -   Reinforced Enforcer Set: [Reinforced Enforcer Plate](Reinforced_Enforcer_Plate.md), [Reinforced Enforcer Boots](Reinforced_Enforcer_Boots.md)
 
-Template:Ulid
-
--   Etherguard: Blustone Set - Warped Blue Gems now provide a bonus effect when landed using a mantra Template:Sic, Etherguard. This effect gives extra resistances to mantras Template:Sic based on how much ether they cost to cast + gain elemental protection against PvE.
-    -   When landing a Mantra with a [Warped Blue Gem](Warped_Blue_Gem.md) equipped, gain the Template:Status status effect, granting you damage reduction to Mantras. This damage reduction scales on the Ether cost of the Mantra you got hit by.
+-   Etherguard: Blustone Set - Warped Blue Gems now provide a bonus effect when landed using a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\], Etherguard. This effect gives extra resistances to mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] based on how much ether they cost to cast + gain elemental protection against PvE.
+    -   When landing a Mantra with a [Warped Blue Gem](Warped_Blue_Gem.md) equipped, gain the [Etherguard](Status_Effects.md#etherguard) status effect, granting you damage reduction to Mantras. This damage reduction scales on the Ether cost of the Mantra you got hit by.
     -   In PvE, Etherguard additionally grants elemental damage reduction.
-    -   Bluestone Set: [Bluestone Pauldrons](Bluestone_Pauldrons.md), [Bluestone Boots](Bluestone_Boots.md)Template:Ulid
+    -   Bluestone Set: [Bluestone Pauldrons](Bluestone_Pauldrons.md), [Bluestone Boots](Bluestone_Boots.md)
 
-Template:Ulid
-
--   Lasting Trauma: Reinforced War Set - Anytime you land a [Wrath Gem](Wrath_Gem.md), your opponent becomes fearful, being unable to use their critical for a few seconds after you land it. This also buffs Template:T, causing it to deal 15 true damage on proc.
-    -   This applies the Template:Status status effect for 19 seconds.
+-   Lasting Trauma: Reinforced War Set - Anytime you land a [Wrath Gem](Wrath_Gem.md), your opponent becomes fearful, being unable to use their critical for a few seconds after you land it. This also buffs [Fatal Strike](#fatal-strike), causing it to deal 15 true damage on proc.
+    -   This applies the [Fearful](Status_Effects.md#fearful) status effect for 19 seconds.
     -   Wrath gems have a 10 second cooldown, meaning you can potentially disable your opponent's ability to use their critical indefinitely.
     -   Deal 15 extra true damage whenever you guardbreak with a [Strength Mantra](Attunement-less.md#strength-mantras) that has a Wrath Gem on it.
-    -   Reinforced War Set: [Reinforced War Helmet](Reinforced_War_Helmet.md), [Reinforced War Plate](Reinforced_War_Plate.md), [Reinforced War Boots](Reinforced_War_Boots.md)Template:Ulid
-
-Template:Ulid
+    -   Reinforced War Set: [Reinforced War Helmet](Reinforced_War_Helmet.md), [Reinforced War Plate](Reinforced_War_Plate.md), [Reinforced War Boots](Reinforced_War_Boots.md)
 
 -   Momentum: Blademaster Set - Speed boosts now give you a bit of extra chip based on how fast the speed boosts are making you.
     -   The Speed Boost -> Chip Damage conversion is 10:1. For example, having the [Wind Gem](Wind_Gem.md)'s 40% speed boost active will provide +4% Chip Damage.
     -   Chip Damage cannot receive any PEN, and does not benefit from most damage modifiers.
-    -   Blademaster Set: [Blademaster's Robe](<Blademaster's_Robe.md>), [Geta](Geta.md)Template:Ulid
+    -   Blademaster Set: [Blademaster's Robe](<Blademaster's_Robe.md>), [Geta](Geta.md)
 
-Template:Ulid
-
--   Offensive Recovery: Ascended Outlaw Set - If all your mantras Template:Sic have [Might Gems](Might_Gem.md) equipped, lose posture any time you hit opponents block with a mantra Template:Sic.
+-   Offensive Recovery: Ascended Outlaw Set - If all your mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] have [Might Gems](Might_Gem.md) equipped, lose posture any time you hit opponents block with a mantra \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
     -   If **all** of your Mantras have a [Might Gem](Might_Gem.md) equipped, hitting your opponent's block with Mantras will restore your posture.
     -   This functions somewhat similarly to Arcwarder Mantras while in Arc suit.
-    -   Ascended Outlaw Set: Any combination of 3 of the following items - [Ascended Outlaw Hat](Ascended_Outlaw_Hat.md), [Ascended Outlaw Robes](Ascended_Outlaw_Robes.md), [Ascended Outlaw Breeches](Ascended_Outlaw_Breeches.md), [Ascended Outlaw Mask](Ascended_Outlaw_Mask.md)Template:Ulid
+    -   Ascended Outlaw Set: Any combination of 3 of the following items - [Ascended Outlaw Hat](Ascended_Outlaw_Hat.md), [Ascended Outlaw Robes](Ascended_Outlaw_Robes.md), [Ascended Outlaw Breeches](Ascended_Outlaw_Breeches.md), [Ascended Outlaw Mask](Ascended_Outlaw_Mask.md)
 
-Template:Ulid
+-   Second Nature: Broodplate Set - [Ardour Scream](#ardour-scream) no longer consumes ether and now instead adds 10 seconds to its cooldown.
+    -   This set also grants the [Ardour Scream](#ardour-scream) Talent. See above.
+    -   Broodplate Set: [Broodplate Helmet](Broodplate_Helmet.md), [Broodplate Cuirass](Broodplate_Cuirass.md), [Broodplate Sabatons](Broodplate_Sabatons.md)
 
--   Second Nature: Broodplate Set - Template:T no longer consumes ether and now instead adds 10 seconds to its cooldown.
-    -   This set also grants the Template:T Talent. See above.
-    -   Broodplate Set: [Broodplate Helmet](Broodplate_Helmet.md), [Broodplate Cuirass](Broodplate_Cuirass.md), [Broodplate Sabatons](Broodplate_Sabatons.md)Template:Ulid
-
-Template:Ulid
-
--   Shock Trooper Specialist: Specialist Set - Empower the mantras Template:Sic taught to you by your Legion Specialist Captain. You also now conjure a storm strike on your opponent by landing Gale and Thundercall mantras Template:Sic.
+-   Shock Trooper Specialist: Specialist Set - Empower the mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] taught to you by your Legion Specialist Captain. You also now conjure a storm strike on your opponent by landing Gale and Thundercall mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\].
     -   To proc Shock Trooper Specialist, you must meet the a damage threshold of 600 damage dealt with Thunder and Gale Mantras. Each point in Galebreathe or Thundercall reduces this threshold by 1, capping at 400 damage dealt for a Storm Strike with 100 Gale and Thunder.
     -   The damage threshold does not consider damage multipliers, but it _does_ consider resistances, making it harder to proc the higher Wind/Lightning res your opponent has.
     -   The Storm Strikes deal 40 Thundercall damage.
     -   Shock Trooper Specialist has no cooldown, proccing on almost every hit in PvE due to the PvE damage multipliers. However, this only has 1.08x PvE scaling.
     -   Additionally, this turns your [Electro Carve](Thundercall.md#electro-carve), [Grand Javelin](Thundercall.md#grand-javelin), and [Thunder Kick](Thundercall.md#thunder-kick) green, and your [Astral Wind](Galebreathe.md#astral-wind), [Champion's Whirlthrow](Galebreathe.md#champions-whirlthrow), and [Gale Lunge](Galebreathe.md#gale-lunge) yellow. These Mantras will gain a 15% damage buff to their base damage (not a damage modifier) as well.
     -   The storm strikes proc Grounding Bolt.
-    -   Specialist Set: [Specialist Helmet](Specialist_Helmet.md), [Specialist Plate](Specialist_Plate.md), [Specialist Boots](Specialist_Boots.md)Template:Ulid
+    -   Specialist Set: [Specialist Helmet](Specialist_Helmet.md), [Specialist Plate](Specialist_Plate.md), [Specialist Boots](Specialist_Boots.md)
 
-Template:Ulid
-
--   Sorcerer's Supply: Ether Refined Set / Template:Iv - Increase the amount of [Tempo](Combat_Mechanics.md#tempo) you have by 10/30.
+-   Sorcerer's Supply: Ether Refined Set / Sorcerer Set - Increase the amount of [Tempo](Combat_Mechanics.md#tempo) you have by 10/30.
+    
     -   Increases your Tempo by 10 in [Pathfinder](Pathfinder.md) and 30 in [Vow of Iron](Vow_of_Iron.md).
     -   Ether Refined Set: [Ether Refined Brim](Ether_Refined_Brim.md), [Ether Refined Mantle](Ether_Refined_Mantle.md)
-    -   Sorcerer Set: Template:Iv, Template:IvTemplate:Ulid
+    -   Sorcerer Set: [Sorcerer's Brim](<Sorcerer's_Brim.md>), [Sorcerer's Mantle](<Sorcerer's_Mantle.md>)
 
 ## Blacklisted Talents
 
 Certain Talents cannot be obtained through Roll 2, as they come with significant drawbacks, are mutually exclusive with other Talents, or could otherwise break certain builds.
 
--   Any Talent unless it has been [frozen](Aces.md).
+-   Any **Rare** Talent unless it has been [frozen](Aces.md).
 -   Any attunement path's starting Talent (e.g. Wraith Path: Twisted Puppets, Eruption Path: Lava Serpent, or Glass Path: Crystallization)
--   [Dancing Steps](#dancing-steps) - Fire mantras Template:Sic now move you forward slightly.
+-   [Dancing Steps](#dancing-steps) - Fire mantras \[_[sic](https://en.wikipedia.org/wiki/sic)_\] now move you forward slightly.
 -   [Nullifying Clarity](#nullifying-clarity) - Deal more damage to enemies with status effects on them with your Basic Attacks but remove the effect on hit.
 -   [Agitating Spark](#agitating-spark) - If you hit an opponent that you've lit on fire, it spreads to yourself and others around you.
 
 ## [Vow of Iron](Vow_of_Iron.md) Exclusive Talents
 
-Many Talents are exclusive to the Template:Iv, though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the Template:Iv [version of this page](Talents/Vow_of_Iron.md).
+Many Talents are exclusive to the [Vow of Iron](Vow_of_Iron.md), though many of the non-Vow of Iron Exclusive Talents can be obtained in this gamemode as well. View the [Vow of Iron](Vow_of_Iron.md) [version of this page](Talents/Vow_of_Iron.md).
 
 ## Trivia
 
--   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play Template:W.
+-   The Talent, Ultrakill, breaks the fourth wall by requesting the player to play [ULTRAKILL](https://en.wikipedia.org/wiki/ULTRAKILL).
     -   Ironically, it then proceeds to write the name of the game incorrectly, as ULTRAKILL is meant to be written in all capitals.
 -   If you have a very few amount of cards you are capable of rolling, instead of being dealt a hand when you power up you will be met with the message "A hand has not yet been dealt, but another hand will be dealt after your next hand."
 -   The Pocket Sand Talent, especially its description, is a reference to Rogue Lineage. Paying [Tal](https://rogue-lineage.fandom.com/wiki/Pocket_Sand) 20 Silver to "learn some tricks" results in them using pocket sand on you. Catching up to them results in you gaining an ability similar to the Talent in this game, and speaking to them afterwards yields the same dialogue as found in the Talent description, "So... We're even now, right?"
